@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/eslint/eslint",
+  "collected_at": "2026-11-22T15:45:22.901732Z",
+  "http_status": null,
+  "sha256": "443c6ee072dd2d7446c23236738be4767d8943ff88bb3572b2083c4867723545",
+  "size_bytes": 128,
+  "server_date": null,
+  "etag": null,
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

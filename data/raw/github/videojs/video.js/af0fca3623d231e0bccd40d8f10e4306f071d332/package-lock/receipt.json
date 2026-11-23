@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/videojs/video.js/af0fca3623d231e0bccd40d8f10e4306f071d332/package-lock.json",
+  "collected_at": "2026-11-22T16:02:40.503296Z",
+  "http_status": 200,
+  "sha256": "0e0dd73d45b0afc67e6ff3657b17906b34fc176a158cbd6e02f522463e919dec",
+  "size_bytes": 689358,
+  "server_date": "Sun, 22 Nov 2026 16:02:40 GMT",
+  "etag": "\"0bb152d3f6ab59fd3477bac9e5c4fb0b4c35241a607ef0a787c36942b41ea4ec\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

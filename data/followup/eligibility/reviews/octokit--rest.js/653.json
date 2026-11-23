@@ -1,0 +1,251 @@
+{
+  "repo": "octokit/rest.js",
+  "pr": 653,
+  "created_at": "2026-10-12T11:31:35Z",
+  "title": "build(deps-dev): Bump shell-quote from 1.10.0 to 1.12.0 in /docs",
+  "base_sha": "8537cf478f5591a630d11140b99f91da987c264b",
+  "candidate_sha": "a827e657a9cda4801b03962a82013b7b92b5ea60",
+  "lockfiles": [
+    {
+      "path": "docs/package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "proxy-addr": {
+          "before": [
+            {
+              "version": "2.0.7",
+              "slot": "node_modules/proxy-addr",
+              "path": [
+                "octokit-rest.js-docs",
+                "gatsby@5.16.1",
+                "express@4.22.2",
+                "proxy-addr@2.0.7"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-jqcg-44mw-7w3h"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/proxy-addr": "2.0.7"
+          }
+        },
+        "shell-quote": {
+          "before": [
+            {
+              "version": "1.10.0",
+              "slot": "node_modules/shell-quote",
+              "path": [
+                "octokit-rest.js-docs",
+                "gatsby@5.16.1",
+                "react-dev-utils@12.0.1",
+                "shell-quote@1.10.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-pqg4-j6r4-53mv"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/shell-quote": "1.12.0"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "shell-quote"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 38243079941,
+      "name": "npm_and_yarn in /docs for shell-quote - Update #1622714431",
+      "url": "https://github.com/octokit/rest.js/actions/runs/38243079941/job/114790232190",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:31:27 INFO <job_1622714431> Submitting shell-quote pull request for creation",
+          "| created | shell-quote ( from 1.10.0 to 1.12.0 ) |"
+        ],
+        "dependencies": [
+          "shell-quote"
+        ],
+        "full_sha256": "5a1e06738e8492405c1719e00c6b637c9a5a7ab36372b748cf7d3d738b31df75",
+        "job": 114790232190,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 1.8.4 < 1.11.0"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 1.8.4"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.1.0 <= 1.8.3"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.6.3 <= 1.7.2"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.6.1"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/docs"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/rest.js"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 38243078636,
+      "name": "npm_and_yarn in /docs for sharp - Update #1622714414",
+      "url": "https://github.com/octokit/rest.js/actions/runs/38243078636/job/114790223615",
+      "definition": {
+        "created": [],
+        "dependencies": [
+          "sharp"
+        ],
+        "full_sha256": "c88e3eb317cd6e2ae01d79289505daf831b87a925c9fd69b8316b759ad0f0d76",
+        "job": 114790223615,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "< 0.35.5"
+            ],
+            "dependency-name": "sharp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 0.35.4"
+            ],
+            "dependency-name": "sharp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 0.35.0"
+            ],
+            "dependency-name": "sharp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 0.32.6"
+            ],
+            "dependency-name": "sharp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 0.30.5"
+            ],
+            "dependency-name": "sharp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/docs"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/rest.js"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 38243074969,
+      "name": "npm_and_yarn in /docs for proxy-addr - Update #1622714373",
+      "url": "https://github.com/octokit/rest.js/actions/runs/38243074969/job/114790213741",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:31:27 INFO <job_1622714373> Submitting proxy-addr pull request for creation",
+          "| created | proxy-addr ( from 2.0.7 to 2.0.8 ) |"
+        ],
+        "dependencies": [
+          "proxy-addr"
+        ],
+        "full_sha256": "69b629c62a98ec77ab2cb664f8ac14f78e4557fab91b9bb7914b7d833cc30e1c",
+        "job": 114790213741,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 1.1.0 < 2.0.8"
+            ],
+            "dependency-name": "proxy-addr",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/docs"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/rest.js"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "proxy-addr",
+    "shell-quote"
+  ],
+  "intent": ""
+}

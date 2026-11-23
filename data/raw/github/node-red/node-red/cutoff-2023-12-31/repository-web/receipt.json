@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/node-red/node-red",
+  "collected_at": "2026-11-22T16:02:29.584417Z",
+  "http_status": 200,
+  "sha256": "a86829e0497370fae2173f00447f010e3d212db73ab2b286a9ddc9d7feff4777",
+  "size_bytes": 26434,
+  "server_date": "Sun, 22 Nov 2026 16:02:29 GMT",
+  "etag": "W/\"a86829e0497370fae2173f00447f010e\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

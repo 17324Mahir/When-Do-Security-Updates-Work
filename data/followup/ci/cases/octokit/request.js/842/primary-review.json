@@ -1,0 +1,121 @@
+{
+  "rank": 11,
+  "repo": "octokit/request.js",
+  "pr": 842,
+  "base_sha": "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+  "candidate_sha": "3cfc1d02eec143046c9dc325737d0bcffd985200",
+  "package": "brace-expansion",
+  "advisory": "GHSA-6j4f-fj2g-mc7p",
+  "clearance_review": "data/followup/eligibility/reviews/octokit--request.js/842.json",
+  "changed_file": "package-lock.json",
+  "outcome": "SUCCESS",
+  "gate": "install_build_test",
+  "reason": "Same Ubuntu lanes passed 100 Vitest tests with two unchanged skips under Node 20.20.2 and the package build under Node 24.21.0.",
+  "verified_lanes": [
+    {
+      "baseline": {
+        "job": 111500830644,
+        "url": "https://github.com/octokit/request.js/actions/runs/37224359161/job/111500830644",
+        "name": "test_matrix (20)",
+        "workflow_id": 553375,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: 20",
+          "node: v20.20.2",
+          "npm: 10.8.2",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm ci",
+          "vitest run --coverage",
+          "Tests  100 passed | 2 skipped (102)"
+        ],
+        "schema_examples_checked": 0
+      },
+      "candidate": {
+        "job": 111501057050,
+        "url": "https://github.com/octokit/request.js/actions/runs/37224437714/job/111501057050",
+        "name": "test_matrix (20)",
+        "workflow_id": 553375,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "853151d00cabee4fca45bc3bf586b788c3ffe956",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: 20",
+          "node: v20.20.2",
+          "npm: 10.8.2",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm ci",
+          "vitest run --coverage",
+          "Tests  100 passed | 2 skipped (102)"
+        ],
+        "schema_examples_checked": 0
+      }
+    },
+    {
+      "baseline": {
+        "job": 111500891869,
+        "url": "https://github.com/octokit/request.js/actions/runs/37224359161/job/111500891869",
+        "name": "test",
+        "workflow_id": 553375,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: lts/*",
+          "node: v24.21.0",
+          "npm: 11.19.0",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm ci",
+          "##[group]Run npm run build",
+          "node scripts/build.mjs && tsc -p tsconfig.json"
+        ],
+        "schema_examples_checked": 0
+      },
+      "candidate": {
+        "job": 111501113472,
+        "url": "https://github.com/octokit/request.js/actions/runs/37224437714/job/111501113472",
+        "name": "test",
+        "workflow_id": 553375,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "853151d00cabee4fca45bc3bf586b788c3ffe956",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: lts/*",
+          "node: v24.21.0",
+          "npm: 11.19.0",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm ci",
+          "##[group]Run npm run build",
+          "node scripts/build.mjs && tsc -p tsconfig.json"
+        ],
+        "schema_examples_checked": 0
+      }
+    }
+  ],
+  "partial_evidence": {},
+  "baseline_ci": [
+    "https://github.com/octokit/request.js/actions/runs/37224359161/job/111500830644",
+    "https://github.com/octokit/request.js/actions/runs/37224359161/job/111500891869"
+  ],
+  "candidate_ci": [
+    "https://github.com/octokit/request.js/actions/runs/37224437714/job/111501057050",
+    "https://github.com/octokit/request.js/actions/runs/37224437714/job/111501113472"
+  ]
+}

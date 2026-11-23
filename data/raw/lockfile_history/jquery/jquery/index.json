@@ -1,0 +1,32 @@
+{
+  "repo_id": "jquery/jquery",
+  "git_origin": "https://github.com/jquery/jquery.git",
+  "branch_at_collection": "main",
+  "branch_tip": "effd615f0009e927dfd1f41d04fb6073478076d4",
+  "start_sha": "c98597eaf5e144ee5e549cb41984687cd1033068",
+  "end_sha": "4466770992d5833358169d0248c4deedadea1a96",
+  "window_end_utc": "2024-12-31T23:59:59Z",
+  "first_parent_lock_changes": 16,
+  "chronological_cap": 100,
+  "captured_changes": 16,
+  "collected_at": "2026-11-22T16:04:52.151131Z",
+  "changes_sha256": "25def400ef14e07574f6724739d17763eac1a803d70d453ab2ae286138ccc73e",
+  "all_lock_change_shas": [
+    "56139394705022e4f6756440030ad6f3bf35f5a6",
+    "af79c99939628255f46f30bced000eba9aa6711f",
+    "dfc693ea25fe85e5f29da23752b0c7c8d285fbf0",
+    "5aa7ed888ddf314fba3c4f8750b891cb6427c9c2",
+    "60f11b58bfeece6b6d0189d7d19b61a4e1e61139",
+    "44fb7fa220e2dc2780203b128df2181853b3300f",
+    "691c0aeeded5dea1ca2a0c5474c7adfdb1dadffe",
+    "cb8ab6ccdb8a7b843301793d4b7138a5a3750d6b",
+    "2646a8b07fcc2cf7cf384724f622eb0c27f9166c",
+    "3e612aeeb3821c657989e67b43c9b715f5cd32e2",
+    "51fffe9f7395f86fb24c59115c9b98855c39fc07",
+    "a7d3383e669ff3eee2d2f5ce5a4bb0b9b79bafb1",
+    "c85454a84306677efda3286a3214419bff945849",
+    "3658caf129bcf02b39b849dd4040e4fbf53b5d50",
+    "147964e162f9dd62267f997a81d810ec18f6f9fa",
+    "559bc5ac58cb3494ee936c1ee1a14ada75196c6b"
+  ]
+}

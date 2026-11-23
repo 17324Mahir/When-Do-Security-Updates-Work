@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/setup-dotnet/62573f4b60b156cb305166dcca336c2a9574d6ea/package-lock.json",
+  "collected_at": "2026-11-22T18:03:00.004314Z",
+  "http_status": 200,
+  "sha256": "475570f52137f1b10ffdda840cc958313d8070faab91c93cde87f21ab1d4da46",
+  "size_bytes": 246667,
+  "server_date": "Sun, 22 Nov 2026 18:02:59 GMT",
+  "etag": "\"6bf3541e5566b998160de08b39fd74334793c4033b8fd6ca9f488f63edc98a55\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

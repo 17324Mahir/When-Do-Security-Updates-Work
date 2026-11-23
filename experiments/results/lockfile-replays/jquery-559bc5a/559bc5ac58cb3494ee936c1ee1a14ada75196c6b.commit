@@ -1,0 +1,40 @@
+tree 606a3043e4eaccb50f2bf111115781b466de36a0
+parent 147964e162f9dd62267f997a81d810ec18f6f9fa
+author Michał Gołębiowski-Owczarek <m.goleb@gmail.com> 1727714926 +0200
+committer GitHub <noreply@github.com> 1727714926 +0200
+gpgsig -----BEGIN PGP SIGNATURE-----
+ 
+ wsFcBAABCAAQBQJm+tZuCRC1aQ7uu5UhlAAAJY8QAKEcpewb3LqLJYBHkqGapXVs
+ 7F15hkgWYQ3bPOJQr2uG04NJpUCNzguaG5+Sk4BtXjqriutIeLxcI1QZm0c87znT
+ DVe1Rvgg2L4POW9oabyC0oh80Y4UWHP6QTNSXl/7Beskxz+fCXO+vJ9XERcHi4Cu
+ XSQqSTGG6ogalNrKxkKHCpOrjRvSii3d4hVDdYkal6Ajeo+VNEcYXwTliORh/pyN
+ t9dbwUyV17Vlw8dcGOC2giaYo/N0REo6EykY4KduIwF62K0rGNIULHv5wlQEoMRD
+ vFf7lEE5yxsaPGsPA9ZGPrWb8LPnId0B3TB1tq555t/DoO2/9aJJHfVwzfrLGxxA
+ CU8QSQb5zt7SsVxOXGSoGP8tasIBMKH2BzdoKDyVcJ9E/nLBFfyxRwBB+D6P9Wjb
+ A6pgRU7bpMQcAyuDTOTqUySjyrt3MXRmmwX7rK3ShTdUDV1/i88mwSoaTtjWY+ME
+ ZkHsbu2B2gzUZhSmC3y8GkjXW1LmaEdRI3m25Dro1j9DE8JFL7gbko7HdbC13bHH
+ NhmFKgVH+rKCK9WeU6bTYs7i9P8bXEnZ4SuEadmRp36jsUxINDL4OuK9hGbMrtul
+ YqUuo3Yss2YjT9BEaiyI7hgVsfkE1QU5v/bzjeOGyjkfhVvrQIuIfdwVkyi6QMDZ
+ mdOvBTVScQ4n4ActYkPK
+ =joCx
+ -----END PGP SIGNATURE-----
+ 
+
+Tests: Switch to an updated fork of promises-aplus-tests
+
+The upstream package has been unmaintained for years, with dependencies
+with long-reported security issues. Switching to a fork allows to resolve
+all the security reports against the jQuery development environment.
+
+The fork is maintained by @mgol and has the following changes:
+1. The `underscore` dependency has been removed.
+2. `sinon` has been updated from v1 to v19.
+3. `mocha` has been updated from v2 to v10.
+
+Changes to the source are minimal; it will be easy to rebase the fixes
+if the upstream package is ever updated.
+
+In addition to the above, the `q` dependency has been removed.
+It's been added in gh-1996 but never really used.
+
+Closes gh-5559

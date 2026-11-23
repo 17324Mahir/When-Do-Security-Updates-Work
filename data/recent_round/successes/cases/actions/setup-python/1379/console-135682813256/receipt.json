@@ -1,0 +1,31 @@
+{
+  "source": "GitHub connector fetch_workflow_job_logs; complete decoded text received, original lines selected without editing",
+  "url": "https://api.github.com/repos/actions/setup-python/actions/jobs/135682813256/logs",
+  "http_status": 200,
+  "collected_at": "2026-11-22T17:25:59.290694+00:00",
+  "size_bytes": 1495,
+  "sha256": "75f124146feda8696d6c49254ebf6077f988b867eba7a98851052c2740aac91f",
+  "job_id": 135682813256,
+  "full_decoded_utf8_sha256": "327f8c592e68e1d97e8884975d3e17a52027800cff09241842b8dc5d186dea44",
+  "full_decoded_utf8_bytes": 56424,
+  "full_line_count": 700,
+  "excerpt_line_numbers": [
+    51,
+    132,
+    144,
+    162,
+    170,
+    175,
+    202,
+    211,
+    217,
+    222,
+    566,
+    567,
+    571,
+    578,
+    584,
+    623,
+    658
+  ]
+}

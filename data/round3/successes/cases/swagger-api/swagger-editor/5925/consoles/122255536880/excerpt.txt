@@ -1,0 +1,11 @@
+2026-10-27T14:39:27.4386397Z 6dcacbfb182d6ea049b36eb9a602471c8b5a7f07
+2026-10-27T14:39:27.6835662Z 6dcacbfb182d6ea049b36eb9a602471c8b5a7f07
+2026-10-27T14:39:32.6248424Z ##[group]Run npm ci
+2026-10-27T14:40:02.4877453Z added 1211 packages, and audited 1212 packages in 30s
+2026-10-27T14:40:11.3512717Z ##[group]Run npm test
+2026-10-27T14:40:12.8904777Z [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+2026-10-27T14:40:12.9282421Z ##[group]Run npm run build:app
+2026-10-27T14:40:34.3029840Z [log] [32m✓ built in 20.77s[39m
+2026-10-27T14:41:07.1643315Z ##[group]Run npm run pw:ci
+2026-10-27T14:45:36.0624644Z   61 passed (4.5m)
+  61 passed (4.5m)

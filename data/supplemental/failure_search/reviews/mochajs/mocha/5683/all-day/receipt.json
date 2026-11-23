@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mochajs/mocha/actions/workflows/mocha.yml?query=created%3A2026-02-06",
+  "collected_at": "2026-11-22T16:10:51.408750Z",
+  "http_status": 200,
+  "sha256": "f92d0dd558dfc3469ac693dc1de8ddccd1d164e42f38a21daf1cf7877815f6c8",
+  "size_bytes": 231606,
+  "server_date": "Sun, 22 Nov 2026 16:10:51 GMT",
+  "etag": "W/\"1dc607cf5aee060d4303d17c61b678c7\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

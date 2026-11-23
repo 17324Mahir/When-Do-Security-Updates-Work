@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/validate-npm-package-name",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "f7698368ad8feaf8ac9297197fd429728643e054f780ada5f63251f26214d2cd",
+  "retrieved_at": "2026-11-22T18:42:21.038472Z"
+}

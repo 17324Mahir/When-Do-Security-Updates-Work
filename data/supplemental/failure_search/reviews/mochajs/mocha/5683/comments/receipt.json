@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/mochajs/mocha/issues/5683/comments?per_page=100",
+  "collected_at": "2026-11-22T16:07:53.478480Z",
+  "http_status": 200,
+  "sha256": "cacf6c157d6c995b92898549eeddbebec4b16858a3fed90cee7700a4bd1a722d",
+  "size_bytes": 24964,
+  "server_date": "Sun, 22 Nov 2026 16:07:53 GMT",
+  "etag": "W/\"3e05e59c964ba62869de179cf077e42e30d3055879c8fd0f638701e5911e34bb\"",
+  "rate_limit_remaining": "21",
+  "rate_limit_reset": "1795367111",
+  "retry_after": null
+}

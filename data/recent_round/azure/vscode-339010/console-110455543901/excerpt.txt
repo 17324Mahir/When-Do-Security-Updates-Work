@@ -1,0 +1,7 @@
+2026-09-30T23:02:03.6651444Z Uses: microsoft/vscode/.github/workflows/pr-linux-test.yml@refs/pull/339010/merge (7a339c86e94c181170605b71cab6eb6085e2d11e)
+2026-09-30T23:02:13.3725966Z 7a339c86e94c181170605b71cab6eb6085e2d11e
+2026-09-30T23:07:11.1028504Z ##[group]Run npm run compile
+2026-09-30T23:07:18.3684694Z ##[group]Run npm run test-browser-no-install -- --browser chromium --tfs "Browser Unit Tests"
+2026-09-30T23:12:23.1140177Z   34198 passing (5m)
+2026-09-30T23:12:23.1140629Z   148 pending
+2026-09-30T23:15:11.1116770Z ##[group]Run npm run compile

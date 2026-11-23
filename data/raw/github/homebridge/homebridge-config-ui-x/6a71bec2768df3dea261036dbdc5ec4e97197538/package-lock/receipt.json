@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/homebridge/homebridge-config-ui-x/6a71bec2768df3dea261036dbdc5ec4e97197538/package-lock.json",
+  "collected_at": "2026-11-22T16:02:33.828514Z",
+  "http_status": 200,
+  "sha256": "f551abba5140b2d6b1f79bff4986def7b71dd1c5d72708adcc5168f959be6697",
+  "size_bytes": 479446,
+  "server_date": "Sun, 22 Nov 2026 16:02:33 GMT",
+  "etag": "\"48621f664a425326c4807e4247f50cc75dfc6f90a008f67c1a5ea90a50fab9e5\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

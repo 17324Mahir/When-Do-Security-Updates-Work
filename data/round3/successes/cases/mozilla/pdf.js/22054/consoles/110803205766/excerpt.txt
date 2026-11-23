@@ -1,0 +1,2 @@
+2026-10-02T10:34:28.3621263Z updater | 2026/10/02 10:34:28 INFO <job_1604987325> Starting security update job for mozilla/pdf.js
+2026-10-02T10:34:39.1002103Z | created | brace-expansion ( from 2.1.4 to 2.1.7 ), brace-expansion ( from 5.0.9 to 5.0.12 ) |

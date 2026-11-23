@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/node-red/node-red/8365310ca7cd8095382c39c7562e4eb8598386de/package.json",
+  "collected_at": "2026-11-22T16:02:30.735129Z",
+  "http_status": 200,
+  "sha256": "9cff888595ef4a9520f35adbeec930b8943c409eda91c6630060c555048d01f9",
+  "size_bytes": 3760,
+  "server_date": "Sun, 22 Nov 2026 16:02:30 GMT",
+  "etag": "\"3281c765b1c506abb87daea29f13cc0d460d583cc3cc6fc02217a050e09f0bff\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

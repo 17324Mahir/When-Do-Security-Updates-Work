@@ -1,0 +1,22 @@
+{
+  "repo": "aws-actions/amazon-ecs-render-task-definition",
+  "pr": 512,
+  "created_at": "2026-10-19T01:30:31Z",
+  "title": "fercho",
+  "base_sha": "8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7",
+  "candidate_sha": "1694af2e6ef16464a01ea222f680ec8fcba7a15c",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

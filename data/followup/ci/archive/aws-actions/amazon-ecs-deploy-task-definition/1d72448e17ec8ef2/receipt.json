@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/amazon-ecs-deploy-task-definition/actions/jobs/107436293652/logs",
+  "captured_at": "2026-11-22T18:49:36.005137Z",
+  "http_status": 200,
+  "sha256": "815ae12da0753c4d2fd4f63066e5fa567e30a9c25ca8e9412e59a04b407b1753",
+  "bytes": 26561
+}

@@ -1,0 +1,2025 @@
+[
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"npm audit fix\" \"build failed\" in:body",
+    "url": "https://api.github.com/search/issues?q=is%3Apr+created%3A2026-08-24..2026-11-23+%22npm+audit+fix%22+%22build+failed%22+in%3Abody&per_page=40&sort=updated&order=desc",
+    "source_sha256": "02260b43db13e3ee974d4abba4c825983e18c52ef905e171c966a2a4a8345ed0",
+    "total": 1555,
+    "incomplete": false,
+    "rows": [
+      {
+        "repo": "AMD-AGI/PrimusClaw",
+        "pr": 857,
+        "title": "chore(deps): Bump the \"weekly-dependencies\" group with 3 updates across multiple ecosystems",
+        "url": "https://github.com/AMD-AGI/PrimusClaw/pull/857",
+        "created": "2026-11-15T17:06:24Z"
+      },
+      {
+        "repo": "AMD-AGI/PrimusClaw",
+        "pr": 904,
+        "title": "chore(deps): Bump the \"weekly-dependencies\" group with 5 updates across multiple ecosystems",
+        "url": "https://github.com/AMD-AGI/PrimusClaw/pull/904",
+        "created": "2026-11-22T17:06:54Z"
+      },
+      {
+        "repo": "Slid-Phi-Labs/L33tVerse",
+        "pr": 21,
+        "title": "fix: bump next to 16.4.6 to clear critical and high advisories",
+        "url": "https://github.com/Slid-Phi-Labs/L33tVerse/pull/21",
+        "created": "2026-11-22T16:35:13Z"
+      },
+      {
+        "repo": "sterl27/ableton-live-coach-dashboard",
+        "pr": 28,
+        "title": "fix: patch high-severity Pillow, soupsieve, and related dependencies",
+        "url": "https://github.com/sterl27/ableton-live-coach-dashboard/pull/28",
+        "created": "2026-11-14T02:07:19Z"
+      },
+      {
+        "repo": "aragon/app-backend",
+        "pr": 1713,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 13 updates",
+        "url": "https://github.com/aragon/app-backend/pull/1713",
+        "created": "2026-11-22T15:16:48Z"
+      },
+      {
+        "repo": "NexaDuo/chat-services",
+        "pr": 288,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 5 updates",
+        "url": "https://github.com/NexaDuo/chat-services/pull/288",
+        "created": "2026-11-01T15:17:58Z"
+      },
+      {
+        "repo": "gonzaresu-jp/koinoyamai.love",
+        "pr": 105,
+        "title": "fix(deps): npm audit fix \u306b\u3088\u308b\u8106\u5f31\u6027\u4fee\u6b63\uff08\u9031\u6b21\uff09",
+        "url": "https://github.com/gonzaresu-jp/koinoyamai.love/pull/105",
+        "created": "2026-11-22T14:55:28Z"
+      },
+      {
+        "repo": "nextedgeaccesssolutions-ra/neas-apex",
+        "pr": 7,
+        "title": "Pin APEX runtime to Node 22 and repair CI validation",
+        "url": "https://github.com/nextedgeaccesssolutions-ra/neas-apex/pull/7",
+        "created": "2026-11-21T19:26:19Z"
+      },
+      {
+        "repo": "Urer260000/massage_app_code_with_enhancements_with_tests_v11",
+        "pr": 13,
+        "title": "Bump the backend group across 1 directory with 13 updates",
+        "url": "https://github.com/Urer260000/massage_app_code_with_enhancements_with_tests_v11/pull/13",
+        "created": "2026-11-15T13:23:44Z"
+      },
+      {
+        "repo": "LibreSign/libresign",
+        "pr": 9613,
+        "title": "[stable35] ci(actions): Update workflow templates from organization template repository",
+        "url": "https://github.com/LibreSign/libresign/pull/9613",
+        "created": "2026-11-22T09:28:00Z"
+      },
+      {
+        "repo": "LibreSign/libresign",
+        "pr": 9612,
+        "title": "[stable34] ci(actions): Update workflow templates from organization template repository",
+        "url": "https://github.com/LibreSign/libresign/pull/9612",
+        "created": "2026-11-22T09:28:00Z"
+      },
+      {
+        "repo": "LibreSign/libresign",
+        "pr": 9614,
+        "title": "[stable33] ci(actions): Update workflow templates from organization template repository",
+        "url": "https://github.com/LibreSign/libresign/pull/9614",
+        "created": "2026-11-22T09:28:04Z"
+      },
+      {
+        "repo": "Ivanmg10/achivements",
+        "pr": 225,
+        "title": "fix(build): upgrade next and patched dependencies for known advisories",
+        "url": "https://github.com/Ivanmg10/achivements/pull/225",
+        "created": "2026-11-22T11:51:14Z"
+      },
+      {
+        "repo": "seebaermichi/nera-starter-business",
+        "pr": 4,
+        "title": "chore(deps): Bump the npm-dependencies group across 1 directory with 4 updates",
+        "url": "https://github.com/seebaermichi/nera-starter-business/pull/4",
+        "created": "2026-11-22T02:14:49Z"
+      },
+      {
+        "repo": "SilvioBaratto/project-initializer",
+        "pr": 34,
+        "title": "feat(frontend)!: upgrade the Angular frontend: Angular and Material 22.3, TypeScript 6.0, @lucide/angular, Vitest 5, Node 26 and MSAL 6",
+        "url": "https://github.com/SilvioBaratto/project-initializer/pull/34",
+        "created": "2026-11-22T10:18:41Z"
+      },
+      {
+        "repo": "elforssa/english-hills-admin",
+        "pr": 204,
+        "title": "feat(reception): receptionist permissions \u2014 one capability list, five stages, migrations 131\u2013135 (RPW-r2, Tier 3)",
+        "url": "https://github.com/elforssa/english-hills-admin/pull/204",
+        "created": "2026-11-21T12:58:01Z"
+      },
+      {
+        "repo": "SufiyanAasim/queueless",
+        "pr": 133,
+        "title": "chore(deps): bump the backend-minor group across 1 directory with 7 updates",
+        "url": "https://github.com/SufiyanAasim/queueless/pull/133",
+        "created": "2026-11-15T08:43:24Z"
+      },
+      {
+        "repo": "anvai-labs/victor",
+        "pr": 2005,
+        "title": "fix: bump the javascript-maintenance group across 2 directories with 8 updates",
+        "url": "https://github.com/anvai-labs/victor/pull/2005",
+        "created": "2026-11-22T08:04:27Z"
+      },
+      {
+        "repo": "Luka2Lkay/UbuntuBlog",
+        "pr": 68,
+        "title": "Bump the frontend-dependencies group in /frontend with 22 updates",
+        "url": "https://github.com/Luka2Lkay/UbuntuBlog/pull/68",
+        "created": "2026-11-22T06:14:57Z"
+      },
+      {
+        "repo": "argon-lab/argon",
+        "pr": 108,
+        "title": "Let the console audit excuse a named advisory in build-time dependencies",
+        "url": "https://github.com/argon-lab/argon/pull/108",
+        "created": "2026-11-17T18:47:45Z"
+      },
+      {
+        "repo": "navikt/familie-ef-minside-frontend",
+        "pr": 589,
+        "title": "Bump the patch-minor-dependencies group with 13 updates",
+        "url": "https://github.com/navikt/familie-ef-minside-frontend/pull/589",
+        "created": "2026-11-22T04:04:21Z"
+      },
+      {
+        "repo": "CSGLMZBA/LibraryFlow",
+        "pr": 16,
+        "title": "feat(auth) [Bryan]: Sprint 2 Firebase authentication progress",
+        "url": "https://github.com/CSGLMZBA/LibraryFlow/pull/16",
+        "created": "2026-11-21T02:02:18Z"
+      },
+      {
+        "repo": "HeartWise-AI/PACS-AI",
+        "pr": 526,
+        "title": "Bump the npm_and_yarn group across 7 directories with 10 updates",
+        "url": "https://github.com/HeartWise-AI/PACS-AI/pull/526",
+        "created": "2026-11-18T12:41:55Z"
+      },
+      {
+        "repo": "yanshekki/ysk-omni",
+        "pr": 8,
+        "title": "chore: weekly maintenance v1.0.9",
+        "url": "https://github.com/yanshekki/ysk-omni/pull/8",
+        "created": "2026-11-22T02:44:33Z"
+      },
+      {
+        "repo": "UK-Export-Finance/dtfs2",
+        "pr": 5129,
+        "title": "chore(deps): bump the npm-dependencies group across 1 directory with 33 updates",
+        "url": "https://github.com/UK-Export-Finance/dtfs2/pull/5129",
+        "created": "2026-11-08T00:22:00Z"
+      },
+      {
+        "repo": "JetBrains/ring-ui",
+        "pr": 9474,
+        "title": "chore(deps): bump the minor-and-patch group with 7 updates",
+        "url": "https://github.com/JetBrains/ring-ui/pull/9474",
+        "created": "2026-11-22T00:11:48Z"
+      },
+      {
+        "repo": "jusso-dev/keyring",
+        "pr": 288,
+        "title": "Docusaurus docs site on GitHub Pages, kept out of the product build",
+        "url": "https://github.com/jusso-dev/keyring/pull/288",
+        "created": "2026-11-17T22:56:36Z"
+      },
+      {
+        "repo": "crunchtools/rotv",
+        "pr": 896,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 14 updates",
+        "url": "https://github.com/crunchtools/rotv/pull/896",
+        "created": "2026-11-14T18:14:04Z"
+      },
+      {
+        "repo": "Skanda2852b/cybersentinel",
+        "pr": 8,
+        "title": "build(deps): bump the backend-and-frontend group across 1 directory with 48 updates",
+        "url": "https://github.com/Skanda2852b/cybersentinel/pull/8",
+        "created": "2026-11-14T21:38:23Z"
+      },
+      {
+        "repo": "carpenike/replog",
+        "pr": 47,
+        "title": "Phase 1: Go toolchain, React Router, env-only secret key",
+        "url": "https://github.com/carpenike/replog/pull/47",
+        "created": "2026-11-21T20:29:10Z"
+      },
+      {
+        "repo": "thenotoriousJeremy/bindarr",
+        "pr": 190,
+        "title": "build(deps): Bump the minor-and-patch group in /backend with 3 updates",
+        "url": "https://github.com/thenotoriousJeremy/bindarr/pull/190",
+        "created": "2026-11-21T20:43:22Z"
+      },
+      {
+        "repo": "noa10/mataresit",
+        "pr": 260,
+        "title": "build(deps): bump the minor-patches group across 1 directory with 32 updates",
+        "url": "https://github.com/noa10/mataresit/pull/260",
+        "created": "2026-11-21T19:08:35Z"
+      },
+      {
+        "repo": "noa10/mataresit",
+        "pr": 257,
+        "title": "build(deps): bump the minor-patches group with 17 updates",
+        "url": "https://github.com/noa10/mataresit/pull/257",
+        "created": "2026-11-16T03:57:31Z"
+      },
+      {
+        "repo": "dr3mro/Aurevia-Care",
+        "pr": 332,
+        "title": "READY-31: Operations: /operations/queues for the operational queues",
+        "url": "https://github.com/dr3mro/Aurevia-Care/pull/332",
+        "created": "2026-11-21T10:03:59Z"
+      },
+      {
+        "repo": "alihaidar2/fantasyplstats",
+        "pr": 4,
+        "title": "Step 1: upgrade to Next.js 16 and secure the deploy",
+        "url": "https://github.com/alihaidar2/fantasyplstats/pull/4",
+        "created": "2026-11-19T14:33:36Z"
+      },
+      {
+        "repo": "TrazumAPP/Trazum",
+        "pr": 877,
+        "title": "Pin the Docker base image by digest and CI's tools by lockfile",
+        "url": "https://github.com/TrazumAPP/Trazum/pull/877",
+        "created": "2026-11-21T16:13:31Z"
+      },
+      {
+        "repo": "ar27111994/webhook-debugger-logger",
+        "pr": 179,
+        "title": "chore(deps): bump the dependencies group across 1 directory with 20 updates",
+        "url": "https://github.com/ar27111994/webhook-debugger-logger/pull/179",
+        "created": "2026-11-21T16:44:19Z"
+      },
+      {
+        "repo": "msx752/SharpTicker",
+        "pr": 243,
+        "title": "Build(deps): dashboard npm security updates (echarts 6, vue-echarts 8, vue-tsc 3, Vuetify 3.8.12, npm audit fix)",
+        "url": "https://github.com/msx752/SharpTicker/pull/243",
+        "created": "2026-11-21T16:02:43Z"
+      },
+      {
+        "repo": "nations-original/sf-template",
+        "pr": 18,
+        "title": "build(deps): bump the js-deps group with 10 updates",
+        "url": "https://github.com/nations-original/sf-template/pull/18",
+        "created": "2026-11-16T05:27:55Z"
+      },
+      {
+        "repo": "Herbertph/fantasyario",
+        "pr": 4,
+        "title": "feat: real catalog photos",
+        "url": "https://github.com/Herbertph/fantasyario/pull/4",
+        "created": "2026-11-21T15:26:19Z"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"npm audit fix\" \"broke\" in:body",
+    "url": "https://api.github.com/search/issues?q=is%3Apr+created%3A2026-08-24..2026-11-23+%22npm+audit+fix%22+%22broke%22+in%3Abody&per_page=40&sort=updated&order=desc",
+    "source_sha256": "2eae981a8e4f74ccbca3e25ab2900295392ac6a83bd17ac7818d35b181730fa0",
+    "total": 1503,
+    "incomplete": false,
+    "rows": [
+      {
+        "repo": "purehotel/soketi-purealpha",
+        "pr": 5,
+        "title": "Bump the utils group with 5 updates",
+        "url": "https://github.com/purehotel/soketi-purealpha/pull/5",
+        "created": "2026-11-22T11:25:50Z"
+      },
+      {
+        "repo": "Ninou09/luminol-academy",
+        "pr": 577,
+        "title": "deps(deps): bump svix from 1.99.1 to 2.10.0",
+        "url": "https://github.com/Ninou09/luminol-academy/pull/577",
+        "created": "2026-11-16T04:28:28Z"
+      },
+      {
+        "repo": "BeniCheni/kickoff",
+        "pr": 352,
+        "title": "Overhaul PR 4: the Table's skin",
+        "url": "https://github.com/BeniCheni/kickoff/pull/352",
+        "created": "2026-11-20T19:47:36Z"
+      },
+      {
+        "repo": "zz-james/pixelf",
+        "pr": 66,
+        "title": "chore(test): add Vitest and a byte-for-byte blitSurface test",
+        "url": "https://github.com/zz-james/pixelf/pull/66",
+        "created": "2026-11-22T16:55:30Z"
+      },
+      {
+        "repo": "paragmraw/bifrost",
+        "pr": 26,
+        "title": "Update dependencies: root Railway SDK + tar override repair, web next 16.4.6 / react 19.3.1 / eslint 10 / types-node 26",
+        "url": "https://github.com/paragmraw/bifrost/pull/26",
+        "created": "2026-11-22T15:49:21Z"
+      },
+      {
+        "repo": "Namirop/kairn",
+        "pr": 64,
+        "title": "chore(deps): Bump the minor-and-patch group across 1 directory with 26 updates",
+        "url": "https://github.com/Namirop/kairn/pull/64",
+        "created": "2026-11-22T15:46:22Z"
+      },
+      {
+        "repo": "rfresh2/OpenNBT",
+        "pr": 46,
+        "title": "Update Bump Dependencies",
+        "url": "https://github.com/rfresh2/OpenNBT/pull/46",
+        "created": "2026-10-01T18:07:23Z"
+      },
+      {
+        "repo": "PlaytikaOSS/testcontainers-spring-boot",
+        "pr": 3324,
+        "title": "chore(deps): update dependency org.mock-server:mockserver-client-java to v9",
+        "url": "https://github.com/PlaytikaOSS/testcontainers-spring-boot/pull/3324",
+        "created": "2026-09-16T02:33:25Z"
+      },
+      {
+        "repo": "madebysan/scriptlook",
+        "pr": 1,
+        "title": "Fix FDX intake, image-queue and TMDB failures, and patch a critical Next.js advisory",
+        "url": "https://github.com/madebysan/scriptlook/pull/1",
+        "created": "2026-11-22T13:16:54Z"
+      },
+      {
+        "repo": "pankegallery/panke-gallery",
+        "pr": 116,
+        "title": "Build on Node 24 with Gatsby's Netlify adapter, and update dependencies (#93)",
+        "url": "https://github.com/pankegallery/panke-gallery/pull/116",
+        "created": "2026-11-04T17:29:01Z"
+      },
+      {
+        "repo": "shossain786/diff-sense",
+        "pr": 21,
+        "title": "chore(deps): refresh dependencies, patch vulnerabilities, fix IntelliJ tests on 2026.3",
+        "url": "https://github.com/shossain786/diff-sense/pull/21",
+        "created": "2026-11-22T11:14:37Z"
+      },
+      {
+        "repo": "schaurian/schautrack",
+        "pr": 687,
+        "title": "chore(deps): update dependency i18next-cli to v1.92.0",
+        "url": "https://github.com/schaurian/schautrack/pull/687",
+        "created": "2026-11-06T14:05:46Z"
+      },
+      {
+        "repo": "SilvioBaratto/project-initializer",
+        "pr": 33,
+        "title": "feat(nestjs)!: upgrade the NestJS stack: NestJS 12 with native validation, Node 26, PostgreSQL 19 and the newest libraries",
+        "url": "https://github.com/SilvioBaratto/project-initializer/pull/33",
+        "created": "2026-11-22T10:18:38Z"
+      },
+      {
+        "repo": "inclusive-design/responsible-ai",
+        "pr": 60,
+        "title": "chore(deps): update dependencies (minor)",
+        "url": "https://github.com/inclusive-design/responsible-ai/pull/60",
+        "created": "2026-09-28T01:03:18Z"
+      },
+      {
+        "repo": "benny-sparra/fm1-dx7-patch-importer",
+        "pr": 561,
+        "title": "Bump i18next to 27 and react-i18next to 18",
+        "url": "https://github.com/benny-sparra/fm1-dx7-patch-importer/pull/561",
+        "created": "2026-11-22T09:03:48Z"
+      },
+      {
+        "repo": "elforssa/english-hills-admin",
+        "pr": 204,
+        "title": "feat(reception): receptionist permissions \u2014 one capability list, five stages, migrations 131\u2013135 (RPW-r2, Tier 3)",
+        "url": "https://github.com/elforssa/english-hills-admin/pull/204",
+        "created": "2026-11-21T12:58:01Z"
+      },
+      {
+        "repo": "Consyrium/consyrium",
+        "pr": 5,
+        "title": "Bump the minor-and-patch group across 1 directory with 20 updates",
+        "url": "https://github.com/Consyrium/consyrium/pull/5",
+        "created": "2026-11-22T08:09:53Z"
+      },
+      {
+        "repo": "Yash7256/Sedative-Physio-Blog",
+        "pr": 24,
+        "title": "chore(deps): bump svix from 2.3.0 to 2.10.0",
+        "url": "https://github.com/Yash7256/Sedative-Physio-Blog/pull/24",
+        "created": "2026-11-22T06:25:05Z"
+      },
+      {
+        "repo": "Yash7256/Sedative-Physio-Blog",
+        "pr": 20,
+        "title": "chore(deps): bump svix from 2.5.0 to 2.10.0 in /server",
+        "url": "https://github.com/Yash7256/Sedative-Physio-Blog/pull/20",
+        "created": "2026-11-22T06:24:55Z"
+      },
+      {
+        "repo": "AloysJehwin/Jeffi_Stores",
+        "pr": 634,
+        "title": "fix(ecom,deps): portal field heights and popups; patch Dependabot's vulnerabilities",
+        "url": "https://github.com/AloysJehwin/Jeffi_Stores/pull/634",
+        "created": "2026-11-21T19:06:15Z"
+      },
+      {
+        "repo": "MillenniumDawn/MD-VSCode-Utility-Tool",
+        "pr": 803,
+        "title": "Bump the development group across 1 directory with 9 updates",
+        "url": "https://github.com/MillenniumDawn/MD-VSCode-Utility-Tool/pull/803",
+        "created": "2026-11-20T10:55:18Z"
+      },
+      {
+        "repo": "hexawulf/MarkdownMate",
+        "pr": 69,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 18 updates",
+        "url": "https://github.com/hexawulf/MarkdownMate/pull/69",
+        "created": "2026-11-22T01:55:59Z"
+      },
+      {
+        "repo": "hexawulf/MarkdownMate",
+        "pr": 67,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 20 updates",
+        "url": "https://github.com/hexawulf/MarkdownMate/pull/67",
+        "created": "2026-11-22T00:30:42Z"
+      },
+      {
+        "repo": "thocking2/fantasy-statblocks",
+        "pr": 30,
+        "title": "Update dependencies, require Obsidian 1.14.4, migrate tests to Vitest",
+        "url": "https://github.com/thocking2/fantasy-statblocks/pull/30",
+        "created": "2026-11-21T14:02:34Z"
+      },
+      {
+        "repo": "guanlili/yujee-china",
+        "pr": 411,
+        "title": "chore(deps): bump the npm-minor-and-patch group across 1 directory with 18 updates",
+        "url": "https://github.com/guanlili/yujee-china/pull/411",
+        "created": "2026-11-22T00:40:43Z"
+      },
+      {
+        "repo": "hexawulf/MarkdownMate",
+        "pr": 62,
+        "title": "chore(deps): bump the minor-and-patch group with 19 updates",
+        "url": "https://github.com/hexawulf/MarkdownMate/pull/62",
+        "created": "2026-11-20T13:07:02Z"
+      },
+      {
+        "repo": "cwchanap/cetus",
+        "pr": 109,
+        "title": "chore(deps)(deps): bump the js-minor-and-patch group across 1 directory with 25 updates",
+        "url": "https://github.com/cwchanap/cetus/pull/109",
+        "created": "2026-11-17T04:42:43Z"
+      },
+      {
+        "repo": "omaralrayyan7/alrayyan",
+        "pr": 16,
+        "title": "Security review 2026-11: tighter public rules, hardened functions, report",
+        "url": "https://github.com/omaralrayyan7/alrayyan/pull/16",
+        "created": "2026-11-21T23:26:40Z"
+      },
+      {
+        "repo": "dynamodb-toolbox/dynamodb-toolbox",
+        "pr": 1340,
+        "title": "build(deps): upgrade dev dependencies and clear npm audit advisories",
+        "url": "https://github.com/dynamodb-toolbox/dynamodb-toolbox/pull/1340",
+        "created": "2026-11-21T22:45:40Z"
+      },
+      {
+        "repo": "sigmundas/sporely-web",
+        "pr": 64,
+        "title": "Fix Dependabot alerts: Capacitor 8.6.2, Vite, tooling; validate species links",
+        "url": "https://github.com/sigmundas/sporely-web/pull/64",
+        "created": "2026-11-21T20:05:41Z"
+      },
+      {
+        "repo": "camunda/camunda",
+        "pr": 70171,
+        "title": "deps: Update dependency org.mock-server:mockserver-netty to v9.3.0 (main)",
+        "url": "https://github.com/camunda/camunda/pull/70171",
+        "created": "2026-11-20T03:14:58Z"
+      },
+      {
+        "repo": "camunda/camunda",
+        "pr": 70170,
+        "title": "deps: Update dependency org.mock-server:mockserver-core to v9.3.0 (main)",
+        "url": "https://github.com/camunda/camunda/pull/70170",
+        "created": "2026-11-20T03:14:38Z"
+      },
+      {
+        "repo": "gaborcserto/nextpress",
+        "pr": 17,
+        "title": "chore(deps): bump the npm-dependencies group across 1 directory with 7 updates",
+        "url": "https://github.com/gaborcserto/nextpress/pull/17",
+        "created": "2026-11-21T21:11:29Z"
+      },
+      {
+        "repo": "EdenSahile/Mimir",
+        "pr": 74,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 20 updates",
+        "url": "https://github.com/EdenSahile/Mimir/pull/74",
+        "created": "2026-11-21T19:55:29Z"
+      },
+      {
+        "repo": "dynadoc/dynadoc",
+        "pr": 76,
+        "title": "chore(deps): patch vulnerable dependencies",
+        "url": "https://github.com/dynadoc/dynadoc/pull/76",
+        "created": "2026-11-21T19:38:32Z"
+      },
+      {
+        "repo": "dynadoc/dynadoc",
+        "pr": 63,
+        "title": "chore(deps): patch vulnerable dependencies",
+        "url": "https://github.com/dynadoc/dynadoc/pull/63",
+        "created": "2026-11-20T21:05:36Z"
+      },
+      {
+        "repo": "dkarter/tab-once",
+        "pr": 11,
+        "title": "chore(deps): update dependency aube to v2",
+        "url": "https://github.com/dkarter/tab-once/pull/11",
+        "created": "2026-08-30T03:51:11Z"
+      },
+      {
+        "repo": "tailrocks/tailrocks-gradle-conventions",
+        "pr": 122,
+        "title": "Update jdx/mr-boxington-action action to v1.7.4",
+        "url": "https://github.com/tailrocks/tailrocks-gradle-conventions/pull/122",
+        "created": "2026-09-16T07:24:33Z"
+      },
+      {
+        "repo": "dkarter/hwt",
+        "pr": 49,
+        "title": "chore(deps): update dependency aube to latest",
+        "url": "https://github.com/dkarter/hwt/pull/49",
+        "created": "2026-10-15T03:28:46Z"
+      },
+      {
+        "repo": "LeoOdaya117/fieldOps",
+        "pr": 32,
+        "title": "build(deps): bump the npm group across 1 directory with 53 updates",
+        "url": "https://github.com/LeoOdaya117/fieldOps/pull/32",
+        "created": "2026-11-21T16:47:49Z"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"security\" \"vite\" \"broke\" in:body",
+    "url": "https://api.github.com/search/issues?q=is%3Apr+created%3A2026-08-24..2026-11-23+%22security%22+%22vite%22+%22broke%22+in%3Abody&per_page=40&sort=updated&order=desc",
+    "source_sha256": "bdb03a89cafe661c7173a22390aeb821f8dc787e370a4384c386d97bf551baec",
+    "total": 22321,
+    "incomplete": false,
+    "rows": [
+      {
+        "repo": "divyanshu-dj/contest_reminder",
+        "pr": 10,
+        "title": "fix(data): derive status, real dates, cursor pagination, server-side filters",
+        "url": "https://github.com/divyanshu-dj/contest_reminder/pull/10",
+        "created": "2026-11-22T17:59:58Z"
+      },
+      {
+        "repo": "shaundavidkagenou-oss/COLOMBO-Shadows-Of-The-Island",
+        "pr": 3,
+        "title": "18th batch: bug fixes, performance, to-do list, David's outfit, ground detail, dancers",
+        "url": "https://github.com/shaundavidkagenou-oss/COLOMBO-Shadows-Of-The-Island/pull/3",
+        "created": "2026-11-07T16:49:10Z"
+      },
+      {
+        "repo": "tomgould/solar-calendar",
+        "pr": 32,
+        "title": "Bump the minor-and-patch group across 1 directory with 5 updates",
+        "url": "https://github.com/tomgould/solar-calendar/pull/32",
+        "created": "2026-11-15T16:43:54Z"
+      },
+      {
+        "repo": "ShlomiPorush/n8n-ops",
+        "pr": 263,
+        "title": "Bump the minor-and-patch group across 1 directory with 12 updates",
+        "url": "https://github.com/ShlomiPorush/n8n-ops/pull/263",
+        "created": "2026-11-22T17:46:35Z"
+      },
+      {
+        "repo": "cihan286/finely",
+        "pr": 14,
+        "title": "Bump the minor-and-patch group across 1 directory with 13 updates",
+        "url": "https://github.com/cihan286/finely/pull/14",
+        "created": "2026-11-22T17:35:07Z"
+      },
+      {
+        "repo": "moverperfect/PageTurn",
+        "pr": 325,
+        "title": "Update dependency astro to v7.4.7 [SECURITY]",
+        "url": "https://github.com/moverperfect/PageTurn/pull/325",
+        "created": "2026-11-14T02:00:45Z"
+      },
+      {
+        "repo": "nasef6464/almeaago",
+        "pr": 280,
+        "title": "fix(p0-g1): complete takeover delivery - auth origins, director nav, parent scope, student reports fail-closed & CI security",
+        "url": "https://github.com/nasef6464/almeaago/pull/280",
+        "created": "2026-11-21T20:34:24Z"
+      },
+      {
+        "repo": "FelipeMSX/nimbuscn",
+        "pr": 154,
+        "title": "build(deps): bump the astro group across 1 directory with 5 updates",
+        "url": "https://github.com/FelipeMSX/nimbuscn/pull/154",
+        "created": "2026-10-25T17:34:57Z"
+      },
+      {
+        "repo": "cybermonklabs/legion",
+        "pr": 2697,
+        "title": "fix(dispatch): one ask card, the reader's rendering faults, and large documents open fast on a phone",
+        "url": "https://github.com/cybermonklabs/legion/pull/2697",
+        "created": "2026-11-03T00:57:27Z"
+      },
+      {
+        "repo": "kvnxiao/storekeeper",
+        "pr": 128,
+        "title": "chore(frontend): bump the frontend group across 1 directory with 20 updates",
+        "url": "https://github.com/kvnxiao/storekeeper/pull/128",
+        "created": "2026-11-22T17:27:01Z"
+      },
+      {
+        "repo": "kvnxiao/storekeeper",
+        "pr": 125,
+        "title": "chore(frontend): bump the frontend group across 1 directory with 17 updates",
+        "url": "https://github.com/kvnxiao/storekeeper/pull/125",
+        "created": "2026-11-15T17:27:49Z"
+      },
+      {
+        "repo": "SeV7-xe/pets-workshop",
+        "pr": 5,
+        "title": "Bump astro from 6.1.6 to 7.4.13 in /app/client",
+        "url": "https://github.com/SeV7-xe/pets-workshop/pull/5",
+        "created": "2026-11-22T17:25:24Z"
+      },
+      {
+        "repo": "purehotel/soketi-purealpha",
+        "pr": 5,
+        "title": "Bump the utils group with 5 updates",
+        "url": "https://github.com/purehotel/soketi-purealpha/pull/5",
+        "created": "2026-11-22T11:25:50Z"
+      },
+      {
+        "repo": "147258sfghh/pets-workshop",
+        "pr": 4,
+        "title": "Bump astro from 6.1.6 to 7.4.13 in /app/client",
+        "url": "https://github.com/147258sfghh/pets-workshop/pull/4",
+        "created": "2026-11-22T17:19:29Z"
+      },
+      {
+        "repo": "tumugin/myskng-no-oshimen",
+        "pr": 194,
+        "title": "chore(deps): update non-major dependencies",
+        "url": "https://github.com/tumugin/myskng-no-oshimen/pull/194",
+        "created": "2026-11-01T10:00:51Z"
+      },
+      {
+        "repo": "Amisha-Pal/YoutubeApp",
+        "pr": 1,
+        "title": "Complete YouTube clone: bug fixes, frontend-backend integration, new pages, security and tests",
+        "url": "https://github.com/Amisha-Pal/YoutubeApp/pull/1",
+        "created": "2026-11-22T16:15:00Z"
+      },
+      {
+        "repo": "Bruteforce-Group/investigation-case-management",
+        "pr": 12,
+        "title": "Bump the npm-security-updates group across 1 directory with 12 updates",
+        "url": "https://github.com/Bruteforce-Group/investigation-case-management/pull/12",
+        "created": "2026-11-22T17:05:36Z"
+      },
+      {
+        "repo": "Bruteforce-Group/investigation-case-management",
+        "pr": 11,
+        "title": "Bump the npm-security-updates group across 1 directory with 13 updates",
+        "url": "https://github.com/Bruteforce-Group/investigation-case-management/pull/11",
+        "created": "2026-11-01T17:08:51Z"
+      },
+      {
+        "repo": "kylekaihi/cloudflare-developer-control-center",
+        "pr": 5,
+        "title": "build(deps): bump the npm-minor-patch group across 1 directory with 3 updates",
+        "url": "https://github.com/kylekaihi/cloudflare-developer-control-center/pull/5",
+        "created": "2026-10-25T17:04:19Z"
+      },
+      {
+        "repo": "strange-company/stellarr",
+        "pr": 291,
+        "title": "chore(deps): bump the web-minor-and-patch group across 1 directory with 5 updates",
+        "url": "https://github.com/strange-company/stellarr/pull/291",
+        "created": "2026-10-25T17:03:57Z"
+      },
+      {
+        "repo": "Bruteforce-Group/investigation-case-management",
+        "pr": 6,
+        "title": "Bump the npm-version-updates group across 1 directory with 22 updates",
+        "url": "https://github.com/Bruteforce-Group/investigation-case-management/pull/6",
+        "created": "2026-10-11T13:22:12Z"
+      },
+      {
+        "repo": "MindLink-ApS/bitsov-app",
+        "pr": 583,
+        "title": "build(deps): bump the npm-minor-and-patch group with 7 updates",
+        "url": "https://github.com/MindLink-ApS/bitsov-app/pull/583",
+        "created": "2026-11-22T16:20:21Z"
+      },
+      {
+        "repo": "maus-inc/mausVoice",
+        "pr": 236,
+        "title": "0.1.6 consolidation: every open PR except #208",
+        "url": "https://github.com/maus-inc/mausVoice/pull/236",
+        "created": "2026-09-29T09:01:00Z"
+      },
+      {
+        "repo": "nicholasadamou/youbuildit.dev",
+        "pr": 20,
+        "title": "chore(deps): bump the dependencies group across 1 directory with 47 updates",
+        "url": "https://github.com/nicholasadamou/youbuildit.dev/pull/20",
+        "created": "2026-11-15T16:56:24Z"
+      },
+      {
+        "repo": "willibrandon/ilrepl",
+        "pr": 58,
+        "title": "Bump the docs group across 1 directory with 4 updates",
+        "url": "https://github.com/willibrandon/ilrepl/pull/58",
+        "created": "2026-10-25T16:54:01Z"
+      },
+      {
+        "repo": "samuel8413/sakadi-digital",
+        "pr": 2,
+        "title": "build(deps): bump the astro group with 2 updates",
+        "url": "https://github.com/samuel8413/sakadi-digital/pull/2",
+        "created": "2026-10-25T16:43:25Z"
+      },
+      {
+        "repo": "learningeconomy/LearnCard",
+        "pr": 2129,
+        "title": "chore(learn-card-app): upgrade Vite 6.4 to 8.3.8",
+        "url": "https://github.com/learningeconomy/LearnCard/pull/2129",
+        "created": "2026-11-22T15:51:24Z"
+      },
+      {
+        "repo": "panxiao81/blog",
+        "pr": 36,
+        "title": "deps: bump the minor-and-patch group with 4 updates",
+        "url": "https://github.com/panxiao81/blog/pull/36",
+        "created": "2026-11-08T16:35:14Z"
+      },
+      {
+        "repo": "synapse-medical/synapse-www",
+        "pr": 60,
+        "title": "chore(deps): bump wrangler from 4.155.0 to 4.158.0 in the tooling group",
+        "url": "https://github.com/synapse-medical/synapse-www/pull/60",
+        "created": "2026-11-08T16:33:28Z"
+      },
+      {
+        "repo": "synapse-medical/synapse-www",
+        "pr": 61,
+        "title": "chore(deps): bump wrangler from 4.155.0 to 4.158.0 in the tooling group",
+        "url": "https://github.com/synapse-medical/synapse-www/pull/61",
+        "created": "2026-11-08T16:33:28Z"
+      },
+      {
+        "repo": "cyber-uni/cyber-agentkit",
+        "pr": 219,
+        "title": "chore(deps): update dependency astro to v7.4.7 [security]",
+        "url": "https://github.com/cyber-uni/cyber-agentkit/pull/219",
+        "created": "2026-11-14T21:32:01Z"
+      },
+      {
+        "repo": "wyner323/ellowin",
+        "pr": 20,
+        "title": "Bump the minor-and-patch group across 1 directory with 15 updates",
+        "url": "https://github.com/wyner323/ellowin/pull/20",
+        "created": "2026-11-22T16:15:45Z"
+      },
+      {
+        "repo": "Onderling/basis",
+        "pr": 1407,
+        "title": "fix(basis web): nothing from another origin runs on the web app's origin: NKN built in, a script policy, no framing (L1041 a+c)",
+        "url": "https://github.com/Onderling/basis/pull/1407",
+        "created": "2026-11-18T22:54:31Z"
+      },
+      {
+        "repo": "danielgtmn/gitsorted",
+        "pr": 11,
+        "title": "build(deps): bump the dependencies group across 1 directory with 5 updates",
+        "url": "https://github.com/danielgtmn/gitsorted/pull/11",
+        "created": "2026-11-22T16:14:22Z"
+      },
+      {
+        "repo": "aabdel0181/ominax",
+        "pr": 230,
+        "title": "chore: sync with upstream t3code (2026-11-22)",
+        "url": "https://github.com/aabdel0181/ominax/pull/230",
+        "created": "2026-11-19T16:24:40Z"
+      },
+      {
+        "repo": "mauriciomatasini27-debug/sistema-inventario2",
+        "pr": 96,
+        "title": "build(deps): bump the npm-menores group with 6 updates",
+        "url": "https://github.com/mauriciomatasini27-debug/sistema-inventario2/pull/96",
+        "created": "2026-10-28T06:36:58Z"
+      },
+      {
+        "repo": "veganhacktivists/wildanimalsuffering",
+        "pr": 164,
+        "title": "Update all non-major dependencies",
+        "url": "https://github.com/veganhacktivists/wildanimalsuffering/pull/164",
+        "created": "2026-09-26T22:10:24Z"
+      },
+      {
+        "repo": "gentlerhiz/RedVault",
+        "pr": 12,
+        "title": "Bump the minor-and-patch group across 1 directory with 19 updates",
+        "url": "https://github.com/gentlerhiz/RedVault/pull/12",
+        "created": "2026-10-25T10:43:03Z"
+      },
+      {
+        "repo": "Magnumja/qalbi_lpof",
+        "pr": 15,
+        "title": "build(deps): bump the dependencias group across 1 directory with 16 updates",
+        "url": "https://github.com/Magnumja/qalbi_lpof/pull/15",
+        "created": "2026-10-25T16:07:00Z"
+      },
+      {
+        "repo": "Sajid-Ali/tax-compliance",
+        "pr": 36,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 15 updates",
+        "url": "https://github.com/Sajid-Ali/tax-compliance/pull/36",
+        "created": "2026-11-08T16:06:10Z"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"security\" \"rollup\" \"revert\" in:body",
+    "url": "https://api.github.com/search/issues?q=is%3Apr+created%3A2026-08-24..2026-11-23+%22security%22+%22rollup%22+%22revert%22+in%3Abody&per_page=40&sort=updated&order=desc",
+    "source_sha256": "1404dc5a02f682209580e6d4c1961fdae01e4099d279361b42e2977dfce9c319",
+    "total": 29125,
+    "incomplete": false,
+    "rows": [
+      {
+        "repo": "rasna-skumar1306/skills-secure-repository-supply-chain",
+        "pr": 9,
+        "title": "Bump axios, @azure/arm-appinsights and @azure/arm-botservice in /code/src/AttendeeSite",
+        "url": "https://github.com/rasna-skumar1306/skills-secure-repository-supply-chain/pull/9",
+        "created": "2026-11-22T17:54:49Z"
+      },
+      {
+        "repo": "tomgould/solar-calendar",
+        "pr": 32,
+        "title": "Bump the minor-and-patch group across 1 directory with 5 updates",
+        "url": "https://github.com/tomgould/solar-calendar/pull/32",
+        "created": "2026-11-15T16:43:54Z"
+      },
+      {
+        "repo": "bostonaholic/github-apps",
+        "pr": 46,
+        "title": "feat(merge-warden): grade pull requests on risk and auto-merge low-risk two-way doors",
+        "url": "https://github.com/bostonaholic/github-apps/pull/46",
+        "created": "2026-11-22T17:08:35Z"
+      },
+      {
+        "repo": "BenReynor/ARGUS",
+        "pr": 3,
+        "title": "build(deps): bump the cargo group across 1 directory with 21 updates",
+        "url": "https://github.com/BenReynor/ARGUS/pull/3",
+        "created": "2026-11-22T06:40:52Z"
+      },
+      {
+        "repo": "manticorp/ultraloot",
+        "pr": 10,
+        "title": "build(deps-dev): bump the development-tools group across 1 directory with 3 updates",
+        "url": "https://github.com/manticorp/ultraloot/pull/10",
+        "created": "2026-11-22T17:53:42Z"
+      },
+      {
+        "repo": "Suzora/Karasu",
+        "pr": 132,
+        "title": "Bump the cargo-minor-and-patch group in /src-tauri with 3 updates",
+        "url": "https://github.com/Suzora/Karasu/pull/132",
+        "created": "2026-11-22T17:53:27Z"
+      },
+      {
+        "repo": "icyaiste/Quiztopia",
+        "pr": 3,
+        "title": "Bump rollup from 4.21.1 to 4.68.8 in /Quiztopia",
+        "url": "https://github.com/icyaiste/Quiztopia/pull/3",
+        "created": "2026-11-22T17:52:42Z"
+      },
+      {
+        "repo": "git-agentic/src-control",
+        "pr": 376,
+        "title": "ci(deps): bump the cargo-minor-patch group across 1 directory with 6 updates",
+        "url": "https://github.com/git-agentic/src-control/pull/376",
+        "created": "2026-11-22T17:18:28Z"
+      },
+      {
+        "repo": "jeffersongoncalves/evolutionkitv5",
+        "pr": 107,
+        "title": "build(deps-dev): bump the npm-deps group with 2 updates",
+        "url": "https://github.com/jeffersongoncalves/evolutionkitv5/pull/107",
+        "created": "2026-11-22T17:52:47Z"
+      },
+      {
+        "repo": "davidebriscese/unback",
+        "pr": 29,
+        "title": "build(deps): bump the npm group across 1 directory with 12 updates",
+        "url": "https://github.com/davidebriscese/unback/pull/29",
+        "created": "2026-11-08T17:54:14Z"
+      },
+      {
+        "repo": "Akashkumarpandit/free-jarvis",
+        "pr": 19,
+        "title": "build(deps): bump the frontend-minor-patch group across 1 directory with 21 updates",
+        "url": "https://github.com/Akashkumarpandit/free-jarvis/pull/19",
+        "created": "2026-11-22T17:45:15Z"
+      },
+      {
+        "repo": "Wintersta7e/AiGameCompanion",
+        "pr": 202,
+        "title": "build(deps): Bump the cargo-minor-patch group across 1 directory with 4 updates",
+        "url": "https://github.com/Wintersta7e/AiGameCompanion/pull/202",
+        "created": "2026-11-20T16:45:09Z"
+      },
+      {
+        "repo": "Akashkumarpandit/free-jarvis",
+        "pr": 3,
+        "title": "build(deps): bump the tauri-minor-patch group in /frontend/src-tauri with 11 updates",
+        "url": "https://github.com/Akashkumarpandit/free-jarvis/pull/3",
+        "created": "2026-10-18T18:15:09Z"
+      },
+      {
+        "repo": "0ssol1620-byte/ai-knowledge-compiler",
+        "pr": 166,
+        "title": "build(deps): bump the web-runtime group across 1 directory with 11 updates",
+        "url": "https://github.com/0ssol1620-byte/ai-knowledge-compiler/pull/166",
+        "created": "2026-11-15T17:38:32Z"
+      },
+      {
+        "repo": "GlueOps/waggle",
+        "pr": 178,
+        "title": "feat(deps): update dependency lucide-react to v1.46.0",
+        "url": "https://github.com/GlueOps/waggle/pull/178",
+        "created": "2026-10-14T10:19:04Z"
+      },
+      {
+        "repo": "GlueOps/waggle",
+        "pr": 176,
+        "title": "feat(deps): update dependency lucide-react to v1.45.0",
+        "url": "https://github.com/GlueOps/waggle/pull/176",
+        "created": "2026-10-11T11:31:16Z"
+      },
+      {
+        "repo": "GlueOps/waggle",
+        "pr": 174,
+        "title": "feat(deps): update dependency lucide-react to v1.44.0",
+        "url": "https://github.com/GlueOps/waggle/pull/174",
+        "created": "2026-10-10T08:22:22Z"
+      },
+      {
+        "repo": "cihan286/finely",
+        "pr": 14,
+        "title": "Bump the minor-and-patch group across 1 directory with 13 updates",
+        "url": "https://github.com/cihan286/finely/pull/14",
+        "created": "2026-11-22T17:35:07Z"
+      },
+      {
+        "repo": "aaaronmiller/aaa-voice-assistant",
+        "pr": 30,
+        "title": "Bump rollup from 4.57.1 to 4.68.8",
+        "url": "https://github.com/aaaronmiller/aaa-voice-assistant/pull/30",
+        "created": "2026-11-22T17:35:37Z"
+      },
+      {
+        "repo": "aaaronmiller/aaa-voice-assistant",
+        "pr": 28,
+        "title": "Bump the npm_and_yarn group across 1 directory with 12 updates",
+        "url": "https://github.com/aaaronmiller/aaa-voice-assistant/pull/28",
+        "created": "2026-11-22T17:35:08Z"
+      },
+      {
+        "repo": "cihan286/finely",
+        "pr": 13,
+        "title": "Bump the minor-and-patch group across 1 directory with 11 updates",
+        "url": "https://github.com/cihan286/finely/pull/13",
+        "created": "2026-11-15T17:35:07Z"
+      },
+      {
+        "repo": "Aeg1sx/Aegify",
+        "pr": 98,
+        "title": "build(deps): bump the npm-minor-patch group across 1 directory with 19 updates",
+        "url": "https://github.com/Aeg1sx/Aegify/pull/98",
+        "created": "2026-11-15T17:35:52Z"
+      },
+      {
+        "repo": "sameeralam3127/llm-dev-kit",
+        "pr": 148,
+        "title": "fix(deps): bump the web-minor-and-patch group in /web with 9 updates",
+        "url": "https://github.com/sameeralam3127/llm-dev-kit/pull/148",
+        "created": "2026-11-22T17:22:31Z"
+      },
+      {
+        "repo": "holomush/holomush",
+        "pr": 5191,
+        "title": "deps: bump dependency @sentry/svelte to v11",
+        "url": "https://github.com/holomush/holomush/pull/5191",
+        "created": "2026-11-02T12:35:48Z"
+      },
+      {
+        "repo": "mystio1/excavator-manager",
+        "pr": 16,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 21 updates",
+        "url": "https://github.com/mystio1/excavator-manager/pull/16",
+        "created": "2026-11-11T10:37:50Z"
+      },
+      {
+        "repo": "sabhinav9889/shiksha-path",
+        "pr": 50,
+        "title": "build(deps): Bump the minor-and-patch group across 1 directory with 15 updates",
+        "url": "https://github.com/sabhinav9889/shiksha-path/pull/50",
+        "created": "2026-11-15T17:25:11Z"
+      },
+      {
+        "repo": "osmarpetry/my-accounts",
+        "pr": 14,
+        "title": "Bump the npm group across 1 directory with 25 updates",
+        "url": "https://github.com/osmarpetry/my-accounts/pull/14",
+        "created": "2026-11-15T17:25:04Z"
+      },
+      {
+        "repo": "RedLegDev/log-cannon",
+        "pr": 189,
+        "title": "chore(dashboard): bump the dashboard-production group across 1 directory with 6 updates",
+        "url": "https://github.com/RedLegDev/log-cannon/pull/189",
+        "created": "2026-11-16T05:55:45Z"
+      },
+      {
+        "repo": "ninetailed-inc/ninetailed-examples",
+        "pr": 176,
+        "title": "fix(deps): update dependency @ninetailed/experience.js-node to v7.27.1",
+        "url": "https://github.com/ninetailed-inc/ninetailed-examples/pull/176",
+        "created": "2026-09-03T09:19:08Z"
+      },
+      {
+        "repo": "ninetailed-inc/experience.js",
+        "pr": 261,
+        "title": "fix(deps): update dependency @ninetailed/experience.js-shared to v7.27.1",
+        "url": "https://github.com/ninetailed-inc/experience.js/pull/261",
+        "created": "2026-11-07T02:19:10Z"
+      },
+      {
+        "repo": "ninetailed-inc/ninetailed-examples",
+        "pr": 175,
+        "title": "fix(deps): update dependency @ninetailed/experience.js-next to v7.27.1",
+        "url": "https://github.com/ninetailed-inc/ninetailed-examples/pull/175",
+        "created": "2026-09-03T09:19:04Z"
+      },
+      {
+        "repo": "ninetailed-inc/ninetailed-examples",
+        "pr": 172,
+        "title": "fix(deps): update dependency @ninetailed/experience.js to v7.27.1",
+        "url": "https://github.com/ninetailed-inc/ninetailed-examples/pull/172",
+        "created": "2026-09-03T07:22:12Z"
+      },
+      {
+        "repo": "MeghCH/Product-Design-Yowl",
+        "pr": 1,
+        "title": "build(deps): bump the npm_and_yarn group across 2 directories with 14 updates",
+        "url": "https://github.com/MeghCH/Product-Design-Yowl/pull/1",
+        "created": "2026-11-22T17:13:51Z"
+      },
+      {
+        "repo": "yuzhou602/smart-wms",
+        "pr": 19,
+        "title": "chore(deps): bump the frontend-safe-updates group across 1 directory with 11 updates",
+        "url": "https://github.com/yuzhou602/smart-wms/pull/19",
+        "created": "2026-11-22T17:13:56Z"
+      },
+      {
+        "repo": "LucasRossatto/ats-ai-resumer",
+        "pr": 84,
+        "title": "build(deps): bump the backend-deps group across 1 directory with 8 updates",
+        "url": "https://github.com/LucasRossatto/ats-ai-resumer/pull/84",
+        "created": "2026-11-22T17:07:35Z"
+      },
+      {
+        "repo": "LucasRossatto/ats-ai-resumer",
+        "pr": 76,
+        "title": "build(deps): bump the backend-deps group in /backend with 7 updates",
+        "url": "https://github.com/LucasRossatto/ats-ai-resumer/pull/76",
+        "created": "2026-11-15T17:06:15Z"
+      },
+      {
+        "repo": "nitinpanchal1001/AgentScope",
+        "pr": 28,
+        "title": "build(deps): bump the web-dependencies group across 1 directory with 19 updates",
+        "url": "https://github.com/nitinpanchal1001/AgentScope/pull/28",
+        "created": "2026-11-22T17:06:31Z"
+      },
+      {
+        "repo": "LucasRossatto/ats-ai-resumer",
+        "pr": 74,
+        "title": "build(deps): bump the frontend-deps group in /frontend with 11 updates",
+        "url": "https://github.com/LucasRossatto/ats-ai-resumer/pull/74",
+        "created": "2026-11-15T17:05:54Z"
+      },
+      {
+        "repo": "jamespero/media-offloader",
+        "pr": 83,
+        "title": "build(deps): Bump the \"app-and-engine\" group with 2 updates across multiple ecosystems",
+        "url": "https://github.com/jamespero/media-offloader/pull/83",
+        "created": "2026-11-15T17:04:54Z"
+      },
+      {
+        "repo": "nitinpanchal1001/AgentScope",
+        "pr": 27,
+        "title": "build(deps): bump the web-dependencies group across 1 directory with 18 updates",
+        "url": "https://github.com/nitinpanchal1001/AgentScope/pull/27",
+        "created": "2026-11-15T17:06:03Z"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"security\" \"esbuild\" \"failed to resolve\" in:body",
+    "url": "https://api.github.com/search/issues?q=is%3Apr+created%3A2026-08-24..2026-11-23+%22security%22+%22esbuild%22+%22failed+to+resolve%22+in%3Abody&per_page=40&sort=updated&order=desc",
+    "source_sha256": "9303710297c9dd5ea4a560ed5fcbd77f7e221dda16a964fca424dcfeb5425493",
+    "total": 984,
+    "incomplete": false,
+    "rows": [
+      {
+        "repo": "backendfromscratch/backend-from-scratch",
+        "pr": 81,
+        "title": "build(deps): bump the dependencies group across 1 directory with 16 updates",
+        "url": "https://github.com/backendfromscratch/backend-from-scratch/pull/81",
+        "created": "2026-11-16T06:01:09Z"
+      },
+      {
+        "repo": "ryanlewis/shout-sh",
+        "pr": 66,
+        "title": "deps(deps): pin dependencies",
+        "url": "https://github.com/ryanlewis/shout-sh/pull/66",
+        "created": "2026-11-22T08:56:50Z"
+      },
+      {
+        "repo": "gordon-code/github-tracker",
+        "pr": 193,
+        "title": "fix(deps): update all non-major dependencies",
+        "url": "https://github.com/gordon-code/github-tracker/pull/193",
+        "created": "2026-11-16T06:43:17Z"
+      },
+      {
+        "repo": "dougborg/proto-plugins",
+        "pr": 9,
+        "title": "chore(deps): update dependency moonrepo/proto to v0.64.0",
+        "url": "https://github.com/dougborg/proto-plugins/pull/9",
+        "created": "2026-11-09T10:20:21Z"
+      },
+      {
+        "repo": "LebedevKondakovSergeyVach/grove",
+        "pr": 4,
+        "title": "build(deps): bump the npm-dependencies group across 1 directory with 9 updates",
+        "url": "https://github.com/LebedevKondakovSergeyVach/grove/pull/4",
+        "created": "2026-10-31T16:44:02Z"
+      },
+      {
+        "repo": "openchoreo/backstage-plugins",
+        "pr": 937,
+        "title": "chore(deps): bump the security-updates group across 1 directory with 26 updates",
+        "url": "https://github.com/openchoreo/backstage-plugins/pull/937",
+        "created": "2026-11-21T15:59:53Z"
+      },
+      {
+        "repo": "treeot/opendesk",
+        "pr": 36,
+        "title": "chore(deps): bump the npm group across 3 directories with 14 updates",
+        "url": "https://github.com/treeot/opendesk/pull/36",
+        "created": "2026-11-01T03:29:31Z"
+      },
+      {
+        "repo": "baney75/tychicus",
+        "pr": 40,
+        "title": "Store build: bundled sandbox libraries, no remote code",
+        "url": "https://github.com/baney75/tychicus/pull/40",
+        "created": "2026-11-21T06:35:46Z"
+      },
+      {
+        "repo": "IntegratnIO/bosun",
+        "pr": 76,
+        "title": "build(deps): bump the site group across 1 directory with 3 updates",
+        "url": "https://github.com/IntegratnIO/bosun/pull/76",
+        "created": "2026-08-29T15:35:05Z"
+      },
+      {
+        "repo": "albertesparragoza/nurblings",
+        "pr": 23,
+        "title": "build(deps): bump the dependencies group across 1 directory with 8 updates",
+        "url": "https://github.com/albertesparragoza/nurblings/pull/23",
+        "created": "2026-10-23T23:21:03Z"
+      },
+      {
+        "repo": "hisaabo/hisaabo",
+        "pr": 75,
+        "title": "Bump the \"weekly-dependencies\" group with 2 updates across multiple ecosystems",
+        "url": "https://github.com/hisaabo/hisaabo/pull/75",
+        "created": "2026-10-13T15:46:32Z"
+      },
+      {
+        "repo": "twinkling-reality/opennook",
+        "pr": 62,
+        "title": "Bump the site group in /site with 2 updates",
+        "url": "https://github.com/twinkling-reality/opennook/pull/62",
+        "created": "2026-10-16T16:34:22Z"
+      },
+      {
+        "repo": "codrlabs/open",
+        "pr": 4,
+        "title": "chore: bump the astro group across 1 directory with 2 updates",
+        "url": "https://github.com/codrlabs/open/pull/4",
+        "created": "2026-10-02T12:06:29Z"
+      },
+      {
+        "repo": "boringstack-xyz/boringstack",
+        "pr": 536,
+        "title": "chore(deps): bump the production-dependencies group across 1 directory with 10 updates",
+        "url": "https://github.com/boringstack-xyz/boringstack/pull/536",
+        "created": "2026-11-16T08:12:21Z"
+      },
+      {
+        "repo": "ugurkocde/licensemeter-website",
+        "pr": 113,
+        "title": "Bump the docs-site-minor-and-patch group across 1 directory with 4 updates",
+        "url": "https://github.com/ugurkocde/licensemeter-website/pull/113",
+        "created": "2026-10-16T07:24:34Z"
+      },
+      {
+        "repo": "sideseat/sideseat",
+        "pr": 73,
+        "title": "deps: bump the npm-minor-and-patch group across 2 directories with 49 updates",
+        "url": "https://github.com/sideseat/sideseat/pull/73",
+        "created": "2026-11-13T04:51:23Z"
+      },
+      {
+        "repo": "LebedevKondakovSergeyVach/Terminal-Session-Proxy-Manager",
+        "pr": 43,
+        "title": "build(deps): bump the npm-dependencies group across 1 directory with 9 updates",
+        "url": "https://github.com/LebedevKondakovSergeyVach/Terminal-Session-Proxy-Manager/pull/43",
+        "created": "2026-10-30T03:15:43Z"
+      },
+      {
+        "repo": "varveio/swath",
+        "pr": 672,
+        "title": "site: hold Vite at 6.4.6 through an npm override",
+        "url": "https://github.com/varveio/swath/pull/672",
+        "created": "2026-11-19T18:53:09Z"
+      },
+      {
+        "repo": "phun-ky/evidence-report-mcp",
+        "pr": 44,
+        "title": "docs: \u270f\ufe0f add the docs site with VitePress and TypeDoc",
+        "url": "https://github.com/phun-ky/evidence-report-mcp/pull/44",
+        "created": "2026-11-19T11:28:05Z"
+      },
+      {
+        "repo": "andtii/agentic",
+        "pr": 1153,
+        "title": "build(deps-dev): bump the dev-dependencies group across 1 directory with 11 updates",
+        "url": "https://github.com/andtii/agentic/pull/1153",
+        "created": "2026-10-29T10:12:51Z"
+      },
+      {
+        "repo": "navbytes/vee",
+        "pr": 171,
+        "title": "build(deps): bump the docs-site group across 1 directory with 3 updates",
+        "url": "https://github.com/navbytes/vee/pull/171",
+        "created": "2026-10-15T09:35:05Z"
+      },
+      {
+        "repo": "trueberryless/starlight-theme-rose-pine",
+        "pr": 54,
+        "title": "fix(deps): update npm-packages",
+        "url": "https://github.com/trueberryless/starlight-theme-rose-pine/pull/54",
+        "created": "2026-09-27T16:37:37Z"
+      },
+      {
+        "repo": "trueberryless/starlight-sidebar-swipe",
+        "pr": 75,
+        "title": "fix(deps): update npm-packages",
+        "url": "https://github.com/trueberryless/starlight-sidebar-swipe/pull/75",
+        "created": "2026-09-21T22:31:19Z"
+      },
+      {
+        "repo": "sigitp-git/amazon-transcribe-live-meeting-assistant",
+        "pr": 54,
+        "title": "chore(deps): bump the tooling-minor-patch group across 2 directories with 14 updates",
+        "url": "https://github.com/sigitp-git/amazon-transcribe-live-meeting-assistant/pull/54",
+        "created": "2026-11-11T22:36:26Z"
+      },
+      {
+        "repo": "NerfBlasters/m365-xdr-cli",
+        "pr": 32,
+        "title": "chore(deps): bump the website group across 1 directory with 7 updates",
+        "url": "https://github.com/NerfBlasters/m365-xdr-cli/pull/32",
+        "created": "2026-11-04T13:07:38Z"
+      },
+      {
+        "repo": "SheetMetalConnect/eryxon-flow",
+        "pr": 1014,
+        "title": "deps(docs): bump the compatible-updates group across 1 directory with 9 updates",
+        "url": "https://github.com/SheetMetalConnect/eryxon-flow/pull/1014",
+        "created": "2026-11-12T12:35:47Z"
+      },
+      {
+        "repo": "Simple-With-Us/Usage-Monitor",
+        "pr": 2074,
+        "title": "Update non-major dependencies",
+        "url": "https://github.com/Simple-With-Us/Usage-Monitor/pull/2074",
+        "created": "2026-11-16T23:46:09Z"
+      },
+      {
+        "repo": "calvinchengx/emulators",
+        "pr": 52,
+        "title": "Bump the npm group across 1 directory with 5 updates",
+        "url": "https://github.com/calvinchengx/emulators/pull/52",
+        "created": "2026-11-11T07:55:57Z"
+      },
+      {
+        "repo": "AntoineToussaint/lazybox-v1",
+        "pr": 1961,
+        "title": "build(deps): Bump the npm group across 1 directory with 5 updates",
+        "url": "https://github.com/AntoineToussaint/lazybox-v1/pull/1961",
+        "created": "2026-11-04T02:14:57Z"
+      },
+      {
+        "repo": "edgorman/blog.gorman.club",
+        "pr": 323,
+        "title": "chore(deps): update ci-deps",
+        "url": "https://github.com/edgorman/blog.gorman.club/pull/323",
+        "created": "2026-11-17T16:02:54Z"
+      },
+      {
+        "repo": "enix/kube-image-keeper",
+        "pr": 822,
+        "title": "build(deps): bump the minor-and-patch group in /website with 4 updates",
+        "url": "https://github.com/enix/kube-image-keeper/pull/822",
+        "created": "2026-11-01T20:37:23Z"
+      },
+      {
+        "repo": "lubaskin/beatstash",
+        "pr": 25,
+        "title": "chore(deps): bump the docs-minor-and-patch group across 1 directory with 4 updates",
+        "url": "https://github.com/lubaskin/beatstash/pull/25",
+        "created": "2026-10-31T13:23:27Z"
+      },
+      {
+        "repo": "edgorman/blog.gorman.club",
+        "pr": 331,
+        "title": "chore(deps): update tool-deps - autoclosed",
+        "url": "https://github.com/edgorman/blog.gorman.club/pull/331",
+        "created": "2026-11-17T16:06:11Z"
+      },
+      {
+        "repo": "ScriptKittyOS/kotiko",
+        "pr": 51,
+        "title": "chore(deps): Bump the site-npm-minor-and-patch group in /site with 4 updates",
+        "url": "https://github.com/ScriptKittyOS/kotiko/pull/51",
+        "created": "2026-10-12T01:08:52Z"
+      },
+      {
+        "repo": "maxffarrell/kumo-svelte",
+        "pr": 85,
+        "title": "chore(deps): update weekly-minor-patch-updates",
+        "url": "https://github.com/maxffarrell/kumo-svelte/pull/85",
+        "created": "2026-11-17T03:31:15Z"
+      },
+      {
+        "repo": "goluckybd01-coder/cloudflare-docs",
+        "pr": 17,
+        "title": "[Docs Site] Bump the non-major group with 54 updates",
+        "url": "https://github.com/goluckybd01-coder/cloudflare-docs/pull/17",
+        "created": "2026-11-09T03:45:16Z"
+      },
+      {
+        "repo": "eyesonplay/eyesonplay",
+        "pr": 23,
+        "title": "chore(deps): bump the website group in /website with 2 updates",
+        "url": "https://github.com/eyesonplay/eyesonplay/pull/23",
+        "created": "2026-10-14T15:45:31Z"
+      },
+      {
+        "repo": "a1st-dev/aix",
+        "pr": 52,
+        "title": "chore(deps): bump the production-dependencies group across 1 directory with 36 updates",
+        "url": "https://github.com/a1st-dev/aix/pull/52",
+        "created": "2026-09-15T00:03:10Z"
+      },
+      {
+        "repo": "actions-marketplace-validations/jmrplens_ghchronicle",
+        "pr": 17,
+        "title": "chore(deps): bump the npm-minor-patch group across 1 directory with 14 updates",
+        "url": "https://github.com/actions-marketplace-validations/jmrplens_ghchronicle/pull/17",
+        "created": "2026-10-26T21:29:13Z"
+      },
+      {
+        "repo": "OpenScribbler/syllago-docs",
+        "pr": 116,
+        "title": "chore(deps): Bump the astro group across 1 directory with 6 updates",
+        "url": "https://github.com/OpenScribbler/syllago-docs/pull/116",
+        "created": "2026-10-26T21:15:53Z"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"security\" \"TS2307\" in:body",
+    "url": "https://api.github.com/search/issues?q=is%3Apr+created%3A2026-08-24..2026-11-23+%22security%22+%22TS2307%22+in%3Abody&per_page=40&sort=updated&order=desc",
+    "source_sha256": "873b87e1d7a17a88b86df54c0bc7a314eed0f16216845899d54e5a9477c8f268",
+    "total": 1026,
+    "incomplete": false,
+    "rows": [
+      {
+        "repo": "bsv-blockchain/ts-stack",
+        "pr": 1388,
+        "title": "refactor: rename Arcade to BsvBroadcaster (keep Arcade as deprecated alias)",
+        "url": "https://github.com/bsv-blockchain/ts-stack/pull/1388",
+        "created": "2026-10-26T17:52:25Z"
+      },
+      {
+        "repo": "seongilp/ive.unflix.tv",
+        "pr": 7,
+        "title": "fix(deps): update minor and patch dependencies",
+        "url": "https://github.com/seongilp/ive.unflix.tv/pull/7",
+        "created": "2026-11-19T04:31:59Z"
+      },
+      {
+        "repo": "Ozwasyd/FsusUI",
+        "pr": 1012,
+        "title": "fix(input): continue CSP-safe textarea resize on current main",
+        "url": "https://github.com/Ozwasyd/FsusUI/pull/1012",
+        "created": "2026-10-17T04:57:28Z"
+      },
+      {
+        "repo": "Ozwasyd/FsusUI",
+        "pr": 1019,
+        "title": "fix(types): emit bounded packages with portable Vue declaration owners",
+        "url": "https://github.com/Ozwasyd/FsusUI/pull/1019",
+        "created": "2026-10-17T05:00:53Z"
+      },
+      {
+        "repo": "Ozwasyd/FsusUI",
+        "pr": 1004,
+        "title": "fix(ci): continue root SDK cache ownership on current main",
+        "url": "https://github.com/Ozwasyd/FsusUI/pull/1004",
+        "created": "2026-10-17T04:55:51Z"
+      },
+      {
+        "repo": "Ozwasyd/FsusUI",
+        "pr": 1014,
+        "title": "fix(table): continue #962 resize delivery fix on main",
+        "url": "https://github.com/Ozwasyd/FsusUI/pull/1014",
+        "created": "2026-10-17T04:58:48Z"
+      },
+      {
+        "repo": "PeterHewat/Svelter",
+        "pr": 80,
+        "title": "deps(deps): bump the misc-deps group across 1 directory with 8 updates",
+        "url": "https://github.com/PeterHewat/Svelter/pull/80",
+        "created": "2026-11-10T20:53:02Z"
+      },
+      {
+        "repo": "ultraub/WintEHR",
+        "pr": 346,
+        "title": "build(deps): bump the frontend-minor-patch group across 1 directory with 10 updates",
+        "url": "https://github.com/ultraub/WintEHR/pull/346",
+        "created": "2026-11-15T08:14:45Z"
+      },
+      {
+        "repo": "Ozwasyd/FsusUI",
+        "pr": 913,
+        "title": "fix(image-viewer): synchronize controls with current image loading",
+        "url": "https://github.com/Ozwasyd/FsusUI/pull/913",
+        "created": "2026-10-11T14:58:54Z"
+      },
+      {
+        "repo": "DenisZheng/NexaTerm",
+        "pr": 15,
+        "title": "refactor(shortcuts): define dispatch ownership for WF-01 4A",
+        "url": "https://github.com/DenisZheng/NexaTerm/pull/15",
+        "created": "2026-09-30T02:38:59Z"
+      },
+      {
+        "repo": "adar-shh04/CareerOS",
+        "pr": 7,
+        "title": "fix(dependencies): Update vendor APIs in adar-shh04/CareerOS",
+        "url": "https://github.com/adar-shh04/CareerOS/pull/7",
+        "created": "2026-11-22T00:21:46Z"
+      },
+      {
+        "repo": "dodayslabs/ts-sdk",
+        "pr": 18,
+        "title": "eng-415: clear generated output before generating",
+        "url": "https://github.com/dodayslabs/ts-sdk/pull/18",
+        "created": "2026-11-21T20:45:40Z"
+      },
+      {
+        "repo": "Chemical-X-Protocol/starter-kit",
+        "pr": 45,
+        "title": "Gate honesty: port the remaining hook, floor and catch-family fixes onto main",
+        "url": "https://github.com/Chemical-X-Protocol/starter-kit/pull/45",
+        "created": "2026-11-02T02:13:12Z"
+      },
+      {
+        "repo": "daanbouwman19/MediaPlayer",
+        "pr": 829,
+        "title": "chore(deps): bump the npm-dependencies group with 11 updates",
+        "url": "https://github.com/daanbouwman19/MediaPlayer/pull/829",
+        "created": "2026-11-14T14:54:11Z"
+      },
+      {
+        "repo": "fongap-labs/action-worker",
+        "pr": 1922,
+        "title": "fix(ci): compile workspace declarations before Delta desktop build",
+        "url": "https://github.com/fongap-labs/action-worker/pull/1922",
+        "created": "2026-11-21T14:18:30Z"
+      },
+      {
+        "repo": "Manacost-Labs/HeartPulse",
+        "pr": 696,
+        "title": "feat(public-web): CSP-\u0445\u0435\u0448\u0438 \u0434\u043b\u044f inline-\u0441\u043a\u0440\u0438\u043f\u0442\u043e\u0432 \u0438 report-only \u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 \u0437\u0430 \u0444\u043b\u0430\u0433\u043e\u043c",
+        "url": "https://github.com/Manacost-Labs/HeartPulse/pull/696",
+        "created": "2026-11-21T12:02:28Z"
+      },
+      {
+        "repo": "cheaper-inference/OmniRoute",
+        "pr": 20781,
+        "title": "feat(plugins): opt-in Node.js permission model for plugin processes",
+        "url": "https://github.com/cheaper-inference/OmniRoute/pull/20781",
+        "created": "2026-11-20T14:01:16Z"
+      },
+      {
+        "repo": "iamthamanic/BU2-Business-Ultra",
+        "pr": 25,
+        "title": "chore: Codebase Cleanup & Simplification",
+        "url": "https://github.com/iamthamanic/BU2-Business-Ultra/pull/25",
+        "created": "2026-11-21T09:01:36Z"
+      },
+      {
+        "repo": "MapCairn/mapcairn",
+        "pr": 627,
+        "title": "docs: make the README quickstart a whole app that compiles and shows a page",
+        "url": "https://github.com/MapCairn/mapcairn/pull/627",
+        "created": "2026-11-21T07:59:07Z"
+      },
+      {
+        "repo": "sjefsharp/ai-intelligence-blog",
+        "pr": 39,
+        "title": "\u267b\ufe0f fix(scan): Remove dead assignments flagged by code scanning",
+        "url": "https://github.com/sjefsharp/ai-intelligence-blog/pull/39",
+        "created": "2026-11-21T06:58:17Z"
+      },
+      {
+        "repo": "sjefsharp/ai-intelligence-blog",
+        "pr": 38,
+        "title": "\u267b\ufe0f refactor(types): Enable noUnusedLocals and remove dead declarations",
+        "url": "https://github.com/sjefsharp/ai-intelligence-blog/pull/38",
+        "created": "2026-11-21T06:17:57Z"
+      },
+      {
+        "repo": "NolanBowen-Berkeley/noltech-hub",
+        "pr": 11,
+        "title": "Bump the dev-dependencies group across 1 directory with 10 updates",
+        "url": "https://github.com/NolanBowen-Berkeley/noltech-hub/pull/11",
+        "created": "2026-08-29T01:15:49Z"
+      },
+      {
+        "repo": "EoUReDIt/OmniRoute-UX",
+        "pr": 18,
+        "title": "fix: CI infrastructure failures v9",
+        "url": "https://github.com/EoUReDIt/OmniRoute-UX/pull/18",
+        "created": "2026-11-21T05:35:43Z"
+      },
+      {
+        "repo": "Happy-Technologies-LLC/happycmdb",
+        "pr": 518,
+        "title": "fix(agents): disabled-delete guard, admitted-only heartbeat budget (configurable), OpenAPI/doc claims (#511 follow-ups)",
+        "url": "https://github.com/Happy-Technologies-LLC/happycmdb/pull/518",
+        "created": "2026-11-21T03:47:02Z"
+      },
+      {
+        "repo": "logchimp/docs",
+        "pr": 554,
+        "title": "chore(deps): update dependency @opennextjs/cloudflare to v1.20.18",
+        "url": "https://github.com/logchimp/docs/pull/554",
+        "created": "2026-11-21T04:44:52Z"
+      },
+      {
+        "repo": "nest-x/nestx-amqp",
+        "pr": 1638,
+        "title": "fix(deps): update nestjs (major)",
+        "url": "https://github.com/nest-x/nestx-amqp/pull/1638",
+        "created": "2026-11-02T16:53:10Z"
+      },
+      {
+        "repo": "EoUReDIt/OmniRoute-UX",
+        "pr": 17,
+        "title": "fix: CI infrastructure failures v8",
+        "url": "https://github.com/EoUReDIt/OmniRoute-UX/pull/17",
+        "created": "2026-11-21T04:04:47Z"
+      },
+      {
+        "repo": "EoUReDIt/OmniRoute-UX",
+        "pr": 15,
+        "title": "fix: CI infrastructure failures v6",
+        "url": "https://github.com/EoUReDIt/OmniRoute-UX/pull/15",
+        "created": "2026-11-21T03:22:09Z"
+      },
+      {
+        "repo": "shanelabountyai/boxloop",
+        "pr": 3,
+        "title": "Overnight hardening 2026-10-20: fix CI modules-removed job, test member actions and date previews",
+        "url": "https://github.com/shanelabountyai/boxloop/pull/3",
+        "created": "2026-10-20T09:24:40Z"
+      },
+      {
+        "repo": "spokospace/zapiszprzepis",
+        "pr": 758,
+        "title": "chore(deps): update cloudflare toolchain",
+        "url": "https://github.com/spokospace/zapiszprzepis/pull/758",
+        "created": "2026-11-09T22:30:50Z"
+      },
+      {
+        "repo": "NousResearch/hermes-agent",
+        "pr": 158420,
+        "title": "feat(kanban): live \"Output log\" section in the card drawer",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/158420",
+        "created": "2026-11-21T00:40:46Z"
+      },
+      {
+        "repo": "Denzel-R86/t4xi",
+        "pr": 106,
+        "title": "Monitoring 2.0: infrastructuurstoringen apart van unknown_location in pricing health",
+        "url": "https://github.com/Denzel-R86/t4xi/pull/106",
+        "created": "2026-11-20T23:51:30Z"
+      },
+      {
+        "repo": "cetteup/bf2.cx",
+        "pr": 67,
+        "title": "fix(deps): update dependency @opennextjs/cloudflare to v1.20.18",
+        "url": "https://github.com/cetteup/bf2.cx/pull/67",
+        "created": "2026-11-07T15:48:22Z"
+      },
+      {
+        "repo": "Giskard-AI/stereotales-human-study",
+        "pr": 42,
+        "title": "Update dependency @opennextjs/cloudflare to v1.20.18",
+        "url": "https://github.com/Giskard-AI/stereotales-human-study/pull/42",
+        "created": "2026-11-02T02:09:57Z"
+      },
+      {
+        "repo": "Happy-Technologies-LLC/happycmdb",
+        "pr": 491,
+        "title": "[security] itil: gate change approve on pre-approval status, clear stamp on re-pend, PATCH APPROVED records approver",
+        "url": "https://github.com/Happy-Technologies-LLC/happycmdb/pull/491",
+        "created": "2026-11-20T20:55:19Z"
+      },
+      {
+        "repo": "r41ph/nudo",
+        "pr": 67,
+        "title": "fix(api): build and per-client rate limits behind Dokploy",
+        "url": "https://github.com/r41ph/nudo/pull/67",
+        "created": "2026-11-20T20:34:29Z"
+      },
+      {
+        "repo": "nickderobertis/oneharness-ui",
+        "pr": 136,
+        "title": "fix(build): typecheck the conversation e2e app after the ui package on a clean checkout",
+        "url": "https://github.com/nickderobertis/oneharness-ui/pull/136",
+        "created": "2026-11-20T19:29:07Z"
+      },
+      {
+        "repo": "Happy-Technologies-LLC/happycmdb",
+        "pr": 485,
+        "title": "docs: close the business-service owner refusal 403 arm, drop stale 403 wording",
+        "url": "https://github.com/Happy-Technologies-LLC/happycmdb/pull/485",
+        "created": "2026-11-20T19:41:15Z"
+      },
+      {
+        "repo": "SprecherEast/sprecher-east-neighborhood-website",
+        "pr": 733,
+        "title": "test: add the knowledge-layer eval so it can be run again",
+        "url": "https://github.com/SprecherEast/sprecher-east-neighborhood-website/pull/733",
+        "created": "2026-11-06T19:01:50Z"
+      },
+      {
+        "repo": "neilenns/opennextjs-template",
+        "pr": 44,
+        "title": "Update all minor and patch dependencies",
+        "url": "https://github.com/neilenns/opennextjs-template/pull/44",
+        "created": "2026-11-16T02:36:10Z"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"npm audit fix\" \"TypeScript\" \"failed\" in:body",
+    "url": "https://api.github.com/search/issues?q=is%3Apr+created%3A2026-08-24..2026-11-23+%22npm+audit+fix%22+%22TypeScript%22+%22failed%22+in%3Abody&per_page=40&sort=updated&order=desc",
+    "source_sha256": "1f51b2afe3acbfb64a7660b653640b9ceef11ee04c4200cf440b3f70dafd666c",
+    "total": 6662,
+    "incomplete": false,
+    "rows": [
+      {
+        "repo": "katsuma/dining.fm",
+        "pr": 394,
+        "title": "Update npm dependencies within semver ranges + audit fix",
+        "url": "https://github.com/katsuma/dining.fm/pull/394",
+        "created": "2026-11-22T17:38:10Z"
+      },
+      {
+        "repo": "sjawhar/ghost-wispr",
+        "pr": 173,
+        "title": "The web app's dependencies have no known advisory, its build has no warnings, and settings no longer revert a change made elsewhere",
+        "url": "https://github.com/sjawhar/ghost-wispr/pull/173",
+        "created": "2026-11-22T16:22:40Z"
+      },
+      {
+        "repo": "FishRaposo/llm-gateway",
+        "pr": 29,
+        "title": "chore(deps): bump the npm-minor-patch group across 1 directory with 8 updates",
+        "url": "https://github.com/FishRaposo/llm-gateway/pull/29",
+        "created": "2026-11-22T17:43:17Z"
+      },
+      {
+        "repo": "zitadel/tanstack-auth",
+        "pr": 28,
+        "title": "chore(deps): bump the actions-version-updates group across 1 directory with 11 updates",
+        "url": "https://github.com/zitadel/tanstack-auth/pull/28",
+        "created": "2026-11-15T17:33:51Z"
+      },
+      {
+        "repo": "orprj1358/open_ui",
+        "pr": 21,
+        "title": "Update dependencies (FastAPI, VTK, Next.js, React, minor/patch bumps)",
+        "url": "https://github.com/orprj1358/open_ui/pull/21",
+        "created": "2026-11-22T17:21:10Z"
+      },
+      {
+        "repo": "Pias009/winsho_ashal",
+        "pr": 2,
+        "title": "Bump the npm_and_yarn group across 1 directory with 9 updates",
+        "url": "https://github.com/Pias009/winsho_ashal/pull/2",
+        "created": "2026-11-22T17:18:15Z"
+      },
+      {
+        "repo": "birdwatching-moscow/webapp",
+        "pr": 109,
+        "title": "chore(deps-dev): bump the dev-dependencies group with 16 updates",
+        "url": "https://github.com/birdwatching-moscow/webapp/pull/109",
+        "created": "2026-11-22T17:17:42Z"
+      },
+      {
+        "repo": "githubacct54385/life-tracker",
+        "pr": 105,
+        "title": "Bump the minor-and-patch group with 16 updates",
+        "url": "https://github.com/githubacct54385/life-tracker/pull/105",
+        "created": "2026-11-22T17:15:00Z"
+      },
+      {
+        "repo": "AMD-AGI/PrimusClaw",
+        "pr": 857,
+        "title": "chore(deps): Bump the \"weekly-dependencies\" group with 3 updates across multiple ecosystems",
+        "url": "https://github.com/AMD-AGI/PrimusClaw/pull/857",
+        "created": "2026-11-15T17:06:24Z"
+      },
+      {
+        "repo": "AMD-AGI/PrimusClaw",
+        "pr": 904,
+        "title": "chore(deps): Bump the \"weekly-dependencies\" group with 5 updates across multiple ecosystems",
+        "url": "https://github.com/AMD-AGI/PrimusClaw/pull/904",
+        "created": "2026-11-22T17:06:54Z"
+      },
+      {
+        "repo": "aigovops-foundation/aigovops-beacon",
+        "pr": 120,
+        "title": "chore(deps): bump the npm group across 5 directories with 21 updates",
+        "url": "https://github.com/aigovops-foundation/aigovops-beacon/pull/120",
+        "created": "2026-11-22T16:56:22Z"
+      },
+      {
+        "repo": "artberri/vscode-unsafe-typescript",
+        "pr": 1,
+        "title": "Bump the dev-dependencies group with 5 updates",
+        "url": "https://github.com/artberri/vscode-unsafe-typescript/pull/1",
+        "created": "2026-11-22T16:53:54Z"
+      },
+      {
+        "repo": "zandercoach/chronicler-engine",
+        "pr": 17,
+        "title": "Bump the actions group with 4 updates",
+        "url": "https://github.com/zandercoach/chronicler-engine/pull/17",
+        "created": "2026-11-22T16:41:53Z"
+      },
+      {
+        "repo": "kkun84/vscode-ext-template",
+        "pr": 10,
+        "title": "Bump the npm group with 12 updates",
+        "url": "https://github.com/kkun84/vscode-ext-template/pull/10",
+        "created": "2026-11-22T16:45:57Z"
+      },
+      {
+        "repo": "MJEvansDev/chevron",
+        "pr": 10,
+        "title": "Bump the dev-dependencies group across 1 directory with 6 updates",
+        "url": "https://github.com/MJEvansDev/chevron/pull/10",
+        "created": "2026-11-01T16:49:10Z"
+      },
+      {
+        "repo": "PazKosednar/Kvito",
+        "pr": 9,
+        "title": "Bump the minor-and-patch group across 1 directory with 16 updates",
+        "url": "https://github.com/PazKosednar/Kvito/pull/9",
+        "created": "2026-11-22T16:33:17Z"
+      },
+      {
+        "repo": "PazKosednar/Kvito",
+        "pr": 8,
+        "title": "Bump the minor-and-patch group across 1 directory with 15 updates",
+        "url": "https://github.com/PazKosednar/Kvito/pull/8",
+        "created": "2026-11-20T11:03:51Z"
+      },
+      {
+        "repo": "wadingthrulogs/family-organizer",
+        "pr": 7,
+        "title": "fix(deps): compatible security updates across backend, frontend, mcp and agents",
+        "url": "https://github.com/wadingthrulogs/family-organizer/pull/7",
+        "created": "2026-11-22T16:31:34Z"
+      },
+      {
+        "repo": "eames1127/StockPortolio",
+        "pr": 38,
+        "title": "chore(deps): Bump the server-dependencies group across 1 directory with 7 updates",
+        "url": "https://github.com/eames1127/StockPortolio/pull/38",
+        "created": "2026-11-22T12:53:50Z"
+      },
+      {
+        "repo": "paragmraw/bifrost",
+        "pr": 26,
+        "title": "Update dependencies: root Railway SDK + tar override repair, web next 16.4.6 / react 19.3.1 / eslint 10 / types-node 26",
+        "url": "https://github.com/paragmraw/bifrost/pull/26",
+        "created": "2026-11-22T15:49:21Z"
+      },
+      {
+        "repo": "Aiskhazahwarayya/ucp3test",
+        "pr": 53,
+        "title": "Bump the github-actions group with 8 updates",
+        "url": "https://github.com/Aiskhazahwarayya/ucp3test/pull/53",
+        "created": "2026-11-19T16:08:51Z"
+      },
+      {
+        "repo": "Hanunnisasalsabila/IvyWallet_UserFirst",
+        "pr": 53,
+        "title": "Bump the github-actions group with 8 updates",
+        "url": "https://github.com/Hanunnisasalsabila/IvyWallet_UserFirst/pull/53",
+        "created": "2026-11-19T00:14:41Z"
+      },
+      {
+        "repo": "gizmodata/hardcharger",
+        "pr": 72,
+        "title": "CI: Bump the actions-major group across 1 directory with 3 updates",
+        "url": "https://github.com/gizmodata/hardcharger/pull/72",
+        "created": "2026-11-22T15:56:12Z"
+      },
+      {
+        "repo": "lioneldonald2009-ui/Justevivo-backend",
+        "pr": 9,
+        "title": "Bump the production-dependencies group across 1 directory with 4 updates",
+        "url": "https://github.com/lioneldonald2009-ui/Justevivo-backend/pull/9",
+        "created": "2026-11-15T22:29:12Z"
+      },
+      {
+        "repo": "vishal0955/techstuff_test",
+        "pr": 2,
+        "title": "Bump the npm_and_yarn group across 1 directory with 9 updates",
+        "url": "https://github.com/vishal0955/techstuff_test/pull/2",
+        "created": "2026-11-22T15:48:38Z"
+      },
+      {
+        "repo": "aritzmmartinez/quoin",
+        "pr": 156,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 15 updates",
+        "url": "https://github.com/aritzmmartinez/quoin/pull/156",
+        "created": "2026-11-22T15:48:22Z"
+      },
+      {
+        "repo": "aritzmmartinez/quoin",
+        "pr": 150,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 14 updates",
+        "url": "https://github.com/aritzmmartinez/quoin/pull/150",
+        "created": "2026-11-16T20:39:04Z"
+      },
+      {
+        "repo": "Namirop/kairn",
+        "pr": 64,
+        "title": "chore(deps): Bump the minor-and-patch group across 1 directory with 26 updates",
+        "url": "https://github.com/Namirop/kairn/pull/64",
+        "created": "2026-11-22T15:46:22Z"
+      },
+      {
+        "repo": "Namirop/kairn",
+        "pr": 63,
+        "title": "chore(deps): Bump the minor-and-patch group across 1 directory with 24 updates",
+        "url": "https://github.com/Namirop/kairn/pull/63",
+        "created": "2026-11-15T15:47:32Z"
+      },
+      {
+        "repo": "vishal0955/techstuff",
+        "pr": 1,
+        "title": "Bump the npm_and_yarn group across 1 directory with 9 updates",
+        "url": "https://github.com/vishal0955/techstuff/pull/1",
+        "created": "2026-11-22T15:44:42Z"
+      },
+      {
+        "repo": "sqlane/sqlane-node",
+        "pr": 113,
+        "title": "fix(deps): update all non-major dependencies",
+        "url": "https://github.com/sqlane/sqlane-node/pull/113",
+        "created": "2026-11-16T03:52:56Z"
+      },
+      {
+        "repo": "michaelhughes2501/remix-the-yard",
+        "pr": 53,
+        "title": "Codebase health audit: repair lockfile, dev CSP fix",
+        "url": "https://github.com/michaelhughes2501/remix-the-yard/pull/53",
+        "created": "2026-11-19T15:13:26Z"
+      },
+      {
+        "repo": "vishal0955/Technical_task",
+        "pr": 1,
+        "title": "Bump the npm_and_yarn group across 1 directory with 9 updates",
+        "url": "https://github.com/vishal0955/Technical_task/pull/1",
+        "created": "2026-11-22T15:40:27Z"
+      },
+      {
+        "repo": "Hitesh-o7/Portfolio",
+        "pr": 3,
+        "title": "Next.js 16.4.6 security update, remove the 3D card, add project preview videos and 2D making-of reels",
+        "url": "https://github.com/Hitesh-o7/Portfolio/pull/3",
+        "created": "2026-11-22T14:24:24Z"
+      },
+      {
+        "repo": "Phala-Network/phala-cloud",
+        "pr": 642,
+        "title": "chore(deps): bump the js group with 22 updates",
+        "url": "https://github.com/Phala-Network/phala-cloud/pull/642",
+        "created": "2026-11-22T12:42:01Z"
+      },
+      {
+        "repo": "sterl27/ableton-live-coach-dashboard",
+        "pr": 28,
+        "title": "fix: patch high-severity Pillow, soupsieve, and related dependencies",
+        "url": "https://github.com/sterl27/ableton-live-coach-dashboard/pull/28",
+        "created": "2026-11-14T02:07:19Z"
+      },
+      {
+        "repo": "zitadel/qwik-auth",
+        "pr": 29,
+        "title": "chore(deps): bump the actions-version-updates group across 1 directory with 11 updates",
+        "url": "https://github.com/zitadel/qwik-auth/pull/29",
+        "created": "2026-11-15T15:23:55Z"
+      },
+      {
+        "repo": "freelensapp/freelens-node-pod-menu",
+        "pr": 101,
+        "title": "Automated npm audit",
+        "url": "https://github.com/freelensapp/freelens-node-pod-menu/pull/101",
+        "created": "2026-09-01T12:35:35Z"
+      },
+      {
+        "repo": "musicteachj/packwright",
+        "pr": 125,
+        "title": "CI hardening, the docs for the public demo, and visitor copy without em dashes",
+        "url": "https://github.com/musicteachj/packwright/pull/125",
+        "created": "2026-11-22T15:02:26Z"
+      },
+      {
+        "repo": "aragon/app-backend",
+        "pr": 1713,
+        "title": "chore(deps): bump the minor-and-patch group across 1 directory with 13 updates",
+        "url": "https://github.com/aragon/app-backend/pull/1713",
+        "created": "2026-11-22T15:16:48Z"
+      }
+    ]
+  }
+]

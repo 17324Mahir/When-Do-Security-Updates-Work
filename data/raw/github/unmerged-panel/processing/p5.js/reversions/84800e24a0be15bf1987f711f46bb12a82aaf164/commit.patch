@@ -1,0 +1,22 @@
+From 84800e24a0be15bf1987f711f46bb12a82aaf164 Mon Sep 17 00:00:00 2001
+From: Deveshi Dwivedi <deveshigurgaon@gmail.com>
+Date: Fri, 26 Jan 2024 02:05:44 +0530
+Subject: [PATCH] Revert "Update package.json"
+
+This reverts commit 7267e590b0ee0ae5655fcd23f5ebb3125bffd8e4.
+---
+ package.json | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/package.json b/package.json
+index dad6ecd8c6..efa67c1e5e 100644
+--- a/package.json
++++ b/package.json
+@@ -64,6 +64,7 @@
+     "lint-staged": "^4.3.0",
+     "marked": "^4.0.10",
+     "mocha": "^10.2.0",
++    "mocha-chrome": "^2.2.0",
+     "np": "^8.0.4",
+     "omggif": "^1.0.10",
+     "open": "^7.0.3",

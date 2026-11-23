@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/actions/setup-java/actions/runs?head_sha=47b36480ae3ac5671badb6bde2dec0c1898a1cc9&per_page=100",
+  "collected_at": "2026-11-22T17:17:48.757373Z",
+  "http_status": 200,
+  "sha256": "85763b0b33fb71ceeb2eaee2abc68c758c090ae161b26eba1e338304bb3f7404",
+  "size_bytes": 121526,
+  "server_date": "Sun, 22 Nov 2026 17:17:48 GMT",
+  "etag": "W/\"3b3a779cb294b603bf2fa34bbed5a54a74b913e7bc7208d2b507d33250fd66ac\"",
+  "rate_limit_remaining": "29",
+  "rate_limit_reset": "1795371339",
+  "retry_after": null
+}

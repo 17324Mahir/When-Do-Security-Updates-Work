@@ -1,0 +1,7802 @@
+[
+  [
+    "/work/source/test/index.js",
+    "1c have 28 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "1c have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "1c should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "1c should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "1c should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "COMBINED: All grammars have 7616 total regex",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "abnf have 17 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "abnf have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "abnf should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "abnf should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "abnf should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "accesslog have 17 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "accesslog have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "accesslog should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "accesslog should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "accesslog should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "actionscript have 52 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "actionscript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "actionscript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "actionscript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "actionscript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ada have 31 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ada have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ada should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ada should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ada should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "angelscript have 39 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "angelscript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "angelscript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "angelscript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "angelscript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "apache have 26 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "apache have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "apache should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "apache should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "apache should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "applescript have 30 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "applescript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "applescript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "applescript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "applescript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arcade have 123 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arcade have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arcade should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arcade should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arcade should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arduino have 103 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arduino have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arduino should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arduino should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "arduino should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "armasm have 38 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "armasm have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "armasm should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "armasm should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "armasm should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "asciidoc have 58 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "asciidoc have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "asciidoc should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "asciidoc should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "asciidoc should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "aspectj have 84 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "aspectj have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "aspectj should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "aspectj should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "aspectj should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autohotkey have 23 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autohotkey have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autohotkey should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autohotkey should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autohotkey should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autoit have 45 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autoit have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autoit should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autoit should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "autoit should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "avrasm have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "avrasm have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "avrasm should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "avrasm should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "avrasm should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "awk have 40 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "awk have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "awk should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "awk should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "awk should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "axapta have 23 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "axapta have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "axapta should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "axapta should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "axapta should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bash have 33 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bash have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bash should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bash should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bash should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "basic have 20 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "basic have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "basic should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "basic should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "basic should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bnf have 24 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bnf have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bnf should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bnf should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "bnf should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "brainfuck have 10 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "brainfuck have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "brainfuck should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "brainfuck should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "brainfuck should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "c have 103 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "c have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "c should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "c should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "c should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cal have 30 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cal have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cal should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cal should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cal should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "capnproto have 15 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "capnproto have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "capnproto should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "capnproto should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "capnproto should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ceylon have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ceylon have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ceylon should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ceylon should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ceylon should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clean have 20 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clean have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clean should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clean should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clean should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure have 36 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure-repl have 2 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure-repl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure-repl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure-repl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "clojure-repl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cmake have 17 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cmake have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cmake should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cmake should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cmake should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coffeescript have 57 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coffeescript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coffeescript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coffeescript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coffeescript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coq have 13 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coq have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coq should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coq should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "coq should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cos have 27 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cos have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cos should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cos should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cos should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cpp have 103 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cpp have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cpp should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cpp should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "cpp should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crmsh have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crmsh have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crmsh should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crmsh should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crmsh should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crystal have 155 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crystal have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crystal should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crystal should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "crystal should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csharp have 170 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csharp have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csharp should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csharp should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csharp should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csp have 5 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csp have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csp should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csp should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "csp should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "css have 70 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "css have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "css should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "css should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "css should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "d have 36 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "d have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "d should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "d should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "d should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dart have 58 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dart have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dart should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dart should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dart should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "delphi have 50 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "delphi have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "delphi should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "delphi should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "delphi should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "diff have 10 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "diff have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "diff should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "diff should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "diff should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "django have 24 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "django have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "django should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "django should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "django should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dns have 9 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dns have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dns should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dns should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dns should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dockerfile have 17 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dockerfile have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dockerfile should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dockerfile should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dockerfile should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dos have 11 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dos have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dos should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dos should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dos should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dsconfig have 20 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dsconfig have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dsconfig should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dsconfig should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dsconfig should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dts have 61 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dts have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dts should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dts should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dts should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dust have 11 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dust have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dust should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dust should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "dust should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ebnf have 20 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ebnf have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ebnf should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ebnf should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ebnf should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elixir have 147 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elixir have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elixir should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elixir should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elixir should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elm have 41 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elm have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elm should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elm should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "elm should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erb have 7 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erb have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erb should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erb should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erb should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang have 67 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang-repl have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang-repl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang-repl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang-repl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "erlang-repl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "excel have 19 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "excel have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "excel should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "excel should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "excel should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fix have 6 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fix have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fix should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fix should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fix should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "flix have 17 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "flix have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "flix should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "flix should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "flix should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fortran have 34 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fortran have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fortran should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fortran should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fortran should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fsharp have 80 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fsharp have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fsharp should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fsharp should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "fsharp should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gams have 125 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gams have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gams should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gams should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gams should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gauss have 97 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gauss have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gauss should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gauss should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gauss should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gcode have 35 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gcode have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gcode should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gcode should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gcode should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gherkin have 18 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gherkin have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gherkin should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gherkin should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gherkin should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "glsl have 14 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "glsl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "glsl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "glsl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "glsl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gml have 19 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gml have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gml should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gml should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gml should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "go have 33 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "go have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "go should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "go should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "go should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "golo have 11 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "golo have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "golo should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "golo should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "golo should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gradle have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gradle have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gradle should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gradle should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "gradle should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "graphql have 17 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "graphql have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "graphql should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "graphql should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "graphql should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "groovy have 45 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "groovy have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "groovy should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "groovy should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "groovy should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haml have 42 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haml have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haml should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haml should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haml should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "handlebars have 86 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "handlebars have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "handlebars should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "handlebars should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "handlebars should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haskell have 59 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haskell have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haskell should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haskell should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haskell should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haxe have 55 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haxe have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haxe should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haxe should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "haxe should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "highlight() markup adding dynamic tests...",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .BINARY_NUMBER_RE should match binary numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .BINARY_NUMBER_RE should not match binary numbers greater than 2",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .C_NUMBER_RE should match decimals",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .C_NUMBER_RE should match hex numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .C_NUMBER_RE should match regular numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .C_NUMBER_RE should not match binary numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .C_NUMBER_RE should not match hex numbers greater than \"f\"",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .IDENT_RE should match non-underscore starting words",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .IDENT_RE should not match underscore starting words",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .NUMBER_RE should match regular numbers and decimals",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .NUMBER_RE should not match hex or binary numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .RE_STARTERS_RE should match arithmetic operators",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .RE_STARTERS_RE should match binary operators",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .RE_STARTERS_RE should match boolean operators",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .RE_STARTERS_RE should match miscellaneous operators",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .UNDERSCORE_IDENT_RE should match any word starting without numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .UNDERSCORE_IDENT_RE should not match any word starting with numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .autoDetection() should be case insensitive",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .autoDetection() should get an existing language",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .autoDetection() should get an existing language by alias",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .autoDetection() should not break on undefined",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .autoDetection() should return undefined",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .getLanguage() should be case insensitive",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .getLanguage() should get an existing language",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .getLanguage() should get an existing language by alias",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .getLanguage() should get the csharp language by c# alias",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .getLanguage() should not break on undefined",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .getLanguage() should not succeed for __proto__",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .getLanguage() should not succeed for constructor",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .getLanguage() should return undefined",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .highlight() should support ignoreIllegals (new API)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .highlight() should support ignoreIllegals (old API)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .highlight() should use new API with options",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .highlight() should works without continuation",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .registerAliases() should get an existing language by alias",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .registerAliases() should get an existing language by aliases",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .unregisterLanguage() should remove an existing language",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs .unregisterLanguage() should remove an existing language and its aliases",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs beginKeywords should allow subsequence matches to still succeed",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs beginKeywords should detect keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs beginKeywords should ignore a preceeding .",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs beginKeywords should ignore a trailing .",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs bugs modes containing 'endsWithParent' should be allowed to be reused",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs bugs resume scan when a match is ignored BUT should not skip ahead too far",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs bugs resume scan when a match is ignored should continue to highlight later matches",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs compiler extension plugins triggered using a plugin before:compileEarly is executed",
+    "pending"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs compiler extension plugins triggered using a plugin before:compileLate is executed",
+    "pending"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs compiler extension plugins triggered using a plugin should run early extensions first, then late",
+    "pending"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs computing the relevance score of a language should ignore common keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs computing the relevance score of a language should not ignore weighted common keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs computing the relevance score of a language should not ignore weighted common keywords (if 1 is forced)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs max keyword hits should count a keyword 7 times for relevance, no more",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs multi-class matchers basic functionality",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs multi-class matchers should support begin",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs multi-class matchers works inside a classified parent mode",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs parser specifics a grammar with look-ahead end matchers should match successfully",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hljs parser/should not destroy data a grammar with a mode that makes a 0 width match should instead count it as a 1 character match",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hsp have 48 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hsp have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hsp should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hsp should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hsp should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "http have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "http have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "http should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "http should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "http should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hy have 31 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hy have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hy should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hy should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "hy should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "inform7 have 12 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "inform7 have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "inform7 should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "inform7 should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "inform7 should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ini have 31 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ini have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ini should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ini should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ini should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "irpf90 have 27 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "irpf90 have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "irpf90 should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "irpf90 should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "irpf90 should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "isbl have 27 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "isbl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "isbl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "isbl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "isbl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "java have 90 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "java have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "java should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "java should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "java should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "javascript have 152 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "javascript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "javascript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "javascript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "javascript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "jboss-cli have 17 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "jboss-cli have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "jboss-cli should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "jboss-cli should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "jboss-cli should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "json have 19 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "json have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "json should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "json should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "json should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia have 34 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia-repl have 2 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia-repl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia-repl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia-repl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "julia-repl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "kotlin have 97 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "kotlin have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "kotlin should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "kotlin should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "kotlin should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lasso have 62 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lasso have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lasso should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lasso should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lasso should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "latex have 108 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "latex have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "latex should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "latex should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "latex should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ldif have 8 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ldif have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ldif should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ldif should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ldif should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "leaf have 11 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "leaf have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "leaf should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "leaf should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "leaf should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "less have 198 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "less have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "less should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "less should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "less should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lisp have 36 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lisp have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lisp should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lisp should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lisp should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livecodeserver have 66 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livecodeserver have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livecodeserver should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livecodeserver should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livecodeserver should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livescript have 60 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livescript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livescript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livescript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "livescript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "llvm have 26 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "llvm have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "llvm should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "llvm should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "llvm should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lsl have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lsl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lsl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lsl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lsl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lua have 28 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lua have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lua should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lua should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "lua should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "makefile have 20 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "makefile have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "makefile should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "makefile should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "makefile should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "markdown have 58 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "markdown have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "markdown should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "markdown should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "markdown should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mathematica have 18 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mathematica have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mathematica should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mathematica should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mathematica should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "matlab have 29 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "matlab have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "matlab should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "matlab should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "matlab should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "maxima have 12 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "maxima have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "maxima should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "maxima should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "maxima should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mel have 24 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mel have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mel should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mel should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mel should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mercury have 30 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mercury have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mercury should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mercury should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mercury should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mipsasm have 28 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mipsasm have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mipsasm should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mipsasm should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mipsasm should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mizar have 5 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mizar have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mizar should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mizar should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mizar should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mojolicious have 5 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mojolicious have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mojolicious should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mojolicious should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "mojolicious should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "monkey have 26 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "monkey have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "monkey should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "monkey should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "monkey should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "moonscript have 35 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "moonscript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "moonscript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "moonscript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "moonscript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "n1ql have 22 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "n1ql have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "n1ql should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "n1ql should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "n1ql should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nestedtext have 10 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nestedtext have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nestedtext should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nestedtext should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nestedtext should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nginx have 49 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nginx have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nginx should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nginx should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nginx should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nim have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nim have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nim should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nim should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nim should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nix have 31 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nix have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nix should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nix should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nix should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "node-repl have 4 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "node-repl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "node-repl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "node-repl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "node-repl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nsis have 37 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nsis have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nsis should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nsis should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "nsis should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "objectivec have 51 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "objectivec have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "objectivec should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "objectivec should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "objectivec should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ocaml have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ocaml have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ocaml should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ocaml should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ocaml should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "openscad have 24 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "openscad have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "openscad should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "openscad should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "openscad should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "oxygene have 29 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "oxygene have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "oxygene should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "oxygene should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "oxygene should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "parser3 have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "parser3 have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "parser3 should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "parser3 should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "parser3 should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "perl have 97 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "perl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "perl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "perl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "perl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pf have 14 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pf have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pf should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pf should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pf should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pgsql have 88 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pgsql have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pgsql should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pgsql should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pgsql should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php have 104 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php-template have 12 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php-template have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php-template should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php-template should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "php-template should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "plaintext have 0 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "plaintext have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "plaintext should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "plaintext should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "plaintext should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pony have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pony have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pony should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pony should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "pony should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "powershell have 48 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "powershell have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "powershell should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "powershell should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "powershell should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "processing have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "processing have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "processing should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "processing should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "processing should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "profile have 18 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "profile have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "profile should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "profile should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "profile should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "prolog have 59 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "prolog have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "prolog should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "prolog should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "prolog should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "properties have 14 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "properties have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "properties should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "properties should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "properties should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "protobuf have 19 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "protobuf have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "protobuf should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "protobuf should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "protobuf should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "puppet have 28 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "puppet have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "puppet should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "puppet should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "puppet should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "purebasic have 14 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "purebasic have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "purebasic should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "purebasic should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "purebasic should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python have 81 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python-repl have 4 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python-repl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python-repl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python-repl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "python-repl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "q have 11 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "q have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "q should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "q should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "q should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "qml have 76 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "qml have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "qml should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "qml should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "qml should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "r have 54 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "r have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "r should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "r should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "r should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "reasonml have 30 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "reasonml have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "reasonml should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "reasonml should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "reasonml should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rib have 15 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rib have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rib should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rib should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rib should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "roboconf have 32 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "roboconf have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "roboconf should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "roboconf should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "roboconf should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "routeros have 35 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "routeros have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "routeros should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "routeros should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "routeros should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rsl have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rsl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rsl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rsl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rsl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruby have 120 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruby have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruby should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruby should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruby should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruleslanguage have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruleslanguage have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruleslanguage should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruleslanguage should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "ruleslanguage should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rust have 35 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rust have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rust should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rust should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "rust should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sas have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sas have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sas should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sas should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sas should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scala have 76 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scala have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scala should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scala should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scala should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scheme have 53 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scheme have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scheme should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scheme should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scheme should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scilab have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scilab have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scilab should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scilab should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scilab should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scss have 67 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scss have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scss should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scss should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "scss should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "shell have 2 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "shell have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "shell should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "shell should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "shell should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smali have 16 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smali have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smali should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smali should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smali should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smalltalk have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smalltalk have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smalltalk should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smalltalk should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "smalltalk should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sml have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sml have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sml should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sml should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sml should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests block class names should add language class name to block",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests block class names should not clutter block class (first)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests block class names should not clutter block class (last)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests block class names should not clutter block class (spaces around)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests ends with parent variants should end on all variants",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests explicit language class should highlight block with language in code tag",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests explicit language class should highlight block with language in pre tag",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests explicit language class should highlight if classname contains uppercase symbols",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests explicit language class should highlight using html 5 style (language-*)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests explicit language class should highlight with shortened prefix (lang-)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests language alias should highlight as aliased language",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests no highlighting should keep block unchanged (no-highlight)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests no highlighting should keep block unchanged (nohighlight)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests no highlighting should keep block unchanged (unsupported lang)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests no highlighting should keep block unchanged (unsupported language)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests no highlighting should keep block unchanged (unsupported prefixed language)",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests no highlighting should skip pre tags without a child code tag",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "special cases tests sub-languages should highlight XML with PHP and JavaScript",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sqf have 40 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sqf have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sqf should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sqf should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sqf should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sql have 25 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sql have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sql should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sql should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "sql should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stan have 36 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stan have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stan should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stan should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stan should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stata have 19 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stata have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stata should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stata should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stata should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "step21 have 30 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "step21 have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "step21 should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "step21 should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "step21 should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stylus have 74 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stylus have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stylus should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stylus should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "stylus should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "subunit have 8 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "subunit have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "subunit should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "subunit should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "subunit should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "swift have 192 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "swift have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "swift should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "swift should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "swift should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "taggerscript have 10 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "taggerscript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "taggerscript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "taggerscript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "taggerscript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tap have 12 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tap have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tap should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tap should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tap should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tcl have 22 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tcl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tcl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tcl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tcl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "thrift have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "thrift have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "thrift should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "thrift should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "thrift should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tp have 37 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tp have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tp should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tp should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "tp should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "twig have 21 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "twig have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "twig should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "twig should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "twig should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "typescript have 156 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "typescript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "typescript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "typescript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "typescript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vala have 27 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vala have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vala should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vala should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vala should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbnet have 32 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbnet have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbnet should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbnet should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbnet should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript have 12 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript-html have 2 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript-html have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript-html should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript-html should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vbscript-html should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "verilog have 26 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "verilog have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "verilog should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "verilog should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "verilog should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vhdl have 20 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vhdl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vhdl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vhdl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vhdl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vim have 18 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vim have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vim should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vim should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "vim should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wasm have 22 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wasm have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wasm should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wasm should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wasm should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wren have 46 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wren have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wren should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wren should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "wren should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "x86asm have 23 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "x86asm have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "x86asm should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "x86asm should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "x86asm should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xl have 28 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xl have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xl should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xl should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xl should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xml have 54 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xml have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xml should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xml should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xml should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xquery have 39 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xquery have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xquery should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xquery should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "xquery should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "yaml have 60 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "yaml have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "yaml should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "yaml should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "yaml should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "zephir have 47 regex matchers",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "zephir have a name",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "zephir should not cause exponential backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "zephir should not cause polynomial backtracking",
+    "passed"
+  ],
+  [
+    "/work/source/test/index.js",
+    "zephir should not use octal escapes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "1c should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "abnf should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "accesslog should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "actionscript should markup method-call",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ada should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "angelscript should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "apache should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "applescript should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "arcade should markup profile",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "arduino should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "armasm should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "asciidoc should markup constrained",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "asciidoc should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "asciidoc should markup unconstrained",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "aspectj should markup intertype-constructor",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "aspectj should markup intertype-method",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "autohotkey should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "autoit should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "avrasm should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "awk should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "axapta should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bash should markup arithmetic",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bash should markup escaped-apos",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bash should markup escaped-quote",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bash should markup no-numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bash should markup not-comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bash should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bash should markup token-containing-keyword",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bash should markup variables",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "basic should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "bnf should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "brainfuck should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cal should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "capnproto should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ceylon should markup nested-comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "clean should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "clojure should markup character",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "clojure should markup comment-macro",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "clojure should markup deps_edn",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "clojure should markup globals_definition",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "clojure should markup number",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "clojure should markup symbols-numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "clojure-repl should markup prompt",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cmake should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "coffeescript should markup division",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "coffeescript should markup freeze_bug",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "coffeescript should markup function",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "coffeescript should markup regex",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "coq should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cos should markup basic",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cos should markup embedded",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup bitwise-keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup bugs",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup expression-keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup function-declarations",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup function-like-keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup function-params",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup function-title",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup initializers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup number-literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup pointers-returns",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup preprocessor",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup primitive-types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup string-literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup template-complexity",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "cpp should markup truncated-raw-string",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "crmsh should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "crystal should markup defs",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "crystal should markup literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "crystal should markup macro",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "crystal should markup operators",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "crystal should markup regexes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "crystal should markup toplevel-keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup dotted-namespace",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup floats",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup generic_modifiers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup identifiers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup records",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup scoped",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup string-interpolation",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup string-raw",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup titles",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csharp should markup try-catch",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "csp should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "css should markup css_consistency",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "css should markup hex-colors",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "css should markup pseudo",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "css should markup pseudo-selector",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "css should markup sample",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "css should markup url",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "css should markup variables",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "d should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "dart should markup comment-markdown",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "dart should markup string-interpolation",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "delphi should markup character-string",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "delphi should markup compiler-directive",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "delphi should markup numeric-literal",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "diff should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "diff should markup git-format-patch",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "django should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "dns should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "dockerfile should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "dos should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "dsconfig should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "dts should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "dust should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ebnf should markup quote-symbols",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ebnf should markup terminators",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ebnf should markup underscore-production",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup conditionals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup function-not-regex",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup function-title",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup module-references",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup modules",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup sigils",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elixir should markup uppercase-string-sigil",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "elm should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "erb should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "erlang should markup char_literal",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "erlang should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "erlang-repl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "excel should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fix should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "flix should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fortran should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fortran should markup dot_keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fortran should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup attributes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup bang-keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup computation-expressions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup fsi-and-preprocessor",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup operators",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "fsharp should markup types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "gams should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "gauss should markup function_defs",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "gauss should markup function_refs",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "gauss should markup keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "gcode should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "gherkin should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "glsl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "gml should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "go should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "go should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "go should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "golo should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "gradle should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "graphql should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "groovy should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "groovy should markup oneoffs",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "haml should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup block",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup block-expression-variants-as-path-segment",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup block-expression-variants-in-helper-name",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup block-expression-variants-in-param",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup block-parameters-as",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup block-with-param",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup built-ins",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup combinations-with-text",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup else-variants",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup escaped-mustaches",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup expression-variants",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup hashes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup if-else",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup literals-in-different-places",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup partial-call",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup path-expressions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup raw-block",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup simple-expression",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup sub-expressions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "handlebars should markup triple-mustache",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "haskell should markup char",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "haskell should markup infix",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "haskell should markup inline-comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "haskell should markup nested-comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "haskell should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "haxe should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "hsp should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "http should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "http should markup http3",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "http should markup just_headers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "http should markup response",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "hy should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "inform7 should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ini should markup array",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ini should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ini should markup keys",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ini should markup tables",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ini should markup types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ini should markup variable",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "irpf90 should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "isbl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "java should markup annotations",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "java should markup bugs",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "java should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "java should markup gh1031",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "java should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "java should markup switch",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "java should markup textblock",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "java should markup titles",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup arrow-function",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup block-comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup built-in",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup class",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup conventions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup default-parameters",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup inline-languages",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup jsdoc",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup jsx",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup jsx-fragment",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup keyword-as-part-of-method-name",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup keyword_as_identifier",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup method-call",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup modules",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup object-attr",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup regex",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup seperated-parameters",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup shebang",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "javascript should markup template-strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "jboss-cli should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "json should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "julia should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "julia-repl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "kotlin should markup class",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "kotlin should markup function",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "kotlin should markup nested_comment",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "kotlin should markup string",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "lasso should markup delimiters",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "latex should markup chars",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "latex should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "latex should markup control_sequences",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "latex should markup parameters",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "latex should markup verbatim",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ldif should markup ldapmodify",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ldif should markup schema",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "leaf should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "less should markup css_consistency",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "less should markup selectors",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "lisp should markup mec",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "livecodeserver should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "livescript should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "llvm should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "llvm should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "llvm should markup simple",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "llvm should markup string",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "lsl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "lua should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "makefile should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "markdown should markup bold_italics",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "markdown should markup code",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "markdown should markup entity",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "markdown should markup links",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "markdown should markup list",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "markdown should markup sections",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "mathematica should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "matlab should markup block_comment",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "matlab should markup transpose",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "maxima should markup example",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "maxima should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "maxima should markup symbols",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "mel should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "mercury should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "mipsasm should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "mizar should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "mojolicious should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "monkey should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "moonscript should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "n1ql should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "nestedtext should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "nestedtext should markup lists_of",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "nginx should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "nim should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "nix should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "node-repl should markup sample",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "nsis should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "nsis should markup variables",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "objectivec should markup preprocessor",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "objectivec should markup string-literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ocaml should markup literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ocaml should markup types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "openscad should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "oxygene should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "parser3 should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "perl should markup class",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "perl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "perl should markup number",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "perl should markup regex",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pf should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup clauses",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup clauses2",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup constraints",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup dollar_strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup options",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup plpgsql",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup sql-commands",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup window-functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pgsql should markup xml",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup attributes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup case",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup namespace",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup php80",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php should markup titles",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "php-template should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "plaintext should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup control-flow",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup creator",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup iterface-trait",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup lambda",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup match",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup method",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup number-literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup objects",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup prime",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "pony should markup triple-quote",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "powershell should markup apos-herestring",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "powershell should markup classes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "powershell should markup flags",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "powershell should markup misc",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "powershell should markup quote-herestring",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "processing should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "profile should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "prolog should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "properties should markup syntax",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "protobuf should markup message-message",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "protobuf should markup rpc",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "puppet should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "purebasic should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup class_self",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup decorators",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup diacritic_identifiers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup escaped-quotes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup f-strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup false_positives",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup function-header",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup function-header-comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup identifiers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup matrix-multiplication",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "python-repl should markup sample",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "q should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "qml should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "r should markup names",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "r should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "r should markup roxygen",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "r should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "reasonml should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "reasonml should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "reasonml should markup literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "reasonml should markup modules",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "reasonml should markup pattern-matching",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "reasonml should markup types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rib should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "roboconf should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "routeros should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rsl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ruby should markup gemfile",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ruby should markup heredoc",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ruby should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ruby should markup prompt",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ruby should markup regexes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ruby should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "ruleslanguage should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rust should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rust should markup invoked-keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rust should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rust should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rust should markup traits",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rust should markup types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "rust should markup variables",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sas should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup case-classes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup end",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup enum",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup export",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup extension",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup for-do",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup given",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup if-then-else",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup inline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup quoted-code",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup symbol",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup transparent",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup using",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup using-directives",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scala should markup while-do",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scheme should markup lambda",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scheme should markup quoted",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scilab should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scss should markup css_consistency",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "scss should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "shell should markup command-continuation",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "shell should markup plain-prompt",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "shell should markup prompt-with-slash",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "shell should markup prompt-with-tilde",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "shell should markup simple",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "shell should markup single",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "smali should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "smalltalk should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sml should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sqf should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sql should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sql should markup join",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sql should markup keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sql should markup numeric-types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sql should markup set-operator",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sql should markup string-types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sql should markup types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "sql should markup values-statement",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "stan should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "stata should markup built_ins",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "step21 should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "stylus should markup css_consistency",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "stylus should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-errorline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-failureline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-progressline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-skipline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-successline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-tagline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-testline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-timeline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-uxsuccessline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "subunit should markup subunit-xfailline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup attributes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup availability",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup distributed-actor-runtime",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup identifiers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup macro",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup operator-declarations",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup operators",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup ownership",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup parameterpack",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup precedencegroup",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup regex",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup strings",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup swiftui",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup tuples",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup type-definition",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "swift should markup types",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "taggerscript should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "taggerscript should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "taggerscript should markup noop",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "tap should markup basic",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "tap should markup without-numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "tap should markup yaml-block",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "tcl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "tcl should markup variables",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "thrift should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "tp should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "twig should markup filter_with_underscore",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "twig should markup template_tags",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup class",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup declares",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup decorator-factories",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup functions",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup generics",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup identifiers_that_include_keywords",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup inline-languages",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup jsx",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup module-id",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup namespace_as_identifier",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup nested-templates",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup numbers-and-dashes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "typescript should markup satisfies-and-as",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vala should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vbnet should markup comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vbnet should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vbnet should markup directives",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vbnet should markup literals",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vbnet should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vbscript should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vbscript-html should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "verilog should markup directives",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "verilog should markup misc",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "verilog should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vhdl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vim should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "vim should markup strings-comments",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "wasm should markup sample",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "wren should markup attributes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "wren should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "x86asm should markup labels-directives",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xl should markup default",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xml should markup document-type-variations",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xml should markup namespace",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xml should markup non-ascii-attribute-names",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xml should markup non-ascii-element-names",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xml should markup processing",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xml should markup space-attributes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xml should markup sublanguage_no_relevancy",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xml should markup unquoted-attributes",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xquery should markup computed_inbuilt",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xquery should markup direct_method",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xquery should markup function_body",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "xquery should markup prolog_declarations",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "yaml should markup block",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "yaml should markup inline",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "yaml should markup keys",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "yaml should markup numbers",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "yaml should markup string",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "yaml should markup tag",
+    "passed"
+  ],
+  [
+    "/work/source/test/utility.js",
+    "zephir should markup default",
+    "passed"
+  ]
+]

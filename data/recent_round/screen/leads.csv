@@ -1,0 +1,36 @@
+repo_id,pr,created_at,title,pr_url,terms
+Leaflet/Leaflet,10428,2026-10-16T11:38:14Z,ci: add npmscan dependency security check,https://github.com/Leaflet/Leaflet/pull/10428,security
+RocketChat/Rocket.Chat,42728,2026-10-13T20:02:48Z,chore: update SECURITY.md,https://github.com/RocketChat/Rocket.Chat/pull/42728,security
+RocketChat/Rocket.Chat,43002,2026-10-21T15:25:01Z,feat(core-typings): add data-centric security label and clearance types,https://github.com/RocketChat/Rocket.Chat/pull/43002,security
+RocketChat/Rocket.Chat,43003,2026-10-21T15:25:04Z,feat(dcs): add the data-centric security policy engine,https://github.com/RocketChat/Rocket.Chat/pull/43003,security
+RocketChat/Rocket.Chat,43004,2026-10-21T15:25:08Z,feat(dcs): POC of message security labels with total omission,https://github.com/RocketChat/Rocket.Chat/pull/43004,security
+RocketChat/Rocket.Chat,43853,2026-11-20T22:10:22Z,fix: remediate open dependency security alerts,https://github.com/RocketChat/Rocket.Chat/pull/43853,security
+actions/cache,1804,2026-10-26T20:32:15Z,fix(security): patch dependencies and rebuild action bundles,https://github.com/actions/cache/pull/1804,security
+actions/checkout,2607,2026-10-26T20:32:26Z,fix(security): patch dependencies and rebuild action bundles,https://github.com/actions/checkout/pull/2607,security
+actions/setup-node,1653,2026-10-26T20:32:59Z,fix(security): patch dependencies and rebuild action bundles,https://github.com/actions/setup-node/pull/1653,security
+actions/setup-node,1654,2026-10-27T01:09:03Z,Update dependencies and add security policy document,https://github.com/actions/setup-node/pull/1654,security
+actions/setup-python,1381,2026-10-26T20:33:11Z,fix(security): patch dependencies and rebuild action bundles,https://github.com/actions/setup-python/pull/1381,security
+axios/axios,11249,2026-09-24T07:19:45Z,docs: promote Axios v0 security updates,https://github.com/axios/axios/pull/11249,security
+eslint/eslint,21476,2026-11-01T02:28:59Z,fix: update dependency minimatch to v11 [security] - autoclosed,https://github.com/eslint/eslint/pull/21476,security
+ether/etherpad,8302,2026-10-05T15:17:23Z,security: stop attribute-pool values forging class tokens (GHSA-4mx2-rqx5-2pp6),https://github.com/ether/etherpad/pull/8302,security
+ether/etherpad,8310,2026-10-05T17:41:57Z,docs: CHANGELOG security entry for 3.3.7,https://github.com/ether/etherpad/pull/8310,security
+ether/etherpad,8386,2026-10-23T16:02:58Z,chore:  added changelog.md for 3.3.10 release with security updates,https://github.com/ether/etherpad/pull/8386,security
+highlightjs/highlight.js,4580,2026-11-10T00:27:16Z,docs: fix typos in security policy and contributor docs,https://github.com/highlightjs/highlight.js/pull/4580,security
+jquery/jquery,5920,2026-09-30T21:27:27Z,Build: Group Dependabot npm security update PRs,https://github.com/jquery/jquery/pull/5920,security
+jquery/jquery,5924,2026-10-08T08:15:44Z,Build: Bump the npm-security group across 1 directory with 3 updates,https://github.com/jquery/jquery/pull/5924,security
+jquery/jquery,5925,2026-10-15T16:40:03Z,"Docs: Tighten security report requirements, add report quality policy",https://github.com/jquery/jquery/pull/5925,security
+jquery/jquery,5926,2026-10-16T10:14:24Z,Build: Bump the npm-security group across 1 directory with 4 updates,https://github.com/jquery/jquery/pull/5926,security
+jquery/jquery,5940,2026-11-16T18:55:27Z,Build: Bump the npm-security group across 1 directory with 2 updates,https://github.com/jquery/jquery/pull/5940,security
+louislam/uptime-kuma,7781,2026-08-28T04:20:44Z,security: upgrade jsonata to 2.2.1 (CVE-2026-77415),https://github.com/louislam/uptime-kuma/pull/7781,security
+louislam/uptime-kuma,7973,2026-10-14T22:49:26Z,ci: add npmscan dependency security check,https://github.com/louislam/uptime-kuma/pull/7973,security
+louislam/uptime-kuma,8014,2026-10-23T06:04:26Z,ci(security): fix workflows,https://github.com/louislam/uptime-kuma/pull/8014,security
+louislam/uptime-kuma,8152,2026-11-11T10:46:13Z,chore: Revise security reporting guidelines,https://github.com/louislam/uptime-kuma/pull/8152,security
+louislam/uptime-kuma,8153,2026-11-11T13:49:17Z,chore(docker): apply Debian security updates in the release stage,https://github.com/louislam/uptime-kuma/pull/8153,security
+mochajs/mocha,6480,2026-11-11T16:16:16Z,fix(deps): update dependency minimatch to v11 [security],https://github.com/mochajs/mocha/pull/6480,security
+mozilla/pdf.js,22202,2026-10-16T11:36:05Z,ci: add npmscan dependency security check,https://github.com/mozilla/pdf.js/pull/22202,security
+processing/p5.js,9298,2026-10-16T09:56:46Z,Expand SECURITY.md with incident response plan,https://github.com/processing/p5.js/pull/9298,security
+processing/p5.js,9318,2026-10-22T08:07:13Z,Add security handbook and link GHSA in SECURITY.md,https://github.com/processing/p5.js/pull/9318,security
+semantic-release/semantic-release,4296,2026-09-13T04:57:30Z,chore(deps): update dependency js-yaml to v4.3.2 [security],https://github.com/semantic-release/semantic-release/pull/4296,security
+typicode/json-server,1778,2026-10-15T12:40:16Z,ci: add npmscan dependency security check,https://github.com/typicode/json-server/pull/1778,security
+videojs/video.js,9248,2026-10-07T00:35:39Z,docs(root): add security policy and v8 issue routing,https://github.com/videojs/video.js/pull/9248,security
+videojs/video.js,9321,2026-10-07T23:52:01Z,docs(root): route v8 security reports and issues to videojs-v8,https://github.com/videojs/video.js/pull/9321,security

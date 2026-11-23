@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Ahighlightjs%2Fhighlight.js+is%3Apr+is%3Aunmerged+is%3Aclosed+closed%3A2024-01-01..2024-12-31&per_page=100&page=1&sort=created&order=asc",
+  "collected_at": "2026-11-22T16:06:58.533746Z",
+  "http_status": 200,
+  "sha256": "dd73dea6bf98aa06afe2697a5d4bfdc10364f93eab2db3f69592489ebdc559db",
+  "size_bytes": 143589,
+  "server_date": "Sun, 22 Nov 2026 16:06:58 GMT",
+  "etag": null,
+  "rate_limit_remaining": "5",
+  "rate_limit_reset": "1795363628",
+  "retry_after": null
+}

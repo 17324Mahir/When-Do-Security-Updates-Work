@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/TurboDocx/n8n-nodes-turbodocx/51de73bc0ec21291ffd314fb85b6ca0367ea128f/package.json",
+  "collected_at": "2026-11-22T17:25:47.221438Z",
+  "http_status": 200,
+  "sha256": "46c129ba9c19ea86e6580ea4f6840d2c7cc6f8ed1b07f31eff8f279b36fe7949",
+  "size_bytes": 2338,
+  "server_date": "Sun, 22 Nov 2026 17:25:47 GMT",
+  "etag": "\"a8b9f9074cf9c1e4e4cde856dc160be446ca52e733d98cd1dafe421a7d50a344\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

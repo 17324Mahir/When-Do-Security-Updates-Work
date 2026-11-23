@@ -1,0 +1,4603 @@
+[
+  {
+    "rank": 5,
+    "repo": "aws-actions/configure-aws-credentials",
+    "pr": 1987,
+    "checks": {
+      "base": [
+        {
+          "id": 111134558983,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37098967430/job/111134558983",
+          "started_at": "2026-10-03T05:10:33Z"
+        },
+        {
+          "id": 111126400971,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37096155466/job/111126400971",
+          "started_at": "2026-10-03T04:19:32Z"
+        },
+        {
+          "id": 111125613595,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37095889007/job/111125613595",
+          "started_at": "2026-10-03T04:14:46Z"
+        },
+        {
+          "id": 111087469477,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37083029431/job/111087469477",
+          "started_at": "2026-10-03T00:40:20Z"
+        },
+        {
+          "id": 111083963102,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37081879297/job/111083963102",
+          "started_at": "2026-10-03T00:23:48Z"
+        },
+        {
+          "id": 111011670221,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37059304899/job/111011670221",
+          "started_at": "2026-10-02T20:15:26Z"
+        },
+        {
+          "id": 111009613899,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37058689507/job/111009613899",
+          "started_at": "2026-10-02T20:13:29Z"
+        },
+        {
+          "id": 110923398765,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37032757439/job/110923398765",
+          "started_at": "2026-10-02T16:16:13Z"
+        },
+        {
+          "id": 110920693296,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37031947894/job/110920693296",
+          "started_at": "2026-10-02T16:09:07Z"
+        },
+        {
+          "id": 110835630159,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37006410507/job/110835630159",
+          "started_at": "2026-10-02T12:23:45Z"
+        },
+        {
+          "id": 110832631649,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37005481560/job/110832631649",
+          "started_at": "2026-10-02T12:14:17Z"
+        },
+        {
+          "id": 110763124715,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36983484700/job/110763124715",
+          "started_at": "2026-10-02T08:22:18Z"
+        },
+        {
+          "id": 110760636507,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36982711339/job/110760636507",
+          "started_at": "2026-10-02T08:15:52Z"
+        },
+        {
+          "id": 110703434858,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36963932414/job/110703434858",
+          "started_at": "2026-10-02T04:17:54Z"
+        },
+        {
+          "id": 110701745951,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36963380303/job/110701745951",
+          "started_at": "2026-10-02T04:10:35Z"
+        },
+        {
+          "id": 110652399503,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36947361624/job/110652399503",
+          "started_at": "2026-10-02T01:00:54Z"
+        },
+        {
+          "id": 110648066700,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36945972255/job/110648066700",
+          "started_at": "2026-10-02T00:47:40Z"
+        },
+        {
+          "id": 110564541520,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36920348523/job/110564541520",
+          "started_at": "2026-10-01T21:13:01Z"
+        },
+        {
+          "id": 110562020070,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36919593900/job/110562020070",
+          "started_at": "2026-10-01T21:10:37Z"
+        },
+        {
+          "id": 110465294292,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36890702266/job/110465294292",
+          "started_at": "2026-10-01T16:41:39Z"
+        },
+        {
+          "id": 110462398855,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36889845830/job/110462398855",
+          "started_at": "2026-10-01T16:31:52Z"
+        },
+        {
+          "id": 110366612556,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36861516659/job/110366612556",
+          "started_at": "2026-10-01T12:24:22Z"
+        },
+        {
+          "id": 110363058080,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36860445113/job/110363058080",
+          "started_at": "2026-10-01T12:14:55Z"
+        },
+        {
+          "id": 110283011876,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36835868360/job/110283011876",
+          "started_at": "2026-10-01T08:26:21Z"
+        },
+        {
+          "id": 110279919909,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36834920483/job/110279919909",
+          "started_at": "2026-10-01T08:13:10Z"
+        },
+        {
+          "id": 110216538102,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36814508812/job/110216538102",
+          "started_at": "2026-10-01T04:18:57Z"
+        },
+        {
+          "id": 110214813295,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36813944933/job/110214813295",
+          "started_at": "2026-10-01T04:11:28Z"
+        },
+        {
+          "id": 110166375223,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36798198055/job/110166375223",
+          "started_at": "2026-10-01T00:58:27Z"
+        },
+        {
+          "id": 110161077511,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36796511850/job/110161077511",
+          "started_at": "2026-10-01T00:39:47Z"
+        },
+        {
+          "id": 110114186527,
+          "name": "Analyze (actions)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36781974201/job/110114186527",
+          "started_at": "2026-09-30T22:24:04Z"
+        },
+        {
+          "id": 110114186264,
+          "name": "Analyze (javascript-typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36781974201/job/110114186264",
+          "started_at": "2026-09-30T22:24:04Z"
+        },
+        {
+          "id": 110114181650,
+          "name": "release-please",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36781974810/job/110114181650",
+          "started_at": "2026-09-30T22:24:04Z"
+        },
+        {
+          "id": 110114180485,
+          "name": "Package dist files",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36781974676/job/110114180485",
+          "started_at": "2026-09-30T22:24:04Z"
+        }
+      ],
+      "proposal": [
+        {
+          "id": 111134760686,
+          "name": "Automerge approved PRs",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099037408/job/111134760686",
+          "started_at": "2026-10-03T05:11:50Z"
+        },
+        {
+          "id": 111134753439,
+          "name": "Token File Test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134753439",
+          "started_at": "2026-10-03T05:11:43Z"
+        },
+        {
+          "id": 111134747049,
+          "name": "Existing Creds + Role Chaining test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134747049",
+          "started_at": "2026-10-03T05:11:40Z"
+        },
+        {
+          "id": 111134744469,
+          "name": "Static IAM creds test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134744469",
+          "started_at": "2026-10-03T05:11:39Z"
+        },
+        {
+          "id": 111134730356,
+          "name": "Validate PR title",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026479/job/111134730356",
+          "started_at": "2026-10-03T05:11:37Z"
+        },
+        {
+          "id": 111134730216,
+          "name": "Run unit tests (windows-latest)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730216",
+          "started_at": "2026-10-03T05:11:37Z"
+        },
+        {
+          "id": 111134730196,
+          "name": "Run unit tests (ubuntu-latest)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730196",
+          "started_at": "2026-10-03T05:11:37Z"
+        },
+        {
+          "id": 111134730149,
+          "name": "Run unit tests (macos-latest)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730149",
+          "started_at": "2026-10-03T05:11:40Z"
+        },
+        {
+          "id": 111134730056,
+          "name": "Ensure code standards",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730056",
+          "started_at": "2026-10-03T05:11:37Z"
+        },
+        {
+          "id": 111134728772,
+          "name": "Inline Policy Test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134728772",
+          "started_at": "2026-10-03T05:11:33Z"
+        },
+        {
+          "id": 111134728740,
+          "name": "OIDC login test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134728740",
+          "started_at": "2026-10-03T05:11:33Z"
+        },
+        {
+          "id": 111134728597,
+          "name": "Validate PR title",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025902/job/111134728597",
+          "started_at": "2026-10-03T05:11:37Z"
+        },
+        {
+          "id": 111134728508,
+          "name": "HTTP Proxy Test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134728508",
+          "started_at": "2026-10-03T05:11:33Z"
+        },
+        {
+          "id": 111134728114,
+          "name": "OIDC profile writing test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134728114",
+          "started_at": "2026-10-03T05:11:33Z"
+        },
+        {
+          "id": 111134727470,
+          "name": "dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025616/job/111134727470",
+          "started_at": "2026-10-03T05:11:35Z"
+        },
+        {
+          "id": 111134727457,
+          "name": "Validate PR title",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025635/job/111134727457",
+          "started_at": "2026-10-03T05:11:36Z"
+        },
+        {
+          "id": 111134722694,
+          "name": "CodeQL",
+          "conclusion": "neutral",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/runs/111134722694",
+          "started_at": "2026-10-03T05:11:31Z"
+        }
+      ]
+    }
+  },
+  {
+    "rank": 10,
+    "repo": "octokit/webhooks",
+    "pr": 1053,
+    "checks": {
+      "base": [
+        {
+          "id": 111257613847,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141799785/job/111257613847",
+          "started_at": "2026-10-03T17:47:29Z"
+        },
+        {
+          "id": 110452869578,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/36887032565/job/110452869578",
+          "started_at": "2026-10-01T15:47:45Z"
+        },
+        {
+          "id": 109668094856,
+          "name": "Analyze (typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/36645721520/job/109668094856",
+          "started_at": "2026-09-29T23:32:11Z"
+        },
+        {
+          "id": 106981012838,
+          "name": "Analyze (typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/35797799956/job/106981012838",
+          "started_at": "2026-09-22T23:31:10Z"
+        },
+        {
+          "id": 104605208632,
+          "name": "Analyze (typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/35036023858/job/104605208632",
+          "started_at": "2026-09-15T23:31:12Z"
+        },
+        {
+          "id": 103784242824,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/34779670669/job/103784242824",
+          "started_at": "2026-09-13T20:05:28Z"
+        },
+        {
+          "id": 102277357421,
+          "name": "Analyze (typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/34291022898/job/102277357421",
+          "started_at": "2026-09-08T23:31:28Z"
+        },
+        {
+          "id": 100448812351,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/33690787081/job/100448812351",
+          "started_at": "2026-09-02T22:31:35Z"
+        },
+        {
+          "id": 100065865957,
+          "name": "Analyze (typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/33571379210/job/100065865957",
+          "started_at": "2026-09-01T23:31:14Z"
+        },
+        {
+          "id": 98006485781,
+          "name": "Analyze (typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32911519437/job/98006485781",
+          "started_at": "2026-08-25T23:36:25Z"
+        },
+        {
+          "id": 97959062127,
+          "name": "deploy",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896060937/job/97959062127",
+          "started_at": "2026-08-25T20:34:39Z"
+        },
+        {
+          "id": 97959062107,
+          "name": "report-build-status",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896060937/job/97959062107",
+          "started_at": "2026-08-25T20:34:39Z"
+        },
+        {
+          "id": 97958938466,
+          "name": "Analyze (typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896068595/job/97958938466",
+          "started_at": "2026-08-25T20:34:13Z"
+        },
+        {
+          "id": 97958932400,
+          "name": "lint_repo",
+          "conclusion": "failure",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896066353/job/97958932400",
+          "started_at": "2026-08-25T20:34:12Z"
+        },
+        {
+          "id": 97958925074,
+          "name": "Do types need to be regenerated?",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896063556/job/97958925074",
+          "started_at": "2026-08-25T20:34:10Z"
+        },
+        {
+          "id": 97958924607,
+          "name": "release",
+          "conclusion": "failure",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896063576/job/97958924607",
+          "started_at": "2026-08-25T20:34:10Z"
+        },
+        {
+          "id": 97958924546,
+          "name": "Do examples need to be regenerated?",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896063556/job/97958924546",
+          "started_at": "2026-08-25T20:34:11Z"
+        },
+        {
+          "id": 97958924281,
+          "name": "Type Check",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896063556/job/97958924281",
+          "started_at": "2026-08-25T20:34:10Z"
+        },
+        {
+          "id": 97958924038,
+          "name": "CI Checks",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896063556/job/97958924038",
+          "started_at": "2026-08-25T20:34:10Z"
+        },
+        {
+          "id": 97958921803,
+          "name": "build",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/32896060937/job/97958921803",
+          "started_at": "2026-08-25T20:34:10Z"
+        }
+      ],
+      "proposal": [
+        {
+          "id": 111257930868,
+          "name": "CodeQL",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/runs/111257930868",
+          "started_at": "2026-10-03T17:49:13Z"
+        },
+        {
+          "id": 111257806625,
+          "name": "Do examples need to be regenerated?",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141865381/job/111257806625",
+          "started_at": "2026-10-03T17:48:34Z"
+        },
+        {
+          "id": 111257806564,
+          "name": "Type Check",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141865381/job/111257806564",
+          "started_at": "2026-10-03T17:48:34Z"
+        },
+        {
+          "id": 111257806515,
+          "name": "CI Checks",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141865381/job/111257806515",
+          "started_at": "2026-10-03T17:48:34Z"
+        },
+        {
+          "id": 111257806450,
+          "name": "Analyze (typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141865367/job/111257806450",
+          "started_at": "2026-10-03T17:48:34Z"
+        },
+        {
+          "id": 111257806398,
+          "name": "Do types need to be regenerated?",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141865381/job/111257806398",
+          "started_at": "2026-10-03T17:48:34Z"
+        },
+        {
+          "id": 111257805410,
+          "name": "respond-to-issue",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141864522/job/111257805410",
+          "started_at": "2026-10-03T17:48:31Z"
+        },
+        {
+          "id": 111257804565,
+          "name": "Add issue to project",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141864519/job/111257804565",
+          "started_at": "2026-10-03T17:48:35Z"
+        },
+        {
+          "id": 111257802106,
+          "name": "WIP",
+          "conclusion": "success",
+          "details_url": "https://github.com/marketplace/wip",
+          "started_at": "2026-10-03T17:48:29Z"
+        },
+        {
+          "id": 111257799562,
+          "name": "Do types need to be regenerated?",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141863159/job/111257799562",
+          "started_at": "2026-10-03T17:48:33Z"
+        },
+        {
+          "id": 111257799529,
+          "name": "Type Check",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141863159/job/111257799529",
+          "started_at": "2026-10-03T17:48:33Z"
+        },
+        {
+          "id": 111257799483,
+          "name": "Do examples need to be regenerated?",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141863159/job/111257799483",
+          "started_at": "2026-10-03T17:48:33Z"
+        },
+        {
+          "id": 111257799318,
+          "name": "CI Checks",
+          "conclusion": "success",
+          "details_url": "https://github.com/octokit/webhooks/actions/runs/37141863159/job/111257799318",
+          "started_at": "2026-10-03T17:48:33Z"
+        }
+      ]
+    }
+  },
+  {
+    "rank": 15,
+    "repo": "npm/cli",
+    "pr": 10076,
+    "checks": {
+      "base": [
+        {
+          "id": 110029844133,
+          "name": "Post CI - Release",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029844133",
+          "started_at": "2026-09-30T18:13:40Z"
+        },
+        {
+          "id": 110029841224,
+          "name": "Post Release Integration - Release",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029841224",
+          "started_at": "2026-09-30T18:13:39Z"
+        },
+        {
+          "id": 110029840195,
+          "name": "CI - Release",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029840195",
+          "started_at": "2026-09-30T18:13:39Z"
+        },
+        {
+          "id": 110029839623,
+          "name": "Update - Release",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029839623",
+          "started_at": "2026-09-30T18:13:39Z"
+        },
+        {
+          "id": 110029839499,
+          "name": "Post Release - Release",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029839499",
+          "started_at": "2026-09-30T18:13:39Z"
+        },
+        {
+          "id": 110029839437,
+          "name": "Release Integration",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029839437",
+          "started_at": "2026-09-30T18:13:39Z"
+        },
+        {
+          "id": 110028585934,
+          "name": "Release",
+          "conclusion": "failure",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756679730/job/110028585934",
+          "started_at": "2026-09-30T18:10:34Z"
+        },
+        {
+          "id": 110028583295,
+          "name": "Test - Windows - 22.9.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583295",
+          "started_at": "2026-09-30T18:10:37Z"
+        },
+        {
+          "id": 110028583215,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583215",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028583207,
+          "name": "Test - Linux - 20.17.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583207",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028583145,
+          "name": "Test - Linux - 20.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028583145",
+          "started_at": "2026-09-30T18:10:34Z"
+        },
+        {
+          "id": 110028583107,
+          "name": "Test - Windows - 20.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583107",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028583079,
+          "name": "Test - macOS - 20.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583079",
+          "started_at": "2026-09-30T18:10:39Z"
+        },
+        {
+          "id": 110028583057,
+          "name": "Test - Linux - 22.9.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583057",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028583032,
+          "name": "Test - Linux - 20.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583032",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582980,
+          "name": "Test - macOS - 20.17.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582980",
+          "started_at": "2026-09-30T18:10:39Z"
+        },
+        {
+          "id": 110028582921,
+          "name": "Check Licenses",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582921",
+          "started_at": "2026-09-30T18:10:34Z"
+        },
+        {
+          "id": 110028582885,
+          "name": "Test - Linux - 22.9.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582885",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582882,
+          "name": "Test - Windows - 20.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582882",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582853,
+          "name": "Test - Windows - 20.17.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582853",
+          "started_at": "2026-09-30T18:10:35Z"
+        },
+        {
+          "id": 110028582810,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582810",
+          "started_at": "2026-09-30T18:10:40Z"
+        },
+        {
+          "id": 110028582792,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582792",
+          "started_at": "2026-09-30T18:10:34Z"
+        },
+        {
+          "id": 110028582786,
+          "name": "Test - Windows - 22.9.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582786",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582782,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582782",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582749,
+          "name": "Test - macOS - 20.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582749",
+          "started_at": "2026-09-30T18:10:43Z"
+        },
+        {
+          "id": 110028582740,
+          "name": "Test - macOS - 22.9.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582740",
+          "started_at": "2026-09-30T18:10:38Z"
+        },
+        {
+          "id": 110028582701,
+          "name": "Test - Linux - 20.17.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582701",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582691,
+          "name": "Test - Windows - 20.17.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582691",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582522,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582522",
+          "started_at": "2026-09-30T18:10:35Z"
+        },
+        {
+          "id": 110028582508,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582508",
+          "started_at": "2026-09-30T18:11:10Z"
+        },
+        {
+          "id": 110028582487,
+          "name": "Test - macOS - 20.17.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582487",
+          "started_at": "2026-09-30T18:10:38Z"
+        },
+        {
+          "id": 110028582455,
+          "name": "Test - macOS - 22.9.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582455",
+          "started_at": "2026-09-30T18:10:45Z"
+        },
+        {
+          "id": 110028582401,
+          "name": "Smoke Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582401",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582399,
+          "name": "Windows Shims Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582399",
+          "started_at": "2026-09-30T18:10:35Z"
+        },
+        {
+          "id": 110028582373,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582373",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028582267,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582267",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028581994,
+          "name": "Publish Dry-Run",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028581994",
+          "started_at": "2026-09-30T18:10:33Z"
+        },
+        {
+          "id": 110028581930,
+          "name": "Analyze",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36756678591/job/110028581930",
+          "started_at": "2026-09-30T18:10:33Z"
+        }
+      ],
+      "proposal": []
+    }
+  },
+  {
+    "rank": 20,
+    "repo": "aws-actions/amazon-ecs-deploy-task-definition",
+    "pr": 888,
+    "checks": {
+      "base": [
+        {
+          "id": 111780861916,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315432591/job/111780861916",
+          "started_at": "2026-10-05T13:15:49Z"
+        },
+        {
+          "id": 111780861208,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315432135/job/111780861208",
+          "started_at": "2026-10-05T13:15:48Z"
+        },
+        {
+          "id": 111780738858,
+          "name": "Analyze (javascript)",
+          "conclusion": "failure",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315399094/job/111780738858",
+          "started_at": "2026-10-05T13:15:30Z"
+        }
+      ],
+      "proposal": [
+        {
+          "id": 111781963583,
+          "name": "CodeQL",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/runs/111781963583",
+          "started_at": "2026-10-05T13:18:18Z"
+        },
+        {
+          "id": 111781628324,
+          "name": "Summary",
+          "conclusion": "success",
+          "details_url": "https://dashboard.mergify.com/orgs/aws-actions/repos/amazon-ecs-deploy-task-definition/activity-log?pull_request=888",
+          "started_at": "2026-10-05T13:17:29Z"
+        },
+        {
+          "id": 111781400141,
+          "name": "Send Notifications",
+          "conclusion": "failure",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315591662/job/111781400141",
+          "started_at": "2026-10-05T13:17:02Z"
+        },
+        {
+          "id": 111781399215,
+          "name": "Analyze (javascript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315591489/job/111781399215",
+          "started_at": "2026-10-05T13:17:02Z"
+        },
+        {
+          "id": 111781398958,
+          "name": "Package distribution file",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315591466/job/111781398958",
+          "started_at": "2026-10-05T13:17:02Z"
+        },
+        {
+          "id": 111781398860,
+          "name": "Semantic Pull Request",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315591467/job/111781398860",
+          "started_at": "2026-10-05T13:17:02Z"
+        },
+        {
+          "id": 111781398644,
+          "name": "Run Unit Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315591467/job/111781398644",
+          "started_at": "2026-10-05T13:17:02Z"
+        },
+        {
+          "id": 111781372744,
+          "name": "Mergify Merge Queue",
+          "conclusion": "neutral",
+          "details_url": "https://dashboard.mergify.com/orgs/aws-actions/repos/amazon-ecs-deploy-task-definition/queues/status?branch=master&pull=888",
+          "started_at": "2026-10-05T13:17:31Z"
+        }
+      ]
+    }
+  },
+  {
+    "rank": 25,
+    "repo": "npm/cli",
+    "pr": 10088,
+    "checks": {
+      "base": [
+        {
+          "id": 111714574805,
+          "name": "Analyze",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37295173541/job/111714574805",
+          "started_at": "2026-10-05T10:13:57Z"
+        },
+        {
+          "id": 111699399628,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399628",
+          "started_at": "2026-10-05T09:30:24Z"
+        },
+        {
+          "id": 111699399474,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399474",
+          "started_at": "2026-10-05T09:30:24Z"
+        },
+        {
+          "id": 111699399468,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399468",
+          "started_at": "2026-10-05T09:31:00Z"
+        },
+        {
+          "id": 111699399442,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399442",
+          "started_at": "2026-10-05T09:30:29Z"
+        },
+        {
+          "id": 111699399403,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399403",
+          "started_at": "2026-10-05T09:30:24Z"
+        },
+        {
+          "id": 111699399395,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399395",
+          "started_at": "2026-10-05T09:30:30Z"
+        },
+        {
+          "id": 111699399358,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399358",
+          "started_at": "2026-10-05T09:30:29Z"
+        },
+        {
+          "id": 111699399315,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399315",
+          "started_at": "2026-10-05T09:30:29Z"
+        },
+        {
+          "id": 111699399306,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399306",
+          "started_at": "2026-10-05T09:30:24Z"
+        },
+        {
+          "id": 111699399304,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399304",
+          "started_at": "2026-10-05T09:30:24Z"
+        },
+        {
+          "id": 111699399274,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399274",
+          "started_at": "2026-10-05T09:30:24Z"
+        },
+        {
+          "id": 111699399235,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399235",
+          "started_at": "2026-10-05T09:30:23Z"
+        },
+        {
+          "id": 111699399221,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399221",
+          "started_at": "2026-10-05T09:30:28Z"
+        },
+        {
+          "id": 111699399159,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399159",
+          "started_at": "2026-10-05T09:30:27Z"
+        },
+        {
+          "id": 111699399134,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399134",
+          "started_at": "2026-10-05T09:30:24Z"
+        },
+        {
+          "id": 111699399132,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399132",
+          "started_at": "2026-10-05T09:30:23Z"
+        },
+        {
+          "id": 111699399110,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399110",
+          "started_at": "2026-10-05T09:30:22Z"
+        },
+        {
+          "id": 111699399027,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699399027",
+          "started_at": "2026-10-05T09:30:23Z"
+        },
+        {
+          "id": 111699398956,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290464453/job/111699398956",
+          "started_at": "2026-10-05T09:30:23Z"
+        },
+        {
+          "id": 111699342900,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342900",
+          "started_at": "2026-10-05T09:30:15Z"
+        },
+        {
+          "id": 111699342890,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342890",
+          "started_at": "2026-10-05T09:30:15Z"
+        },
+        {
+          "id": 111699342796,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342796",
+          "started_at": "2026-10-05T09:30:24Z"
+        },
+        {
+          "id": 111699342790,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342790",
+          "started_at": "2026-10-05T09:30:16Z"
+        },
+        {
+          "id": 111699342772,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342772",
+          "started_at": "2026-10-05T09:30:15Z"
+        },
+        {
+          "id": 111699342770,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342770",
+          "started_at": "2026-10-05T09:30:20Z"
+        },
+        {
+          "id": 111699342723,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342723",
+          "started_at": "2026-10-05T09:30:16Z"
+        },
+        {
+          "id": 111699342662,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342662",
+          "started_at": "2026-10-05T09:30:16Z"
+        },
+        {
+          "id": 111699342655,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342655",
+          "started_at": "2026-10-05T09:30:21Z"
+        },
+        {
+          "id": 111699342629,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342629",
+          "started_at": "2026-10-05T09:30:17Z"
+        },
+        {
+          "id": 111699342603,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342603",
+          "started_at": "2026-10-05T09:30:15Z"
+        },
+        {
+          "id": 111699342595,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342595",
+          "started_at": "2026-10-05T09:30:15Z"
+        },
+        {
+          "id": 111699342591,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342591",
+          "started_at": "2026-10-05T09:30:18Z"
+        },
+        {
+          "id": 111699342589,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342589",
+          "started_at": "2026-10-05T09:30:19Z"
+        },
+        {
+          "id": 111699342578,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342578",
+          "started_at": "2026-10-05T09:30:14Z"
+        },
+        {
+          "id": 111699342529,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342529",
+          "started_at": "2026-10-05T09:30:18Z"
+        },
+        {
+          "id": 111699342421,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342421",
+          "started_at": "2026-10-05T09:30:16Z"
+        },
+        {
+          "id": 111699342215,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342215",
+          "started_at": "2026-10-05T09:30:14Z"
+        },
+        {
+          "id": 111699342036,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290446239/job/111699342036",
+          "started_at": "2026-10-05T09:30:34Z"
+        },
+        {
+          "id": 111699023939,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023939",
+          "started_at": "2026-10-05T09:29:22Z"
+        },
+        {
+          "id": 111699023538,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023538",
+          "started_at": "2026-10-05T09:29:22Z"
+        },
+        {
+          "id": 111699023499,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023499",
+          "started_at": "2026-10-05T09:29:21Z"
+        },
+        {
+          "id": 111699023469,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023469",
+          "started_at": "2026-10-05T09:29:23Z"
+        },
+        {
+          "id": 111699023447,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023447",
+          "started_at": "2026-10-05T09:29:26Z"
+        },
+        {
+          "id": 111699023440,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023440",
+          "started_at": "2026-10-05T09:29:26Z"
+        },
+        {
+          "id": 111699023377,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023377",
+          "started_at": "2026-10-05T09:29:21Z"
+        },
+        {
+          "id": 111699023376,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023376",
+          "started_at": "2026-10-05T09:29:21Z"
+        },
+        {
+          "id": 111699023369,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023369",
+          "started_at": "2026-10-05T09:29:26Z"
+        },
+        {
+          "id": 111699023367,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023367",
+          "started_at": "2026-10-05T09:29:27Z"
+        },
+        {
+          "id": 111699023365,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023365",
+          "started_at": "2026-10-05T09:29:20Z"
+        },
+        {
+          "id": 111699023359,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023359",
+          "started_at": "2026-10-05T09:29:22Z"
+        },
+        {
+          "id": 111699023353,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023353",
+          "started_at": "2026-10-05T09:29:22Z"
+        },
+        {
+          "id": 111699023294,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023294",
+          "started_at": "2026-10-05T09:29:20Z"
+        },
+        {
+          "id": 111699023280,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023280",
+          "started_at": "2026-10-05T09:29:20Z"
+        },
+        {
+          "id": 111699023260,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023260",
+          "started_at": "2026-10-05T09:29:29Z"
+        },
+        {
+          "id": 111699023158,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023158",
+          "started_at": "2026-10-05T09:29:20Z"
+        },
+        {
+          "id": 111699023096,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699023096",
+          "started_at": "2026-10-05T09:29:29Z"
+        },
+        {
+          "id": 111699022778,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290346343/job/111699022778",
+          "started_at": "2026-10-05T09:29:20Z"
+        },
+        {
+          "id": 111698762695,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698762695",
+          "started_at": "2026-10-05T09:28:42Z"
+        },
+        {
+          "id": 111698760796,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760796",
+          "started_at": "2026-10-05T09:28:37Z"
+        },
+        {
+          "id": 111698760739,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760739",
+          "started_at": "2026-10-05T09:28:37Z"
+        },
+        {
+          "id": 111698760732,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760732",
+          "started_at": "2026-10-05T09:28:36Z"
+        },
+        {
+          "id": 111698760714,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760714",
+          "started_at": "2026-10-05T09:28:36Z"
+        },
+        {
+          "id": 111698760703,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760703",
+          "started_at": "2026-10-05T09:28:37Z"
+        },
+        {
+          "id": 111698760702,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760702",
+          "started_at": "2026-10-05T09:28:38Z"
+        },
+        {
+          "id": 111698760680,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760680",
+          "started_at": "2026-10-05T09:28:47Z"
+        },
+        {
+          "id": 111698760645,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760645",
+          "started_at": "2026-10-05T09:28:36Z"
+        },
+        {
+          "id": 111698760641,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760641",
+          "started_at": "2026-10-05T09:28:41Z"
+        },
+        {
+          "id": 111698760622,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760622",
+          "started_at": "2026-10-05T09:28:40Z"
+        },
+        {
+          "id": 111698760607,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760607",
+          "started_at": "2026-10-05T09:28:43Z"
+        },
+        {
+          "id": 111698760596,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760596",
+          "started_at": "2026-10-05T09:28:40Z"
+        },
+        {
+          "id": 111698760553,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760553",
+          "started_at": "2026-10-05T09:28:36Z"
+        },
+        {
+          "id": 111698760542,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760542",
+          "started_at": "2026-10-05T09:28:37Z"
+        },
+        {
+          "id": 111698760540,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760540",
+          "started_at": "2026-10-05T09:28:36Z"
+        },
+        {
+          "id": 111698760536,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760536",
+          "started_at": "2026-10-05T09:28:36Z"
+        },
+        {
+          "id": 111698760531,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760531",
+          "started_at": "2026-10-05T09:28:37Z"
+        },
+        {
+          "id": 111698760150,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290263427/job/111698760150",
+          "started_at": "2026-10-05T09:28:36Z"
+        },
+        {
+          "id": 111698658778,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658778",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698658514,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658514",
+          "started_at": "2026-10-05T09:28:26Z"
+        },
+        {
+          "id": 111698658399,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658399",
+          "started_at": "2026-10-05T09:28:26Z"
+        },
+        {
+          "id": 111698658255,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658255",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698658205,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658205",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698658148,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658148",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698658068,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658068",
+          "started_at": "2026-10-05T09:28:23Z"
+        },
+        {
+          "id": 111698658065,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658065",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698658051,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658051",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698658001,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658001",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698657958,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657958",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698657951,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657951",
+          "started_at": "2026-10-05T09:28:20Z"
+        },
+        {
+          "id": 111698657878,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657878",
+          "started_at": "2026-10-05T09:28:23Z"
+        },
+        {
+          "id": 111698657825,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657825",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698657818,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657818",
+          "started_at": "2026-10-05T09:28:20Z"
+        },
+        {
+          "id": 111698657806,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657806",
+          "started_at": "2026-10-05T09:28:20Z"
+        },
+        {
+          "id": 111698657762,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657762",
+          "started_at": "2026-10-05T09:28:26Z"
+        },
+        {
+          "id": 111698657707,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657707",
+          "started_at": "2026-10-05T09:28:24Z"
+        },
+        {
+          "id": 111698657468,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698657468",
+          "started_at": "2026-10-05T09:28:19Z"
+        },
+        {
+          "id": 111698496445,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698496445",
+          "started_at": "2026-10-05T09:27:50Z"
+        },
+        {
+          "id": 111698496088,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698496088",
+          "started_at": "2026-10-05T09:27:51Z"
+        },
+        {
+          "id": 111698496026,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698496026",
+          "started_at": "2026-10-05T09:27:55Z"
+        },
+        {
+          "id": 111698495978,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495978",
+          "started_at": "2026-10-05T09:27:53Z"
+        },
+        {
+          "id": 111698495976,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495976",
+          "started_at": "2026-10-05T09:27:54Z"
+        },
+        {
+          "id": 111698495970,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495970",
+          "started_at": "2026-10-05T09:27:52Z"
+        },
+        {
+          "id": 111698495968,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495968",
+          "started_at": "2026-10-05T09:27:54Z"
+        },
+        {
+          "id": 111698495950,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495950",
+          "started_at": "2026-10-05T09:27:50Z"
+        },
+        {
+          "id": 111698495920,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495920",
+          "started_at": "2026-10-05T09:27:53Z"
+        },
+        {
+          "id": 111698495919,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495919",
+          "started_at": "2026-10-05T09:27:50Z"
+        },
+        {
+          "id": 111698495916,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495916",
+          "started_at": "2026-10-05T09:27:50Z"
+        },
+        {
+          "id": 111698495899,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495899",
+          "started_at": "2026-10-05T09:27:56Z"
+        },
+        {
+          "id": 111698495885,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495885",
+          "started_at": "2026-10-05T09:27:51Z"
+        },
+        {
+          "id": 111698495867,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495867",
+          "started_at": "2026-10-05T09:27:57Z"
+        },
+        {
+          "id": 111698495862,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495862",
+          "started_at": "2026-10-05T09:27:57Z"
+        },
+        {
+          "id": 111698495844,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495844",
+          "started_at": "2026-10-05T09:27:52Z"
+        },
+        {
+          "id": 111698495713,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495713",
+          "started_at": "2026-10-05T09:27:50Z"
+        },
+        {
+          "id": 111698495684,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495684",
+          "started_at": "2026-10-05T09:27:50Z"
+        },
+        {
+          "id": 111698495403,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290179992/job/111698495403",
+          "started_at": "2026-10-05T09:27:50Z"
+        },
+        {
+          "id": 111698133946,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698133946",
+          "started_at": "2026-10-05T09:26:55Z"
+        },
+        {
+          "id": 111698132895,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132895",
+          "started_at": "2026-10-05T09:26:51Z"
+        },
+        {
+          "id": 111698132881,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132881",
+          "started_at": "2026-10-05T09:26:48Z"
+        },
+        {
+          "id": 111698132864,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132864",
+          "started_at": "2026-10-05T09:26:49Z"
+        },
+        {
+          "id": 111698132855,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132855",
+          "started_at": "2026-10-05T09:26:49Z"
+        },
+        {
+          "id": 111698132831,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132831",
+          "started_at": "2026-10-05T09:26:55Z"
+        },
+        {
+          "id": 111698132822,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132822",
+          "started_at": "2026-10-05T09:26:54Z"
+        },
+        {
+          "id": 111698132811,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132811",
+          "started_at": "2026-10-05T09:26:50Z"
+        },
+        {
+          "id": 111698132785,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132785",
+          "started_at": "2026-10-05T09:26:49Z"
+        },
+        {
+          "id": 111698132773,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132773",
+          "started_at": "2026-10-05T09:26:59Z"
+        },
+        {
+          "id": 111698132766,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132766",
+          "started_at": "2026-10-05T09:26:54Z"
+        },
+        {
+          "id": 111698132761,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132761",
+          "started_at": "2026-10-05T09:26:49Z"
+        },
+        {
+          "id": 111698132751,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132751",
+          "started_at": "2026-10-05T09:26:49Z"
+        },
+        {
+          "id": 111698132739,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132739",
+          "started_at": "2026-10-05T09:26:49Z"
+        },
+        {
+          "id": 111698132700,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132700",
+          "started_at": "2026-10-05T09:26:54Z"
+        },
+        {
+          "id": 111698132693,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132693",
+          "started_at": "2026-10-05T09:26:49Z"
+        },
+        {
+          "id": 111698132689,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132689",
+          "started_at": "2026-10-05T09:26:49Z"
+        },
+        {
+          "id": 111698132672,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132672",
+          "started_at": "2026-10-05T09:26:50Z"
+        },
+        {
+          "id": 111698132653,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290068362/job/111698132653",
+          "started_at": "2026-10-05T09:26:48Z"
+        },
+        {
+          "id": 111698020536,
+          "name": "Compare Docs",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290033672/job/111698020536",
+          "started_at": "2026-10-05T09:26:26Z"
+        },
+        {
+          "id": 111698019267,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290033672/job/111698019267",
+          "started_at": "2026-10-05T09:26:29Z"
+        },
+        {
+          "id": 111698019265,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290033672/job/111698019265",
+          "started_at": "2026-10-05T09:26:29Z"
+        },
+        {
+          "id": 111698019219,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290033672/job/111698019219",
+          "started_at": "2026-10-05T09:26:29Z"
+        },
+        {
+          "id": 111698018853,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290033672/job/111698018853",
+          "started_at": "2026-10-05T09:26:37Z"
+        },
+        {
+          "id": 111697921705,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921705",
+          "started_at": "2026-10-05T09:26:13Z"
+        },
+        {
+          "id": 111697921340,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921340",
+          "started_at": "2026-10-05T09:26:13Z"
+        },
+        {
+          "id": 111697921339,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921339",
+          "started_at": "2026-10-05T09:26:18Z"
+        },
+        {
+          "id": 111697921331,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921331",
+          "started_at": "2026-10-05T09:26:13Z"
+        },
+        {
+          "id": 111697921307,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921307",
+          "started_at": "2026-10-05T09:26:14Z"
+        },
+        {
+          "id": 111697921257,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921257",
+          "started_at": "2026-10-05T09:26:13Z"
+        },
+        {
+          "id": 111697921252,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921252",
+          "started_at": "2026-10-05T09:26:20Z"
+        },
+        {
+          "id": 111697921250,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921250",
+          "started_at": "2026-10-05T09:26:13Z"
+        },
+        {
+          "id": 111697921237,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921237",
+          "started_at": "2026-10-05T09:26:13Z"
+        },
+        {
+          "id": 111697921233,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921233",
+          "started_at": "2026-10-05T09:26:13Z"
+        },
+        {
+          "id": 111697921228,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921228",
+          "started_at": "2026-10-05T09:26:21Z"
+        },
+        {
+          "id": 111697921220,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921220",
+          "started_at": "2026-10-05T09:26:14Z"
+        },
+        {
+          "id": 111697921219,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921219",
+          "started_at": "2026-10-05T09:26:18Z"
+        },
+        {
+          "id": 111697921216,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921216",
+          "started_at": "2026-10-05T09:26:16Z"
+        },
+        {
+          "id": 111697921211,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921211",
+          "started_at": "2026-10-05T09:26:12Z"
+        },
+        {
+          "id": 111697921132,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921132",
+          "started_at": "2026-10-05T09:26:12Z"
+        },
+        {
+          "id": 111697921096,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921096",
+          "started_at": "2026-10-05T09:26:16Z"
+        },
+        {
+          "id": 111697921036,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697921036",
+          "started_at": "2026-10-05T09:26:12Z"
+        },
+        {
+          "id": 111697920741,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37290004107/job/111697920741",
+          "started_at": "2026-10-05T09:26:12Z"
+        },
+        {
+          "id": 111697409264,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697409264",
+          "started_at": "2026-10-05T09:24:47Z"
+        },
+        {
+          "id": 111697407975,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407975",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697407963,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407963",
+          "started_at": "2026-10-05T09:24:51Z"
+        },
+        {
+          "id": 111697407933,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407933",
+          "started_at": "2026-10-05T09:24:55Z"
+        },
+        {
+          "id": 111697407929,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407929",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697407928,
+          "name": "Publish Dry-Run",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407928",
+          "started_at": "2026-10-05T09:24:47Z"
+        },
+        {
+          "id": 111697407927,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407927",
+          "started_at": "2026-10-05T09:24:55Z"
+        },
+        {
+          "id": 111697407867,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407867",
+          "started_at": "2026-10-05T09:24:53Z"
+        },
+        {
+          "id": 111697407852,
+          "name": "Windows Shims Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407852",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697407844,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407844",
+          "started_at": "2026-10-05T09:24:47Z"
+        },
+        {
+          "id": 111697407836,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407836",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697407827,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407827",
+          "started_at": "2026-10-05T09:24:52Z"
+        },
+        {
+          "id": 111697407816,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407816",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697407778,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407778",
+          "started_at": "2026-10-05T09:24:48Z"
+        },
+        {
+          "id": 111697407769,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407769",
+          "started_at": "2026-10-05T09:24:53Z"
+        },
+        {
+          "id": 111697407756,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407756",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697407711,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407711",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697407700,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407700",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697407678,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407678",
+          "started_at": "2026-10-05T09:24:45Z"
+        },
+        {
+          "id": 111697407639,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407639",
+          "started_at": "2026-10-05T09:24:45Z"
+        },
+        {
+          "id": 111697407603,
+          "name": "Check Licenses",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407603",
+          "started_at": "2026-10-05T09:24:45Z"
+        },
+        {
+          "id": 111697407581,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407581",
+          "started_at": "2026-10-05T09:24:45Z"
+        },
+        {
+          "id": 111697407287,
+          "name": "Smoke Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289842399/job/111697407287",
+          "started_at": "2026-10-05T09:24:46Z"
+        },
+        {
+          "id": 111697025939,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025939",
+          "started_at": "2026-10-05T09:23:47Z"
+        },
+        {
+          "id": 111697025860,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025860",
+          "started_at": "2026-10-05T09:23:41Z"
+        },
+        {
+          "id": 111697025849,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025849",
+          "started_at": "2026-10-05T09:23:41Z"
+        },
+        {
+          "id": 111697025834,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025834",
+          "started_at": "2026-10-05T09:23:47Z"
+        },
+        {
+          "id": 111697025806,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025806",
+          "started_at": "2026-10-05T09:23:42Z"
+        },
+        {
+          "id": 111697025792,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025792",
+          "started_at": "2026-10-05T09:23:40Z"
+        },
+        {
+          "id": 111697025773,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025773",
+          "started_at": "2026-10-05T09:23:46Z"
+        },
+        {
+          "id": 111697025762,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025762",
+          "started_at": "2026-10-05T09:23:42Z"
+        },
+        {
+          "id": 111697025733,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025733",
+          "started_at": "2026-10-05T09:23:40Z"
+        },
+        {
+          "id": 111697025678,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025678",
+          "started_at": "2026-10-05T09:23:47Z"
+        },
+        {
+          "id": 111697025662,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025662",
+          "started_at": "2026-10-05T09:23:40Z"
+        },
+        {
+          "id": 111697025504,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025504",
+          "started_at": "2026-10-05T09:23:41Z"
+        },
+        {
+          "id": 111697025494,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025494",
+          "started_at": "2026-10-05T09:23:40Z"
+        },
+        {
+          "id": 111697025465,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025465",
+          "started_at": "2026-10-05T09:23:39Z"
+        },
+        {
+          "id": 111697025441,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025441",
+          "started_at": "2026-10-05T09:23:46Z"
+        },
+        {
+          "id": 111697025429,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025429",
+          "started_at": "2026-10-05T09:23:46Z"
+        },
+        {
+          "id": 111697025408,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025408",
+          "started_at": "2026-10-05T09:23:40Z"
+        },
+        {
+          "id": 111697025367,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025367",
+          "started_at": "2026-10-05T09:23:47Z"
+        },
+        {
+          "id": 111697025223,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289724347/job/111697025223",
+          "started_at": "2026-10-05T09:23:40Z"
+        },
+        {
+          "id": 111696293050,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696293050",
+          "started_at": "2026-10-05T09:21:39Z"
+        },
+        {
+          "id": 111696293026,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696293026",
+          "started_at": "2026-10-05T09:21:39Z"
+        },
+        {
+          "id": 111696293015,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696293015",
+          "started_at": "2026-10-05T09:21:34Z"
+        },
+        {
+          "id": 111696292988,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292988",
+          "started_at": "2026-10-05T09:21:35Z"
+        },
+        {
+          "id": 111696292928,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292928",
+          "started_at": "2026-10-05T09:21:45Z"
+        },
+        {
+          "id": 111696292922,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292922",
+          "started_at": "2026-10-05T09:21:34Z"
+        },
+        {
+          "id": 111696292914,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292914",
+          "started_at": "2026-10-05T09:21:40Z"
+        },
+        {
+          "id": 111696292897,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292897",
+          "started_at": "2026-10-05T09:21:34Z"
+        },
+        {
+          "id": 111696292887,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292887",
+          "started_at": "2026-10-05T09:21:34Z"
+        },
+        {
+          "id": 111696292886,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292886",
+          "started_at": "2026-10-05T09:21:41Z"
+        },
+        {
+          "id": 111696292883,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292883",
+          "started_at": "2026-10-05T09:21:35Z"
+        },
+        {
+          "id": 111696292856,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292856",
+          "started_at": "2026-10-05T09:21:37Z"
+        },
+        {
+          "id": 111696292853,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292853",
+          "started_at": "2026-10-05T09:21:34Z"
+        },
+        {
+          "id": 111696292851,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292851",
+          "started_at": "2026-10-05T09:21:34Z"
+        },
+        {
+          "id": 111696292842,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292842",
+          "started_at": "2026-10-05T09:21:34Z"
+        },
+        {
+          "id": 111696292828,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292828",
+          "started_at": "2026-10-05T09:21:38Z"
+        },
+        {
+          "id": 111696292775,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292775",
+          "started_at": "2026-10-05T09:21:33Z"
+        },
+        {
+          "id": 111696292725,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292725",
+          "started_at": "2026-10-05T09:21:33Z"
+        },
+        {
+          "id": 111696292528,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289496691/job/111696292528",
+          "started_at": "2026-10-05T09:21:33Z"
+        },
+        {
+          "id": 111695809964,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809964",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809754,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809754",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809705,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809705",
+          "started_at": "2026-10-05T09:20:13Z"
+        },
+        {
+          "id": 111695809674,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809674",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809667,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809667",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809653,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809653",
+          "started_at": "2026-10-05T09:20:19Z"
+        },
+        {
+          "id": 111695809651,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809651",
+          "started_at": "2026-10-05T09:20:11Z"
+        },
+        {
+          "id": 111695809649,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809649",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809648,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809648",
+          "started_at": "2026-10-05T09:20:17Z"
+        },
+        {
+          "id": 111695809628,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809628",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809625,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809625",
+          "started_at": "2026-10-05T09:20:20Z"
+        },
+        {
+          "id": 111695809614,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809614",
+          "started_at": "2026-10-05T09:20:20Z"
+        },
+        {
+          "id": 111695809588,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809588",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809577,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809577",
+          "started_at": "2026-10-05T09:20:18Z"
+        },
+        {
+          "id": 111695809576,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809576",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809574,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809574",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809524,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809524",
+          "started_at": "2026-10-05T09:20:12Z"
+        },
+        {
+          "id": 111695809478,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809478",
+          "started_at": "2026-10-05T09:20:16Z"
+        },
+        {
+          "id": 111695809198,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289346046/job/111695809198",
+          "started_at": "2026-10-05T09:20:11Z"
+        },
+        {
+          "id": 111695282940,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282940",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111695282888,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282888",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111695282815,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282815",
+          "started_at": "2026-10-05T09:18:40Z"
+        },
+        {
+          "id": 111695282631,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282631",
+          "started_at": "2026-10-05T09:18:49Z"
+        },
+        {
+          "id": 111695282575,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282575",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111695282506,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282506",
+          "started_at": "2026-10-05T09:18:40Z"
+        },
+        {
+          "id": 111695282492,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282492",
+          "started_at": "2026-10-05T09:18:43Z"
+        },
+        {
+          "id": 111695282482,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282482",
+          "started_at": "2026-10-05T09:18:49Z"
+        },
+        {
+          "id": 111695282467,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282467",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111695282428,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282428",
+          "started_at": "2026-10-05T09:18:40Z"
+        },
+        {
+          "id": 111695282421,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282421",
+          "started_at": "2026-10-05T09:18:44Z"
+        },
+        {
+          "id": 111695282404,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282404",
+          "started_at": "2026-10-05T09:18:44Z"
+        },
+        {
+          "id": 111695282347,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282347",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111695282333,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282333",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111695282325,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282325",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111695282313,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282313",
+          "started_at": "2026-10-05T09:18:44Z"
+        },
+        {
+          "id": 111695282307,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282307",
+          "started_at": "2026-10-05T09:18:45Z"
+        },
+        {
+          "id": 111695282303,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282303",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111695282047,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282047",
+          "started_at": "2026-10-05T09:18:41Z"
+        },
+        {
+          "id": 111694330677,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330677",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330643,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330643",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330635,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330635",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330562,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330562",
+          "started_at": "2026-10-05T09:16:01Z"
+        },
+        {
+          "id": 111694330561,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330561",
+          "started_at": "2026-10-05T09:16:07Z"
+        },
+        {
+          "id": 111694330557,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330557",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330552,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330552",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330532,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330532",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330531,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330531",
+          "started_at": "2026-10-05T09:15:59Z"
+        },
+        {
+          "id": 111694330526,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330526",
+          "started_at": "2026-10-05T09:16:06Z"
+        },
+        {
+          "id": 111694330472,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330472",
+          "started_at": "2026-10-05T09:16:04Z"
+        },
+        {
+          "id": 111694330439,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330439",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330350,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330350",
+          "started_at": "2026-10-05T09:16:06Z"
+        },
+        {
+          "id": 111694330322,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330322",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330250,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330250",
+          "started_at": "2026-10-05T09:16:00Z"
+        },
+        {
+          "id": 111694330231,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330231",
+          "started_at": "2026-10-05T09:16:05Z"
+        },
+        {
+          "id": 111694330204,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330204",
+          "started_at": "2026-10-05T09:15:59Z"
+        },
+        {
+          "id": 111694330196,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694330196",
+          "started_at": "2026-10-05T09:16:08Z"
+        },
+        {
+          "id": 111694329945,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37288887888/job/111694329945",
+          "started_at": "2026-10-05T09:15:59Z"
+        },
+        {
+          "id": 111691102857,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102857",
+          "started_at": "2026-10-05T09:07:04Z"
+        },
+        {
+          "id": 111691102583,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102583",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102503,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102503",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102496,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102496",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102484,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102484",
+          "started_at": "2026-10-05T09:07:05Z"
+        },
+        {
+          "id": 111691102428,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102428",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102423,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102423",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102393,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102393",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102389,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102389",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102378,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102378",
+          "started_at": "2026-10-05T09:07:01Z"
+        },
+        {
+          "id": 111691102353,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102353",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102337,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102337",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102327,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102327",
+          "started_at": "2026-10-05T09:07:06Z"
+        },
+        {
+          "id": 111691102313,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102313",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111691102305,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102305",
+          "started_at": "2026-10-05T09:07:04Z"
+        },
+        {
+          "id": 111691102291,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102291",
+          "started_at": "2026-10-05T09:07:00Z"
+        },
+        {
+          "id": 111691102243,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102243",
+          "started_at": "2026-10-05T09:07:05Z"
+        },
+        {
+          "id": 111691102242,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691102242",
+          "started_at": "2026-10-05T09:07:02Z"
+        },
+        {
+          "id": 111691101910,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287903926/job/111691101910",
+          "started_at": "2026-10-05T09:06:59Z"
+        },
+        {
+          "id": 111690779537,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779537",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690779506,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779506",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690779245,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779245",
+          "started_at": "2026-10-05T09:06:10Z"
+        },
+        {
+          "id": 111690779176,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779176",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690779154,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779154",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690779132,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779132",
+          "started_at": "2026-10-05T09:06:04Z"
+        },
+        {
+          "id": 111690779125,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779125",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690779120,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779120",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690779116,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779116",
+          "started_at": "2026-10-05T09:06:12Z"
+        },
+        {
+          "id": 111690779113,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779113",
+          "started_at": "2026-10-05T09:06:10Z"
+        },
+        {
+          "id": 111690779111,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779111",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690779092,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779092",
+          "started_at": "2026-10-05T09:06:06Z"
+        },
+        {
+          "id": 111690779090,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779090",
+          "started_at": "2026-10-05T09:06:11Z"
+        },
+        {
+          "id": 111690779082,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779082",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690779073,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779073",
+          "started_at": "2026-10-05T09:06:11Z"
+        },
+        {
+          "id": 111690779072,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690779072",
+          "started_at": "2026-10-05T09:06:12Z"
+        },
+        {
+          "id": 111690778992,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690778992",
+          "started_at": "2026-10-05T09:06:05Z"
+        },
+        {
+          "id": 111690778987,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690778987",
+          "started_at": "2026-10-05T09:06:03Z"
+        },
+        {
+          "id": 111690778885,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37287805586/job/111690778885",
+          "started_at": "2026-10-05T09:06:03Z"
+        },
+        {
+          "id": 111673085068,
+          "name": "Audit Dependencies",
+          "conclusion": "failure",
+          "details_url": "https://github.com/npm/cli/actions/runs/37282338216/job/111673085068",
+          "started_at": "2026-10-05T08:13:56Z"
+        },
+        {
+          "id": 110590066862,
+          "name": "Post CI - Release",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110590066862",
+          "started_at": "2026-10-01T21:20:39Z"
+        },
+        {
+          "id": 110583822883,
+          "name": "CI - Release / Test All - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822883",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822873,
+          "name": "CI - Release / Test All - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822873",
+          "started_at": "2026-10-01T21:04:30Z"
+        },
+        {
+          "id": 110583822862,
+          "name": "CI - Release / Test All - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822862",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822843,
+          "name": "CI - Release / Test All - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822843",
+          "started_at": "2026-10-01T21:04:28Z"
+        },
+        {
+          "id": 110583822809,
+          "name": "CI - Release / Test All - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822809",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822807,
+          "name": "CI - Release / Test All - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822807",
+          "started_at": "2026-10-01T21:04:28Z"
+        },
+        {
+          "id": 110583822784,
+          "name": "CI - Release / Test All - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822784",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822773,
+          "name": "CI - Release / Test All - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822773",
+          "started_at": "2026-10-01T21:04:21Z"
+        },
+        {
+          "id": 110583822742,
+          "name": "CI - Release / Test All - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822742",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822738,
+          "name": "CI - Release / Test All - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822738",
+          "started_at": "2026-10-01T21:04:30Z"
+        },
+        {
+          "id": 110583822719,
+          "name": "CI - Release / Test All - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822719",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822717,
+          "name": "CI - Release / Test All - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822717",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822712,
+          "name": "CI - Release / Publish Dry-Run - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822712",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822703,
+          "name": "CI - Release / Test All - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822703",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822699,
+          "name": "CI - Release / Test All - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822699",
+          "started_at": "2026-10-01T21:04:24Z"
+        },
+        {
+          "id": 110583822666,
+          "name": "CI - Release / Test All - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822666",
+          "started_at": "2026-10-01T21:04:29Z"
+        },
+        {
+          "id": 110583822656,
+          "name": "CI - Release / Test All - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822656",
+          "started_at": "2026-10-01T21:04:31Z"
+        },
+        {
+          "id": 110583822633,
+          "name": "CI - Release / Test All - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822633",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822618,
+          "name": "CI - Release / Test All - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822618",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822376,
+          "name": "CI - Release / Publish Dry-Run - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822376",
+          "started_at": "2026-10-01T21:04:21Z"
+        },
+        {
+          "id": 110583822321,
+          "name": "CI - Release / Publish Dry-Run - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822321",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822268,
+          "name": "CI - Release / Smoke Tests - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822268",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822255,
+          "name": "CI - Release / Smoke Tests - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822255",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822254,
+          "name": "CI - Release / Smoke Tests - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822254",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822242,
+          "name": "CI - Release / Publish Dry-Run - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822242",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822239,
+          "name": "CI - Release / Publish Dry-Run - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822239",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822205,
+          "name": "CI - Release / Smoke Tests - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822205",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822189,
+          "name": "CI - Release / Smoke Tests - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822189",
+          "started_at": "2026-10-01T21:04:21Z"
+        },
+        {
+          "id": 110583822174,
+          "name": "CI - Release / Smoke Tests - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822174",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583822140,
+          "name": "CI - Release / Lint All",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822140",
+          "started_at": "2026-10-01T21:04:23Z"
+        },
+        {
+          "id": 110583822109,
+          "name": "CI - Release / Publish Dry-Run - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583822109",
+          "started_at": "2026-10-01T21:04:22Z"
+        },
+        {
+          "id": 110583511724,
+          "name": "Post Release Integration - Release",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583511724",
+          "started_at": "2026-10-01T21:03:30Z"
+        },
+        {
+          "id": 110583511246,
+          "name": "Release Integration",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583511246",
+          "started_at": "2026-10-01T21:03:30Z"
+        },
+        {
+          "id": 110583511143,
+          "name": "Post Release - Release",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583511143",
+          "started_at": "2026-10-01T21:03:30Z"
+        },
+        {
+          "id": 110583509354,
+          "name": "Update - Release",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583509354",
+          "started_at": "2026-10-01T21:03:34Z"
+        },
+        {
+          "id": 110583028121,
+          "name": "Release",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925903372/job/110583028121",
+          "started_at": "2026-10-01T21:02:19Z"
+        },
+        {
+          "id": 110583025806,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025806",
+          "started_at": "2026-10-01T21:02:24Z"
+        },
+        {
+          "id": 110583025803,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025803",
+          "started_at": "2026-10-01T21:02:19Z"
+        },
+        {
+          "id": 110583025785,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025785",
+          "started_at": "2026-10-01T21:02:19Z"
+        },
+        {
+          "id": 110583025768,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025768",
+          "started_at": "2026-10-01T21:02:20Z"
+        },
+        {
+          "id": 110583025753,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025753",
+          "started_at": "2026-10-01T21:02:23Z"
+        },
+        {
+          "id": 110583025740,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025740",
+          "started_at": "2026-10-01T21:02:20Z"
+        },
+        {
+          "id": 110583025726,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025726",
+          "started_at": "2026-10-01T21:02:26Z"
+        },
+        {
+          "id": 110583025708,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025708",
+          "started_at": "2026-10-01T21:02:20Z"
+        },
+        {
+          "id": 110583025693,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025693",
+          "started_at": "2026-10-01T21:02:19Z"
+        },
+        {
+          "id": 110583025676,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025676",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583025604,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025604",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583025603,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025603",
+          "started_at": "2026-10-01T21:02:20Z"
+        },
+        {
+          "id": 110583025595,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025595",
+          "started_at": "2026-10-01T21:02:26Z"
+        },
+        {
+          "id": 110583025582,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025582",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583025545,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025545",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583025527,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025527",
+          "started_at": "2026-10-01T21:02:24Z"
+        },
+        {
+          "id": 110583025476,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025476",
+          "started_at": "2026-10-01T21:02:19Z"
+        },
+        {
+          "id": 110583025467,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025467",
+          "started_at": "2026-10-01T21:02:27Z"
+        },
+        {
+          "id": 110583025073,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902598/job/110583025073",
+          "started_at": "2026-10-01T21:02:19Z"
+        },
+        {
+          "id": 110583022978,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022978",
+          "started_at": "2026-10-01T21:02:19Z"
+        },
+        {
+          "id": 110583022863,
+          "name": "Publish Dry-Run",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022863",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583022862,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022862",
+          "started_at": "2026-10-01T21:02:22Z"
+        },
+        {
+          "id": 110583022721,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022721",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583022691,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022691",
+          "started_at": "2026-10-01T21:02:17Z"
+        },
+        {
+          "id": 110583022681,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022681",
+          "started_at": "2026-10-01T21:02:21Z"
+        },
+        {
+          "id": 110583022680,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022680",
+          "started_at": "2026-10-01T21:02:20Z"
+        },
+        {
+          "id": 110583022677,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022677",
+          "started_at": "2026-10-01T21:02:24Z"
+        },
+        {
+          "id": 110583022676,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022676",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583022667,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022667",
+          "started_at": "2026-10-01T21:02:19Z"
+        },
+        {
+          "id": 110583022661,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022661",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583022651,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022651",
+          "started_at": "2026-10-01T21:02:24Z"
+        },
+        {
+          "id": 110583022649,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022649",
+          "started_at": "2026-10-01T21:02:25Z"
+        },
+        {
+          "id": 110583022636,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022636",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583022632,
+          "name": "Windows Shims Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022632",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583022630,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022630",
+          "started_at": "2026-10-01T21:02:23Z"
+        },
+        {
+          "id": 110583022588,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022588",
+          "started_at": "2026-10-01T21:02:18Z"
+        },
+        {
+          "id": 110583022571,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022571",
+          "started_at": "2026-10-01T21:02:25Z"
+        },
+        {
+          "id": 110583022528,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022528",
+          "started_at": "2026-10-01T21:02:17Z"
+        },
+        {
+          "id": 110583022516,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022516",
+          "started_at": "2026-10-01T21:02:17Z"
+        },
+        {
+          "id": 110583022502,
+          "name": "Check Licenses",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022502",
+          "started_at": "2026-10-01T21:02:20Z"
+        },
+        {
+          "id": 110583022317,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022317",
+          "started_at": "2026-10-01T21:02:17Z"
+        },
+        {
+          "id": 110583022298,
+          "name": "Smoke Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902333/job/110583022298",
+          "started_at": "2026-10-01T21:02:17Z"
+        },
+        {
+          "id": 110583021770,
+          "name": "Analyze",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/36925902396/job/110583021770",
+          "started_at": "2026-10-01T21:02:18Z"
+        }
+      ],
+      "proposal": [
+        {
+          "id": 116045832186,
+          "name": "Backport (Test)",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/38620315596/job/116045832186",
+          "started_at": "2026-10-14T19:02:37Z"
+        },
+        {
+          "id": 116045831248,
+          "name": "Backport",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/npm/cli/actions/runs/38620315596/job/116045831248",
+          "started_at": "2026-10-14T19:02:37Z"
+        },
+        {
+          "id": 115073619249,
+          "name": "Lint Commits",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/38328817634/job/115073619249",
+          "started_at": "2026-10-13T00:45:33Z"
+        },
+        {
+          "id": 112478480261,
+          "name": "CodeQL",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/runs/112478480261",
+          "started_at": "2026-10-06T20:12:15Z"
+        },
+        {
+          "id": 112477971461,
+          "name": "Test - Linux - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477971461",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477971127,
+          "name": "Test - Linux - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477971127",
+          "started_at": "2026-10-06T20:11:08Z"
+        },
+        {
+          "id": 112477971078,
+          "name": "Smoke Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477971078",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477971068,
+          "name": "Test - macOS - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477971068",
+          "started_at": "2026-10-06T20:11:12Z"
+        },
+        {
+          "id": 112477971057,
+          "name": "Test - Windows - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477971057",
+          "started_at": "2026-10-06T20:11:08Z"
+        },
+        {
+          "id": 112477970967,
+          "name": "Test - macOS - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970967",
+          "started_at": "2026-10-06T20:11:11Z"
+        },
+        {
+          "id": 112477970954,
+          "name": "Lint",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970954",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477970939,
+          "name": "Test - macOS - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970939",
+          "started_at": "2026-10-06T20:11:14Z"
+        },
+        {
+          "id": 112477970917,
+          "name": "Test - Windows - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970917",
+          "started_at": "2026-10-06T20:11:08Z"
+        },
+        {
+          "id": 112477970910,
+          "name": "Test - Windows - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970910",
+          "started_at": "2026-10-06T20:11:08Z"
+        },
+        {
+          "id": 112477970882,
+          "name": "Publish Dry-Run",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970882",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477970879,
+          "name": "Test - macOS - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970879",
+          "started_at": "2026-10-06T20:11:12Z"
+        },
+        {
+          "id": 112477970877,
+          "name": "Test - Linux - 26.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970877",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477970872,
+          "name": "Lint Commits",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506603/job/112477970872",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477970860,
+          "name": "Test - Windows - 22.22.2",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970860",
+          "started_at": "2026-10-06T20:11:09Z"
+        },
+        {
+          "id": 112477970852,
+          "name": "Test - Windows - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970852",
+          "started_at": "2026-10-06T20:11:09Z"
+        },
+        {
+          "id": 112477970841,
+          "name": "Test - macOS - 22.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970841",
+          "started_at": "2026-10-06T20:11:14Z"
+        },
+        {
+          "id": 112477970784,
+          "name": "Windows Shims Tests",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970784",
+          "started_at": "2026-10-06T20:11:08Z"
+        },
+        {
+          "id": 112477970783,
+          "name": "Test - Windows - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970783",
+          "started_at": "2026-10-06T20:11:08Z"
+        },
+        {
+          "id": 112477970768,
+          "name": "Test - Linux - 24.x",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970768",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477970766,
+          "name": "Test - Linux - 24.15.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970766",
+          "started_at": "2026-10-06T20:11:12Z"
+        },
+        {
+          "id": 112477970754,
+          "name": "Test - macOS - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970754",
+          "started_at": "2026-10-06T20:11:14Z"
+        },
+        {
+          "id": 112477970753,
+          "name": "Test - Linux - 26.0.0",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970753",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477970406,
+          "name": "Check Licenses",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970406",
+          "started_at": "2026-10-06T20:11:07Z"
+        },
+        {
+          "id": 112477969635,
+          "name": "Analyze",
+          "conclusion": "success",
+          "details_url": "https://github.com/npm/cli/actions/runs/37524506389/job/112477969635",
+          "started_at": "2026-10-06T20:11:06Z"
+        }
+      ]
+    }
+  },
+  {
+    "rank": 30,
+    "repo": "aws-actions/configure-aws-credentials",
+    "pr": 1998,
+    "checks": {
+      "base": [
+        {
+          "id": 114523762996,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157628207/job/114523762996",
+          "started_at": "2026-10-11T16:57:48Z"
+        },
+        {
+          "id": 114515295504,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38154746653/job/114515295504",
+          "started_at": "2026-10-11T16:16:11Z"
+        },
+        {
+          "id": 114513916255,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38154279477/job/114513916255",
+          "started_at": "2026-10-11T16:09:37Z"
+        },
+        {
+          "id": 114468797883,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38139014153/job/114468797883",
+          "started_at": "2026-10-11T12:22:34Z"
+        },
+        {
+          "id": 114467090475,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38138446087/job/114467090475",
+          "started_at": "2026-10-11T12:13:27Z"
+        },
+        {
+          "id": 114425643588,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38124403530/job/114425643588",
+          "started_at": "2026-10-11T08:19:39Z"
+        },
+        {
+          "id": 114424253562,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38123942953/job/114424253562",
+          "started_at": "2026-10-11T08:11:38Z"
+        },
+        {
+          "id": 114386886629,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38111175524/job/114386886629",
+          "started_at": "2026-10-11T04:18:44Z"
+        },
+        {
+          "id": 114385801055,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38110810761/job/114385801055",
+          "started_at": "2026-10-11T04:11:56Z"
+        },
+        {
+          "id": 114352895309,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38099698552/job/114352895309",
+          "started_at": "2026-10-11T00:48:58Z"
+        },
+        {
+          "id": 114349565735,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38098577844/job/114349565735",
+          "started_at": "2026-10-11T00:29:11Z"
+        },
+        {
+          "id": 114303446841,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38082947283/job/114303446841",
+          "started_at": "2026-10-10T20:14:19Z"
+        },
+        {
+          "id": 114302356563,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38082576845/job/114302356563",
+          "started_at": "2026-10-10T20:08:43Z"
+        },
+        {
+          "id": 114256322301,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38066918438/job/114256322301",
+          "started_at": "2026-10-10T16:15:29Z"
+        },
+        {
+          "id": 114255098748,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38066496654/job/114255098748",
+          "started_at": "2026-10-10T16:09:21Z"
+        },
+        {
+          "id": 114211812703,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38051644675/job/114211812703",
+          "started_at": "2026-10-10T12:21:22Z"
+        },
+        {
+          "id": 114210319610,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38051132129/job/114210319610",
+          "started_at": "2026-10-10T12:12:48Z"
+        },
+        {
+          "id": 114170770162,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38037454707/job/114170770162",
+          "started_at": "2026-10-10T08:19:08Z"
+        },
+        {
+          "id": 114169411782,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38037002527/job/114169411782",
+          "started_at": "2026-10-10T08:11:13Z"
+        },
+        {
+          "id": 114129510887,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38023559237/job/114129510887",
+          "started_at": "2026-10-10T04:17:46Z"
+        },
+        {
+          "id": 114128395807,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38023188839/job/114128395807",
+          "started_at": "2026-10-10T04:11:28Z"
+        },
+        {
+          "id": 114088613715,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38010334651/job/114088613715",
+          "started_at": "2026-10-10T00:44:36Z"
+        },
+        {
+          "id": 114084583365,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38009065399/job/114084583365",
+          "started_at": "2026-10-10T00:26:44Z"
+        },
+        {
+          "id": 114007116064,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37985728816/job/114007116064",
+          "started_at": "2026-10-09T20:32:16Z"
+        },
+        {
+          "id": 114004806213,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37985041206/job/114004806213",
+          "started_at": "2026-10-09T20:21:33Z"
+        },
+        {
+          "id": 113912776419,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37957839824/job/113912776419",
+          "started_at": "2026-10-09T16:15:55Z"
+        },
+        {
+          "id": 113910106792,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37957051168/job/113910106792",
+          "started_at": "2026-10-09T16:09:34Z"
+        },
+        {
+          "id": 113899963256,
+          "name": "add-regression-label",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37954066852/job/113899963256",
+          "started_at": "2026-10-09T15:45:18Z"
+        },
+        {
+          "id": 113816645951,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37929559447/job/113816645951",
+          "started_at": "2026-10-09T12:22:11Z"
+        },
+        {
+          "id": 113813451497,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37928594608/job/113813451497",
+          "started_at": "2026-10-09T12:13:12Z"
+        },
+        {
+          "id": 113734947759,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37904610721/job/113734947759",
+          "started_at": "2026-10-09T08:23:05Z"
+        },
+        {
+          "id": 113731903117,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37903682263/job/113731903117",
+          "started_at": "2026-10-09T08:13:56Z"
+        },
+        {
+          "id": 113667848955,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37883370274/job/113667848955",
+          "started_at": "2026-10-09T04:20:01Z"
+        },
+        {
+          "id": 113666034705,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37882791489/job/113666034705",
+          "started_at": "2026-10-09T04:12:36Z"
+        },
+        {
+          "id": 113614141229,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37866433699/job/113614141229",
+          "started_at": "2026-10-09T00:46:07Z"
+        },
+        {
+          "id": 113609095140,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37864870688/job/113609095140",
+          "started_at": "2026-10-09T00:29:24Z"
+        },
+        {
+          "id": 113520344656,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37838133622/job/113520344656",
+          "started_at": "2026-10-08T20:39:43Z"
+        },
+        {
+          "id": 113517499781,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37837299269/job/113517499781",
+          "started_at": "2026-10-08T20:36:36Z"
+        },
+        {
+          "id": 113416367862,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37807749655/job/113416367862",
+          "started_at": "2026-10-08T16:18:34Z"
+        },
+        {
+          "id": 113412985784,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37806769509/job/113412985784",
+          "started_at": "2026-10-08T16:11:57Z"
+        },
+        {
+          "id": 113308851461,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37776579498/job/113308851461",
+          "started_at": "2026-10-08T12:24:08Z"
+        },
+        {
+          "id": 113304829411,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37775394599/job/113304829411",
+          "started_at": "2026-10-08T12:13:53Z"
+        },
+        {
+          "id": 113218830089,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37749458362/job/113218830089",
+          "started_at": "2026-10-08T08:23:04Z"
+        },
+        {
+          "id": 113215677630,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37748498096/job/113215677630",
+          "started_at": "2026-10-08T08:15:03Z"
+        },
+        {
+          "id": 113147030919,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37726900310/job/113147030919",
+          "started_at": "2026-10-08T04:19:11Z"
+        },
+        {
+          "id": 113145107044,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37726291592/job/113145107044",
+          "started_at": "2026-10-08T04:11:42Z"
+        },
+        {
+          "id": 113091199874,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37709313276/job/113091199874",
+          "started_at": "2026-10-08T00:45:40Z"
+        },
+        {
+          "id": 113085881797,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37707689959/job/113085881797",
+          "started_at": "2026-10-08T00:27:27Z"
+        },
+        {
+          "id": 112995964488,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37680787340/job/112995964488",
+          "started_at": "2026-10-07T20:30:20Z"
+        },
+        {
+          "id": 112993034870,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37679934561/job/112993034870",
+          "started_at": "2026-10-07T20:25:35Z"
+        },
+        {
+          "id": 112893433617,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37650837561/job/112893433617",
+          "started_at": "2026-10-07T16:20:12Z"
+        },
+        {
+          "id": 112890391908,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37649960700/job/112890391908",
+          "started_at": "2026-10-07T16:14:59Z"
+        },
+        {
+          "id": 112790130341,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37620756922/job/112790130341",
+          "started_at": "2026-10-07T12:24:34Z"
+        },
+        {
+          "id": 112786247001,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37619606146/job/112786247001",
+          "started_at": "2026-10-07T12:14:45Z"
+        },
+        {
+          "id": 112699760224,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37593307730/job/112699760224",
+          "started_at": "2026-10-07T08:22:22Z"
+        },
+        {
+          "id": 112696467201,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37592304724/job/112696467201",
+          "started_at": "2026-10-07T08:13:16Z"
+        },
+        {
+          "id": 112628831724,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37570832262/job/112628831724",
+          "started_at": "2026-10-07T04:18:36Z"
+        },
+        {
+          "id": 112627006077,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37570244066/job/112627006077",
+          "started_at": "2026-10-07T04:11:31Z"
+        },
+        {
+          "id": 112574587331,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37553604686/job/112574587331",
+          "started_at": "2026-10-07T01:35:00Z"
+        },
+        {
+          "id": 112569411702,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37551996620/job/112569411702",
+          "started_at": "2026-10-07T01:26:50Z"
+        },
+        {
+          "id": 112480265390,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37525185342/job/112480265390",
+          "started_at": "2026-10-06T22:46:00Z"
+        },
+        {
+          "id": 112477371807,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37524331069/job/112477371807",
+          "started_at": "2026-10-06T22:39:56Z"
+        },
+        {
+          "id": 112375682019,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37494573104/job/112375682019",
+          "started_at": "2026-10-06T16:52:45Z"
+        },
+        {
+          "id": 112372491710,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37493640626/job/112372491710",
+          "started_at": "2026-10-06T16:46:58Z"
+        },
+        {
+          "id": 112266456345,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37462848196/job/112266456345",
+          "started_at": "2026-10-06T12:23:08Z"
+        },
+        {
+          "id": 112262736136,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37461740763/job/112262736136",
+          "started_at": "2026-10-06T12:13:37Z"
+        },
+        {
+          "id": 112176186453,
+          "name": "Handle stale discussions",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37435502014/job/112176186453",
+          "started_at": "2026-10-06T08:21:00Z"
+        },
+        {
+          "id": 112173066981,
+          "name": "Stale issue job",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37434555237/job/112173066981",
+          "started_at": "2026-10-06T08:13:19Z"
+        },
+        {
+          "id": 112110260187,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414580818/job/112110260187",
+          "started_at": "2026-10-06T04:37:32Z"
+        },
+        {
+          "id": 112110257521,
+          "name": "Dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414579796/job/112110257521",
+          "started_at": "2026-10-06T04:37:32Z"
+        },
+        {
+          "id": 112110093760,
+          "name": "Analyze (javascript-typescript)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414527149/job/112110093760",
+          "started_at": "2026-10-06T04:36:51Z"
+        },
+        {
+          "id": 112110093563,
+          "name": "Analyze (actions)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414527149/job/112110093563",
+          "started_at": "2026-10-06T04:36:51Z"
+        },
+        {
+          "id": 112110090143,
+          "name": "Package dist files",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414527428/job/112110090143",
+          "started_at": "2026-10-06T04:36:52Z"
+        },
+        {
+          "id": 112110089597,
+          "name": "release-please",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414527397/job/112110089597",
+          "started_at": "2026-10-06T04:36:51Z"
+        },
+        {
+          "id": 112110089445,
+          "name": "Package dist files",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414527409/job/112110089445",
+          "started_at": "2026-10-06T04:36:51Z"
+        }
+      ],
+      "proposal": [
+        {
+          "id": 114524059094,
+          "name": "Automerge approved PRs",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157729351/job/114524059094",
+          "started_at": "2026-10-11T16:59:15Z"
+        },
+        {
+          "id": 114524047098,
+          "name": "Existing Creds + Role Chaining test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713872/job/114524047098",
+          "started_at": "2026-10-11T16:59:09Z"
+        },
+        {
+          "id": 114524045673,
+          "name": "Static IAM creds test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713872/job/114524045673",
+          "started_at": "2026-10-11T16:59:09Z"
+        },
+        {
+          "id": 114524037109,
+          "name": "HTTP Proxy Test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713872/job/114524037109",
+          "started_at": "2026-10-11T16:59:07Z"
+        },
+        {
+          "id": 114524034818,
+          "name": "OIDC login test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713872/job/114524034818",
+          "started_at": "2026-10-11T16:59:06Z"
+        },
+        {
+          "id": 114524034216,
+          "name": "Token File Test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713872/job/114524034216",
+          "started_at": "2026-10-11T16:59:06Z"
+        },
+        {
+          "id": 114524032378,
+          "name": "OIDC profile writing test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713872/job/114524032378",
+          "started_at": "2026-10-11T16:59:05Z"
+        },
+        {
+          "id": 114524015137,
+          "name": "Inline Policy Test",
+          "conclusion": "skipped",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713872/job/114524015137",
+          "started_at": "2026-10-11T16:59:00Z"
+        },
+        {
+          "id": 114524014010,
+          "name": "dependabot",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713860/job/114524014010",
+          "started_at": "2026-10-11T16:59:02Z"
+        },
+        {
+          "id": 114524013869,
+          "name": "Validate PR title",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713855/job/114524013869",
+          "started_at": "2026-10-11T16:59:02Z"
+        },
+        {
+          "id": 114524012850,
+          "name": "Ensure code standards",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713746/job/114524012850",
+          "started_at": "2026-10-11T16:59:02Z"
+        },
+        {
+          "id": 114524012835,
+          "name": "Run unit tests (ubuntu-latest)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713746/job/114524012835",
+          "started_at": "2026-10-11T16:59:02Z"
+        },
+        {
+          "id": 114524012813,
+          "name": "Run unit tests (windows-latest)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713746/job/114524012813",
+          "started_at": "2026-10-11T16:59:02Z"
+        },
+        {
+          "id": 114524012668,
+          "name": "Run unit tests (macos-latest)",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157713746/job/114524012668",
+          "started_at": "2026-10-11T16:59:07Z"
+        },
+        {
+          "id": 114524002671,
+          "name": "Validate PR title",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157710054/job/114524002671",
+          "started_at": "2026-10-11T16:58:59Z"
+        },
+        {
+          "id": 114524002056,
+          "name": "Validate PR title",
+          "conclusion": "success",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157710057/job/114524002056",
+          "started_at": "2026-10-11T16:58:58Z"
+        },
+        {
+          "id": 114523987377,
+          "name": "CodeQL",
+          "conclusion": "neutral",
+          "details_url": "https://github.com/aws-actions/configure-aws-credentials/runs/114523987377",
+          "started_at": "2026-10-11T16:58:51Z"
+        }
+      ]
+    }
+  }
+]

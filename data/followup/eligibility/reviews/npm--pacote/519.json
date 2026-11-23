@@ -1,0 +1,120 @@
+{
+  "repo": "npm/pacote",
+  "pr": 519,
+  "created_at": "2026-10-20T02:33:27Z",
+  "title": "chore: bump nock from 13.5.6 to 15.0.2",
+  "base_sha": "c6edb334639a3f992b94ba5c032e199ff1f3ddbb",
+  "candidate_sha": "3695cb7526a673bd4f4408cda298d4c420daa049",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "reason": "no baseline npm lockfile"
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 39359510589,
+      "name": "npm_and_yarn in /. - Update #1638601591",
+      "url": "https://github.com/npm/pacote/actions/runs/39359510589/job/118422098861",
+      "definition": {
+        "created": [],
+        "dependencies": null,
+        "full_sha256": "b0e1412d783f8bb351f8fe6435a3d2314cddb2b9693c58b5bbb83b74fbb86de0",
+        "job": 118422098861,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "release/v21",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/pacote"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 39359488093,
+      "name": "npm_and_yarn in /. - Update #1638600830",
+      "url": "https://github.com/npm/pacote/actions/runs/39359488093/job/118422025577",
+      "definition": {
+        "created": [
+          "updater | 2026/10/20 02:33:36 INFO <job_1638600830> Submitting @npmcli/template-oss pull request for creation",
+          "| created | @npmcli/template-oss ( from 4.29.0 to 5.1.1 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "1af9be1128120df5fa3b4a3115b0fc33fc64746102e6d810764a1bde2d072ad6",
+        "job": 118422025577,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "release/v19",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/pacote"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 39359487096,
+      "name": "npm_and_yarn in /. - Update #1638600826",
+      "url": "https://github.com/npm/pacote/actions/runs/39359487096/job/118422022454",
+      "definition": {
+        "created": [
+          "updater | 2026/10/20 02:33:43 INFO <job_1638600826> Submitting @npmcli/template-oss pull request for creation",
+          "| created | @npmcli/template-oss ( from 4.29.0 to 5.1.1 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "6bc33db7e14fbd94c218d0a601c218f6c0358cf6810bd200f4360820ec0ab084",
+        "job": 118422022454,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "release/v20",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/pacote"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 39359402085,
+      "name": "npm_and_yarn in /. - Update #1638598101",
+      "url": "https://github.com/npm/pacote/actions/runs/39359402085/job/118421748747",
+      "definition": {
+        "created": [
+          "updater | 2026/10/20 02:33:18 INFO <job_1638598101> Submitting nock pull request for creation",
+          "| created | nock ( from 13.5.6 to 15.0.2 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "42ef76426c70fb08096eba82708dccf6047adb56d429a46789f0c0b4752f15d9",
+        "job": 118421748747,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "main",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/pacote"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

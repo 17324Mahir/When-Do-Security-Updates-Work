@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/mozilla/pdf.js/fe0e9afdb1517e059f7e34f69d8b2a60d9b75352/.github/workflows/ci.yml",
+  "collected_at": "2026-11-22T18:02:57.716044Z",
+  "http_status": 200,
+  "sha256": "9b6b6d5d6c0cc5b5c5cf11cd0ef41a7986428f09f31d8b10699a229f7ff091d3",
+  "size_bytes": 1991,
+  "server_date": "Sun, 22 Nov 2026 18:02:57 GMT",
+  "etag": "\"f852a904fe2f5b0241d8d70acb3a3bf886580993d6262f41a278de15449c7ae3\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

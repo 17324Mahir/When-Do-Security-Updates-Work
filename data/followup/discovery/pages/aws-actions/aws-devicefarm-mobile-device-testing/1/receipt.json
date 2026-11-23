@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "aws-actions/aws-devicefarm-mobile-device-testing",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "40b87fd50e7bbb976047ee47d72bdf45faf148ed6de5297b1f578a997fcb6407",
+  "retrieved_at": "2026-11-22T18:41:28.797857Z"
+}

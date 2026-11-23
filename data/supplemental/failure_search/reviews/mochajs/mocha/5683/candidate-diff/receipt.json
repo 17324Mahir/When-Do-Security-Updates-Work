@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mochajs/mocha/compare/bbd0ace3a489fd562e9881c50532d6e18db7eadc...edb942d508633489ade1d71d774b68b2d3e61c04.diff",
+  "collected_at": "2026-11-22T16:10:09.041235Z",
+  "http_status": 200,
+  "sha256": "4327f4187d1234d0ab94ec2a5feb6e322d6f71f10a5b9ce9c425cd970815d054",
+  "size_bytes": 1060245,
+  "server_date": "Sun, 22 Nov 2026 16:10:03 GMT",
+  "etag": "W/\"4327f4187d1234d0ab94ec2a5feb6e32\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

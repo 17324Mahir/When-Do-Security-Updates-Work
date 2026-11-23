@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/setup-sam/tags?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:55:10.917387Z",
+  "http_status": 200,
+  "sha256": "218839ee316291a6d659e40720c1bd544d81863f382c68d46a7438771d97728a",
+  "bytes": 1645
+}

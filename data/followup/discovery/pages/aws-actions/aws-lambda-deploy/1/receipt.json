@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "aws-actions/aws-lambda-deploy",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "9828c04d43d402d329203ddb8e71a3b24f24de5a75f9d83c6ca04e3c2446cae0",
+  "retrieved_at": "2026-11-22T18:41:25.083731Z"
+}

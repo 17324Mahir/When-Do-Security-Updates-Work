@@ -1,0 +1,274 @@
+[
+  {
+    "head": "56139394705022e4f6756440030ad6f3bf35f5a6",
+    "parents": [
+      "937923d9ee8dfd19008447b5059cbd13ee5a23ac"
+    ],
+    "base": "937923d9ee8dfd19008447b5059cbd13ee5a23ac",
+    "committed_at": "2024-01-12T00:12:52+00:00",
+    "before": {
+      "package-lock.json": "d43dfa73929210852da30e21a23b256dec2d3342",
+      "package.json": "5d16b6d04edf1ed7a25b5b5adb3b2aa7f64fcbea"
+    },
+    "after": {
+      "package-lock.json": "ec2b4b48080e26b527d8fe94c6db2f995bb3559a",
+      "package.json": "5d16b6d04edf1ed7a25b5b5adb3b2aa7f64fcbea"
+    },
+    "message": "Build: Bump follow-redirects from 1.15.1 to 1.15.4\n\nBumps [follow-redirects](https://github.com/follow-redirects/follow-redirects) from 1.15.1 to 1.15.4.\r\n- [Release notes](https://github.com/follow-redirects/follow-redirects/releases)\r\n- [Commits](https://github.com/follow-redirects/follow-redirects/compare/v1.15.1...v1.15.4)\r\n\r\nCloses gh-5389\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: follow-redirects\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "af79c99939628255f46f30bced000eba9aa6711f",
+    "parents": [
+      "88690ebfc8b5ef8b1e444326c664b590ecc0b888"
+    ],
+    "base": "88690ebfc8b5ef8b1e444326c664b590ecc0b888",
+    "committed_at": "2024-01-23T02:08:16+00:00",
+    "before": {
+      "package-lock.json": "ec2b4b48080e26b527d8fe94c6db2f995bb3559a",
+      "package.json": "5d16b6d04edf1ed7a25b5b5adb3b2aa7f64fcbea"
+    },
+    "after": {
+      "package-lock.json": "6092cce16b9b51c3461ff9568bbf7470439b929b",
+      "package.json": "c03a1afb623231b68f04b068e1ee932892a77a58"
+    },
+    "message": "Build: migrate grunt authors to a custom script\n\n- the new script pulls all authors from the Sizzle repo\r\n- added temporary grunt task for releases\r\n\r\nClose gh-5395"
+  },
+  {
+    "head": "dfc693ea25fe85e5f29da23752b0c7c8d285fbf0",
+    "parents": [
+      "bf11739f6c6926bc9bc1b5a1460505d3b7ef8b01"
+    ],
+    "base": "bf11739f6c6926bc9bc1b5a1460505d3b7ef8b01",
+    "committed_at": "2024-02-26T14:42:10+00:00",
+    "before": {
+      "package-lock.json": "6092cce16b9b51c3461ff9568bbf7470439b929b",
+      "package.json": "c03a1afb623231b68f04b068e1ee932892a77a58"
+    },
+    "after": {
+      "package-lock.json": "34f1696eb2a2838aa3837a2f5a0e70cf5a2e612a",
+      "package.json": "40cafcc11e3f530b8616b8d681352fc80ea1c4b4"
+    },
+    "message": "Tests: migrate testing infrastructure to minimal dependencies\n\nThis is a complete rework of our testing infrastructure. The main goal is to modernize and drop deprecated or undermaintained dependencies (specifically, grunt, karma, and testswarm). We've achieved that by limiting our dependency list to ones that are unlikely to drop support any time soon. The new dependency list includes:\r\n\r\n- `qunit` (our trusty unit testing library)\r\n- `selenium-webdriver` (for spinning up local browsers)\r\n- `express` (for starting a test server and adding middleware)\r\n  - express middleware includes uses of `body-parser` and `raw-body`\r\n- `yargs` (for constructing a CLI with pretty help text)\r\n- BrowserStack (for running each of our QUnit modules separately in all of our supported browsers)\r\n  - `browserstack-local` (for opening a local tunnel. This is the same package still currently used in the new Browserstack SDK)\r\n  - We are not using any other BrowserStack library. The newest BrowserStack SDK does not fit our needs (and isn't open source). Existing libraries, such as `node-browserstack` or `browserstack-runner`, either do not quite fit our needs, are under-maintained and out-of-date, or are not robust enough to meet all of our requirements. We instead call the [BrowserStack REST API](https://github.com/browserstack/api) directly.\r\n\r\n## BrowserStack Runner\r\n- automatically retries individual modules in case of test failure(s)\r\n- automatically attempts to re-establish broken tunnels\r\n- automatically refreshes the page in case a test run has stalled\r\n- runs all browsers concurrently and uses as many sessions as are available under the BrowserStack plan. It will wait for available sessions if there are none.\r\n- supports filtering the available list of browsers by browser name, browser version, device, OS, and OS version (see `npm run test:unit -- --list-browsers` for more info). It will retrieve the latest matching browser available if any of those parameters are not specified.\r\n- cleans up after itself (closes the local tunnel, stops the test server, etc.)\r\n- Requires `BROWSERSTACK_USERNAME` and `BROWSERSTACK_ACCESS_KEY` environment variables.\r\n\r\n## Selenium Runner\r\n- supports running any local browser as long as the driver is installed, including support for headless mode in Chrome, FF, and Edge\r\n- supports running `basic` tests on the latest [jsdom](https://github.com/jsdom/jsdom#readme), which can be seen in action in this PR (see `test:browserless`)\r\n- Node tests will run as before in PRs and all non-dependabot branches, but now includes tests on real Safari in a GH actions macos image instead of playwright-webkit.\r\n- can run multiple browsers and multiple modules concurrently\r\n\r\nOther notes:\r\n- Stale dependencies have been removed and all remaining dependencies have been upgraded with a few exceptions:\r\n  - `sinon`: stopped supporting IE in version 10. But, `sinon` has been updated to 9.x.\r\n  - `husky`: latest does not support Node 10 and runs on `npm install`. Needed for now until git builds are migrated to GitHub Actions.\r\n  - `rollup`: latest does not support Node 10. Needed for now until git builds are migrated to GitHub Actions.\r\n- BrowserStack tests are set to run on each `main` branch commit\r\n- `debug` mode leaves Selenium browsers open whether they pass or fail and leaves browsers with test failures open on BrowserStack. The latter is to avoid leaving open too many sessions.\r\n- This PR includes a workflow to dispatch BrowserStack runs on-demand\r\n- The Node version used for most workflow tests has been upgraded to 20.x\r\n- updated supportjQuery to 3.7.1\r\n\r\nRun `npm run test:unit -- --help` for CLI documentation\r\n\r\nClose gh-5418"
+  },
+  {
+    "head": "5aa7ed888ddf314fba3c4f8750b891cb6427c9c2",
+    "parents": [
+      "0293d3e30dd68bfe92be1d6d29f9b9200d1ae917"
+    ],
+    "base": "0293d3e30dd68bfe92be1d6d29f9b9200d1ae917",
+    "committed_at": "2024-03-09T15:36:47+00:00",
+    "before": {
+      "package-lock.json": "34f1696eb2a2838aa3837a2f5a0e70cf5a2e612a",
+      "package.json": "e27ea8a40bff60662044924bebfafe7ad9d66f88"
+    },
+    "after": {
+      "package-lock.json": "23a384f6d83196f55e02f0d4d05740f96d6e8d1a",
+      "package.json": "1322abdf22143e964ea26b74216f2927be0313c2"
+    },
+    "message": "Build: drop support for Node 10\n\nClose gh-5436"
+  },
+  {
+    "head": "60f11b58bfeece6b6d0189d7d19b61a4e1e61139",
+    "parents": [
+      "fedffe7448b9e2328b43641158335be18eff5f69"
+    ],
+    "base": "fedffe7448b9e2328b43641158335be18eff5f69",
+    "committed_at": "2024-03-11T23:39:34+00:00",
+    "before": {
+      "package-lock.json": "23a384f6d83196f55e02f0d4d05740f96d6e8d1a",
+      "package.json": "1322abdf22143e964ea26b74216f2927be0313c2"
+    },
+    "after": {
+      "package-lock.json": "cf6f3043960a44d5ec59adc3880503fbad7ed16f",
+      "package.json": "c4aed69ec0d875cfd7b98b1a881180de46930a64"
+    },
+    "message": "Core: Fix the exports setup to make bundlers work with ESM & CommonJS\n\nWe cannot pass a single file via the `module` condition as then\r\n`require( \"jquery\" )` will not return jQuery but instead the module object\r\nwith `default`, `$` & `jQuery` as keys. Instead:\r\n\r\n1. For Node.js, detected via the `node` condition:\r\n    1. Expose a regular CommonJS version to `require`\r\n    2. Expose a tiny wrapper over CommonJS to `import`\r\n2. For bundlers, detected via the `module` condition:\r\n    1. Expose a regular ESM version to `import`\r\n    2. Expose a tiny wrapper over ESM to `require`\r\n3. If neither Node.js nor bundlers are detected (no `node` or `module`\r\n   conditions`):\r\n    1. Expose a regular CommonJS version to `require`\r\n    2. Expose a regular ESM version to `import`\r\n\r\nThe reasons for such definitions are as follows:\r\n1. In Node.js, one can synchronously import from a CommonJS file inside of\r\n   an ESM one but not vice-versa. To use an ESM file in a CommonJS one,\r\n   a dynamic import is required and that forces asynchronicity.\r\n2. In some bundlers CommonJS is not necessarily enabled - e.g. in Rollup without\r\n   the CommonJS plugin. Therefore, the ESM version needs to be pure ESM.\r\n   However, bundlers allow synchronously calling `require` on an ESM file. This\r\n   is possible since bundlers merge the files before they are passed to\r\n   the browser to execute and the final bundles no longer contain async import\r\n   code.\r\n3. Bare ESM & CommonJS versions are provided to non-Node non-bundler\r\n   environments where we cannot assume interoperability between ESM & CommonJS\r\n   is supported.\r\n4. Bare versions cannot be supplied to Node or bundlers as projects using both\r\n   ESM & CommonJS to fetch jQuery would result in duplicate jQuery instances,\r\n   leading to increased JS size and disjoint data storage.\r\n\r\nIn addition to the above changes, the `script` condition has been dropped. Only\r\nWebpack documents this condition and it's not clear when exactly it's triggered.\r\nAdding support for a new condition can be added later without a breaking change;\r\nremoving is not so easy.\r\n\r\nThe `production` & `development` conditions have been removed as well. They were\r\nnot really applied correctly; we'd need to provide both of them to each current\r\nleaf which would double the size of the definition for the `.` & `./slim` entry\r\npoints. In jQuery, the only difference between development & production builds\r\nis minification; there are no logic changes so we can pass unminified versions\r\nto all the tooling, expecting minification down the line.\r\n\r\nAs for the factory entry points:\r\n1. Node.js always gets the CommonJS version\r\n2. Bundlers always get the ESM version\r\n3. Other tools take the ESM version when using `import` and the CommonJS when\r\n   using `require`.\r\n\r\nThe complexity is lower than for the `.` & `./slim` entry points because there's\r\nno default export to handle so Node/bundler wrapper files are not necessary.\r\n\r\nOther changes:\r\n* Tests: Change \"node:assert\" to \"node:assert/strict\"; the former is deprecated\r\n* Docs: Mention that the CommonJS module doesn't expose named exports\r\n* Tests: Run Node & bundler tests for all the above cases\r\n\r\nFixes gh-5416\r\nCloses gh-5429"
+  },
+  {
+    "head": "44fb7fa220e2dc2780203b128df2181853b3300f",
+    "parents": [
+      "1e84908baf13da63c33ee66c857e45c2f02eced7"
+    ],
+    "base": "1e84908baf13da63c33ee66c857e45c2f02eced7",
+    "committed_at": "2024-03-14T18:28:20+00:00",
+    "before": {
+      "package-lock.json": "cf6f3043960a44d5ec59adc3880503fbad7ed16f",
+      "package.json": "c4aed69ec0d875cfd7b98b1a881180de46930a64"
+    },
+    "after": {
+      "package-lock.json": "13e12e84d8025b1d39b044a69cf6757c0c84a957",
+      "package.json": "b3af56bdc13331fa7c8aadafc0c46ee07f2e98eb"
+    },
+    "message": "Tests: add diffing to test reporter\n\nClose gh-5445"
+  },
+  {
+    "head": "691c0aeeded5dea1ca2a0c5474c7adfdb1dadffe",
+    "parents": [
+      "b9d333acef65a68d68b169b6acbbf96965414728"
+    ],
+    "base": "b9d333acef65a68d68b169b6acbbf96965414728",
+    "committed_at": "2024-03-29T20:23:24+00:00",
+    "before": {
+      "package-lock.json": "13e12e84d8025b1d39b044a69cf6757c0c84a957",
+      "package.json": "b3af56bdc13331fa7c8aadafc0c46ee07f2e98eb"
+    },
+    "after": {
+      "package-lock.json": "6a5ba140741bbba0606333c5aeb2168a515eb208",
+      "package.json": "9620166c917c210b11c1211e1b215724a7e051f7"
+    },
+    "message": "Build: Bump express from 4.18.3 to 4.19.2\n\nBumps [express](https://github.com/expressjs/express) from 4.18.3 to 4.19.2.\n- [Release notes](https://github.com/expressjs/express/releases)\n- [Changelog](https://github.com/expressjs/express/blob/master/History.md)\n- [Commits](https://github.com/expressjs/express/compare/4.18.3...4.19.2)\n\nCloses gh-5461\n\n---\nupdated-dependencies:\n- dependency-name: express\n  dependency-type: direct:development\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "cb8ab6ccdb8a7b843301793d4b7138a5a3750d6b",
+    "parents": [
+      "ea31e4d57c05a072df98a08df6532b2afb679d30"
+    ],
+    "base": "ea31e4d57c05a072df98a08df6532b2afb679d30",
+    "committed_at": "2024-06-15T13:11:34+00:00",
+    "before": {
+      "package-lock.json": "6a5ba140741bbba0606333c5aeb2168a515eb208",
+      "package.json": "9620166c917c210b11c1211e1b215724a7e051f7"
+    },
+    "after": {
+      "package-lock.json": "3fda7e0d5d1b2e6a1b56a86a50890eec440faca4",
+      "package.json": "d54722c7bc22ddf92146d18ef63c5ee085d82202"
+    },
+    "message": "Build: upgrade dependencies; fix bundler tests on windows\n\n- account for newly unused parameters in the slim builds\r\n\r\nCloses gh-5509"
+  },
+  {
+    "head": "2646a8b07fcc2cf7cf384724f622eb0c27f9166c",
+    "parents": [
+      "3a98ef91dfa0b4897df7562f40bfd1715f5fc30e"
+    ],
+    "base": "3a98ef91dfa0b4897df7562f40bfd1715f5fc30e",
+    "committed_at": "2024-07-11T14:00:56+00:00",
+    "before": {
+      "package-lock.json": "3fda7e0d5d1b2e6a1b56a86a50890eec440faca4",
+      "package.json": "d54722c7bc22ddf92146d18ef63c5ee085d82202"
+    },
+    "after": {
+      "package-lock.json": "c21877130e18d5a47dce0be5fba06b9eb12cd1c7",
+      "package.json": "903682952dc9397be38379f8ba90c6cffc353330"
+    },
+    "message": "Release: migrate release process to release-it\n\n*Authors*\n- Checking and updating authors has been migrated\n  to a custom script in the repo\n\n*Changelog*\n- changelogplease is no longer maintained\n- generate changelog in markdown for GitHub releases\n- generate changelog in HTML for blog posts\n- generate contributors list in HTML for blog posts\n\n*dist*\n- clone dist repo, copy files, and commit/push\n- commit tag with dist files on main branch;\n  remove dist files from main branch after release\n\n*cdn*\n- clone cdn repo, copy files, and commit/push\n- create versioned and unversioned copies in cdn/\n- generate md5 sums and archives for Google and MSFT\n\n*build*\n- implement reproducible builds and verify release builds\n  * uses the last modified date for the latest commit\n  * See https://reproducible-builds.org/\n- the verify workflow also ensures all files were\n  properly published to the CDN and npm\n\n*docs*\n- the new release workflow is documented at build/release/README.md\n\n*misc*\n- now that we don't need the jquery-release script and\n  now that we no longer need to build on Node 10, we can\n  use ESM in all files in the build folder\n- move dist wrappers to \"wrappers\" folders for easy removal\n  of all built files\n- limit certain workflows to the main repo (not forks)\n- version in package.json has been set to beta.1 so that\n  the next release will be beta.2\n- release-it added the `preReleaseBase` option and we\n  now always set it to `1` in the npm script. This is\n  a noop for stable releases.\n\nFixes jquery/jquery-release#114\nCloses gh-5512"
+  },
+  {
+    "head": "3e612aeeb3821c657989e67b43c9b715f5cd32e2",
+    "parents": [
+      "1fa8df5dbd5d84cf55882a38eb6e571abd0aa938"
+    ],
+    "base": "1fa8df5dbd5d84cf55882a38eb6e571abd0aa938",
+    "committed_at": "2024-07-17T13:32:02+00:00",
+    "before": {
+      "package-lock.json": "c21877130e18d5a47dce0be5fba06b9eb12cd1c7",
+      "package.json": "000f947f7aee10c1aa37ab1459d6633ec6b102d4"
+    },
+    "after": {
+      "package-lock.json": "813c769f180693356ef5c63a2fc8ad82ba17ba3c",
+      "package.json": "30cb40ae799b025410875f976e1558477788c046"
+    },
+    "message": "Release: ensure builds have the proper version\n\n- order hooks in execution order\r\n- update workflow actions\r\n\r\nCloses gh-5519"
+  },
+  {
+    "head": "51fffe9f7395f86fb24c59115c9b98855c39fc07",
+    "parents": [
+      "3e612aeeb3821c657989e67b43c9b715f5cd32e2"
+    ],
+    "base": "3e612aeeb3821c657989e67b43c9b715f5cd32e2",
+    "committed_at": "2024-07-17T13:43:43+00:00",
+    "before": {
+      "package-lock.json": "813c769f180693356ef5c63a2fc8ad82ba17ba3c",
+      "package.json": "30cb40ae799b025410875f976e1558477788c046"
+    },
+    "after": {
+      "package-lock.json": "605e0de9449ad2c86d542cbfdc4b873b53e946ba",
+      "package.json": "09da35152eb2386fd2e014332f5ecf8362c703f7"
+    },
+    "message": "Release: 4.0.0-beta.2"
+  },
+  {
+    "head": "a7d3383e669ff3eee2d2f5ce5a4bb0b9b79bafb1",
+    "parents": [
+      "57ef12e0d19eafea0371800959b7b5f0fba61f6c"
+    ],
+    "base": "57ef12e0d19eafea0371800959b7b5f0fba61f6c",
+    "committed_at": "2024-07-29T16:34:41+00:00",
+    "before": {
+      "package-lock.json": "605e0de9449ad2c86d542cbfdc4b873b53e946ba",
+      "package.json": "fea5458aa292d62dfadcc7902595fa8879412bc5"
+    },
+    "after": {
+      "package-lock.json": "78ba26d85fc5abcf93cb517ff82cbb7085319933",
+      "package.json": "c7c9e963ba8c53ceedc17f3c0ec9e73519b2f6c3"
+    },
+    "message": "Build: upgrade dependencies, including requirejs to 2.3.7"
+  },
+  {
+    "head": "c85454a84306677efda3286a3214419bff945849",
+    "parents": [
+      "7e6cee72e2e4d144f4e3fc6d46db9251d38c6fc2"
+    ],
+    "base": "7e6cee72e2e4d144f4e3fc6d46db9251d38c6fc2",
+    "committed_at": "2024-08-09T02:10:29+00:00",
+    "before": {
+      "package-lock.json": "78ba26d85fc5abcf93cb517ff82cbb7085319933",
+      "package.json": "c7c9e963ba8c53ceedc17f3c0ec9e73519b2f6c3"
+    },
+    "after": {
+      "package-lock.json": "1f94ca4e94dfbf095d415442d9961b5ed54a629b",
+      "package.json": "b24fe6532e7623e7d185ea15b97690229fb48f7a"
+    },
+    "message": "Tests: replace express with basic Node server\n\nClose gh-5527"
+  },
+  {
+    "head": "3658caf129bcf02b39b849dd4040e4fbf53b5d50",
+    "parents": [
+      "a6feeaa74050096f22f8df7257c88e31da313875"
+    ],
+    "base": "a6feeaa74050096f22f8df7257c88e31da313875",
+    "committed_at": "2024-09-02T21:25:45+00:00",
+    "before": {
+      "package-lock.json": "1f94ca4e94dfbf095d415442d9961b5ed54a629b",
+      "package.json": "b24fe6532e7623e7d185ea15b97690229fb48f7a"
+    },
+    "after": {
+      "package-lock.json": "eeafef53522bdabfd0697d952e564263bfc76be6",
+      "package.json": "d12269f51c217bba6ec822b4e87521405b3d4752"
+    },
+    "message": "Build: Bump webpack from 5.93.0 to 5.94.0\n\nBumps [webpack](https://github.com/webpack/webpack) from 5.93.0 to 5.94.0.\r\n- [Release notes](https://github.com/webpack/webpack/releases)\r\n- [Commits](https://github.com/webpack/webpack/compare/v5.93.0...v5.94.0)\r\n\r\nCloses gh-5544\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: webpack\r\n  dependency-type: direct:development\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "147964e162f9dd62267f997a81d810ec18f6f9fa",
+    "parents": [
+      "3cad5c435aa2333c39baa55a8bceb2b6bf1e2721"
+    ],
+    "base": "3cad5c435aa2333c39baa55a8bceb2b6bf1e2721",
+    "committed_at": "2024-09-24T23:03:42+00:00",
+    "before": {
+      "package-lock.json": "eeafef53522bdabfd0697d952e564263bfc76be6",
+      "package.json": "818435842545b36cda681f8880d59a6d8a407cfe"
+    },
+    "after": {
+      "package-lock.json": "0363fd88fd8bf5ebcb6d3f087164e4113e6e327b",
+      "package.json": "a6232d6a65221794036a7c8d53a3e35dba664914"
+    },
+    "message": "Build: Bump rollup from 4.19.0 to 4.22.4\n\nBumps [rollup](https://github.com/rollup/rollup) from 4.19.0 to 4.22.4.\r\n- [Release notes](https://github.com/rollup/rollup/releases)\r\n- [Changelog](https://github.com/rollup/rollup/blob/master/CHANGELOG.md)\r\n- [Commits](https://github.com/rollup/rollup/compare/v4.19.0...v4.22.4)\r\n\r\nCloses gh-5558\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: rollup\r\n  dependency-type: direct:development\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "559bc5ac58cb3494ee936c1ee1a14ada75196c6b",
+    "parents": [
+      "147964e162f9dd62267f997a81d810ec18f6f9fa"
+    ],
+    "base": "147964e162f9dd62267f997a81d810ec18f6f9fa",
+    "committed_at": "2024-09-30T16:48:46+00:00",
+    "before": {
+      "package-lock.json": "0363fd88fd8bf5ebcb6d3f087164e4113e6e327b",
+      "package.json": "a6232d6a65221794036a7c8d53a3e35dba664914"
+    },
+    "after": {
+      "package-lock.json": "b1ff423a59481fbf1b701afd71411c2d30365110",
+      "package.json": "f0827b7593ecfef15b4b2247d3f07c5dbe664cd1"
+    },
+    "message": "Tests: Switch to an updated fork of promises-aplus-tests\n\nThe upstream package has been unmaintained for years, with dependencies\r\nwith long-reported security issues. Switching to a fork allows to resolve\r\nall the security reports against the jQuery development environment.\r\n\r\nThe fork is maintained by @mgol and has the following changes:\r\n1. The `underscore` dependency has been removed.\r\n2. `sinon` has been updated from v1 to v19.\r\n3. `mocha` has been updated from v2 to v10.\r\n\r\nChanges to the source are minimal; it will be easy to rebase the fixes\r\nif the upstream package is ever updated.\r\n\r\nIn addition to the above, the `q` dependency has been removed.\r\nIt's been added in gh-1996 but never really used.\r\n\r\nCloses gh-5559"
+  }
+]

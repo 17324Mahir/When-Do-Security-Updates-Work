@@ -1,0 +1,60 @@
+{
+  "data": {
+    "repo": "semantic-release/semantic-release",
+    "pr": 4296,
+    "pr_url": "https://github.com/semantic-release/semantic-release/pull/4296",
+    "title": "chore(deps): update dependency js-yaml to v4.3.2 [security]",
+    "head_sha": "e7bf59d7585550050da4e7feb62675502f595496",
+    "merged": true,
+    "merge_sha": "16e5603f3816b1f06112658534c51be514fea545",
+    "state": "closed",
+    "files": [
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 2,
+    "runs": [
+      {
+        "id": 34739110896,
+        "name": "Test",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/semantic-release/semantic-release/actions/runs/34739110896",
+        "head_sha": "e7bf59d7585550050da4e7feb62675502f595496"
+      },
+      {
+        "id": 34739109591,
+        "name": "PR #4296",
+        "event": "dynamic",
+        "conclusion": "success",
+        "html_url": "https://github.com/semantic-release/semantic-release/actions/runs/34739109591",
+        "head_sha": "e7bf59d7585550050da4e7feb62675502f595496"
+      },
+      {
+        "id": 34739108879,
+        "name": "Test",
+        "event": "push",
+        "conclusion": "success",
+        "html_url": "https://github.com/semantic-release/semantic-release/actions/runs/34739108879",
+        "head_sha": "e7bf59d7585550050da4e7feb62675502f595496"
+      }
+    ],
+    "run_count": 3
+  },
+  "projection_sha256": "089aae56b937824e84593d5a58be00616e6d991e6e089c80d0bc6bd33483a566",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/semantic-release/semantic-release/pulls/4296",
+      "sha256": "e73a03749a9bf08e6c558df5731b3472f39d22cd8d4fd780ad9091dcfab6172d"
+    },
+    {
+      "url": "https://api.github.com/repos/semantic-release/semantic-release/pulls/4296/files?per_page=100",
+      "sha256": "664f764b52e813df8b7d0158645ff4438f0fe82ad27510d457169429d6f47054"
+    },
+    {
+      "url": "https://api.github.com/repos/semantic-release/semantic-release/actions/runs?head_sha=e7bf59d7585550050da4e7feb62675502f595496&per_page=100",
+      "sha256": "6feb9277d40c778b000bf36c187ab0980b8c8845f3433c1b7a60f7f7f7e5e6e8"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:12.121935Z"
+}

@@ -1,0 +1,24 @@
+{
+  "repo": "aws-actions/amazon-ecr-login",
+  "pr": 1349,
+  "created_at": "2026-10-07T01:58:59Z",
+  "title": "merge queue: checking #1345 on main (49a95fd)",
+  "base_sha": "49a95fd5050b435e5d388549d56125b56ea7de22",
+  "candidate_sha": "b180c10b3269e93143de1a796aa8bb7b57f7b2c5",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "eslint"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

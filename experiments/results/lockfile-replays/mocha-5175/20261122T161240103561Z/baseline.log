@@ -1,0 +1,71 @@
+PILOT_OS PRETTY_NAME="Debian GNU/Linux 12 (bookworm)" x86_64
+PILOT_VERSIONS v20.11.1 npm 10.2.4
+PILOT_GIT git version 2.39.2
+PILOT_BEGIN
+npm WARN deprecated stable@0.1.8: Modern JS already guarantees Array#sort() is a stable sort, so this library is deprecated. See the compatibility table on MDN: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort#browser_compatibility
+npm WARN deprecated gulp-header@1.8.12: Removed event-stream from gulp-header
+npm WARN deprecated @hapi/topo@3.1.6: This version has been deprecated and is no longer supported or maintained
+npm WARN deprecated @hapi/bourne@1.3.2: This version has been deprecated and is no longer supported or maintained
+npm WARN deprecated har-validator@5.1.5: this library is no longer supported
+npm WARN deprecated w3c-hr-time@1.0.2: Use your platform's native performance.now() and performance.timeOrigin.
+npm WARN deprecated sourcemap-codec@1.4.8: Please use @jridgewell/sourcemap-codec instead
+npm WARN deprecated querystring@0.2.0: The querystring API is considered Legacy. new code should use the URLSearchParams API instead.
+npm WARN deprecated @hapi/address@2.1.4: Moved to 'npm install @sideway/address'
+npm WARN deprecated uuid@3.4.0: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+npm WARN deprecated uuid@3.4.0: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated @hapi/hoek@8.5.1: This version has been deprecated and is no longer supported or maintained
+npm WARN deprecated coffee-script@1.12.7: CoffeeScript on NPM has moved to "coffeescript" (no hyphen)
+npm WARN deprecated @hapi/joi@15.1.1: Switch to 'npm install joi'
+npm WARN deprecated svgo@1.3.2: This SVGO version is no longer supported. Upgrade to v2.x.x.
+npm WARN deprecated core-js@2.6.12: core-js@<3.23.3 is no longer maintained and not recommended for usage due to the number of issues. Because of the V8 engine whims, feature detection in old core-js versions could cause a slowdown up to 100x even if nothing is polyfilled. Some versions have web compatibility issues. Please, upgrade your dependencies to the actual version of core-js.
+npm ERR! code 1
+npm ERR! path /work/source/node_modules/canvas
+npm ERR! command failed
+npm ERR! command sh -c node-pre-gyp install --fallback-to-build --update-binary
+npm ERR! Failed to execute '/usr/local/bin/node /usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js configure --fallback-to-build --update-binary --module=/work/source/node_modules/canvas/build/Release/canvas.node --module_name=canvas --module_path=/work/source/node_modules/canvas/build/Release --napi_version=9 --node_abi_napi=napi --napi_build_version=0 --node_napi_label=node-v115' (1)
+npm ERR! node-pre-gyp info it worked if it ends with ok
+npm ERR! node-pre-gyp info using node-pre-gyp@1.0.10
+npm ERR! node-pre-gyp info using node@20.11.1 | linux | x64
+npm ERR! node-pre-gyp http GET https://github.com/Automattic/node-canvas/releases/download/v2.11.2/canvas-v2.11.2-node-v115-linux-glibc-x64.tar.gz
+npm ERR! node-pre-gyp ERR! install request to https://github.com/Automattic/node-canvas/releases/download/v2.11.2/canvas-v2.11.2-node-v115-linux-glibc-x64.tar.gz failed, reason: getaddrinfo EAI_AGAIN github.com 
+npm ERR! node-pre-gyp WARN Pre-built binaries not installable for canvas@2.11.2 and node@20.11.1 (node-v115 ABI, glibc) (falling back to source compile with node-gyp) 
+npm ERR! node-pre-gyp WARN Hit error request to https://github.com/Automattic/node-canvas/releases/download/v2.11.2/canvas-v2.11.2-node-v115-linux-glibc-x64.tar.gz failed, reason: getaddrinfo EAI_AGAIN github.com 
+npm ERR! gyp info it worked if it ends with ok
+npm ERR! gyp info using node-gyp@10.0.1
+npm ERR! gyp info using node@20.11.1 | linux | x64
+npm ERR! gyp info ok 
+npm ERR! gyp info it worked if it ends with ok
+npm ERR! gyp info using node-gyp@10.0.1
+npm ERR! gyp info using node@20.11.1 | linux | x64
+npm ERR! gyp info find Python using Python version 3.11.2 found at "/usr/bin/python3"
+npm ERR! gyp http GET https://nodejs.org/download/release/v20.11.1/node-v20.11.1-headers.tar.gz
+npm ERR! gyp WARN install got an error, rolling back install
+npm ERR! gyp ERR! configure error 
+npm ERR! gyp ERR! stack FetchError: request to https://nodejs.org/download/release/v20.11.1/node-v20.11.1-headers.tar.gz failed, reason: getaddrinfo EAI_AGAIN nodejs.org
+npm ERR! gyp ERR! stack at ClientRequest.<anonymous> (/usr/local/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+npm ERR! gyp ERR! stack at ClientRequest.emit (node:events:518:28)
+npm ERR! gyp ERR! stack at _destroy (node:_http_client:875:13)
+npm ERR! gyp ERR! stack at onSocketNT (node:_http_client:895:5)
+npm ERR! gyp ERR! stack at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+npm ERR! gyp ERR! System Linux 7.0.14-linuxkit
+npm ERR! gyp ERR! command "/usr/local/bin/node" "/usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js" "configure" "--fallback-to-build" "--update-binary" "--module=/work/source/node_modules/canvas/build/Release/canvas.node" "--module_name=canvas" "--module_path=/work/source/node_modules/canvas/build/Release" "--napi_version=9" "--node_abi_napi=napi" "--napi_build_version=0" "--node_napi_label=node-v115"
+npm ERR! gyp ERR! cwd /work/source/node_modules/canvas
+npm ERR! gyp ERR! node -v v20.11.1
+npm ERR! gyp ERR! node-gyp -v v10.0.1
+npm ERR! gyp ERR! not ok 
+npm ERR! node-pre-gyp ERR! build error 
+npm ERR! node-pre-gyp ERR! stack Error: Failed to execute '/usr/local/bin/node /usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js configure --fallback-to-build --update-binary --module=/work/source/node_modules/canvas/build/Release/canvas.node --module_name=canvas --module_path=/work/source/node_modules/canvas/build/Release --napi_version=9 --node_abi_napi=napi --napi_build_version=0 --node_napi_label=node-v115' (1)
+npm ERR! node-pre-gyp ERR! stack     at ChildProcess.<anonymous> (/work/source/node_modules/@mapbox/node-pre-gyp/lib/util/compile.js:89:23)
+npm ERR! node-pre-gyp ERR! stack     at ChildProcess.emit (node:events:518:28)
+npm ERR! node-pre-gyp ERR! stack     at maybeClose (node:internal/child_process:1105:16)
+npm ERR! node-pre-gyp ERR! stack     at ChildProcess._handle.onexit (node:internal/child_process:305:5)
+npm ERR! node-pre-gyp ERR! System Linux 7.0.14-linuxkit
+npm ERR! node-pre-gyp ERR! command "/usr/local/bin/node" "/work/source/node_modules/.bin/node-pre-gyp" "install" "--fallback-to-build" "--update-binary"
+npm ERR! node-pre-gyp ERR! cwd /work/source/node_modules/canvas
+npm ERR! node-pre-gyp ERR! node -v v20.11.1
+npm ERR! node-pre-gyp ERR! node-pre-gyp -v v1.0.10
+npm ERR! node-pre-gyp ERR! not ok
+
+npm ERR! A complete log of this run can be found in: /work/cache/_logs/2026-11-22T16_13_26_628Z-debug-0.log
+PILOT_PHASE resolver 1

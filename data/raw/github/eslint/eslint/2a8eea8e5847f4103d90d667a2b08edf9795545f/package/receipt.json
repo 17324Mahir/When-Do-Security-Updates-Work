@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/eslint/eslint/2a8eea8e5847f4103d90d667a2b08edf9795545f/package.json",
+  "collected_at": "2026-11-22T15:45:46.649955Z",
+  "http_status": 200,
+  "sha256": "32f406167b171f93a3dc961175cf41e732b2e54d44de0a6b3c593b9b234bccaa",
+  "size_bytes": 5541,
+  "server_date": "Sun, 22 Nov 2026 15:45:46 GMT",
+  "etag": "\"93e2d20694c760901cc016968ec41b03953c5d3796ac4ee1ff50960433f05aee\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

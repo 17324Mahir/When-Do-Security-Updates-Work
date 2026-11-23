@@ -1,0 +1,97 @@
+{
+  "repo": "npm/statusboard",
+  "pr": 1129,
+  "created_at": "2026-11-04T17:37:53Z",
+  "title": "deps: bump the dependency-updates group across 1 directory with 6 updates",
+  "base_sha": "5d69226af59d12ce92e2d98e1b7f9b9ddb6156fe",
+  "candidate_sha": "42821f478ce1c717c26bc07360c689e53216a212",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "@esbuild/aix-ppc64",
+        "@esbuild/android-arm",
+        "@esbuild/android-arm64",
+        "@esbuild/android-x64",
+        "@esbuild/darwin-arm64",
+        "@esbuild/darwin-x64",
+        "@esbuild/freebsd-arm64",
+        "@esbuild/freebsd-x64",
+        "@esbuild/linux-arm",
+        "@esbuild/linux-arm64",
+        "@esbuild/linux-ia32",
+        "@esbuild/linux-loong64",
+        "@esbuild/linux-mips64el",
+        "@esbuild/linux-ppc64",
+        "@esbuild/linux-riscv64",
+        "@esbuild/linux-s390x",
+        "@esbuild/linux-x64",
+        "@esbuild/netbsd-arm64",
+        "@esbuild/netbsd-x64",
+        "@esbuild/openbsd-arm64",
+        "@esbuild/openbsd-x64",
+        "@esbuild/openharmony-arm64",
+        "@esbuild/sunos-x64",
+        "@esbuild/win32-arm64",
+        "@esbuild/win32-ia32",
+        "@esbuild/win32-x64",
+        "@octokit/core",
+        "@octokit/endpoint",
+        "@octokit/graphql",
+        "@octokit/openapi-types",
+        "@octokit/plugin-retry",
+        "@octokit/plugin-throttling",
+        "@octokit/request",
+        "@octokit/request-error",
+        "@octokit/types",
+        "bootstrap-icons",
+        "content-type",
+        "esbuild",
+        "fast-content-type-parse",
+        "json-with-bigint"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 41878843544,
+      "name": "npm_and_yarn in / for @octokit/core, @octokit/graphql, @octokit/plugin-retry, @octokit/plugin-throttling, esbuild - Update #1681163368",
+      "url": "https://github.com/npm/statusboard/actions/runs/41878843544/job/126745714833",
+      "definition": {
+        "created": [
+          "| created                      | @octokit/core ( from 7.0.6 to 7.0.8 ), @octokit/graphql ( from 9.0.3 to 9.0.5 ), @octokit/plugin-retry ( from 8.1.0 t... |"
+        ],
+        "dependencies": [
+          "@octokit/core",
+          "@octokit/graphql",
+          "@octokit/plugin-retry",
+          "@octokit/plugin-throttling",
+          "esbuild"
+        ],
+        "full_sha256": "bbf6fb9ff7190d5c04fdb1cdab1342071d95f443849ab7ab7f0bcb5665a14f92",
+        "job": 126745714833,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "main",
+          "directories": [
+            "/"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/statusboard"
+        },
+        "updating-a-pull-request": true
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

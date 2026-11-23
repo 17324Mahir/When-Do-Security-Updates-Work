@@ -1,0 +1,2681 @@
+{
+  "repo": "npm/statusboard",
+  "pr": 1128,
+  "created_at": "2026-11-04T17:37:02Z",
+  "title": "chore(deps): bump the npm_and_yarn group across 1 directory with 13 updates",
+  "base_sha": "5d69226af59d12ce92e2d98e1b7f9b9ddb6156fe",
+  "candidate_sha": "629738472d7eb11a60be75f5ec86e6a40a726f7b",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "handlebars": {
+          "before": [
+            {
+              "version": "4.7.9",
+              "slot": "node_modules/handlebars",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "handlebars@4.7.9"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-8r5x-fm3f-whwj",
+                "GHSA-p8wg-vrv2-v86f",
+                "GHSA-xw65-4hp5-5hc7"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/handlebars": "4.7.10"
+          }
+        },
+        "minimatch": {
+          "before": [
+            {
+              "version": "10.2.3",
+              "slot": "node_modules/@npmcli/template-oss/node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "minimatch@10.2.3"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            },
+            {
+              "version": "10.2.5",
+              "slot": "node_modules/@npmcli/arborist/node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/arborist@10.0.0-pre.1",
+                "minimatch@10.2.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            },
+            {
+              "version": "10.2.3",
+              "slot": "node_modules/@npmcli/map-workspaces/node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/map-workspaces@5.0.0",
+                "minimatch@10.2.3"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            },
+            {
+              "version": "10.2.3",
+              "slot": "node_modules/glob/node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "glob@13.0.6",
+                "minimatch@10.2.3"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            },
+            {
+              "version": "10.2.3",
+              "slot": "node_modules/pacote/node_modules/glob/node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "cacache@20.0.1",
+                "glob@11.1.0",
+                "minimatch@10.2.3"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            },
+            {
+              "version": "10.2.3",
+              "slot": "node_modules/ignore-walk/node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "npm-packlist@10.0.1",
+                "ignore-walk@8.0.0",
+                "minimatch@10.2.3"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            },
+            {
+              "version": "10.2.5",
+              "slot": "node_modules/@npmcli/metavuln-calculator/node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/arborist@10.0.0-pre.1",
+                "@npmcli/metavuln-calculator@10.0.0",
+                "pacote@22.0.0",
+                "npm-packlist@11.2.0",
+                "ignore-walk@9.0.0",
+                "minimatch@10.2.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            },
+            {
+              "version": "9.0.7",
+              "slot": "node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "sigstore@4.0.0",
+                "@sigstore/tuf@4.0.0",
+                "tuf-js@4.0.0",
+                "@tufjs/models@4.0.0",
+                "minimatch@9.0.7"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            },
+            {
+              "version": "10.2.5",
+              "slot": "node_modules/@tufjs/models/node_modules/minimatch",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/arborist@10.0.0-pre.1",
+                "pacote@22.0.0",
+                "sigstore@5.0.0",
+                "@sigstore/tuf@5.0.0",
+                "tuf-js@6.0.0",
+                "@tufjs/models@5.0.0",
+                "minimatch@10.2.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g3hv-75wg-m249"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@eslint/eslintrc/node_modules/minimatch": "3.1.4",
+            "node_modules/@google-automations/git-file-utils/node_modules/minimatch": "5.1.8",
+            "node_modules/@humanwhocodes/config-array/node_modules/minimatch": "3.1.4",
+            "node_modules/@npmcli/arborist/node_modules/minimatch": "10.2.5",
+            "node_modules/@npmcli/map-workspaces/node_modules/minimatch": "10.2.3",
+            "node_modules/@npmcli/metavuln-calculator/node_modules/minimatch": "10.2.5",
+            "node_modules/@npmcli/template-oss/node_modules/minimatch": "10.2.3",
+            "node_modules/@tufjs/models/node_modules/minimatch": "10.2.5",
+            "node_modules/code-suggester/node_modules/minimatch": "3.1.4",
+            "node_modules/eslint-plugin-import/node_modules/minimatch": "3.1.4",
+            "node_modules/eslint-plugin-node/node_modules/minimatch": "3.1.4",
+            "node_modules/eslint/node_modules/minimatch": "3.1.4",
+            "node_modules/glob/node_modules/minimatch": "10.2.3",
+            "node_modules/ignore-walk/node_modules/minimatch": "10.2.3",
+            "node_modules/minimatch": "9.0.7",
+            "node_modules/pacote/node_modules/@tufjs/models/node_modules/minimatch": "10.2.6",
+            "node_modules/pacote/node_modules/glob/node_modules/minimatch": "10.2.3",
+            "node_modules/rimraf/node_modules/minimatch": "3.1.4",
+            "workspaces/data/node_modules/minimatch": "11.0.4"
+          }
+        },
+        "js-yaml": {
+          "before": [
+            {
+              "version": "4.2.0",
+              "slot": "node_modules/js-yaml",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/eslint-config@7.0.0",
+                "eslint@8.57.0",
+                "js-yaml@4.2.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-2883-xcg3-v3hh",
+                "GHSA-52cp-r559-cp3m",
+                "GHSA-5p4m-2wfm-xmqj"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/js-yaml": "4.3.2"
+          }
+        },
+        "glob": {
+          "before": [
+            {
+              "version": "11.1.0",
+              "slot": "node_modules/@npmcli/map-workspaces/node_modules/glob",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/map-workspaces@5.0.0",
+                "glob@11.1.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3g3m-2fjr-6pw4"
+              ]
+            },
+            {
+              "version": "11.1.0",
+              "slot": "node_modules/pacote/node_modules/glob",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "cacache@20.0.1",
+                "glob@11.1.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3g3m-2fjr-6pw4"
+              ]
+            },
+            {
+              "version": "10.4.5",
+              "slot": "node_modules/pacote/node_modules/make-fetch-happen/node_modules/glob",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "@npmcli/run-script@10.0.0",
+                "node-gyp@11.4.2",
+                "make-fetch-happen@14.0.3",
+                "cacache@19.0.1",
+                "glob@10.4.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3g3m-2fjr-6pw4",
+                "GHSA-5j98-mcp5-4vw2"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@npmcli/map-workspaces/node_modules/glob": "11.1.0",
+            "node_modules/code-suggester/node_modules/glob": "7.2.3",
+            "node_modules/glob": "13.0.6",
+            "node_modules/pacote/node_modules/glob": "11.1.0",
+            "node_modules/pacote/node_modules/make-fetch-happen/node_modules/glob": "10.4.5",
+            "node_modules/rimraf/node_modules/glob": "7.2.3",
+            "workspaces/data/node_modules/glob": "14.0.2"
+          }
+        },
+        "brace-expansion": {
+          "before": [
+            {
+              "version": "5.0.5",
+              "slot": "node_modules/@npmcli/template-oss/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "minimatch@10.2.3",
+                "brace-expansion@5.0.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-jxxr-4gwj-5jf2",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "1.1.13",
+              "slot": "node_modules/eslint/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/eslint-config@7.0.0",
+                "eslint@8.57.0",
+                "minimatch@3.1.4",
+                "brace-expansion@1.1.13"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "1.1.13",
+              "slot": "node_modules/eslint-plugin-import/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/eslint-config@7.0.0",
+                "eslint-plugin-import@2.29.1",
+                "minimatch@3.1.4",
+                "brace-expansion@1.1.13"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "1.1.13",
+              "slot": "node_modules/eslint-plugin-node/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/eslint-config@7.0.0",
+                "eslint-plugin-node@11.1.0",
+                "minimatch@3.1.4",
+                "brace-expansion@1.1.13"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.6",
+              "slot": "node_modules/@npmcli/arborist/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/arborist@10.0.0-pre.1",
+                "minimatch@10.2.5",
+                "brace-expansion@5.0.6"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.5",
+              "slot": "node_modules/@npmcli/map-workspaces/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/map-workspaces@5.0.0",
+                "minimatch@10.2.3",
+                "brace-expansion@5.0.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-jxxr-4gwj-5jf2",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.5",
+              "slot": "node_modules/glob/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "glob@13.0.6",
+                "minimatch@10.2.3",
+                "brace-expansion@5.0.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-jxxr-4gwj-5jf2",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "1.1.13",
+              "slot": "node_modules/@eslint/eslintrc/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/eslint-config@7.0.0",
+                "eslint@8.57.0",
+                "@eslint/eslintrc@2.1.4",
+                "minimatch@3.1.4",
+                "brace-expansion@1.1.13"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "1.1.13",
+              "slot": "node_modules/@humanwhocodes/config-array/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/eslint-config@7.0.0",
+                "eslint@8.57.0",
+                "@humanwhocodes/config-array@0.11.14",
+                "minimatch@3.1.4",
+                "brace-expansion@1.1.13"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "2.0.3",
+              "slot": "node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "release-please@17.1.2",
+                "@google-automations/git-file-utils@3.0.0",
+                "minimatch@5.1.8",
+                "brace-expansion@2.0.3"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "1.1.13",
+              "slot": "node_modules/code-suggester/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "release-please@17.1.2",
+                "code-suggester@5.0.0",
+                "glob@7.2.3",
+                "minimatch@3.1.4",
+                "brace-expansion@1.1.13"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.5",
+              "slot": "node_modules/pacote/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "cacache@20.0.1",
+                "glob@11.1.0",
+                "minimatch@10.2.3",
+                "brace-expansion@5.0.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-jxxr-4gwj-5jf2",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.5",
+              "slot": "node_modules/ignore-walk/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "npm-packlist@10.0.1",
+                "ignore-walk@8.0.0",
+                "minimatch@10.2.3",
+                "brace-expansion@5.0.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-jxxr-4gwj-5jf2",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "1.1.13",
+              "slot": "node_modules/rimraf/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/eslint-config@7.0.0",
+                "eslint@8.57.0",
+                "file-entry-cache@6.0.1",
+                "flat-cache@3.2.0",
+                "rimraf@3.0.2",
+                "glob@7.2.3",
+                "minimatch@3.1.4",
+                "brace-expansion@1.1.13"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.6",
+              "slot": "node_modules/@npmcli/metavuln-calculator/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/arborist@10.0.0-pre.1",
+                "@npmcli/metavuln-calculator@10.0.0",
+                "pacote@22.0.0",
+                "npm-packlist@11.2.0",
+                "ignore-walk@9.0.0",
+                "minimatch@10.2.5",
+                "brace-expansion@5.0.6"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.5",
+              "slot": "node_modules/minimatch/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "sigstore@4.0.0",
+                "@sigstore/tuf@4.0.0",
+                "tuf-js@4.0.0",
+                "@tufjs/models@4.0.0",
+                "minimatch@9.0.7",
+                "brace-expansion@5.0.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-jxxr-4gwj-5jf2",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.6",
+              "slot": "node_modules/@tufjs/models/node_modules/brace-expansion",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/arborist@10.0.0-pre.1",
+                "pacote@22.0.0",
+                "sigstore@5.0.0",
+                "@sigstore/tuf@5.0.0",
+                "tuf-js@6.0.0",
+                "@tufjs/models@5.0.0",
+                "minimatch@10.2.5",
+                "brace-expansion@5.0.6"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@eslint/eslintrc/node_modules/brace-expansion": "1.1.21",
+            "node_modules/@humanwhocodes/config-array/node_modules/brace-expansion": "1.1.21",
+            "node_modules/@npmcli/arborist/node_modules/brace-expansion": "5.0.12",
+            "node_modules/@npmcli/map-workspaces/node_modules/brace-expansion": "5.0.12",
+            "node_modules/@npmcli/metavuln-calculator/node_modules/brace-expansion": "5.0.12",
+            "node_modules/@npmcli/template-oss/node_modules/brace-expansion": "5.0.12",
+            "node_modules/@tufjs/models/node_modules/brace-expansion": "5.0.12",
+            "node_modules/brace-expansion": "2.1.7",
+            "node_modules/code-suggester/node_modules/brace-expansion": "1.1.21",
+            "node_modules/eslint-plugin-import/node_modules/brace-expansion": "1.1.21",
+            "node_modules/eslint-plugin-node/node_modules/brace-expansion": "1.1.21",
+            "node_modules/eslint/node_modules/brace-expansion": "1.1.21",
+            "node_modules/glob/node_modules/brace-expansion": "5.0.12",
+            "node_modules/ignore-walk/node_modules/brace-expansion": "5.0.12",
+            "node_modules/minimatch/node_modules/brace-expansion": "5.0.12",
+            "node_modules/pacote/node_modules/brace-expansion": "5.0.12",
+            "node_modules/rimraf/node_modules/brace-expansion": "1.1.21",
+            "workspaces/data/node_modules/brace-expansion": "5.0.12"
+          }
+        },
+        "@xmldom/xmldom": {
+          "before": [
+            {
+              "version": "0.8.13",
+              "slot": "node_modules/@xmldom/xmldom",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "release-please@17.1.2",
+                "@xmldom/xmldom@0.8.13"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-27p8-2357-5qqv",
+                "GHSA-4w3w-2rp5-g8jm",
+                "GHSA-6gmq-8vp8-gcm6",
+                "GHSA-6h8r-xr42-gp59",
+                "GHSA-8344-3jmq-59r6",
+                "GHSA-93r5-fhx6-vmg9",
+                "GHSA-965w-775f-mr7g",
+                "GHSA-c7q8-3ch8-vqpv",
+                "GHSA-w2rr-34g9-rvrj",
+                "GHSA-x4fp-j954-r2f4"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@xmldom/xmldom": "0.8.15"
+          }
+        },
+        "sigstore": {
+          "before": [
+            {
+              "version": "4.0.0",
+              "slot": "node_modules/pacote/node_modules/sigstore",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "sigstore@4.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-52v5-jr5w-gjxr"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/pacote/node_modules/sigstore": "4.1.1",
+            "node_modules/sigstore": "5.0.0"
+          }
+        },
+        "tar": {
+          "before": [
+            {
+              "version": "7.5.16",
+              "slot": "node_modules/tar",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/data@1.0.0",
+                "pacote@21.5.1",
+                "tar@7.5.16"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-23hp-3jrh-7fpw",
+                "GHSA-8x88-c5mf-7j5w",
+                "GHSA-gvwx-54wh-qm9j",
+                "GHSA-r292-9mhp-454m",
+                "GHSA-w8wr-v893-vjvp"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/tar": "7.5.22"
+          }
+        },
+        "undici": {
+          "before": [
+            {
+              "version": "6.27.0",
+              "slot": "node_modules/undici",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@actions/core@2.0.2",
+                "@actions/http-client@3.0.2",
+                "undici@6.27.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-2m5v-pch6-74hx",
+                "GHSA-3wwx-pv8p-q78v",
+                "GHSA-4qv8-2p9j-2685",
+                "GHSA-8xcm-r25x-g524",
+                "GHSA-9fm3-97px-rjf6",
+                "GHSA-m8rv-5g2x-5cg5",
+                "GHSA-qrxm-fqhp-jwvm",
+                "GHSA-r53p-7pc4-xj5r",
+                "GHSA-rfgv-xxqx-mfg5",
+                "GHSA-v3r7-h72x-cjcm",
+                "GHSA-xjj6-f33q-929c"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/undici": "6.29.1"
+          }
+        },
+        "postcss-selector-parser": {
+          "before": [
+            {
+              "version": "7.1.4",
+              "slot": "node_modules/postcss-selector-parser",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/arborist@10.0.0-pre.1",
+                "@npmcli/query@5.0.0",
+                "postcss-selector-parser@7.1.4"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-rj75-hqrm-r3gf"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/postcss-selector-parser": "7.1.7"
+          }
+        },
+        "follow-redirects": {
+          "before": [
+            {
+              "version": "1.16.0",
+              "slot": "node_modules/follow-redirects",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/www@1.0.0",
+                "http-server@14.1.1",
+                "http-proxy@1.18.1",
+                "follow-redirects@1.16.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-8r9p-f939-6h3c",
+                "GHSA-mrwp-f3q8-3g9p",
+                "GHSA-q3jh-wrc6-jgq8"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/follow-redirects": "1.16.2"
+          }
+        },
+        "qs": {
+          "before": [
+            {
+              "version": "6.15.2",
+              "slot": "node_modules/qs",
+              "path": [
+                "statusboard@1.0.0",
+                "workspaces/www@1.0.0",
+                "http-server@14.1.1",
+                "union@0.5.0",
+                "qs@6.15.2"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-4mjr-xmp4-gh2g",
+                "GHSA-6pq8-jhm2-2vcw",
+                "GHSA-x5fp-wj9c-mxmx"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/qs": "6.17.1"
+          }
+        },
+        "fast-uri": {
+          "before": [
+            {
+              "version": "3.1.2",
+              "slot": "node_modules/fast-uri",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@commitlint/cli@20.1.0",
+                "@commitlint/load@20.1.0",
+                "@commitlint/config-validator@20.0.0",
+                "ajv@8.18.0",
+                "fast-uri@3.1.2"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-333x-w4r6-6crp",
+                "GHSA-4c8g-83qw-93j6",
+                "GHSA-7p8r-x3mc-p8w7",
+                "GHSA-f65p-4m7j-42xc",
+                "GHSA-fph4-wmhf-6fwf",
+                "GHSA-hrr3-gc8f-f4qj",
+                "GHSA-jqff-g426-hqxp",
+                "GHSA-qw65-cvwx-89v3",
+                "GHSA-v2hh-gcrm-f6hx",
+                "GHSA-w74x-v6f9-j3xg",
+                "GHSA-xhq7-xmqj-769h"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/fast-uri": "3.1.9"
+          }
+        },
+        "ip-address": {
+          "before": [
+            {
+              "version": "10.2.0",
+              "slot": "node_modules/ip-address",
+              "path": [
+                "statusboard@1.0.0",
+                "@npmcli/template-oss@5.1.1",
+                "@npmcli/arborist@10.0.0-pre.1",
+                "npm-registry-fetch@20.0.1",
+                "make-fetch-happen@16.0.1",
+                "@npmcli/agent@5.0.2",
+                "socks-proxy-agent@10.1.0",
+                "socks@2.8.9",
+                "ip-address@10.2.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-22jq-vg5j-6vgg",
+                "GHSA-2vr4-cq9g-pvrc",
+                "GHSA-4xrf-jv44-h6hh",
+                "GHSA-h3mg-xc3c-68pw",
+                "GHSA-j6r3-76f7-8jcv",
+                "GHSA-mwp4-54f8-5fhr",
+                "GHSA-rpw4-54j3-4h4q",
+                "GHSA-rxp7-6hxx-x8q5"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/ip-address": "10.7.6"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "@isaacs/nonrecursive-glob-match",
+        "@npmcli/agent",
+        "@npmcli/promise-spawn",
+        "@npmcli/redact",
+        "@sigstore/sign",
+        "@sigstore/tuf",
+        "@sigstore/verify",
+        "@tufjs/models",
+        "@xmldom/xmldom",
+        "balanced-match",
+        "brace-expansion",
+        "fast-uri",
+        "follow-redirects",
+        "glob",
+        "handlebars",
+        "iconv-lite",
+        "ip-address",
+        "js-yaml",
+        "lru-cache",
+        "make-fetch-happen",
+        "minimatch",
+        "minipass-fetch",
+        "minipass-sized",
+        "path-scurry",
+        "postcss-selector-parser",
+        "proc-log",
+        "qs",
+        "side-channel",
+        "sigstore",
+        "ssri",
+        "tar",
+        "tuf-js",
+        "undici"
+      ],
+      "baseline_direct": {
+        "glob": "13.0.6"
+      }
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 41878843544,
+      "name": "npm_and_yarn in / for @octokit/core, @octokit/graphql, @octokit/plugin-retry, @octokit/plugin-throttling, esbuild - Update #1681163368",
+      "url": "https://github.com/npm/statusboard/actions/runs/41878843544/job/126745714833",
+      "definition": {
+        "created": [
+          "| created                      | @octokit/core ( from 7.0.6 to 7.0.8 ), @octokit/graphql ( from 9.0.3 to 9.0.5 ), @octokit/plugin-retry ( from 8.1.0 t... |"
+        ],
+        "dependencies": [
+          "@octokit/core",
+          "@octokit/graphql",
+          "@octokit/plugin-retry",
+          "@octokit/plugin-throttling",
+          "esbuild"
+        ],
+        "full_sha256": "bbf6fb9ff7190d5c04fdb1cdab1342071d95f443849ab7ab7f0bcb5665a14f92",
+        "job": 126745714833,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "main",
+          "directories": [
+            "/"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/statusboard"
+        },
+        "updating-a-pull-request": true
+      }
+    },
+    {
+      "run": 41878834081,
+      "name": "npm_and_yarn in / for datatables.net, datatables.net-bs4, datatables.net-buttons, datatables.net-buttons-bs4 - Update #1681163305",
+      "url": "https://github.com/npm/statusboard/actions/runs/41878834081/job/126745678749",
+      "definition": {
+        "created": [
+          "| created | datatables.net ( from 2.3.8 to 3.1.5 ), datatables.net-bs4 ( from 2.3.8 to 3.1.5 ), datatables.net-buttons ( from 3.2... |"
+        ],
+        "dependencies": [
+          "datatables.net",
+          "datatables.net-bs4",
+          "datatables.net-buttons",
+          "datatables.net-buttons-bs4"
+        ],
+        "full_sha256": "b4e517cfd9ac1e359c02ed35310e7cf027e9419f4720dfabfc5e2b583a72e35f",
+        "job": 126745678749,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "main",
+          "directories": [
+            "/"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/statusboard"
+        },
+        "updating-a-pull-request": true
+      }
+    },
+    {
+      "run": 41878796553,
+      "name": "npm_and_yarn in / for pacote - Update #1681163065",
+      "url": "https://github.com/npm/statusboard/actions/runs/41878796553/job/126745545817",
+      "definition": {
+        "created": [
+          "updater | 2026/11/04 17:36:49 INFO <job_1681163065> Submitting pacote pull request for creation",
+          "| created | pacote ( from 21.5.1 to 22.0.1 ) |"
+        ],
+        "dependencies": [
+          "pacote"
+        ],
+        "full_sha256": "be2fb82b48c2ae3190f9f5670bdc2b567ff0195101d068c9d81c0040dff5cf99",
+        "job": 126745545817,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "main",
+          "directories": [
+            "/"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/statusboard"
+        },
+        "updating-a-pull-request": true
+      }
+    },
+    {
+      "run": 41878610315,
+      "name": "npm_and_yarn in /. for @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fol...",
+      "url": "https://github.com/npm/statusboard/actions/runs/41878610315/job/126744891430",
+      "definition": {
+        "created": [
+          "| created | glob ( from 13.0.6 to 14.0.2 ), brace-expansion ( from 1.1.13 to 1.1.21 ), @xmldom/xmldom ( from 0.8.13 to 0.8.15 ), ... |"
+        ],
+        "dependencies": [
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "follow-redirects",
+          "follow-redirects",
+          "glob",
+          "handlebars",
+          "handlebars",
+          "handlebars",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "js-yaml",
+          "js-yaml",
+          "js-yaml",
+          "postcss-selector-parser",
+          "qs",
+          "qs",
+          "qs",
+          "sigstore",
+          "tar",
+          "tar",
+          "tar",
+          "tar",
+          "tar",
+          "undici",
+          "undici",
+          "undici",
+          "undici",
+          "undici",
+          "undici",
+          "undici"
+        ],
+        "full_sha256": "25baf04fcb532e259eb4cd1737fc28dbb46e9d0bf0b3b70ad5882b1d59c29399",
+        "job": 126744891430,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 9.0.0 <= 14.0.1"
+            ],
+            "dependency-name": "glob",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.16.0 <= 1.16.1"
+            ],
+            "dependency-name": "follow-redirects",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 6.29.1",
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.2.1 < 6.29.1",
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.15.0 < 6.29.1",
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.15.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.7.0 <= 6.16.0"
+            ],
+            "dependency-name": "qs",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 8.11.0 < 8.11.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.23.0 < 6.29.1",
+              ">= 7.18.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.5.0 < 6.29.1",
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.4.8",
+              ">= 3.0.0 < 3.1.9",
+              ">= 4.0.0 < 4.2.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.4.2 < 2.4.8",
+              ">= 3.1.3 < 3.1.9",
+              ">= 4.0.1 < 4.2.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.7.3"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.16.0 < 1.16.1"
+            ],
+            "dependency-name": "follow-redirects",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 <= 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.1.6",
+              "< 6.1.5"
+            ],
+            "dependency-name": "postcss-selector-parser",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.4.7",
+              ">= 3.0.0 < 3.1.8",
+              ">= 4.0.0 < 4.1.5"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.1.3 < 4.1.5"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.7.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.12",
+              ">= 3.0.0 < 3.0.9",
+              ">= 2.0.0 < 2.1.7",
+              "< 1.1.21"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.11",
+              ">= 3.0.0 < 3.0.8",
+              ">= 2.0.0 < 2.1.6",
+              "< 1.1.20"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.10",
+              ">= 3.0.0 < 3.0.7",
+              ">= 2.0.0 < 2.1.5",
+              "< 1.1.19"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.11.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.28.1",
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.7.0 < 6.28.1",
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.15.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.1.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.24.1 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 8.10.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.4.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.25.0 < 6.28.1",
+              ">= 7.28.0 < 7.29.1",
+              ">= 8.1.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.4.6",
+              ">= 3.0.0 < 3.1.7",
+              ">= 4.0.0 < 4.1.4"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 2.4.5",
+              "= 3.1.6",
+              "= 4.1.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.5.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.2.0 <= 10.5.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.2",
+              ">= 3.0.0 < 3.15.2"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.7.0 <= 0.8.14",
+              ">= 0.9.0 <= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.0 <= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.10 <= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.7.0 <= 0.8.14"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.0-beta.1 <= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.0-beta.9 <= 0.9.10"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.0 <= 0.9.10",
+              ">= 0.7.0 <= 0.8.13"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.4.2 < 2.4.5",
+              ">= 3.1.3 < 3.1.6",
+              ">= 4.0.1 < 4.1.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.3.1 < 2.4.5",
+              ">= 3.0.0 < 3.1.6",
+              ">= 4.0.0 < 4.1.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.4.1 < 2.4.5",
+              ">= 3.1.2 < 3.1.6",
+              ">= 4.0.0 < 4.1.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.14.2 <= 6.15.3"
+            ],
+            "dependency-name": "qs",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.2.5 < 6.16.0"
+            ],
+            "dependency-name": "qs",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.1",
+              ">= 3.0.0 < 3.15.1"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.3.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.1.1 <= 10.2.1"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.1.1 <= 10.2.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.28.0",
+              ">= 7.0.0 < 7.29.0",
+              ">= 8.0.0 < 8.9.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.29.0",
+              ">= 8.0.0 < 8.9.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.4.4",
+              ">= 3.0.0 < 3.1.5",
+              ">= 4.0.0 < 4.1.2"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.1.18",
+              ">= 2.0.0 < 2.1.4",
+              ">= 3.0.0 < 3.0.6",
+              ">= 4.0.0 < 5.0.9"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.8",
+              ">= 3.0.0 < 3.0.3",
+              ">= 2.0.0 < 2.1.3",
+              "< 1.1.17"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.2.1"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 7.5.20"
+            ],
+            "dependency-name": "tar",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.3.1 <= 2.4.2",
+              ">= 3.0.0 <= 3.1.3",
+              ">= 4.0.0 <= 4.1.0"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.0.1",
+              ">= 3.0.0 < 3.1.3",
+              ">= 2.3.1 < 2.4.2"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 7.5.17"
+            ],
+            "dependency-name": "tar",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 7.5.18"
+            ],
+            "dependency-name": "tar",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 7.5.16"
+            ],
+            "dependency-name": "tar",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.1.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 < 3.15.0",
+              ">= 4.0.0 < 4.3.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.2.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 < 5.0.7",
+              "< 1.1.16",
+              ">= 2.0.0 < 2.1.2"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 4.1.0"
+            ],
+            "dependency-name": "sigstore",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.27.0",
+              ">= 7.0.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.23.0 < 7.28.0",
+              ">= 8.0.0 < 8.2.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.23.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/statusboard"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 41878610389,
+      "name": "npm_and_yarn in /. for @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, @xmldom/xmldom, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, brace-expansion, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fast-uri, fol...",
+      "url": "https://github.com/npm/statusboard/actions/runs/41878610389/job/126744890568",
+      "definition": {
+        "created": [
+          "| created | glob ( from 13.0.6 to 14.0.2 ), brace-expansion ( from 1.1.13 to 1.1.21 ), @xmldom/xmldom ( from 0.8.13 to 0.8.15 ), ... |"
+        ],
+        "dependencies": [
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "@xmldom/xmldom",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "brace-expansion",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "fast-uri",
+          "follow-redirects",
+          "follow-redirects",
+          "glob",
+          "handlebars",
+          "handlebars",
+          "handlebars",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "ip-address",
+          "js-yaml",
+          "js-yaml",
+          "js-yaml",
+          "postcss-selector-parser",
+          "qs",
+          "qs",
+          "qs",
+          "sigstore",
+          "tar",
+          "tar",
+          "tar",
+          "tar",
+          "tar",
+          "undici",
+          "undici",
+          "undici",
+          "undici",
+          "undici",
+          "undici",
+          "undici"
+        ],
+        "full_sha256": "08653181d9caffc8ba4480ea89b903600c66750e62664dc739b07e83209e3893",
+        "job": 126744890568,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 9.0.0 <= 14.0.1"
+            ],
+            "dependency-name": "glob",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.16.0 <= 1.16.1"
+            ],
+            "dependency-name": "follow-redirects",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 6.29.1",
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.2.1 < 6.29.1",
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.15.0 < 6.29.1",
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.15.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.7.0 <= 6.16.0"
+            ],
+            "dependency-name": "qs",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 8.11.0 < 8.11.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.23.0 < 6.29.1",
+              ">= 7.18.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.5.0 < 6.29.1",
+              ">= 7.0.0 < 7.30.1",
+              ">= 8.0.0 < 8.12.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.4.8",
+              ">= 3.0.0 < 3.1.9",
+              ">= 4.0.0 < 4.2.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.4.2 < 2.4.8",
+              ">= 3.1.3 < 3.1.9",
+              ">= 4.0.1 < 4.2.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.7.3"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.16.0 < 1.16.1"
+            ],
+            "dependency-name": "follow-redirects",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 <= 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.1.6",
+              "< 6.1.5"
+            ],
+            "dependency-name": "postcss-selector-parser",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.4.7",
+              ">= 3.0.0 < 3.1.8",
+              ">= 4.0.0 < 4.1.5"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.1.3 < 4.1.5"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.7.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.12",
+              ">= 3.0.0 < 3.0.9",
+              ">= 2.0.0 < 2.1.7",
+              "< 1.1.21"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.11",
+              ">= 3.0.0 < 3.0.8",
+              ">= 2.0.0 < 2.1.6",
+              "< 1.1.20"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.10",
+              ">= 3.0.0 < 3.0.7",
+              ">= 2.0.0 < 2.1.5",
+              "< 1.1.19"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.11.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.28.1",
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.7.0 < 6.28.1",
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.15.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.1.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.24.1 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 8.10.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.4.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.25.0 < 6.28.1",
+              ">= 7.28.0 < 7.29.1",
+              ">= 8.1.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.4.6",
+              ">= 3.0.0 < 3.1.7",
+              ">= 4.0.0 < 4.1.4"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 2.4.5",
+              "= 3.1.6",
+              "= 4.1.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.5.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.2.0 <= 10.5.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.2",
+              ">= 3.0.0 < 3.15.2"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.7.0 <= 0.8.14",
+              ">= 0.9.0 <= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.0 <= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.10 <= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.7.0 <= 0.8.14"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.0-beta.1 <= 0.9.11"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.0-beta.9 <= 0.9.10"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.0 <= 0.9.10",
+              ">= 0.7.0 <= 0.8.13"
+            ],
+            "dependency-name": "@xmldom/xmldom",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.4.2 < 2.4.5",
+              ">= 3.1.3 < 3.1.6",
+              ">= 4.0.1 < 4.1.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.3.1 < 2.4.5",
+              ">= 3.0.0 < 3.1.6",
+              ">= 4.0.0 < 4.1.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.4.1 < 2.4.5",
+              ">= 3.1.2 < 3.1.6",
+              ">= 4.0.0 < 4.1.3"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.14.2 <= 6.15.3"
+            ],
+            "dependency-name": "qs",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.2.5 < 6.16.0"
+            ],
+            "dependency-name": "qs",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.1",
+              ">= 3.0.0 < 3.15.1"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.3.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.1.1 <= 10.2.1"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.1.1 <= 10.2.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.28.0",
+              ">= 7.0.0 < 7.29.0",
+              ">= 8.0.0 < 8.9.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.29.0",
+              ">= 8.0.0 < 8.9.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.4.4",
+              ">= 3.0.0 < 3.1.5",
+              ">= 4.0.0 < 4.1.2"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.1.18",
+              ">= 2.0.0 < 2.1.4",
+              ">= 3.0.0 < 3.0.6",
+              ">= 4.0.0 < 5.0.9"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.8",
+              ">= 3.0.0 < 3.0.3",
+              ">= 2.0.0 < 2.1.3",
+              "< 1.1.17"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.2.1"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 7.5.20"
+            ],
+            "dependency-name": "tar",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.3.1 <= 2.4.2",
+              ">= 3.0.0 <= 3.1.3",
+              ">= 4.0.0 <= 4.1.0"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.0.1",
+              ">= 3.0.0 < 3.1.3",
+              ">= 2.3.1 < 2.4.2"
+            ],
+            "dependency-name": "fast-uri",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 7.5.17"
+            ],
+            "dependency-name": "tar",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 7.5.18"
+            ],
+            "dependency-name": "tar",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 7.5.16"
+            ],
+            "dependency-name": "tar",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.1.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 < 3.15.0",
+              ">= 4.0.0 < 4.3.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.2.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 < 5.0.7",
+              "< 1.1.16",
+              ">= 2.0.0 < 2.1.2"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 4.1.0"
+            ],
+            "dependency-name": "sigstore",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.27.0",
+              ">= 7.0.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.23.0 < 7.28.0",
+              ">= 8.0.0 < 8.2.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.23.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/statusboard"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "@xmldom/xmldom",
+    "brace-expansion",
+    "fast-uri",
+    "follow-redirects",
+    "glob",
+    "handlebars",
+    "ip-address",
+    "js-yaml",
+    "postcss-selector-parser",
+    "qs",
+    "sigstore",
+    "tar",
+    "undici"
+  ],
+  "intent": ""
+}

@@ -1,0 +1,405 @@
+PILOT_OS PRETTY_NAME="Debian GNU/Linux 12 (bookworm)" x86_64
+PILOT_VERSIONS v20.11.1 npm 10.2.4
+PILOT_GIT git version 2.39.2
+PILOT_BEGIN
+npm WARN deprecated w3c-hr-time@1.0.2: Use your platform's native performance.now() and performance.timeOrigin.
+npm WARN deprecated uuid@3.3.3: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+
+added 770 packages in 4s
+PILOT_PHASE resolver 0
+
+> checkout@4.1.0 build
+> tsc && ncc build && node lib/misc/generate-docs.js
+
+ncc: Version 0.36.1
+ncc: Compiling file index.js into CJS
+880kB  dist/index.js
+880kB  [1707ms] - ncc 0.36.1
+PILOT_PHASE build 0
+
+> checkout@4.1.0 test
+> jest --runInBand --json --outputFile=/work/jest-results.json
+
+::save-state name=isPost::true
+PASS __test__/git-auth-helper.test.ts
+  git-auth-helper tests
+    ✓ configureAuth configures auth header (12 ms)
+    ✓ inject https://my-ghes-server.com as github server url (4 ms)
+    ✓ inject https://github.com as github server url (6 ms)
+    ✓ configureAuth configures auth header even when persist credentials false (5 ms)
+    ✓ configureAuth copies user known hosts (4 ms)
+    ✓ configureAuth registers basic credential as secret (3 ms)
+    ✓ sets SSH command env var when persist-credentials false (3 ms)
+    ✓ sets SSH command when persist-credentials true (6 ms)
+    ✓ writes explicit known hosts (7 ms)
+    ✓ writes SSH key and implicit known hosts (6 ms)
+    ✓ configureGlobalAuth configures URL insteadOf when SSH key not set (4 ms)
+    ✓ configureGlobalAuth copies global git config (4 ms)
+    ✓ configureGlobalAuth creates new git config when global does not exist (5 ms)
+    ✓ configureSubmoduleAuth configures submodules when persist credentials false and SSH key not set (2 ms)
+    ✓ configureSubmoduleAuth configures submodules when persist credentials false and SSH key set (3 ms)
+    ✓ configureSubmoduleAuth configures submodules when persist credentials true and SSH key not set (2 ms)
+    ✓ configureSubmoduleAuth configures submodules when persist credentials true and SSH key set (3 ms)
+    ✓ removeAuth removes SSH command (4 ms)
+    ✓ removeAuth removes token (4 ms)
+    ✓ removeGlobalConfig removes override (6 ms)
+
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+::group::Removing previously created refs, to avoid conflicts
+::endgroup::
+::group::Cleaning the repository
+::endgroup::
+PASS __test__/git-directory-helper.test.ts
+  git-directory-helper tests
+    ✓ cleans when clean true (3 ms)
+    ✓ checkout detach when not detached (1 ms)
+    ✓ does not checkout detach when already detached (2 ms)
+    ✓ does not clean when clean false (1 ms)
+    ✓ removes contents when clean fails (2 ms)
+    ✓ removes contents when different repository url (1 ms)
+    ✓ removes contents when no git directory (1 ms)
+    ✓ removes contents when reset fails (2 ms)
+    ✓ removes contents when undefined git command manager (4 ms)
+    ✓ removes local branches (1 ms)
+    ✓ cleans when submodule status is false (2 ms)
+    ✓ does not clean when submodule status is true (2 ms)
+    ✓ removes lock files (2 ms)
+    ✓ removes ancestor remote branch (1 ms)
+    ✓ removes descendant remote branch (2 ms)
+
+::debug::Getting git version
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:24:15)
+
+::debug::0
+::debug::2.18
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+  console.log
+    [ 'rev-parse', '--symbolic-full-name', '--branches' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:24:15)
+
+::debug::0
+::debug::
+::debug::stderr callback is: 
+::debug::errline callback is: 
+::debug::stdout callback is: 
+::debug::stdline callback is: refs/heads/foo,refs/heads/bar
+::debug::Getting git version
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:57:15)
+
+::debug::0
+::debug::2.18
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+  console.log
+    [ 'rev-parse', '--symbolic-full-name', '--branches' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:57:15)
+
+::debug::0
+::debug::
+::debug::stderr callback is: 
+::debug::errline callback is: error: refname 'tags/v1' is ambiguous
+::debug::stdout callback is: 
+::debug::stdline callback is: refs/heads/foo
+::debug::Getting git version
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::2.18
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+  console.log
+    [
+      '-c',
+      'protocol.version=2',
+      'fetch',
+      '--prune',
+      '--no-recurse-submodules',
+      '--filter=filterValue',
+      'origin',
+      'refspec1',
+      'refspec2'
+    ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::
+::debug::Getting git version
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::2.18
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+  console.log
+    [
+      '-c',
+      'protocol.version=2',
+      'fetch',
+      '--no-tags',
+      '--prune',
+      '--no-recurse-submodules',
+      '--filter=filterValue',
+      'origin',
+      'refspec1',
+      'refspec2'
+    ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::
+::debug::Getting git version
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::2.18
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+::debug::0
+::debug::
+  console.log
+    [
+      '-c',
+      'protocol.version=2',
+      'fetch',
+      '--no-tags',
+      '--prune',
+      '--no-recurse-submodules',
+      '--filter=filterValue',
+      '--depth=1',
+      'origin',
+      'refspec1',
+      'refspec2'
+    ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::Getting git version
+::debug::0
+::debug::2.18
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+::debug::0
+::debug::
+  console.log
+    [
+      '-c',
+      'protocol.version=2',
+      'fetch',
+      '--prune',
+      '--no-recurse-submodules',
+      '--filter=filterValue',
+      '--depth=1',
+      'origin',
+      'refspec1',
+      'refspec2'
+    ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::Getting git version
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::2.18
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+  console.log
+    [
+      '-c',
+      'protocol.version=2',
+      'fetch',
+      '--no-tags',
+      '--prune',
+      '--no-recurse-submodules',
+      '--progress',
+      '--filter=filterValue',
+      'origin',
+      'refspec1',
+      'refspec2'
+    ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::
+::debug::Getting git version
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::2.18
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+  console.log
+    [
+      '-c',
+      'protocol.version=2',
+      'fetch',
+      '--no-tags',
+      '--prune',
+      '--no-recurse-submodules',
+      '--progress',
+      '--filter=filterValue',
+      '--depth=42',
+      'origin',
+      'refspec1',
+      'refspec2'
+    ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::
+::debug::Getting git version
+  console.log
+    [ 'version' ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::2.18
+::debug::Set git useragent to: git/2.18 (github-actions-checkout)
+  console.log
+    [
+      '-c',
+      'protocol.version=2',
+      'fetch',
+      '--prune',
+      '--no-recurse-submodules',
+      '--progress',
+      '--filter=filterValue',
+      'origin',
+      'refspec1',
+      'refspec2'
+    ] [Function: stdout]
+
+      at Object.<anonymous> (__test__/git-command-manager.test.ts:97:15)
+
+::debug::0
+::debug::
+PASS __test__/git-command-manager.test.ts
+  git-auth-helper tests
+    ✓ branch list matches (54 ms)
+    ✓ ambiguous ref name output is captured (4 ms)
+  Test fetchDepth and fetchTags options
+    ✓ should call execGit with the correct arguments when fetchDepth is 0 and fetchTags is true (3 ms)
+    ✓ should call execGit with the correct arguments when fetchDepth is 0 and fetchTags is false (3 ms)
+    ✓ should call execGit with the correct arguments when fetchDepth is 1 and fetchTags is false (3 ms)
+    ✓ should call execGit with the correct arguments when fetchDepth is 1 and fetchTags is true (3 ms)
+    ✓ should call execGit with the correct arguments when showProgress is true (2 ms)
+    ✓ should call execGit with the correct arguments when fetchDepth is 42 and showProgress is true (3 ms)
+    ✓ should call execGit with the correct arguments when fetchTags is true and showProgress is true (3 ms)
+
+PASS __test__/ref-helper.test.ts
+  ref-helper tests
+    ✓ getCheckoutInfo requires git (1 ms)
+    ✓ getCheckoutInfo requires ref or commit
+    ✓ getCheckoutInfo sha only (1 ms)
+    ✓ getCheckoutInfo refs/heads/
+    ✓ getCheckoutInfo refs/pull/
+    ✓ getCheckoutInfo refs/tags/
+    ✓ getCheckoutInfo unqualified branch only
+    ✓ getCheckoutInfo unqualified tag only
+    ✓ getCheckoutInfo unqualified ref only, not a branch or tag
+    ✓ getRefSpec requires ref or commit (1 ms)
+    ✓ getRefSpec sha + refs/heads/
+    ✓ getRefSpec sha + refs/pull/
+    ✓ getRefSpec sha + refs/tags/
+    ✓ getRefSpec sha only
+    ✓ getRefSpec unqualified ref only (1 ms)
+    ✓ getRefSpec refs/heads/ only
+    ✓ getRefSpec refs/pull/ only
+    ✓ getRefSpec refs/tags/ only
+
+PASS __test__/input-helper.test.ts
+  input-helper tests
+    ✓ sets defaults (1 ms)
+    ✓ qualifies ref (1 ms)
+    ✓ requires qualified repo
+    ✓ roots path
+    ✓ sets ref to empty when explicit sha
+    ✓ sets sha to empty when explicit ref (1 ms)
+    ✓ sets workflow organization ID
+
+PASS __test__/retry-helper.test.ts
+  retry-helper tests
+    ✓ first attempt succeeds (1 ms)
+    ✓ second attempt succeeds (2 ms)
+    ✓ third attempt succeeds (6 ms)
+    ✓ all attempts fail succeeds (3 ms)
+
+PASS __test__/git-version.test.ts
+  git-version tests
+    ✓ basics (1 ms)
+    ✓ check minimum (1 ms)
+
+Test Suites: 7 passed, 7 total
+Tests:       75 passed, 75 total
+Snapshots:   0 total
+Time:        4.128 s
+Ran all test suites.
+Test results written to: ../jest-results.json
+PILOT_PHASE tests 0
+PILOT_JEST W1siX190ZXN0X18vZ2l0LWF1dGgtaGVscGVyLnRlc3QudHMiLCJnaXQtYXV0aC1oZWxwZXIgdGVzdHMgY29uZmlndXJlQXV0aCBjb25maWd1cmVzIGF1dGggaGVhZGVyIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtYXV0aC1oZWxwZXIudGVzdC50cyIsImdpdC1hdXRoLWhlbHBlciB0ZXN0cyBpbmplY3QgaHR0cHM6Ly9teS1naGVzLXNlcnZlci5jb20gYXMgZ2l0aHViIHNlcnZlciB1cmwiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIGluamVjdCBodHRwczovL2dpdGh1Yi5jb20gYXMgZ2l0aHViIHNlcnZlciB1cmwiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIGNvbmZpZ3VyZUF1dGggY29uZmlndXJlcyBhdXRoIGhlYWRlciBldmVuIHdoZW4gcGVyc2lzdCBjcmVkZW50aWFscyBmYWxzZSIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWF1dGgtaGVscGVyLnRlc3QudHMiLCJnaXQtYXV0aC1oZWxwZXIgdGVzdHMgY29uZmlndXJlQXV0aCBjb3BpZXMgdXNlciBrbm93biBob3N0cyIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWF1dGgtaGVscGVyLnRlc3QudHMiLCJnaXQtYXV0aC1oZWxwZXIgdGVzdHMgY29uZmlndXJlQXV0aCByZWdpc3RlcnMgYmFzaWMgY3JlZGVudGlhbCBhcyBzZWNyZXQiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIHNldHMgU1NIIGNvbW1hbmQgZW52IHZhciB3aGVuIHBlcnNpc3QtY3JlZGVudGlhbHMgZmFsc2UiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIHNldHMgU1NIIGNvbW1hbmQgd2hlbiBwZXJzaXN0LWNyZWRlbnRpYWxzIHRydWUiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIHdyaXRlcyBleHBsaWNpdCBrbm93biBob3N0cyIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWF1dGgtaGVscGVyLnRlc3QudHMiLCJnaXQtYXV0aC1oZWxwZXIgdGVzdHMgd3JpdGVzIFNTSCBrZXkgYW5kIGltcGxpY2l0IGtub3duIGhvc3RzIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtYXV0aC1oZWxwZXIudGVzdC50cyIsImdpdC1hdXRoLWhlbHBlciB0ZXN0cyBjb25maWd1cmVHbG9iYWxBdXRoIGNvbmZpZ3VyZXMgVVJMIGluc3RlYWRPZiB3aGVuIFNTSCBrZXkgbm90IHNldCIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWF1dGgtaGVscGVyLnRlc3QudHMiLCJnaXQtYXV0aC1oZWxwZXIgdGVzdHMgY29uZmlndXJlR2xvYmFsQXV0aCBjb3BpZXMgZ2xvYmFsIGdpdCBjb25maWciLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIGNvbmZpZ3VyZUdsb2JhbEF1dGggY3JlYXRlcyBuZXcgZ2l0IGNvbmZpZyB3aGVuIGdsb2JhbCBkb2VzIG5vdCBleGlzdCIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWF1dGgtaGVscGVyLnRlc3QudHMiLCJnaXQtYXV0aC1oZWxwZXIgdGVzdHMgY29uZmlndXJlU3VibW9kdWxlQXV0aCBjb25maWd1cmVzIHN1Ym1vZHVsZXMgd2hlbiBwZXJzaXN0IGNyZWRlbnRpYWxzIGZhbHNlIGFuZCBTU0gga2V5IG5vdCBzZXQiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIGNvbmZpZ3VyZVN1Ym1vZHVsZUF1dGggY29uZmlndXJlcyBzdWJtb2R1bGVzIHdoZW4gcGVyc2lzdCBjcmVkZW50aWFscyBmYWxzZSBhbmQgU1NIIGtleSBzZXQiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIGNvbmZpZ3VyZVN1Ym1vZHVsZUF1dGggY29uZmlndXJlcyBzdWJtb2R1bGVzIHdoZW4gcGVyc2lzdCBjcmVkZW50aWFscyB0cnVlIGFuZCBTU0gga2V5IG5vdCBzZXQiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIGNvbmZpZ3VyZVN1Ym1vZHVsZUF1dGggY29uZmlndXJlcyBzdWJtb2R1bGVzIHdoZW4gcGVyc2lzdCBjcmVkZW50aWFscyB0cnVlIGFuZCBTU0gga2V5IHNldCIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWF1dGgtaGVscGVyLnRlc3QudHMiLCJnaXQtYXV0aC1oZWxwZXIgdGVzdHMgcmVtb3ZlQXV0aCByZW1vdmVzIFNTSCBjb21tYW5kIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtYXV0aC1oZWxwZXIudGVzdC50cyIsImdpdC1hdXRoLWhlbHBlciB0ZXN0cyByZW1vdmVBdXRoIHJlbW92ZXMgdG9rZW4iLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1hdXRoLWhlbHBlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIHJlbW92ZUdsb2JhbENvbmZpZyByZW1vdmVzIG92ZXJyaWRlIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtZGlyZWN0b3J5LWhlbHBlci50ZXN0LnRzIiwiZ2l0LWRpcmVjdG9yeS1oZWxwZXIgdGVzdHMgY2xlYW5zIHdoZW4gY2xlYW4gdHJ1ZSIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWRpcmVjdG9yeS1oZWxwZXIudGVzdC50cyIsImdpdC1kaXJlY3RvcnktaGVscGVyIHRlc3RzIGNoZWNrb3V0IGRldGFjaCB3aGVuIG5vdCBkZXRhY2hlZCIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWRpcmVjdG9yeS1oZWxwZXIudGVzdC50cyIsImdpdC1kaXJlY3RvcnktaGVscGVyIHRlc3RzIGRvZXMgbm90IGNoZWNrb3V0IGRldGFjaCB3aGVuIGFscmVhZHkgZGV0YWNoZWQiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1kaXJlY3RvcnktaGVscGVyLnRlc3QudHMiLCJnaXQtZGlyZWN0b3J5LWhlbHBlciB0ZXN0cyBkb2VzIG5vdCBjbGVhbiB3aGVuIGNsZWFuIGZhbHNlIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtZGlyZWN0b3J5LWhlbHBlci50ZXN0LnRzIiwiZ2l0LWRpcmVjdG9yeS1oZWxwZXIgdGVzdHMgcmVtb3ZlcyBjb250ZW50cyB3aGVuIGNsZWFuIGZhaWxzIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtZGlyZWN0b3J5LWhlbHBlci50ZXN0LnRzIiwiZ2l0LWRpcmVjdG9yeS1oZWxwZXIgdGVzdHMgcmVtb3ZlcyBjb250ZW50cyB3aGVuIGRpZmZlcmVudCByZXBvc2l0b3J5IHVybCIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWRpcmVjdG9yeS1oZWxwZXIudGVzdC50cyIsImdpdC1kaXJlY3RvcnktaGVscGVyIHRlc3RzIHJlbW92ZXMgY29udGVudHMgd2hlbiBubyBnaXQgZGlyZWN0b3J5IiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtZGlyZWN0b3J5LWhlbHBlci50ZXN0LnRzIiwiZ2l0LWRpcmVjdG9yeS1oZWxwZXIgdGVzdHMgcmVtb3ZlcyBjb250ZW50cyB3aGVuIHJlc2V0IGZhaWxzIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtZGlyZWN0b3J5LWhlbHBlci50ZXN0LnRzIiwiZ2l0LWRpcmVjdG9yeS1oZWxwZXIgdGVzdHMgcmVtb3ZlcyBjb250ZW50cyB3aGVuIHVuZGVmaW5lZCBnaXQgY29tbWFuZCBtYW5hZ2VyIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtZGlyZWN0b3J5LWhlbHBlci50ZXN0LnRzIiwiZ2l0LWRpcmVjdG9yeS1oZWxwZXIgdGVzdHMgcmVtb3ZlcyBsb2NhbCBicmFuY2hlcyIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWRpcmVjdG9yeS1oZWxwZXIudGVzdC50cyIsImdpdC1kaXJlY3RvcnktaGVscGVyIHRlc3RzIGNsZWFucyB3aGVuIHN1Ym1vZHVsZSBzdGF0dXMgaXMgZmFsc2UiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1kaXJlY3RvcnktaGVscGVyLnRlc3QudHMiLCJnaXQtZGlyZWN0b3J5LWhlbHBlciB0ZXN0cyBkb2VzIG5vdCBjbGVhbiB3aGVuIHN1Ym1vZHVsZSBzdGF0dXMgaXMgdHJ1ZSIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWRpcmVjdG9yeS1oZWxwZXIudGVzdC50cyIsImdpdC1kaXJlY3RvcnktaGVscGVyIHRlc3RzIHJlbW92ZXMgbG9jayBmaWxlcyIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWRpcmVjdG9yeS1oZWxwZXIudGVzdC50cyIsImdpdC1kaXJlY3RvcnktaGVscGVyIHRlc3RzIHJlbW92ZXMgYW5jZXN0b3IgcmVtb3RlIGJyYW5jaCIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWRpcmVjdG9yeS1oZWxwZXIudGVzdC50cyIsImdpdC1kaXJlY3RvcnktaGVscGVyIHRlc3RzIHJlbW92ZXMgZGVzY2VuZGFudCByZW1vdGUgYnJhbmNoIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtY29tbWFuZC1tYW5hZ2VyLnRlc3QudHMiLCJnaXQtYXV0aC1oZWxwZXIgdGVzdHMgYnJhbmNoIGxpc3QgbWF0Y2hlcyIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWNvbW1hbmQtbWFuYWdlci50ZXN0LnRzIiwiZ2l0LWF1dGgtaGVscGVyIHRlc3RzIGFtYmlndW91cyByZWYgbmFtZSBvdXRwdXQgaXMgY2FwdHVyZWQiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1jb21tYW5kLW1hbmFnZXIudGVzdC50cyIsIlRlc3QgZmV0Y2hEZXB0aCBhbmQgZmV0Y2hUYWdzIG9wdGlvbnMgc2hvdWxkIGNhbGwgZXhlY0dpdCB3aXRoIHRoZSBjb3JyZWN0IGFyZ3VtZW50cyB3aGVuIGZldGNoRGVwdGggaXMgMCBhbmQgZmV0Y2hUYWdzIGlzIHRydWUiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1jb21tYW5kLW1hbmFnZXIudGVzdC50cyIsIlRlc3QgZmV0Y2hEZXB0aCBhbmQgZmV0Y2hUYWdzIG9wdGlvbnMgc2hvdWxkIGNhbGwgZXhlY0dpdCB3aXRoIHRoZSBjb3JyZWN0IGFyZ3VtZW50cyB3aGVuIGZldGNoRGVwdGggaXMgMCBhbmQgZmV0Y2hUYWdzIGlzIGZhbHNlIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtY29tbWFuZC1tYW5hZ2VyLnRlc3QudHMiLCJUZXN0IGZldGNoRGVwdGggYW5kIGZldGNoVGFncyBvcHRpb25zIHNob3VsZCBjYWxsIGV4ZWNHaXQgd2l0aCB0aGUgY29ycmVjdCBhcmd1bWVudHMgd2hlbiBmZXRjaERlcHRoIGlzIDEgYW5kIGZldGNoVGFncyBpcyBmYWxzZSIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWNvbW1hbmQtbWFuYWdlci50ZXN0LnRzIiwiVGVzdCBmZXRjaERlcHRoIGFuZCBmZXRjaFRhZ3Mgb3B0aW9ucyBzaG91bGQgY2FsbCBleGVjR2l0IHdpdGggdGhlIGNvcnJlY3QgYXJndW1lbnRzIHdoZW4gZmV0Y2hEZXB0aCBpcyAxIGFuZCBmZXRjaFRhZ3MgaXMgdHJ1ZSIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LWNvbW1hbmQtbWFuYWdlci50ZXN0LnRzIiwiVGVzdCBmZXRjaERlcHRoIGFuZCBmZXRjaFRhZ3Mgb3B0aW9ucyBzaG91bGQgY2FsbCBleGVjR2l0IHdpdGggdGhlIGNvcnJlY3QgYXJndW1lbnRzIHdoZW4gc2hvd1Byb2dyZXNzIGlzIHRydWUiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2dpdC1jb21tYW5kLW1hbmFnZXIudGVzdC50cyIsIlRlc3QgZmV0Y2hEZXB0aCBhbmQgZmV0Y2hUYWdzIG9wdGlvbnMgc2hvdWxkIGNhbGwgZXhlY0dpdCB3aXRoIHRoZSBjb3JyZWN0IGFyZ3VtZW50cyB3aGVuIGZldGNoRGVwdGggaXMgNDIgYW5kIHNob3dQcm9ncmVzcyBpcyB0cnVlIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9naXQtY29tbWFuZC1tYW5hZ2VyLnRlc3QudHMiLCJUZXN0IGZldGNoRGVwdGggYW5kIGZldGNoVGFncyBvcHRpb25zIHNob3VsZCBjYWxsIGV4ZWNHaXQgd2l0aCB0aGUgY29ycmVjdCBhcmd1bWVudHMgd2hlbiBmZXRjaFRhZ3MgaXMgdHJ1ZSBhbmQgc2hvd1Byb2dyZXNzIGlzIHRydWUiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL3JlZi1oZWxwZXIudGVzdC50cyIsInJlZi1oZWxwZXIgdGVzdHMgZ2V0Q2hlY2tvdXRJbmZvIHJlcXVpcmVzIGdpdCIsInBhc3NlZCJdLFsiX190ZXN0X18vcmVmLWhlbHBlci50ZXN0LnRzIiwicmVmLWhlbHBlciB0ZXN0cyBnZXRDaGVja291dEluZm8gcmVxdWlyZXMgcmVmIG9yIGNvbW1pdCIsInBhc3NlZCJdLFsiX190ZXN0X18vcmVmLWhlbHBlci50ZXN0LnRzIiwicmVmLWhlbHBlciB0ZXN0cyBnZXRDaGVja291dEluZm8gc2hhIG9ubHkiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL3JlZi1oZWxwZXIudGVzdC50cyIsInJlZi1oZWxwZXIgdGVzdHMgZ2V0Q2hlY2tvdXRJbmZvIHJlZnMvaGVhZHMvIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9yZWYtaGVscGVyLnRlc3QudHMiLCJyZWYtaGVscGVyIHRlc3RzIGdldENoZWNrb3V0SW5mbyByZWZzL3B1bGwvIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9yZWYtaGVscGVyLnRlc3QudHMiLCJyZWYtaGVscGVyIHRlc3RzIGdldENoZWNrb3V0SW5mbyByZWZzL3RhZ3MvIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9yZWYtaGVscGVyLnRlc3QudHMiLCJyZWYtaGVscGVyIHRlc3RzIGdldENoZWNrb3V0SW5mbyB1bnF1YWxpZmllZCBicmFuY2ggb25seSIsInBhc3NlZCJdLFsiX190ZXN0X18vcmVmLWhlbHBlci50ZXN0LnRzIiwicmVmLWhlbHBlciB0ZXN0cyBnZXRDaGVja291dEluZm8gdW5xdWFsaWZpZWQgdGFnIG9ubHkiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL3JlZi1oZWxwZXIudGVzdC50cyIsInJlZi1oZWxwZXIgdGVzdHMgZ2V0Q2hlY2tvdXRJbmZvIHVucXVhbGlmaWVkIHJlZiBvbmx5LCBub3QgYSBicmFuY2ggb3IgdGFnIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9yZWYtaGVscGVyLnRlc3QudHMiLCJyZWYtaGVscGVyIHRlc3RzIGdldFJlZlNwZWMgcmVxdWlyZXMgcmVmIG9yIGNvbW1pdCIsInBhc3NlZCJdLFsiX190ZXN0X18vcmVmLWhlbHBlci50ZXN0LnRzIiwicmVmLWhlbHBlciB0ZXN0cyBnZXRSZWZTcGVjIHNoYSArIHJlZnMvaGVhZHMvIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9yZWYtaGVscGVyLnRlc3QudHMiLCJyZWYtaGVscGVyIHRlc3RzIGdldFJlZlNwZWMgc2hhICsgcmVmcy9wdWxsLyIsInBhc3NlZCJdLFsiX190ZXN0X18vcmVmLWhlbHBlci50ZXN0LnRzIiwicmVmLWhlbHBlciB0ZXN0cyBnZXRSZWZTcGVjIHNoYSArIHJlZnMvdGFncy8iLCJwYXNzZWQiXSxbIl9fdGVzdF9fL3JlZi1oZWxwZXIudGVzdC50cyIsInJlZi1oZWxwZXIgdGVzdHMgZ2V0UmVmU3BlYyBzaGEgb25seSIsInBhc3NlZCJdLFsiX190ZXN0X18vcmVmLWhlbHBlci50ZXN0LnRzIiwicmVmLWhlbHBlciB0ZXN0cyBnZXRSZWZTcGVjIHVucXVhbGlmaWVkIHJlZiBvbmx5IiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9yZWYtaGVscGVyLnRlc3QudHMiLCJyZWYtaGVscGVyIHRlc3RzIGdldFJlZlNwZWMgcmVmcy9oZWFkcy8gb25seSIsInBhc3NlZCJdLFsiX190ZXN0X18vcmVmLWhlbHBlci50ZXN0LnRzIiwicmVmLWhlbHBlciB0ZXN0cyBnZXRSZWZTcGVjIHJlZnMvcHVsbC8gb25seSIsInBhc3NlZCJdLFsiX190ZXN0X18vcmVmLWhlbHBlci50ZXN0LnRzIiwicmVmLWhlbHBlciB0ZXN0cyBnZXRSZWZTcGVjIHJlZnMvdGFncy8gb25seSIsInBhc3NlZCJdLFsiX190ZXN0X18vaW5wdXQtaGVscGVyLnRlc3QudHMiLCJpbnB1dC1oZWxwZXIgdGVzdHMgc2V0cyBkZWZhdWx0cyIsInBhc3NlZCJdLFsiX190ZXN0X18vaW5wdXQtaGVscGVyLnRlc3QudHMiLCJpbnB1dC1oZWxwZXIgdGVzdHMgcXVhbGlmaWVzIHJlZiIsInBhc3NlZCJdLFsiX190ZXN0X18vaW5wdXQtaGVscGVyLnRlc3QudHMiLCJpbnB1dC1oZWxwZXIgdGVzdHMgcmVxdWlyZXMgcXVhbGlmaWVkIHJlcG8iLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2lucHV0LWhlbHBlci50ZXN0LnRzIiwiaW5wdXQtaGVscGVyIHRlc3RzIHJvb3RzIHBhdGgiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL2lucHV0LWhlbHBlci50ZXN0LnRzIiwiaW5wdXQtaGVscGVyIHRlc3RzIHNldHMgcmVmIHRvIGVtcHR5IHdoZW4gZXhwbGljaXQgc2hhIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9pbnB1dC1oZWxwZXIudGVzdC50cyIsImlucHV0LWhlbHBlciB0ZXN0cyBzZXRzIHNoYSB0byBlbXB0eSB3aGVuIGV4cGxpY2l0IHJlZiIsInBhc3NlZCJdLFsiX190ZXN0X18vaW5wdXQtaGVscGVyLnRlc3QudHMiLCJpbnB1dC1oZWxwZXIgdGVzdHMgc2V0cyB3b3JrZmxvdyBvcmdhbml6YXRpb24gSUQiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL3JldHJ5LWhlbHBlci50ZXN0LnRzIiwicmV0cnktaGVscGVyIHRlc3RzIGZpcnN0IGF0dGVtcHQgc3VjY2VlZHMiLCJwYXNzZWQiXSxbIl9fdGVzdF9fL3JldHJ5LWhlbHBlci50ZXN0LnRzIiwicmV0cnktaGVscGVyIHRlc3RzIHNlY29uZCBhdHRlbXB0IHN1Y2NlZWRzIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9yZXRyeS1oZWxwZXIudGVzdC50cyIsInJldHJ5LWhlbHBlciB0ZXN0cyB0aGlyZCBhdHRlbXB0IHN1Y2NlZWRzIiwicGFzc2VkIl0sWyJfX3Rlc3RfXy9yZXRyeS1oZWxwZXIudGVzdC50cyIsInJldHJ5LWhlbHBlciB0ZXN0cyBhbGwgYXR0ZW1wdHMgZmFpbCBzdWNjZWVkcyIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LXZlcnNpb24udGVzdC50cyIsImdpdC12ZXJzaW9uIHRlc3RzIGJhc2ljcyIsInBhc3NlZCJdLFsiX190ZXN0X18vZ2l0LXZlcnNpb24udGVzdC50cyIsImdpdC12ZXJzaW9uIHRlc3RzIGNoZWNrIG1pbmltdW0iLCJwYXNzZWQiXV0=
+PILOT_INSTALLED ["4.1.3"]

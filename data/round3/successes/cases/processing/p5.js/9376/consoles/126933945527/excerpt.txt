@@ -1,0 +1,7 @@
+2026-11-04T23:20:10.8764901Z 56284d504ec4c12d3fcda96d2e39fc246c3faf38
+2026-11-04T23:20:11.0558896Z 56284d504ec4c12d3fcda96d2e39fc246c3faf38
+2026-11-04T23:20:11.7784831Z ##[group]Run npm ci
+2026-11-04T23:20:23.5111569Z added 494 packages, and audited 495 packages in 12s
+2026-11-04T23:20:23.5428479Z ##[group]Run npm test -- --project=unit-tests
+2026-11-04T23:21:05.5641595Z        [33m[2m✓[22m[39m geometries added after filter do not have shader applied [33m 302[2mms[22m[39m
+2026-11-04T23:21:40.8613474Z [2m      Tests [22m [1m[32m2688 passed[39m[22m[2m | [22m[33m10 skipped[39m[2m | [22m[90m202 todo[39m[90m (2900)[39m

@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/louislam/uptime-kuma/pulls/7032/commits?per_page=100",
+  "collected_at": "2026-11-22T16:07:56.976146Z",
+  "http_status": 200,
+  "sha256": "159460e346b236c6eed3f7e8ea3f7d6bcc2c78342835c418c9a1cc14c85235d0",
+  "size_bytes": 14510,
+  "server_date": "Sun, 22 Nov 2026 16:07:56 GMT",
+  "etag": "W/\"75eda33b50da6317e30df70a246377c4dc5a4c5edcd78c5b2dd6937a9b82a68a\"",
+  "rate_limit_remaining": "11",
+  "rate_limit_reset": "1795367111",
+  "retry_after": null
+}

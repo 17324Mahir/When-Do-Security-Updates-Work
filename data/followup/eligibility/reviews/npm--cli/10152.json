@@ -1,0 +1,26 @@
+{
+  "repo": "npm/cli",
+  "pr": 10152,
+  "created_at": "2026-10-21T18:56:47Z",
+  "title": "deps: update bin-links, promise-spawn, and pacote",
+  "base_sha": "ae98c62586b6fea44114f72e249e246a2981de70",
+  "candidate_sha": "5fe6490a9a2a21034d4f09549542ea299fe89ed2",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "@npmcli/promise-spawn",
+        "bin-links",
+        "pacote"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

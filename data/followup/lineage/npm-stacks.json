@@ -1,0 +1,267 @@
+[
+  {
+    "repo": "npm/cli",
+    "pr": 10076,
+    "created_at": "2026-10-05T09:45:14Z",
+    "base_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+    "candidate_sha": "7cb20865c5c7c7c22c898ef61bbfb3fe16668386",
+    "source_branch_tip_at_opening": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+    "force_push": true,
+    "earliest_force_push": {
+      "__typename": "HeadRefForcePushedEvent",
+      "createdAt": "2026-10-05T12:01:12Z",
+      "beforeCommit": {
+        "oid": "7cb20865c5c7c7c22c898ef61bbfb3fe16668386",
+        "authoredDate": "2026-10-05T09:44:53Z",
+        "committedDate": "2026-10-05T09:44:53Z"
+      },
+      "afterCommit": {
+        "oid": "ff6e06c6f9f1f0a1a591d12321269ebe233e98f1",
+        "authoredDate": "2026-10-05T11:57:06Z",
+        "committedDate": "2026-10-05T11:57:06Z"
+      }
+    },
+    "initial_stack": [
+      {
+        "sha": "7cb20865c5c7c7c22c898ef61bbfb3fe16668386",
+        "committer_date": "2026-10-05T09:44:53Z",
+        "title": "deps: update vulnerable transitive dependencies"
+      }
+    ],
+    "first_review_source_revision": null,
+    "tip_commit_to_open_seconds": 21,
+    "source_evidence": [
+      "data/followup/lineage/npm-stacks/10076-timeline.json.gz",
+      "data/followup/lineage/npm-stacks/10076-opening-comparison/receipt.json",
+      "data/followup/lineage/npm-stacks/10076-base-branch-at-opening/receipt.json"
+    ],
+    "opening_identity_basis": "Source reconstruction from contiguous pre-opening stack ending at first pre-force tip or original visible head. Target branch tip matched the stack parent. No direct opened-event snapshot in the sampled GH Archive hours."
+  },
+  {
+    "repo": "npm/cli",
+    "pr": 10079,
+    "created_at": "2026-10-05T10:24:59Z",
+    "base_sha": "b317f16c80df02ea3628cfa77170d5ae9b59720c",
+    "candidate_sha": "aa12ac07a9b6a07b6f698d1350b7e2677ac34bbe",
+    "source_branch_tip_at_opening": "b317f16c80df02ea3628cfa77170d5ae9b59720c",
+    "force_push": false,
+    "earliest_force_push": null,
+    "initial_stack": [
+      {
+        "sha": "adad982b039458d762cabeae8da62bbfd1f2e669",
+        "committer_date": "2026-10-05T10:14:01Z",
+        "title": "deps: brace-expansion@5.0.12"
+      },
+      {
+        "sha": "b8c5cc8b5106511c69d35cd2b35fbf905b6126a2",
+        "committer_date": "2026-10-05T10:14:04Z",
+        "title": "deps: ip-address@10.7.3"
+      },
+      {
+        "sha": "aa12ac07a9b6a07b6f698d1350b7e2677ac34bbe",
+        "committer_date": "2026-10-05T10:14:06Z",
+        "title": "deps: postcss-selector-parser@7.1.6"
+      }
+    ],
+    "first_review_source_revision": null,
+    "tip_commit_to_open_seconds": 653,
+    "source_evidence": [
+      "data/followup/lineage/npm-stacks/10079-timeline.json.gz",
+      "data/followup/lineage/npm-stacks/10079-opening-comparison/receipt.json",
+      "data/followup/lineage/npm-stacks/10079-base-branch-at-opening/receipt.json"
+    ],
+    "opening_identity_basis": "Source reconstruction from contiguous pre-opening stack ending at first pre-force tip or original visible head. Target branch tip matched the stack parent. No direct opened-event snapshot in the sampled GH Archive hours."
+  },
+  {
+    "repo": "npm/cli",
+    "pr": 10080,
+    "created_at": "2026-10-05T12:00:56Z",
+    "base_sha": "b317f16c80df02ea3628cfa77170d5ae9b59720c",
+    "candidate_sha": "c6618c55ef19a0a8c20e527981ac6d7a2c9c87d9",
+    "source_branch_tip_at_opening": "b317f16c80df02ea3628cfa77170d5ae9b59720c",
+    "force_push": false,
+    "earliest_force_push": null,
+    "initial_stack": [
+      {
+        "sha": "4cd27257d5515d7e6108c6ea5b457febaa5cf772",
+        "committer_date": "2026-10-05T11:57:50Z",
+        "title": "deps: brace-expansion@5.0.12"
+      },
+      {
+        "sha": "91ed1e8bdd2f93528ff14533a5d3a3d6b2f33674",
+        "committer_date": "2026-10-05T11:57:53Z",
+        "title": "deps: ip-address@10.7.3"
+      },
+      {
+        "sha": "c6618c55ef19a0a8c20e527981ac6d7a2c9c87d9",
+        "committer_date": "2026-10-05T11:57:56Z",
+        "title": "deps: undici@6.29.0"
+      }
+    ],
+    "first_review_source_revision": null,
+    "tip_commit_to_open_seconds": 180,
+    "source_evidence": [
+      "data/followup/lineage/npm-stacks/10080-timeline.json.gz",
+      "data/followup/lineage/npm-stacks/10080-opening-comparison/receipt.json",
+      "data/followup/lineage/npm-stacks/10080-base-branch-at-opening/receipt.json"
+    ],
+    "opening_identity_basis": "Source reconstruction from contiguous pre-opening stack ending at first pre-force tip or original visible head. Target branch tip matched the stack parent. No direct opened-event snapshot in the sampled GH Archive hours."
+  },
+  {
+    "repo": "npm/cli",
+    "pr": 10088,
+    "created_at": "2026-10-06T20:10:59Z",
+    "base_sha": "b317f16c80df02ea3628cfa77170d5ae9b59720c",
+    "candidate_sha": "3f1db73cce85025a3c24674980cdab7495ca65a6",
+    "source_branch_tip_at_opening": "b317f16c80df02ea3628cfa77170d5ae9b59720c",
+    "force_push": false,
+    "earliest_force_push": null,
+    "initial_stack": [
+      {
+        "sha": "f968700228524279c7946b86e3c6323b5ba105a2",
+        "committer_date": "2026-10-06T19:46:07Z",
+        "title": "deps: brace-expansion@5.0.12"
+      },
+      {
+        "sha": "1b292babc542eb7a55bd0f65124c3b1452848b20",
+        "committer_date": "2026-10-06T19:46:15Z",
+        "title": "deps: ip-address@10.7.2"
+      },
+      {
+        "sha": "6ece1d4a031920067f27801085e3bdbb11095750",
+        "committer_date": "2026-10-06T19:46:19Z",
+        "title": "deps: postcss-selector-parser@7.1.6"
+      },
+      {
+        "sha": "e3c13b9611edeed06cc4d1e10ee855a3c44c05db",
+        "committer_date": "2026-10-06T19:46:24Z",
+        "title": "deps: undici@6.29.0"
+      },
+      {
+        "sha": "3f1db73cce85025a3c24674980cdab7495ca65a6",
+        "committer_date": "2026-10-06T20:09:05Z",
+        "title": "deps: http-cache-semantics@4.3.0"
+      }
+    ],
+    "first_review_source_revision": {
+      "commit_id": "3f1db73cce85025a3c24674980cdab7495ca65a6",
+      "submitted_at": "2026-10-06T20:22:17Z"
+    },
+    "tip_commit_to_open_seconds": 114,
+    "source_evidence": [
+      "data/followup/lineage/npm-stacks/10088-timeline.json.gz",
+      "data/followup/lineage/npm-stacks/10088-opening-comparison/receipt.json",
+      "data/followup/lineage/npm-stacks/10088-base-branch-at-opening/receipt.json"
+    ],
+    "opening_identity_basis": "Source reconstruction from contiguous pre-opening stack ending at first pre-force tip or original visible head. Target branch tip matched the stack parent. No direct opened-event snapshot in the sampled GH Archive hours."
+  },
+  {
+    "repo": "npm/cli",
+    "pr": 10089,
+    "created_at": "2026-10-06T20:51:34Z",
+    "base_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+    "candidate_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+    "source_branch_tip_at_opening": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+    "force_push": false,
+    "earliest_force_push": null,
+    "initial_stack": [
+      {
+        "sha": "250622d6fcc74196340a8a14f98b3389a35ab3cb",
+        "committer_date": "2026-10-06T20:48:40Z",
+        "title": "deps: brace-expansion@5.0.12"
+      },
+      {
+        "sha": "030646957c31fdc0bea8430aabbbdc40cdf1f13a",
+        "committer_date": "2026-10-06T20:48:48Z",
+        "title": "deps: ip-address@10.7.2"
+      },
+      {
+        "sha": "981f824e32f2f1524c1257bc443d5c8351f90aaf",
+        "committer_date": "2026-10-06T20:48:52Z",
+        "title": "deps: postcss-selector-parser@7.1.6"
+      },
+      {
+        "sha": "24d6a27ebc97a50039797130ed76077b0f32c848",
+        "committer_date": "2026-10-06T20:48:57Z",
+        "title": "deps: undici@6.29.0"
+      },
+      {
+        "sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "committer_date": "2026-10-06T20:49:18Z",
+        "title": "deps: http-cache-semantics@4.3.0"
+      }
+    ],
+    "first_review_source_revision": {
+      "commit_id": "cc3287cd70c43229ea881a2282f2479826c21280",
+      "submitted_at": "2026-10-06T21:00:32Z"
+    },
+    "tip_commit_to_open_seconds": 136,
+    "source_evidence": [
+      "data/followup/lineage/npm-stacks/10089-timeline.json.gz",
+      "data/followup/lineage/npm-stacks/10089-opening-comparison/receipt.json",
+      "data/followup/lineage/npm-stacks/10089-base-branch-at-opening/receipt.json"
+    ],
+    "opening_identity_basis": "Source reconstruction from contiguous pre-opening stack ending at first pre-force tip or original visible head. Target branch tip matched the stack parent. No direct opened-event snapshot in the sampled GH Archive hours."
+  },
+  {
+    "repo": "npm/cli",
+    "pr": 10174,
+    "created_at": "2026-10-27T18:53:28Z",
+    "base_sha": "519e0847b0e923bb7446c9537305e64d14276cb8",
+    "candidate_sha": "71d352e31c84fb8d26015ff524846de94bd758cb",
+    "source_branch_tip_at_opening": "519e0847b0e923bb7446c9537305e64d14276cb8",
+    "force_push": true,
+    "earliest_force_push": {
+      "__typename": "HeadRefForcePushedEvent",
+      "createdAt": "2026-11-05T00:09:24Z",
+      "beforeCommit": {
+        "oid": "71d352e31c84fb8d26015ff524846de94bd758cb",
+        "authoredDate": "2026-10-27T18:44:16Z",
+        "committedDate": "2026-10-27T18:44:16Z"
+      },
+      "afterCommit": {
+        "oid": "72dc6f60b86c545c4c632d15b008495539ad2a60",
+        "authoredDate": "2026-10-27T18:44:16Z",
+        "committedDate": "2026-11-05T00:09:16Z"
+      }
+    },
+    "initial_stack": [
+      {
+        "sha": "b3dabc855f2969c06847cc0918a61051871d50f9",
+        "committer_date": "2026-10-27T18:44:11Z",
+        "title": "deps: update brace-expansion to 2.1.7"
+      },
+      {
+        "sha": "1caf21306a118395a0b2bae78cabff5a995af70d",
+        "committer_date": "2026-10-27T18:44:12Z",
+        "title": "deps: update http-cache-semantics to 4.3.0"
+      },
+      {
+        "sha": "397826836d6a386b2bd218ef57541fbeab3406cf",
+        "committer_date": "2026-10-27T18:44:13Z",
+        "title": "deps: update ip-address to 10.7.5"
+      },
+      {
+        "sha": "cef78b23ca6d8ca7ff4a31765c4981628f27e10b",
+        "committer_date": "2026-10-27T18:44:15Z",
+        "title": "deps: update picomatch to 4.0.7"
+      },
+      {
+        "sha": "71d352e31c84fb8d26015ff524846de94bd758cb",
+        "committer_date": "2026-10-27T18:44:16Z",
+        "title": "deps: update postcss-selector-parser to 7.1.7"
+      }
+    ],
+    "first_review_source_revision": {
+      "commit_id": "72dc6f60b86c545c4c632d15b008495539ad2a60",
+      "submitted_at": "2026-11-06T16:39:06Z"
+    },
+    "tip_commit_to_open_seconds": 552,
+    "source_evidence": [
+      "data/followup/lineage/npm-stacks/10174-timeline.json.gz",
+      "data/followup/lineage/npm-stacks/10174-opening-comparison/receipt.json",
+      "data/followup/lineage/npm-stacks/10174-base-branch-at-opening/receipt.json"
+    ],
+    "opening_identity_basis": "Source reconstruction from contiguous pre-opening stack ending at first pre-force tip or original visible head. Target branch tip matched the stack parent. No direct opened-event snapshot in the sampled GH Archive hours."
+  }
+]

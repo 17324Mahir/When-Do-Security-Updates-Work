@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mozilla/pdf.js/commit/d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e.json",
+  "collected_at": "2026-11-22T17:17:44.780678Z",
+  "http_status": 200,
+  "sha256": "7661c0c0bf2af23b2f24d019b3f686dcd108aa17198db19a647d13994cdaa7d3",
+  "size_bytes": 3736,
+  "server_date": "Sun, 22 Nov 2026 17:17:44 GMT",
+  "etag": "W/\"7661c0c0bf2af23b2f24d019b3f686dc\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

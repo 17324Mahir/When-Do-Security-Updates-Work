@@ -1,0 +1,70 @@
+[
+  {
+    "head": "221b049e0b9bdec67cbc59a8e13aaaa3505bdf0f",
+    "parents": [
+      "e2e11f72cb7229211cda7da1284b96835be35d95"
+    ],
+    "base": "e2e11f72cb7229211cda7da1284b96835be35d95",
+    "committed_at": "2024-07-06T21:09:29+00:00",
+    "before": {
+      "package-lock.json": "35ce5b4704542ae42d73da13a66d1e34b98f2cb6",
+      "package.json": "1baf20cb677a75f2fae7dc1519c738f3273bf812"
+    },
+    "after": {
+      "package-lock.json": "dea0fb6ef2ec203b7ecd1c276021cd07269cd2c0",
+      "package.json": "f168420b5eae34e78683957c34077cf77061af62"
+    },
+    "message": "(maint) bump npm dependencies"
+  },
+  {
+    "head": "366a8bd012f33a8f56edfceb9f244fa1f672732f",
+    "parents": [
+      "b1fd7cdfba0efa84321e341652ff5c4ae21cc074"
+    ],
+    "base": "b1fd7cdfba0efa84321e341652ff5c4ae21cc074",
+    "committed_at": "2024-07-06T21:09:29+00:00",
+    "before": {
+      "package-lock.json": "dea0fb6ef2ec203b7ecd1c276021cd07269cd2c0",
+      "package.json": "f168420b5eae34e78683957c34077cf77061af62"
+    },
+    "after": {
+      "package-lock.json": "4ff2b57c3219d80266d71a1bcd2b1481fcb7a211",
+      "package.json": "dbcd185faf921bc6fbb82ccae613a04ad4de844f"
+    },
+    "message": "(maintainer) bump version 11.9.0 => 11.10.0"
+  },
+  {
+    "head": "40883e19c506f8de50199129d25d2e3d3afa5f4d",
+    "parents": [
+      "a667cdef0dba0c637e523c006d7f6b2950a88d58"
+    ],
+    "base": "a667cdef0dba0c637e523c006d7f6b2950a88d58",
+    "committed_at": "2024-12-14T16:21:43+00:00",
+    "before": {
+      "package-lock.json": "4ff2b57c3219d80266d71a1bcd2b1481fcb7a211",
+      "package.json": "dbcd185faf921bc6fbb82ccae613a04ad4de844f"
+    },
+    "after": {
+      "package-lock.json": "0c6af9435dfd29482006415933bedcb3d1bdc92e",
+      "package.json": "6eebd1cf7672a239c2bf6085fe894325ef9656f8"
+    },
+    "message": "(release) version 11.11.0 with npm bumps (#4185)\n\n* bump verison to 11.11.0\r\n* bump deps\r\n* more deps\r\n* bump del"
+  },
+  {
+    "head": "048ba65758e963a59a935635ffabc99b875bbe15",
+    "parents": [
+      "c5b6ad51f39e97c2331a7fad943a907eaa3bb50a"
+    ],
+    "base": "c5b6ad51f39e97c2331a7fad943a907eaa3bb50a",
+    "committed_at": "2024-12-25T17:51:49+00:00",
+    "before": {
+      "package-lock.json": "0c6af9435dfd29482006415933bedcb3d1bdc92e",
+      "package.json": "6eebd1cf7672a239c2bf6085fe894325ef9656f8"
+    },
+    "after": {
+      "package-lock.json": "6a1e9e09c0551397bd3e19b5313c6e2ad40cd661",
+      "package.json": "61236936b6441c97dc45a2d397b069ba211e871c"
+    },
+    "message": "bump versions to 11.11.1"
+  }
+]

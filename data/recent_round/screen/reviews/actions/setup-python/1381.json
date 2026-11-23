@@ -1,0 +1,130 @@
+{
+  "data": {
+    "repo": "actions/setup-python",
+    "pr": 1381,
+    "pr_url": "https://github.com/actions/setup-python/pull/1381",
+    "title": "fix(security): patch dependencies and rebuild action bundles",
+    "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb",
+    "merged": false,
+    "merge_sha": "e7bddf66c90777edc935906788454298a5352e8f",
+    "state": "open",
+    "files": [
+      ".lsf-source/deepmerge-4.3.1-lsf-prototype-v1.repair.json",
+      ".lsf-source/deepmerge-4.3.1-lsf-prototype-v1.source.json",
+      ".lsf-source/deepmerge-4.3.1-lsf-prototype-v1.tar",
+      ".lsf-source/verify-installed-deepmerge.mjs",
+      "dist/cache-save/index.js",
+      "dist/setup/index.js",
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 8,
+    "runs": [
+      {
+        "id": 41085378956,
+        "name": "Basic validation",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378956",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085379077,
+        "name": "Licensed",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085379077",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378749,
+        "name": "Check dist/",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378749",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378705,
+        "name": "CodeQL analysis",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378705",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378117,
+        "name": "Validate Python e2e freethread",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378117",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378235,
+        "name": "e2e tests",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378235",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378122,
+        "name": "e2e-cache",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378122",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378058,
+        "name": "e2e-cache freethread",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378058",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378057,
+        "name": "Validate GraalPy e2e",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378057",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378120,
+        "name": "Validate PyPy e2e",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378120",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      },
+      {
+        "id": 41085378196,
+        "name": "Validate Python e2e",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/setup-python/actions/runs/41085378196",
+        "head_sha": "14de4ddb02861c1e098a1a260a2de7a6b45b68fb"
+      }
+    ],
+    "run_count": 11
+  },
+  "projection_sha256": "1c329acd96d8bf364bec1f315285208c015c42fcb478db866b64803736aa74f6",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/actions/setup-python/pulls/1381",
+      "sha256": "084aaefaf885158caeedd22e491f82ae88c3d0b29aa271b244ea10d68a8e988f"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/setup-python/pulls/1381/files?per_page=100",
+      "sha256": "92172f09e94c0070b3d66ae8861527d9bb575a6d230682fae76f402fb9e4c907"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/setup-python/actions/runs?head_sha=14de4ddb02861c1e098a1a260a2de7a6b45b68fb&per_page=100",
+      "sha256": "154d4cdd5507c95ee2db60cfab5679ac867c283ef9a9944190991bb40f2024e9"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:05.634964Z"
+}

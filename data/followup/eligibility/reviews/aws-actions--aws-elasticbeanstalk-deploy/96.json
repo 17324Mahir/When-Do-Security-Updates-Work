@@ -1,0 +1,50 @@
+{
+  "repo": "aws-actions/aws-elasticbeanstalk-deploy",
+  "pr": 96,
+  "created_at": "2026-10-07T18:59:35Z",
+  "title": "fix(deps): remove sprintf-js to resolve Dependabot alert #57",
+  "base_sha": "ae0309e591488ebfe1a2ea2f2d7aed26f46a5ed5",
+  "candidate_sha": "9bc3c06f09ac2a727aaeb41bd54a043c1200c5ab",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "sprintf-js": {
+          "before": [
+            {
+              "version": "1.0.3",
+              "slot": "node_modules/sprintf-js",
+              "path": [
+                "aws-elasticbeanstalk-deploy@0.1.0",
+                "ts-jest@29.4.6",
+                "@jest/transform@29.7.0",
+                "babel-plugin-istanbul@6.1.1",
+                "@istanbuljs/load-nyc-config@1.1.0",
+                "js-yaml@3.15.2",
+                "argparse@1.0.10",
+                "sprintf-js@1.0.3"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-hp3w-g68c-fv3c"
+              ]
+            }
+          ],
+          "after": {}
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "argparse",
+        "sprintf-js"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

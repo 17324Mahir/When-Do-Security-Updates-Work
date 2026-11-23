@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/markedjs/marked/05cbf5f0f35cfd9668340a0b24f6d43371a46281/package-lock.json",
+  "collected_at": "2026-11-22T16:02:43.560090Z",
+  "http_status": 200,
+  "sha256": "3917e6d8a851548a14da968badb79e5945d6b4d2c9a59f3dd75d021fac1ab217",
+  "size_bytes": 365226,
+  "server_date": "Sun, 22 Nov 2026 16:02:43 GMT",
+  "etag": "\"606f6ddb82f009ed0977a1aa8ab271daf867cbd7e919b417f57f68d5656588ee\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

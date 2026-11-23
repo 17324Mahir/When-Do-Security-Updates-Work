@@ -1,0 +1,5512 @@
+{
+  "baseline": {
+    "revision": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+    "tree": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4",
+    "run_heads": {
+      "e9f182ab8b45f7e2e87da4076e62376e99d7df54": "exact",
+      "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d": "pr_head_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 36756679730,
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "name": "Release",
+        "event": "push",
+        "workflow_id": 23065138,
+        "path": ".github/workflows/release.yml",
+        "head_branch": "release/v11",
+        "conclusion": "failure",
+        "html_url": "https://github.com/npm/cli/actions/runs/36756679730"
+      },
+      {
+        "id": 36756678568,
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "name": "CI - @npmcli/config",
+        "event": "push",
+        "workflow_id": 39148253,
+        "path": ".github/workflows/ci-npmcli-config.yml",
+        "head_branch": "release/v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/36756678568"
+      },
+      {
+        "id": 36756678591,
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "name": "CodeQL",
+        "event": "push",
+        "workflow_id": 5374061,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "release/v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/36756678591"
+      },
+      {
+        "id": 36756678607,
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "name": "CI",
+        "event": "push",
+        "workflow_id": 114037,
+        "path": ".github/workflows/ci.yml",
+        "head_branch": "release/v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/36756678607"
+      },
+      {
+        "id": 36756679539,
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "name": "Backport",
+        "event": "pull_request_target",
+        "workflow_id": 260365942,
+        "path": ".github/workflows/backport.yml",
+        "head_branch": "release-please--branches--release/v11",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/npm/cli/actions/runs/36756679539"
+      },
+      {
+        "id": 36750403215,
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "name": "CI",
+        "event": "pull_request",
+        "workflow_id": 114037,
+        "path": ".github/workflows/ci.yml",
+        "head_branch": "release-please--branches--release/v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/36750403215"
+      },
+      {
+        "id": 36750403310,
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "name": "Pull Request",
+        "event": "pull_request",
+        "workflow_id": 34909752,
+        "path": ".github/workflows/pull-request.yml",
+        "head_branch": "release-please--branches--release/v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/36750403310"
+      },
+      {
+        "id": 36750403212,
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "name": "CodeQL",
+        "event": "pull_request",
+        "workflow_id": 5374061,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "release-please--branches--release/v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/36750403212"
+      },
+      {
+        "id": 36750403240,
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "name": "CI - @npmcli/config",
+        "event": "pull_request",
+        "workflow_id": 39148253,
+        "path": ".github/workflows/ci-npmcli-config.yml",
+        "head_branch": "release-please--branches--release/v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/36750403240"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 110028585934,
+        "name": "Release",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "Release",
+        "workflow_id": 23065138,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 36756679730,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "failure",
+        "url": "https://github.com/npm/cli/actions/runs/36756679730/job/110028585934",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Release Please",
+            "failure"
+          ],
+          [
+            "Create Release Manager Comment Text",
+            "skipped"
+          ],
+          [
+            "Find Release Manager Comment",
+            "skipped"
+          ],
+          [
+            "Create Release Manager Comment",
+            "skipped"
+          ],
+          [
+            "Update Release Manager Comment",
+            "skipped"
+          ],
+          [
+            "Create Check",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "skipped"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110029839437,
+        "name": "Release Integration",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "Release",
+        "workflow_id": 23065138,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 36756679730,
+        "event": "push",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029839437",
+        "steps": []
+      },
+      {
+        "id": 110029839499,
+        "name": "Post Release - Release",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "Release",
+        "workflow_id": 23065138,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 36756679730,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029839499",
+        "steps": []
+      },
+      {
+        "id": 110029839623,
+        "name": "Update - Release",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "Release",
+        "workflow_id": 23065138,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 36756679730,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029839623",
+        "steps": []
+      },
+      {
+        "id": 110029840195,
+        "name": "CI - Release",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "Release",
+        "workflow_id": 23065138,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 36756679730,
+        "event": "push",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029840195",
+        "steps": []
+      },
+      {
+        "id": 110029841224,
+        "name": "Post Release Integration - Release",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "Release",
+        "workflow_id": 23065138,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 36756679730,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029841224",
+        "steps": []
+      },
+      {
+        "id": 110029844133,
+        "name": "Post CI - Release",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "Release",
+        "workflow_id": 23065138,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 36756679730,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/36756679730/job/110029844133",
+        "steps": []
+      },
+      {
+        "id": 110028582267,
+        "name": "Lint",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582267",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Lint",
+            "success"
+          ],
+          [
+            "Post Lint",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582455,
+        "name": "Test - macOS - 22.9.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582455",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582508,
+        "name": "Test - macOS - 22.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582508",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582522,
+        "name": "Test - Windows - 22.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582522",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582691,
+        "name": "Test - Windows - 20.17.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582691",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582980,
+        "name": "Test - macOS - 20.17.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028582980",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028583032,
+        "name": "Test - Linux - 20.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583032",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028583057,
+        "name": "Test - Linux - 22.9.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583057",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028583079,
+        "name": "Test - macOS - 20.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583079",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028583107,
+        "name": "Test - Windows - 20.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583107",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028583207,
+        "name": "Test - Linux - 20.17.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583207",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028583215,
+        "name": "Test - Linux - 22.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583215",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028583295,
+        "name": "Test - Windows - 22.9.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36756678568,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678568/job/110028583295",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028581994,
+        "name": "Publish Dry-Run",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028581994",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Create Check",
+            "skipped"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Publish Dry-Run",
+            "success"
+          ],
+          [
+            "Conclude Check",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582373,
+        "name": "Lint",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582373",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Lint",
+            "success"
+          ],
+          [
+            "Post Lint",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582399,
+        "name": "Windows Shims Tests",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582399",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Setup WSL",
+            "success"
+          ],
+          [
+            "Setup Cygwin",
+            "success"
+          ],
+          [
+            "Run Windows Shims Tests",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582401,
+        "name": "Smoke Tests",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582401",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Create Check",
+            "skipped"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Smoke Tests",
+            "success"
+          ],
+          [
+            "Conclude Check",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582487,
+        "name": "Test - macOS - 20.17.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582487",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582701,
+        "name": "Test - Linux - 20.17.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582701",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582740,
+        "name": "Test - macOS - 22.9.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582740",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582749,
+        "name": "Test - macOS - 20.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582749",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582782,
+        "name": "Test - Linux - 22.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582782",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582786,
+        "name": "Test - Windows - 22.9.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582786",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582792,
+        "name": "Test - Windows - 22.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582792",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582810,
+        "name": "Test - macOS - 22.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582810",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582853,
+        "name": "Test - Windows - 20.17.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582853",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582882,
+        "name": "Test - Windows - 20.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582882",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582885,
+        "name": "Test - Linux - 22.9.0",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582885",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028582921,
+        "name": "Check Licenses",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582921",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Check Licenses",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028583145,
+        "name": "Test - Linux - 20.x",
+        "head_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36756678607,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028583145",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110028590758,
+        "name": "Backport (Test)",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "Backport",
+        "workflow_id": 260365942,
+        "workflow_path": ".github/workflows/backport.yml",
+        "run_id": 36756679539,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/36756679539/job/110028590758",
+        "steps": []
+      },
+      {
+        "id": 110028632536,
+        "name": "Backport",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "Backport",
+        "workflow_id": 260365942,
+        "workflow_path": ".github/workflows/backport.yml",
+        "run_id": 36756679539,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/36756679539/job/110028632536",
+        "steps": []
+      },
+      {
+        "id": 110007780577,
+        "name": "Publish Dry-Run",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007780577",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Create Check",
+            "skipped"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Publish Dry-Run",
+            "success"
+          ],
+          [
+            "Conclude Check",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007780851,
+        "name": "Windows Shims Tests",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007780851",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Setup WSL",
+            "success"
+          ],
+          [
+            "Setup Cygwin",
+            "success"
+          ],
+          [
+            "Run Windows Shims Tests",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007780864,
+        "name": "Test - Windows - 22.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007780864",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007780867,
+        "name": "Test - Linux - 22.9.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007780867",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007780872,
+        "name": "Lint",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007780872",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Lint",
+            "success"
+          ],
+          [
+            "Post Lint",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007780931,
+        "name": "Test - Windows - 20.17.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007780931",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007780940,
+        "name": "Smoke Tests",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007780940",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Create Check",
+            "skipped"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Smoke Tests",
+            "success"
+          ],
+          [
+            "Conclude Check",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781095,
+        "name": "Check Licenses",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781095",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Check Licenses",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781114,
+        "name": "Test - macOS - 20.17.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781114",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781144,
+        "name": "Test - Linux - 22.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781144",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781178,
+        "name": "Test - Linux - 20.17.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781178",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781216,
+        "name": "Test - Windows - 20.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781216",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781240,
+        "name": "Test - Windows - 22.9.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781240",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781266,
+        "name": "Test - Linux - 20.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781266",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781329,
+        "name": "Test - macOS - 22.9.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781329",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781427,
+        "name": "Test - macOS - 22.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781427",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007781740,
+        "name": "Test - macOS - 20.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 36750403215,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403215/job/110007781740",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007786220,
+        "name": "Lint Commits",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "Pull Request",
+        "workflow_id": 34909752,
+        "workflow_path": ".github/workflows/pull-request.yml",
+        "run_id": 36750403310,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403310/job/110007786220",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Run Commitlint on Commits",
+            "success"
+          ],
+          [
+            "Run Commitlint on PR Title",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789056,
+        "name": "Lint",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789056",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Lint",
+            "success"
+          ],
+          [
+            "Post Lint",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789374,
+        "name": "Test - Linux - 22.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789374",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789499,
+        "name": "Test - Windows - 20.17.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789499",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789542,
+        "name": "Test - macOS - 20.17.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789542",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789546,
+        "name": "Test - Linux - 22.9.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789546",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789552,
+        "name": "Test - Windows - 20.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789552",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789638,
+        "name": "Test - Windows - 22.9.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789638",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789653,
+        "name": "Test - macOS - 22.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789653",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789665,
+        "name": "Test - macOS - 22.9.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789665",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789706,
+        "name": "Test - Linux - 20.17.0",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789706",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789770,
+        "name": "Test - Linux - 20.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789770",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007789858,
+        "name": "Test - macOS - 20.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007789858",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110007790077,
+        "name": "Test - Windows - 22.x",
+        "head_sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "workflow": "CI - @npmcli/config",
+        "workflow_id": 39148253,
+        "workflow_path": ".github/workflows/ci-npmcli-config.yml",
+        "run_id": 36750403240,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/36750403240/job/110007790077",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "5fd1e17e468d58e7f14dc6cbb5390029ff49a41d",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/npm/cli/runs/110008279355"
+      }
+    ]
+  },
+  "candidate": {
+    "revision": "cc3287cd70c43229ea881a2282f2479826c21280",
+    "tree": "009018d9a7a8119077d7664bf63b6655afe768b3",
+    "run_heads": {
+      "cc3287cd70c43229ea881a2282f2479826c21280": "exact"
+    },
+    "runs": [
+      {
+        "id": 38620216904,
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "name": "Backport",
+        "event": "pull_request_target",
+        "workflow_id": 260365942,
+        "path": ".github/workflows/backport.yml",
+        "head_branch": "reggi/audit-fixes-v11",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/npm/cli/actions/runs/38620216904"
+      },
+      {
+        "id": 37529623030,
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "name": "Pull Request",
+        "event": "pull_request",
+        "workflow_id": 34909752,
+        "path": ".github/workflows/pull-request.yml",
+        "head_branch": "reggi/audit-fixes-v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/37529623030"
+      },
+      {
+        "id": 37529622976,
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "name": "CodeQL",
+        "event": "pull_request",
+        "workflow_id": 5374061,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "reggi/audit-fixes-v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/37529622976"
+      },
+      {
+        "id": 37529622939,
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "name": "CI",
+        "event": "pull_request",
+        "workflow_id": 114037,
+        "path": ".github/workflows/ci.yml",
+        "head_branch": "reggi/audit-fixes-v11",
+        "conclusion": "success",
+        "html_url": "https://github.com/npm/cli/actions/runs/37529622939"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 116045494915,
+        "name": "Backport",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "Backport",
+        "workflow_id": 260365942,
+        "workflow_path": ".github/workflows/backport.yml",
+        "run_id": 38620216904,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/38620216904/job/116045494915",
+        "steps": []
+      },
+      {
+        "id": 116045559143,
+        "name": "Backport (Test)",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "Backport",
+        "workflow_id": 260365942,
+        "workflow_path": ".github/workflows/backport.yml",
+        "run_id": 38620216904,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/npm/cli/actions/runs/38620216904/job/116045559143",
+        "steps": []
+      },
+      {
+        "id": 112495366937,
+        "name": "Lint Commits",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "Pull Request",
+        "workflow_id": 34909752,
+        "workflow_path": ".github/workflows/pull-request.yml",
+        "run_id": 37529623030,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529623030/job/112495366937",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Run Commitlint on Commits",
+            "success"
+          ],
+          [
+            "Run Commitlint on PR Title",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495366979,
+        "name": "Lint",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495366979",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Lint",
+            "success"
+          ],
+          [
+            "Post Lint",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367203,
+        "name": "Windows Shims Tests",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367203",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Setup WSL",
+            "success"
+          ],
+          [
+            "Setup Cygwin",
+            "success"
+          ],
+          [
+            "Run Windows Shims Tests",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367239,
+        "name": "Test - Linux - 22.9.0",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367239",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367243,
+        "name": "Smoke Tests",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367243",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Create Check",
+            "skipped"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Smoke Tests",
+            "success"
+          ],
+          [
+            "Conclude Check",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367269,
+        "name": "Test - macOS - 20.17.0",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367269",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367281,
+        "name": "Test - Windows - 20.x",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367281",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367282,
+        "name": "Test - Windows - 22.x",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367282",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367290,
+        "name": "Test - Linux - 22.x",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367290",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367294,
+        "name": "Test - macOS - 22.9.0",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367294",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367296,
+        "name": "Test - Linux - 20.17.0",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367296",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367304,
+        "name": "Test - macOS - 22.x",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367304",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367313,
+        "name": "Test - Linux - 20.x",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367313",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367323,
+        "name": "Publish Dry-Run",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367323",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Create Check",
+            "skipped"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Publish Dry-Run",
+            "success"
+          ],
+          [
+            "Conclude Check",
+            "skipped"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367348,
+        "name": "Test - Windows - 20.17.0",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367348",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367349,
+        "name": "Check Licenses",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367349",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Check Licenses",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367389,
+        "name": "Test - Windows - 22.9.0",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367389",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112495367991,
+        "name": "Test - macOS - 20.x",
+        "head_sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "workflow": "CI",
+        "workflow_id": 114037,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37529622939,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367991",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Setup Git User",
+            "success"
+          ],
+          [
+            "Setup Node",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Reset Deps",
+            "success"
+          ],
+          [
+            "Add Problem Matcher",
+            "success"
+          ],
+          [
+            "Test",
+            "success"
+          ],
+          [
+            "Check Git Status",
+            "success"
+          ],
+          [
+            "Post Setup Node",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "cc3287cd70c43229ea881a2282f2479826c21280",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/npm/cli/runs/112496002912"
+      }
+    ]
+  }
+}

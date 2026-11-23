@@ -1,0 +1,58 @@
+{
+  "baseline": "89ddb14d60e682855e3fea4be85b3c56485de310",
+  "tree": "0b0e4940cf1cd5888d2eadc9c32047792299c5f7",
+  "source_jobs": [
+    {
+      "generic_job": {
+        "name": "npm test",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006025986",
+        "id": 74006025986,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "run": 25237272685
+      },
+      "check_output": {
+        "title": null,
+        "summary": null,
+        "text": null,
+        "annotations_count": 0,
+        "annotations_url": "https://api.github.com/repos/aws-actions/setup-sam/check-runs/74006025986/annotations"
+      },
+      "check_conclusion": "success",
+      "artifacts": {
+        "total_count": 0,
+        "artifacts": []
+      },
+      "annotations": [],
+      "log_http_status": 410
+    },
+    {
+      "generic_job": {
+        "name": "npm test",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422178",
+        "id": 73429422178,
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "run": 25026444826
+      },
+      "check_output": {
+        "title": null,
+        "summary": null,
+        "text": null,
+        "annotations_count": 0,
+        "annotations_url": "https://api.github.com/repos/aws-actions/setup-sam/check-runs/73429422178/annotations"
+      },
+      "check_conclusion": "success",
+      "artifacts": {
+        "total_count": 0,
+        "artifacts": []
+      },
+      "annotations": [],
+      "log_http_status": 410
+    }
+  ],
+  "main_history_commits": 72,
+  "main_history_tree_matches": [
+    "89ddb14d60e682855e3fea4be85b3c56485de310"
+  ],
+  "branch_tag_tips": 18,
+  "branch_tag_tree_matches": []
+}

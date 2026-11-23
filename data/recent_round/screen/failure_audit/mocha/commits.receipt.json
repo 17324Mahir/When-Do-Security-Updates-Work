@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/repos/mochajs/mocha/pulls/6480/commits?per_page=100",
+  "github_cli_exit": 0,
+  "received_sha256": "8fa0eedc580f3127079b6de5f7cbdcb12496fb945457545c689036f4dfa8f9a1",
+  "archived_sha256": "d9ff54a0465a336f30cae6c756427348e789417f573d1ab9c55fc5d1bf2b0d72"
+}

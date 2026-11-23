@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/octokit/core.js/actions/runs?head_sha=1777517b2e3d7f241cc9a6aba26d526dcea53925&per_page=100&page=1",
+  "captured_at": "2026-11-22T18:48:53.452708Z",
+  "http_status": 200,
+  "sha256": "48626d9bdaf5079ea69e78cfbf99dc92704128e6bb398851267052a9654c58ca",
+  "bytes": 50353
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/markedjs/marked/c18a64fa5e8c97cb92a8ea709a4542ea94b1c740/.github/workflows/tests.yml",
+  "collected_at": "2026-11-22T18:03:06.546218Z",
+  "http_status": 200,
+  "sha256": "192fa8673f38fb05904c1f3ba387486bf495799549f5442a1daa254980433fea",
+  "size_bytes": 2830,
+  "server_date": "Sun, 22 Nov 2026 18:03:06 GMT",
+  "etag": "\"3a6922bdb8850ba7f4ebec6eca84df3d79ad89e27e0a19de92b052f5c4b11e89\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": 111134909114,
+  "status": 200,
+  "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099088800/job/111134909114",
+  "expected_tree": "ed5006a770078477dcc44368d9969f14fa7fce62",
+  "checkout": [
+    "488db2424be700cc4c08b63a5b4b11a130c24849"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "> configure-aws-credentials@6.3.0 test",
+    "> npm run lint && vitest run && npm run build",
+    "> configure-aws-credentials@6.3.0 build",
+    "> tsc",
+    "##[group]Run aws-actions/configure-aws-credentials@v6",
+    "##[group]Run aws-actions/aws-secretsmanager-get-secrets@v2",
+    "##[group]Run echo \"::add-mask::***\""
+  ],
+  "environment": [
+    "Image: ubuntu-24.04"
+  ],
+  "outcomes": [
+    "added 541 packages, and audited 542 packages in 9s",
+    "Test Files  8 passed (8)",
+    "Tests  212 passed (212)",
+    "Duration  1.86s (import 62%, transform 19%, tests 14%, worker 5%)"
+  ],
+  "diagnostics": [],
+  "checkout_trees": {
+    "488db2424be700cc4c08b63a5b4b11a130c24849": "ed5006a770078477dcc44368d9969f14fa7fce62"
+  },
+  "tree_match": true,
+  "raw_sha256": "2c4fac6e6c2b9798d98ca32a528ff07b4fae61e07cdcdab47091198bbae0858d",
+  "arm": "baseline",
+  "name": "Package dist files",
+  "job_conclusion": "success",
+  "workflow": "Update dist files on main branch",
+  "workflow_id": 126415214
+}

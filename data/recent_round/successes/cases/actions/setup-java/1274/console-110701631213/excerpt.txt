@@ -1,0 +1,19 @@
+2026-10-02T04:10:04.9493240Z Uses: actions/reusable-workflows/.github/workflows/basic-validation.yml@refs/heads/main (d468c63c53c1184242904d1a3ac74fd1081f36c8)
+2026-10-02T04:10:06.0779531Z 47b36480ae3ac5671badb6bde2dec0c1898a1cc9
+2026-10-02T04:10:06.1496609Z 47b36480ae3ac5671badb6bde2dec0c1898a1cc9
+2026-10-02T04:10:07.3535176Z ##[group]Run npm ci --ignore-scripts
+2026-10-02T04:10:13.2831321Z added 411 packages, and audited 412 packages in 6s
+2026-10-02T04:10:19.9775992Z ##[group]Run npm run build
+2026-10-02T04:10:20.3444073Z ncc: Compiling file index.js into ESM
+2026-10-02T04:10:26.6889815Z ncc: Compiling file index.js into ESM
+2026-10-02T04:10:32.0687033Z ##[group]Run npm test
+2026-10-02T04:10:59.1850555Z Test Suites: 45 passed, 45 total
+2026-10-02T04:10:59.1851335Z Tests:       1523 passed, 1523 total
+2026-10-02T04:10:59.3481627Z ##[group]Run npm audit --audit-level=high
+2026-10-02T04:10:59.8770883Z brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service - https://github.com/advisories/GHSA-q2hr-2g5m-vwhr
+2026-10-02T04:10:59.8773093Z brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion - https://github.com/advisories/GHSA-qhr7-859c-m2p7
+2026-10-02T04:10:59.8776327Z brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion - https://github.com/advisories/GHSA-6j4f-fj2g-mc7p
+2026-10-02T04:10:59.8781951Z undici vulnerable to Denial of Service via unhandled error in WebSocket permessage-deflate decompression - https://github.com/advisories/GHSA-3wwx-pv8p-q78v
+2026-10-02T04:10:59.8783589Z undici vulnerable to downstream response splitting via retry interceptor - https://github.com/advisories/GHSA-r53p-7pc4-xj5r
+2026-10-02T04:10:59.8785228Z undici vulnerable to Denial of Service via unrequested WebSocket subprotocol - https://github.com/advisories/GHSA-rfgv-xxqx-mfg5
+2026-10-02T04:10:59.8869565Z ##[error]Process completed with exit code 1.

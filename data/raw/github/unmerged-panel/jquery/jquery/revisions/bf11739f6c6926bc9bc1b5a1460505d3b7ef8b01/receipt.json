@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/jquery/jquery/commit/bf11739f6c6926bc9bc1b5a1460505d3b7ef8b01.json",
+  "collected_at": "2026-11-22T16:03:29.231250Z",
+  "http_status": 200,
+  "sha256": "5acad0496775b2aed442e95e942976505b3abea18a1f7652094a0b5b7b7c2bd9",
+  "size_bytes": 17501,
+  "server_date": "Sun, 22 Nov 2026 16:03:29 GMT",
+  "etag": "W/\"5acad0496775b2aed442e95e94297650\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

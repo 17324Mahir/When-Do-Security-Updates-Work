@@ -1,0 +1,1111 @@
+[
+  {
+    "query": "\"after npm audit fix\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22after+npm+audit+fix%22&per_page=45",
+    "total": 189,
+    "incomplete": false,
+    "sha256": "666fd50ff4f90a20e1265a9fd62eaca7fdcc6ad55bd853bb9a04d00ce57f2421",
+    "rows": [
+      {
+        "repo": "hd929/algorithm-visualizer",
+        "sha": "7de3960f4a8fa08d21d513b146d03db627abd503",
+        "title": "chore: sync lockfile after npm audit fix (0 vulnerabilities)"
+      },
+      {
+        "repo": "upc-pre-202620-1asi0729-7753-innovacorp/reliant-webapp",
+        "sha": "4ad4364465079d4cf4fb1e23359dd2399ac3ae13",
+        "title": "chore: refresh lockfile after npm audit fix"
+      },
+      {
+        "repo": "spaceninjaserver/SpaceNinjaServer",
+        "sha": "6826e8bc6a3f43dbe610b428c072511abf410ec4",
+        "title": "fix: things after npm audit fix"
+      },
+      {
+        "repo": "rohanb123/rohan-site",
+        "sha": "e594d743b3ea138b3d5f47f005ddd166d6bde6a7",
+        "title": "Update dependencies after npm audit fix"
+      },
+      {
+        "repo": "ArdaNTM/JAS",
+        "sha": "4e6ee5a5fc79607259594c270701bcb12bef393f",
+        "title": "chore(release): sync release-manifest digest after npm audit fix"
+      },
+      {
+        "repo": "jlweb58/angular-jogging",
+        "sha": "93d2820905c4bb8ea42dddd872b59076974aacc1",
+        "title": "After npm audit fix"
+      },
+      {
+        "repo": "rosseti/xahau-docproof",
+        "sha": "7088173419597033731318a349eac856e8b68665",
+        "title": "chore(api): update lockfiles after npm audit fix"
+      },
+      {
+        "repo": "rochesalvaloza/mindwell_test",
+        "sha": "c008f131187a29d6b8a3a9b0ecb2a56071adbb8d",
+        "title": "Update frontend lockfile after npm audit fix"
+      },
+      {
+        "repo": "ft-transcendence-vigil/vigil",
+        "sha": "c09cbfc0a31d7a537edb1ccdcd958b7ceab5d2ae",
+        "title": "chore(web): update development dependencies after npm audit fix"
+      },
+      {
+        "repo": "CLorant/szakdolgozat",
+        "sha": "bda380614acc875e81d5f434527670f9b73df363",
+        "title": "Correct version numbers after npm audit, fix typo"
+      },
+      {
+        "repo": "fryingpan16-eng/gamer_cred",
+        "sha": "207ae1d8f3f9fff6e20a15d2fec93e6daacb5c64",
+        "title": "chore: update dependencies after npm audit fix"
+      },
+      {
+        "repo": "ST10443760/HustleHub-plus",
+        "sha": "a2094d2880a9633cdbb62eb73d13703200288330",
+        "title": "Updated the dependency audit result after npm audit fix"
+      },
+      {
+        "repo": "stoner4kt/Conextsol-Agencyv2",
+        "sha": "6012e48fc73a0646faa24475e439023a5aa1e4dd",
+        "title": "Continue validation after npm audit fix reports remaining moderate issues"
+      },
+      {
+        "repo": "devgantabya/tuitron-client",
+        "sha": "11106ea7e6743029aa9d86d1a7eb27012e153fd7",
+        "title": "chore: Update package-lock.json after npm audit fix"
+      },
+      {
+        "repo": "bereilhp/booksp",
+        "sha": "29784ecd217723d16e82184b13ca406445e5bdf1",
+        "title": "chore: update dependencies after npm audit fix"
+      },
+      {
+        "repo": "mattduffy/calories",
+        "sha": "9f850f731234bd6879ad971e22ad0a522b8f740b",
+        "title": "Update packages after npm audit fix."
+      },
+      {
+        "repo": "NataliaNogueira1/404NOTFOUND_Field_Ops",
+        "sha": "c615581e2788f8c6653fdc48c666add348ab9592",
+        "title": "\u2705 test: record mobile jest run after npm audit fix and renumber section (#319)"
+      },
+      {
+        "repo": "prodXsg/Revenue_Discovery_Engine",
+        "sha": "bfb44301b8de1259d69bf69c522c43dd484f2742",
+        "title": "Update lock file after npm audit fix"
+      },
+      {
+        "repo": "kainos-academy-2026-eayl/the-achievers-frontend",
+        "sha": "6bbb0f6881d082b20665540255a55f85cb3fa330",
+        "title": "Update package-lock after npm audit fix"
+      },
+      {
+        "repo": "thegrumpys/odop",
+        "sha": "3a4ed98391620184ace75409f36f0f0cb2426663",
+        "title": "Updated package-lock files after \"npm audit fix\""
+      },
+      {
+        "repo": "Utdanningsdirektoratet/Grep-komponenter",
+        "sha": "cb48d1cbed5039632caec02c46c4b05481c82f19",
+        "title": "feat(GREPF-2996): updates after npm audit fix"
+      },
+      {
+        "repo": "stvnfrlls/mysari-app",
+        "sha": "bef339cf70d4577fb262610eb6fb66cf335f948b",
+        "title": "chore(deps): update lockfile after npm audit fix"
+      },
+      {
+        "repo": "thegrumpys/odop",
+        "sha": "bb8efbc2dc611fbe01c999202de618f876c11e57",
+        "title": "Updated after npm audit fix"
+      },
+      {
+        "repo": "viniciuspesqueira/client-registration",
+        "sha": "75438710a9fa7946cb7720e6befe609bde59af17",
+        "title": "Update dependencies after npm audit fix"
+      },
+      {
+        "repo": "pppclp/b2b-geo-pipeline",
+        "sha": "1f01ca6fb209ae05420b1055f19d6ed0bbe1acf8",
+        "title": "B2: remove one-time audit workflow after npm audit fix and recorded results"
+      },
+      {
+        "repo": "Saigates-Limited/ReplyIQ",
+        "sha": "22031c06b80f77befbc4e3d4e82896f8c9af23cd",
+        "title": "Fix package-lock after npm audit fix (npm ci failed in deploy)"
+      },
+      {
+        "repo": "cedricahenkorah/cedricdotcom",
+        "sha": "dcd1701f3b567234a0cfb1da24b825ffc06d0143",
+        "title": "Update dependency lockfile after npm audit fix"
+      },
+      {
+        "repo": "pixelhandler/pixelhandler-blog",
+        "sha": "99105dca7161b9e78a6fc0bbdf67876f3d01e0cd",
+        "title": "update package.lock after npm audit fix"
+      },
+      {
+        "repo": "JoernBerkefeld/sf-plugin-cms",
+        "sha": "961e2b420923c4954b34a128943558aa7523b074",
+        "title": "chore: refresh dependency lock after npm audit fix"
+      },
+      {
+        "repo": "Dhermann27/chood",
+        "sha": "0092e0fa2f6b5a9ab0abf68073274edc5b9364be",
+        "title": "Update package-lock.json after npm audit fix"
+      },
+      {
+        "repo": "preduvis/netah-api",
+        "sha": "990b09d70233a9db1ce486bedfb02be3a2043c23",
+        "title": "chore: update yarn.lock after npm audit fix"
+      },
+      {
+        "repo": "mhingston/jev-cli",
+        "sha": "65513e413887e54d0ed7bc4fcbe7e3e9887885d7",
+        "title": "chore: refresh dependencies after npm audit fix"
+      },
+      {
+        "repo": "MartinGzDev/TP-HIA2026",
+        "sha": "7042b95391900204747d18b51f7de06ad4565a38",
+        "title": "security(frontend): update dependencies and audit fixes"
+      },
+      {
+        "repo": "GosuCode/DOKO-Ecommerce-Platform",
+        "sha": "e9a8bd4cb4150ab2c88172d99b6d49cc81ac94ef",
+        "title": "chore: update lockfile after npm audit fix"
+      },
+      {
+        "repo": "meteor/meteor",
+        "sha": "495294cd54be01133ba59ca5d87ec260c899581e",
+        "title": "Test Rspack builds after npm audit fixes"
+      },
+      {
+        "repo": "openreachtech/hora-skills-ort-furo",
+        "sha": "90ae0d81122657696c5e16395c22a0be31d0fd26",
+        "title": "Update package-lock.json after npm audit fix"
+      },
+      {
+        "repo": "Http400/kyc-app",
+        "sha": "1a54a09866dad51e66f025338d99c1bc5bac9bff",
+        "title": "chore(IMPROVEMENT-001): update lockfile and track remaining vulnerabilities"
+      },
+      {
+        "repo": "openreachtech/hora-skills-ort-renchan",
+        "sha": "f89f56c9388059fb39ad4f1944ce2fcccacdb227",
+        "title": "Update package-lock.json after npm audit fix"
+      },
+      {
+        "repo": "edoardoluciano23-commits/Gemini-quartu-aiversione2",
+        "sha": "5bd83f9008ad449d139dc4513f83dc139a71e99e",
+        "title": "build: update package-lock.json after npm audit fix"
+      },
+      {
+        "repo": "deutsche-nationalbibliothek/sta-doc",
+        "sha": "75bbc5ae1246bd4133585e1fb8c16da806705721",
+        "title": "Refresh package-lock after npm audit fix."
+      },
+      {
+        "repo": "leafgon/ghostos",
+        "sha": "c7a87fd5f9a2dad4c8d64b2a1bebd638c68eb067",
+        "title": "chore: refresh lockfile after npm audit fix"
+      },
+      {
+        "repo": "gl4500/coinbase-ai-trader",
+        "sha": "0ed3443bea1678fb4de0bc1a0c70668c7cc1f45e",
+        "title": "Merge pull request #96 from gl4500/fix/frontend-vite8-tailwind4"
+      },
+      {
+        "repo": "DEFRA/waste-packaging-regulators-fe",
+        "sha": "f2de4af71ff7e16c1c2ab79a21d07168fb2b2d38",
+        "title": "Update package-lock after npm audit fix for shell-quote"
+      },
+      {
+        "repo": "TakuyaFukumura/amply-next-js-app",
+        "sha": "5981dce0640ce30fa4a212e6ab1e8974e06549fb",
+        "title": "Merge pull request #12 from TakuyaFukumura/chore/npm-audit-fix"
+      },
+      {
+        "repo": "Metatronsdoob369/Astro_Build",
+        "sha": "bd3841af2c27c68dc088ae21405320cb42996be3",
+        "title": "chore: refresh lockfile after npm audit fix"
+      }
+    ]
+  },
+  {
+    "query": "\"audit fix broke\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22audit+fix+broke%22&per_page=45",
+    "total": 12,
+    "incomplete": false,
+    "sha256": "0ebe0f18f54d403c10112cc25086ee99619875530b849ba298fbd3927d9c4795",
+    "rows": [
+      {
+        "repo": "kamikaze0129/my-epg",
+        "sha": "d362f91703a77f970fc77764225f3f450ea2353b",
+        "title": "audit fix: broke-mark.png"
+      },
+      {
+        "repo": "jmrowe74/scamshield-jobs",
+        "sha": "22bfd995c35545d5b510a0405bf4e8376cf849f6",
+        "title": "Restore working Genkit versions after audit fix broke Gemini compatibility"
+      },
+      {
+        "repo": "ljoyrose/dashboard",
+        "sha": "e1e287468af87378cc6bb62f809a6c4e4ae5f767",
+        "title": "Dog card: \"no chip recorded\" stays a house button; its line grows round it"
+      },
+      {
+        "repo": "adamtpang/adampang.com",
+        "sha": "99e70ff132ba320ee80cbe9dfa67f39f79e87822",
+        "title": "security: upgrade next 15.5.15 to 15.5.28 (critical RCE advisories)"
+      },
+      {
+        "repo": "lucifer800/SIH-hackathon-",
+        "sha": "930f5cd159d05d8313802f36fab75c76b191d8ac",
+        "title": "Pin root TypeScript to 5.6.3 (was ^7.0.2 from audit-fix, broke Vercel/tsc builds)"
+      },
+      {
+        "repo": "johnzastrow/pgeo",
+        "sha": "c661751fb37646127090ad62693a8e948dd5d785",
+        "title": "Clear the Dependabot alerts in the report and slide tooling"
+      },
+      {
+        "repo": "5up-okamura/mmlisp",
+        "sha": "dbfe525f0e268573c0d15fd9dbd89e6ad0489e67",
+        "title": "fix(lang): a stray :break is a warning again, not a compile error"
+      },
+      {
+        "repo": "chrispaig3/Axiom",
+        "sha": "2fe78ff2787b218a5d79c8ceea2ad4d0a7f4a1d4",
+        "title": "Fix two `?` defects, the fixtures my audit fixes broke, and three stale pins"
+      },
+      {
+        "repo": "Shailesh93602/DevScale",
+        "sha": "b34fecbde7efea149afa7a461c170d4a0bd6190b",
+        "title": "fix(security): clear every high and critical advisory in the shipping dependencies (#49)"
+      },
+      {
+        "repo": "ArsalanIbrahim007/shopsavvy",
+        "sha": "68516fa875c7cf4c1ef28d17d0c004c4c1ffa9a4",
+        "title": "What the audit fixes broke: MacBooks, AlfaMall's \"8/256\" offers and real flagships flagged, fixed and measured"
+      },
+      {
+        "repo": "palmzamak2547/vet-mock",
+        "sha": "102830e64e38e93f62cb2ffd32047b5e4b4e684b",
+        "title": "Fourteen things the audit fixes broke on their way in"
+      },
+      {
+        "repo": "ourCommunityRituals/ourSharedEvents",
+        "sha": "ccc32df0ea85d4fecdf536cb333d6b72524d17b5",
+        "title": "fix(security): CodeQL template findings, loadable security-scan.yml, npm audit to 0 (#702)"
+      }
+    ]
+  },
+  {
+    "query": "\"security update\" \"vue-tsc\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22security+update%22+%22vue-tsc%22&per_page=45",
+    "total": 61,
+    "incomplete": false,
+    "sha256": "d6982fd535c4d682fb26f99785d8177ccccdb35fba1517150deb49b903f619c1",
+    "rows": [
+      {
+        "repo": "msx752/SharpTicker",
+        "sha": "aa69cb8df58d081dd730153ae0d3b0588f07dc65",
+        "title": "Merge pull request #243 from msx752/deps/dashboard-npm-security-2026-11"
+      },
+      {
+        "repo": "Advocate-of-SHALOM-LLC/advocate-of-shalom-dashboard",
+        "sha": "60090e4dd6be63e43ffb445f9a18bc6df53cefd3",
+        "title": "chore(deps): security updates"
+      },
+      {
+        "repo": "Nain9Dev/Nain3D",
+        "sha": "268a6e90026be5202116efe43059e7b62c563c45",
+        "title": "chore(deps): limit Dependabot to minor and patch updates"
+      },
+      {
+        "repo": "thomasfosterau/effect-auth",
+        "sha": "394d45db974dcb48fdce41e344831e140a239a98",
+        "title": "chore: keep Dependabot off the tsgo/TypeScript set; note directive and vue-tsc caveats"
+      },
+      {
+        "repo": "TBLgGamin/pokeum",
+        "sha": "33e7b9462c2f85b4e6607b6e6dcf502115a9eb87",
+        "title": "chore(deps): drop vulnerable minimatch 9/10 from the frontend tree (#6)"
+      },
+      {
+        "repo": "robertzengcn/aiFetchly",
+        "sha": "d9a7a153c7e0bdcc5fae6880a04c6acea8e28836",
+        "title": "merge: merge master into test branch preserving all features and security updates"
+      },
+      {
+        "repo": "wickra-lib/wickra-xray",
+        "sha": "82c3cb65cdc0fce1098a055552298bb4edee1d56",
+        "title": "web: import the wasm binding through a Vite alias, not a file: dependency (#163)"
+      },
+      {
+        "repo": "jixiaoyong/vue-github-assets",
+        "sha": "63e7ea2da6d210ce3662621d8f8896396da1e325",
+        "title": "fix(deps): force minimatch to 11.0.8 via overrides"
+      },
+      {
+        "repo": "wickra-lib/wickra-terminal",
+        "sha": "61de6dc9ac2c3de79a370c1cbfa8f322bbc8c4e4",
+        "title": "web: import the wasm binding through a Vite alias, not a file: dependency (#137)"
+      },
+      {
+        "repo": "shouki-s/shouki-s.github.io",
+        "sha": "15c1c3d27422a2776f915d428df0580002e781ba",
+        "title": "Stop Dependabot from proposing npm major updates"
+      },
+      {
+        "repo": "devlint/GitWand",
+        "sha": "8c69b8d3dfd4ae52ab0347ff97ff9246adfe0c8a",
+        "title": "chore(deps): clear the npm Dependabot alerts its own updates could not (#279)"
+      },
+      {
+        "repo": "krthr/fanzines.app",
+        "sha": "1e650db3080afca7e88e6215c8d46683ac07176d",
+        "title": "chore: add type-check, CI and grouped Dependabot updates"
+      },
+      {
+        "repo": "S0RGE/fam-app",
+        "sha": "051d44ebadb02b813288aac2273ffdaa527cbdda",
+        "title": "feat: add episodes data layer, Supabase repository and REST API"
+      },
+      {
+        "repo": "datagouv/cdata",
+        "sha": "c3a285b934d775842c4cc6c73e37ab4560596a70",
+        "title": "chore(deps): security updates from dependabot alert triage (#1272)"
+      },
+      {
+        "repo": "TheServat/ViralRadar",
+        "sha": "7c5f9553c203f6f50950f8159ac4823f61a69bb7",
+        "title": "chore: stop Dependabot proposing major migrations as routine updates"
+      },
+      {
+        "repo": "wxx9248/repo.wxx9248.top",
+        "sha": "6f8d3311087a84c36a1215365e9b96b77ffcc6e3",
+        "title": "Dependency Updates: Bump vue-tsc from 3.3.12 to 3.3.13 (#842)"
+      },
+      {
+        "repo": "viktoriia237t/demo",
+        "sha": "d94de2a31adcfe6b8f3252a2fc0f592881566014",
+        "title": "chore(deps): apply non-breaking security updates"
+      },
+      {
+        "repo": "GingertronMk1/gingertronmk1.github.io",
+        "sha": "29f7707ee5f7d9fc9afee909251e34f35eaccd5f",
+        "title": "[DEPS]: Bump vue-tsc from 3.3.12 to 3.3.13 (#673)"
+      },
+      {
+        "repo": "chandlerbassett/Depleted",
+        "sha": "d0e7087df52c654a2d2d88ebcebd6b4518302ee5",
+        "title": "Fix the minimatch advisory Dependabot can't update (GHSA-g3hv-75wg-m249) (#93)"
+      },
+      {
+        "repo": "chohle/chohle",
+        "sha": "e5c5feed2f69b45a6909abcb77d7751596123865",
+        "title": "chore(deps): batch renovate updates (security, non-major, majors) (#71)"
+      },
+      {
+        "repo": "Saad5400/uqucc-laravel",
+        "sha": "b0f168da811fb5139f08ee316743c5924a295641",
+        "title": "chore(deps): in-range security updates \u2014 Laravel, CommonMark, Symfony, Vue, axios"
+      },
+      {
+        "repo": "detain/phlix-windows-client",
+        "sha": "ce9400e9c2e3f119894d783b3f6bfa5423986225",
+        "title": "chore(deps): in-range security updates clearing four ubuntu-26.04 audit advisories"
+      },
+      {
+        "repo": "qor5/x",
+        "sha": "e91bf2b9400f96cba74005a4d58cdfbce4442423",
+        "title": "fix(vuetifyxjs): unify @tiptap/core on one version so the build type-checks"
+      },
+      {
+        "repo": "hemy08/BaiZeNotesByVue",
+        "sha": "854fe4261d4a6e3dee03d2f4b7e79fccc068fb01",
+        "title": "\u4f9d\u8d56\u5b89\u5168\u6cbb\u7406\uff1aDependabot 254 \u6761\u544a\u8b66\u5168\u91cf\u5206\u7c7b\u3001\u914d\u7f6e\u4e0e\u4fee\u590d\u6279"
+      },
+      {
+        "repo": "parkersprouse/remind_me_v2",
+        "sha": "45ca1ab7d2c4fa4b1ed5ffc8613252600e14b11e",
+        "title": "Patch nanoid, postcss and brace-expansion; add Dependabot config"
+      },
+      {
+        "repo": "iiAku/Yhtua",
+        "sha": "a00ce8ec55965d21be168433319f161fb18280fa",
+        "title": "fix(security): update JS dependencies to clear audit advisories"
+      },
+      {
+        "repo": "mrballistic/brass-lantern",
+        "sha": "db59b34710deecc421acd4a66b5830c6e5b8f251",
+        "title": "2.3.2: dependency and security updates, Node 26 LTS"
+      },
+      {
+        "repo": "Natimai-Solutions/natimai-ecommerce",
+        "sha": "b8166b2dc6b66bd5ef65c2154a95ef5a3a257f5d",
+        "title": "Plan : compl\u00e8te les \u00e9volutions futures avec ce qui reste du chantier d\u00e9pendances"
+      },
+      {
+        "repo": "KevinLiss/ApeAdmin",
+        "sha": "c450afd00bbe1678a39608fe9f46229c72de8321",
+        "title": "feat(security+update): \u5b89\u5168\u52a0\u56fa\u4e09\u4ef6\u5957 + \u65b0\u7248\u672c\u68c0\u6d4b\u4e00\u952e\u66f4\u65b0 + \u81ea\u52d5\u5099\u4efd\u8173\u672c"
+      },
+      {
+        "repo": "geprog/openkarte",
+        "sha": "dbb3794b6c17af380aa9d5d412211bd16d80e1e3",
+        "title": "Update dependencies (#25)"
+      },
+      {
+        "repo": "klaushofrichter/klaushofrichter",
+        "sha": "0b9c92d5c0dcb71877b8c7ea74407176deceefa1",
+        "title": "Run the type check, build and e2e suite on PRs"
+      },
+      {
+        "repo": "wxx9248/repo.wxx9248.top",
+        "sha": "f4958ab4b4460715f9a44bea54487b24d556a0ca",
+        "title": "Dependency Updates: Bump vue-tsc from 3.3.10 to 3.3.11 (#786)"
+      },
+      {
+        "repo": "GingertronMk1/gingertronmk1.github.io",
+        "sha": "a93a26124205600cf42313d7283176bc6ab377f1",
+        "title": "[DEPS]: Bump vue-tsc from 3.3.10 to 3.3.11 (#624)"
+      },
+      {
+        "repo": "ddradar/nuxt-swa",
+        "sha": "eb294d6681464a06f6e861931977c1a934477bb0",
+        "title": "chore(deps-dev): bump vue-tsc from 3.3.10 to 3.3.11 (#600)"
+      },
+      {
+        "repo": "kiwiproject/vue-dynamic-property-provider",
+        "sha": "379684569e4e6cacae1117d50981f7e5ea3dea33",
+        "title": "chore(deps): bump vue-tsc from 3.3.13 to 3.3.14 in the dev-deps group (#364)"
+      },
+      {
+        "repo": "develcool777/raillineage",
+        "sha": "444ac062ef56db3acc0480bb7fd2e42275bb4a89",
+        "title": "Bump vue-tsc from 3.3.13 to 3.3.14 in the nuxt group (#124)"
+      },
+      {
+        "repo": "ndzuki/release-manager",
+        "sha": "aeadc081cfed4b90a61e57ab117f7e7696a38085",
+        "title": "docs(security): drop the private-vulnerability-reporting channel; state the real route"
+      },
+      {
+        "repo": "TranslatorSRI/babel-explorer",
+        "sha": "eb3d8f83b58696eaa492921dddf9c66b9c2c3a25",
+        "title": "Enable Dependabot, fix non-breaking npm advisories in the web site, and pin third-party actions (#47)"
+      },
+      {
+        "repo": "chmbrb/PetCommunityProject",
+        "sha": "37930730bd8394dcfba905f2a14dab33b0c9a1dd",
+        "title": "Bump vue-tsc from 3.3.13 to 3.3.14 in /web (#36)"
+      },
+      {
+        "repo": "Cwentor/Duo",
+        "sha": "ad59df25af22651ee3df2b0c1da8f61924f3042e",
+        "title": "\u5168\u4ed3\u8bc4\u5ba1 2026-10-30 \u4fee\u590d\u6536\u53e3 + CI/CD \u94fe\u6761\u8865\u5168\uff08review/code-structure-audit \u2192 master\uff0c44 \u63d0\u4ea4 squash\uff09"
+      },
+      {
+        "repo": "Submitty/Submitty",
+        "sha": "69d85c43b16bf182d671a883474de3a56627e32b",
+        "title": "[DevDependency] Bump vue-tsc from 3.3.11 to 3.3.14 in /site (#13598)"
+      },
+      {
+        "repo": "GingertronMk1/gingertronmk1.github.io",
+        "sha": "90f25148c4aadb8b4babf4ef4025124f89ce8fb6",
+        "title": "[DEPS]: Bump vue-tsc from 3.3.11 to 3.3.12 (#663)"
+      },
+      {
+        "repo": "marcelorodrigo/canastra",
+        "sha": "505ce5977276a40cd80f4f3b5274503a1c32131b",
+        "title": "chore(deps-dev): bump vue-tsc from 3.3.11 to 3.3.13 (#608)"
+      },
+      {
+        "repo": "mal-func/cdis-template-edit",
+        "sha": "85745d8e37c1c5e3009b94dc4382223c60c744b8",
+        "title": "Fix CI validation for the four CDIS technology options (#3)"
+      },
+      {
+        "repo": "rikunarita/ComfyUI-Model-Manager-Neo",
+        "sha": "cb04ca3a17abeef62c5c0060caed9110a9a55b4c",
+        "title": "fix(deps): 2026-10-23 \u306e advisory \u4e00\u6589\u6ce2\u53ca\u3092\u5168\u4fee\u6b63 \u2014 pillow 13.0.0 \u307b\u304b 8 \u30d1\u30c3\u30b1\u30fc\u30b8\uff0bweb/ \u518d\u30d3\u30eb\u30c9 (#86)"
+      }
+    ]
+  },
+  {
+    "query": "\"security bump\" \"fix build\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22security+bump%22+%22fix+build%22&per_page=45",
+    "total": 126,
+    "incomplete": true,
+    "sha256": "4bc9f3996d09ac86654392994997436e60d6973ccb50ca67e0db1fd80d4f51f1",
+    "rows": [
+      {
+        "repo": "milo-os/openfga-provider",
+        "sha": "f34c3411a8918447d2641fb5369adbd640d58515",
+        "title": "Merge pull request #170 from milo-os/chore/go-1.26-security-bumps"
+      },
+      {
+        "repo": "flyingtulipdotcom/ft-desktop-widgets",
+        "sha": "2bf242dbe3c3a2a75c9c5ae8e77662980d33c153",
+        "title": "Security: bump preview Swiper to 12.1.2 (CVE-2026-27212) (#7)"
+      },
+      {
+        "repo": "jared-the-automator/biggerfish.io",
+        "sha": "84e87fd7dce42d7f831eb073019495e8a29c097b",
+        "title": "Fix build: keep postcss 8.5.25 security bump, revert breaking tailwindcss v4 major"
+      },
+      {
+        "repo": "milo-os/search",
+        "sha": "ad3ff72d789f9ea464c5fcc96f90604701ce4b2c",
+        "title": "Merge pull request #142 from milo-os/chore/go-1.26-security-bumps"
+      },
+      {
+        "repo": "milo-os/inventory",
+        "sha": "1de0ca319e50da8457e790dafdfa37d39062e58d",
+        "title": "Merge pull request #71 from milo-os/chore/go-1.26-security-bumps"
+      },
+      {
+        "repo": "milo-os/resource-metrics",
+        "sha": "18e023435d493e384beb150f0347542ac3b7191f",
+        "title": "Merge pull request #38 from milo-os/chore/go-1.26-security-bumps"
+      },
+      {
+        "repo": "milo-os/openmeter-provider",
+        "sha": "8e288c2bd8e08576c53be04ad2a2996b3663dd91",
+        "title": "Merge pull request #59 from milo-os/chore/go-1.26-security-bumps"
+      },
+      {
+        "repo": "milo-os/certificates",
+        "sha": "4f744cf7b4320bac1c069d481d39db5b398a80dc",
+        "title": "Merge pull request #57 from milo-os/chore/go-1.26-security-bumps"
+      },
+      {
+        "repo": "AMEEXX/Attract-AI-Based-Attendance-Tracker",
+        "sha": "f6af83cb0ed47f4a9bf8ca47d108a706f9656d52",
+        "title": "fix(build,security): bump to v0.2.0 (versionCode 2), harden OEM biometric and locktask guards, display build version in settings"
+      },
+      {
+        "repo": "akh-xx/attendance-",
+        "sha": "cf8ea396be27afd9d9e488e089ef68344df8d726",
+        "title": "fix(build,security): bump to v0.2.0 (versionCode 2), harden OEM biometric and locktask guards, display build version in settings"
+      },
+      {
+        "repo": "ZirekHQ/docs-ui-bundle",
+        "sha": "90753a7bf1f3b8b8f02b8eeb58f7f59a4b2f3a5b",
+        "title": "Merge pull request #7 from ZirekHQ/fix/renovate-v10-build-breaks"
+      },
+      {
+        "repo": "hayone1/crossplane-provider-wso2is",
+        "sha": "e169a31a21a8a6c1940d2fd2d721987b6c5dcb1a",
+        "title": "fix(security): bump x/net, scope token permissions, pin base image (#8)"
+      },
+      {
+        "repo": "hayone1/crossplane-provider-superset",
+        "sha": "1fcbf3001b89263c7c656b59e8cfc79460db33d1",
+        "title": "fix(security): bump x/net, scope token permissions, pin base image (#4)"
+      },
+      {
+        "repo": "hayone1/crossplane-provider-hostinger",
+        "sha": "e249a1f2f5acebea6b6b3f0e467c7a07865b243b",
+        "title": "fix(security): bump x/net, scope token permissions, pin base image (#14)"
+      },
+      {
+        "repo": "AdamEXu/adams-website",
+        "sha": "2439fa8ff8fc4a259e6ca18b575a884634bdcb7d",
+        "title": "security: bump next to 15.5.29 (November 2026 security release) (#3)"
+      },
+      {
+        "repo": "LazySeaHorse/what-funnel",
+        "sha": "735facb6f5a32ab00983f6a876ef9950d1268b02",
+        "title": "fix(deps): bump pytest-asyncio 0.23.7 \u2192 1.4.0 in python services"
+      },
+      {
+        "repo": "Omnichannel-Lead-Management-Platform/full-repo",
+        "sha": "ee9258e858deebd4da1f85ce6a46148d3e638bb1",
+        "title": "fix(deps): bump pytest-asyncio 0.23.7 \u2192 1.4.0 in python services"
+      },
+      {
+        "repo": "bootlin/buildroot",
+        "sha": "8a6f6aff73437174ce21d2f8026cbebdb1c8b992",
+        "title": "package/iperf3: fix build with LibreSSL"
+      },
+      {
+        "repo": "milo-os/openfga-provider",
+        "sha": "6041f835b6c8fe7c672d96ef2d909051b752c969",
+        "title": "fix: Build on Go 1.26 and clear the x/net advisories"
+      },
+      {
+        "repo": "tenstorrent-riscv-software/buildroot",
+        "sha": "8a6f6aff73437174ce21d2f8026cbebdb1c8b992",
+        "title": "package/iperf3: fix build with LibreSSL"
+      },
+      {
+        "repo": "oldzhu/buildroot",
+        "sha": "8a6f6aff73437174ce21d2f8026cbebdb1c8b992",
+        "title": "package/iperf3: fix build with LibreSSL"
+      },
+      {
+        "repo": "NostalgicWinters/Ring-Neck-OS",
+        "sha": "8a6f6aff73437174ce21d2f8026cbebdb1c8b992",
+        "title": "package/iperf3: fix build with LibreSSL"
+      },
+      {
+        "repo": "woodsts/buildroot",
+        "sha": "8a6f6aff73437174ce21d2f8026cbebdb1c8b992",
+        "title": "package/iperf3: fix build with LibreSSL"
+      },
+      {
+        "repo": "punt-labs/mcp-proxy",
+        "sha": "7a4dedd7c9de7db2da9c26618ccbdeae55527bf5",
+        "title": "chore: conform .gitignore to canonical template; bump Go toolchain for stdlib CVEs (#53)"
+      },
+      {
+        "repo": "bootlin/buildroot",
+        "sha": "d69c401301a717418d5db0a1d5ce8a137e6cb0dc",
+        "title": "package/dante: fix build on musl"
+      },
+      {
+        "repo": "tenstorrent-riscv-software/buildroot",
+        "sha": "d69c401301a717418d5db0a1d5ce8a137e6cb0dc",
+        "title": "package/dante: fix build on musl"
+      },
+      {
+        "repo": "oldzhu/buildroot",
+        "sha": "d69c401301a717418d5db0a1d5ce8a137e6cb0dc",
+        "title": "package/dante: fix build on musl"
+      },
+      {
+        "repo": "woodsts/buildroot",
+        "sha": "d69c401301a717418d5db0a1d5ce8a137e6cb0dc",
+        "title": "package/dante: fix build on musl"
+      },
+      {
+        "repo": "skiffos/buildroot",
+        "sha": "8a6f6aff73437174ce21d2f8026cbebdb1c8b992",
+        "title": "package/iperf3: fix build with LibreSSL"
+      },
+      {
+        "repo": "buildroot/buildroot",
+        "sha": "8a6f6aff73437174ce21d2f8026cbebdb1c8b992",
+        "title": "package/iperf3: fix build with LibreSSL"
+      },
+      {
+        "repo": "jolivain/buildroot",
+        "sha": "8a6f6aff73437174ce21d2f8026cbebdb1c8b992",
+        "title": "package/iperf3: fix build with LibreSSL"
+      },
+      {
+        "repo": "skiffos/buildroot",
+        "sha": "d69c401301a717418d5db0a1d5ce8a137e6cb0dc",
+        "title": "package/dante: fix build on musl"
+      },
+      {
+        "repo": "buildroot/buildroot",
+        "sha": "d69c401301a717418d5db0a1d5ce8a137e6cb0dc",
+        "title": "package/dante: fix build on musl"
+      },
+      {
+        "repo": "jolivain/buildroot",
+        "sha": "d69c401301a717418d5db0a1d5ce8a137e6cb0dc",
+        "title": "package/dante: fix build on musl"
+      },
+      {
+        "repo": "develoFavour/omnipulse_backend",
+        "sha": "13d65d61d3f979a98578f0ec0864d6e4518eeff0",
+        "title": "fix(build): move the Go toolchain to 1.27 so Render can resolve our dependencies"
+      },
+      {
+        "repo": "shumasod/Nindou-",
+        "sha": "57b9072a364142ba8cdfbeb6effcddeca027a365",
+        "title": "fix(build): repair invalid JSON in wrestling-game/package.json"
+      },
+      {
+        "repo": "oldzhu/buildroot",
+        "sha": "7966fa960556d889948b2b863a7417c064b234e4",
+        "title": "package/libcurl: fix build on LoongArch with musl"
+      },
+      {
+        "repo": "woodsts/buildroot",
+        "sha": "7966fa960556d889948b2b863a7417c064b234e4",
+        "title": "package/libcurl: fix build on LoongArch with musl"
+      },
+      {
+        "repo": "Mohamedkhaled420/dayflow-web",
+        "sha": "73ba0f8bdad4d00e83483435a9de46ae7ec371f4",
+        "title": "fix(build): patch-error-html tolerates environments that don't emit _global-error.html"
+      },
+      {
+        "repo": "ianlintner/rust-oauth2-server",
+        "sha": "06ef2696874c5dd064e0084d2aab1dea05fe4e50",
+        "title": "fix(security): bump actix stack for RUSTSEC-2026-0443/0446/0447/0448/0455 (scalar base64 override) (#471)"
+      },
+      {
+        "repo": "skiffos/buildroot",
+        "sha": "7966fa960556d889948b2b863a7417c064b234e4",
+        "title": "package/libcurl: fix build on LoongArch with musl"
+      },
+      {
+        "repo": "buildroot/buildroot",
+        "sha": "7966fa960556d889948b2b863a7417c064b234e4",
+        "title": "package/libcurl: fix build on LoongArch with musl"
+      },
+      {
+        "repo": "milo-os/certificates",
+        "sha": "2ab15d40c55d2aa81e215656a9d18f26312034e6",
+        "title": "fix: Build on Go 1.26 and patch the Go advisories"
+      },
+      {
+        "repo": "bootlin/buildroot",
+        "sha": "6b111651fe6d4320819536c4135f40dc240ab4af",
+        "title": "package/openssh: fix build on MIPS before R6 at -O0"
+      },
+      {
+        "repo": "tenstorrent-riscv-software/buildroot",
+        "sha": "6b111651fe6d4320819536c4135f40dc240ab4af",
+        "title": "package/openssh: fix build on MIPS before R6 at -O0"
+      }
+    ]
+  },
+  {
+    "query": "\"after security\" \"fix build\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22after+security%22+%22fix+build%22&per_page=45",
+    "total": 19,
+    "incomplete": false,
+    "sha256": "617163e1966d7120eb78fe3eda621ea93801b67940ddb40cce24c5005d12b8c3",
+    "rows": [
+      {
+        "repo": "oficialtechify-stack/AgencyOS---by-Techify",
+        "sha": "f99ab769108ac5cca6639d1b1b1303ee44ce3f93",
+        "title": "fix(build): restore missing workspace layout wrapper after security banner update"
+      },
+      {
+        "repo": "shopable-ai/opendesk-browser",
+        "sha": "d9d68f603275712d60e1fc21d7de24fbfa45ba6c",
+        "title": "fix(build): re-pin reviewed Stay Focus MV3 policy extraction after security and regression review"
+      },
+      {
+        "repo": "coroke3/pvsf",
+        "sha": "8685ad877ed4ece9474561530cca285897fc8cbe",
+        "title": "fix(security): upgrade Next.js to 15.5.28 and restore NextUI peer dependency (#2)"
+      },
+      {
+        "repo": "nishant-koirala/Digital-Wallet-Fraud-Detection",
+        "sha": "df418f3d545363977575d541520c85d3787e20be",
+        "title": "fix(build): resolve compilation and test failures after security update"
+      },
+      {
+        "repo": "edbfi/siluet",
+        "sha": "3b7d4c4296e34b21270837feb985e2a83ee73c65",
+        "title": "feat(owner): add authenticator sign-in and host recovery (#37)"
+      },
+      {
+        "repo": "Dutiva-Canada/Dutiva_Web",
+        "sha": "1d24a279a57b5cd81acbef2b09bed14f5f4ece53",
+        "title": "fix(build): raise eager-graph ceiling for new module nav labels"
+      },
+      {
+        "repo": "hapifhir/org.hl7.fhir.core",
+        "sha": "88ab7a65653a7dd07f1a841922143df6a5e42c86",
+        "title": "add /canonical end-point (#2817)"
+      },
+      {
+        "repo": "asaffilate01-ship-it/app-teaser",
+        "sha": "a497dfda88d31fab66b13fded366e4b2daf56e4b",
+        "title": "Release: harden CricLume scoring, sync and dependency security"
+      },
+      {
+        "repo": "TechBeet/LlamaUI",
+        "sha": "046711c7716faccb223edd4a587114da01b9c0ef",
+        "title": "docs: update all documentation after security fixes + project cleanup"
+      },
+      {
+        "repo": "buchochelliq-labs/release-asset-bundle",
+        "sha": "d0316b053b316222708d03950ffa2706d07bb263",
+        "title": "fix(build): check out the gated record tag; no release job writes a cache"
+      },
+      {
+        "repo": "TigerChat-HQ/access-ace-friend",
+        "sha": "a71821798e4e23dc588ae10979b96a09eb1cda97",
+        "title": "Fix TIGERCHAT lint and TypeScript issues (#32)"
+      },
+      {
+        "repo": "BekoSa/Telemt-Panel",
+        "sha": "3a13382252dc56d884c19890d2c6ec640fc2e352",
+        "title": "Modernize Telemt Panel for Telemt 3.5.7 (#1)"
+      },
+      {
+        "repo": "jackfruitco/simworks",
+        "sha": "49294a1bed5c8caed564dea9e5eb01e8642751d8",
+        "title": "Defer Docker image push until after security scanning (#540)"
+      },
+      {
+        "repo": "eencinasq/asdd-harness-kit",
+        "sha": "fe2ed1f02c2554f5d1b9a65dae848aa052ae1dda",
+        "title": "P5\u2013P7: asdd ui, skill-eval, telemetry & cost, PO shaping via tracker, security review (#6)"
+      },
+      {
+        "repo": "WenyuChiou/agent-board",
+        "sha": "d3298db609a24f914f47ed5637ab6ae0a684749c",
+        "title": "feat(messaging): an idle OpenCode session wakes on a board message and takes it at session.idle when busy (#1366)"
+      },
+      {
+        "repo": "security-alliance/frameworks",
+        "sha": "96d05aa608aad142c1ccb095a3c5ff92ae840575",
+        "title": "Chore: monthly .org update (#660)"
+      },
+      {
+        "repo": "security-alliance/frameworks",
+        "sha": "a7149d19cf687612c4c1335287c2d9275c513f8e",
+        "title": "Remove dev:true from \"Policy as Code\" (#630)"
+      },
+      {
+        "repo": "security-alliance/frameworks",
+        "sha": "8d2f81ee0c39daf60a68852a67c0dcbf755fe265",
+        "title": "Fix: make developer-targeted-intrusion section visible on .org (#628)"
+      },
+      {
+        "repo": "security-alliance/frameworks",
+        "sha": "e5ac9a1b3fc1887f00299273ec70d8a17c7c1b28",
+        "title": "Chore: monthly .org update (#617)"
+      }
+    ]
+  },
+  {
+    "query": "\"audit fix\" \"webpack\" \"build\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22audit+fix%22+%22webpack%22+%22build%22&per_page=45",
+    "total": 783,
+    "incomplete": false,
+    "sha256": "2c7477203e17dfcc54991bb2c9730742756a956c41476901abef3ceefdccf95c",
+    "rows": [
+      {
+        "repo": "avdan/youtube-transcript-summarizer",
+        "sha": "2b8c2c88af7c663d3f420aa842da606e22867533",
+        "title": "chore(deps): fix 22 npm audit vulnerabilities in build tooling"
+      },
+      {
+        "repo": "pizofreude/TheCADMan",
+        "sha": "7e81c2eed4d0ec8b0c713e6ad8e115e4cf4088a7",
+        "title": "chore(deps): apply non-breaking audit fixes and document residual risk"
+      },
+      {
+        "repo": "Jesus759-dev/pagina-web-agencia",
+        "sha": "ba996a3803e2a4a376728a582b3406239de0e4c9",
+        "title": "fix(seguridad): next 16.3.0-canary.69 -> 16.4.6 y npm audit fix (0 vulnerabilidades)"
+      },
+      {
+        "repo": "GreenShoesLLC/quodsi_lucidchart_package",
+        "sha": "fcecb5ee53d7eabc655ef7987b9a716c7386443b",
+        "title": "fix(lucid): DefinePlugin from the webpack running the build"
+      },
+      {
+        "repo": "seoloon/poopmap",
+        "sha": "c9fb1ce54c1817e91759a98f4848f01257a3f75b",
+        "title": "chore: next 16, maplibre-gl 6, audit fix (0 vuln\u00e9rabilit\u00e9s)"
+      },
+      {
+        "repo": "getsentry/integration-platform-example",
+        "sha": "f9189f1b351a6b9cbafda7ba385d96dd56b7c2b2",
+        "title": "build(frontend): Apply non-breaking npm audit fixes (#73)"
+      },
+      {
+        "repo": "db-ux-design-system/core-web",
+        "sha": "cb7e516dc7183accf4c9192da16b1cdfc376971c",
+        "title": "Fix angular build peer fork (#8176)"
+      },
+      {
+        "repo": "gibro/h5p-personality-quiz-set",
+        "sha": "6d22a610ab93ab03fe481b9f03bbba73477fd71a",
+        "title": "Abh\u00e4ngigkeiten aktualisieren: jspdf 4.2.1, npm audit fix"
+      },
+      {
+        "repo": "jmigual/graph-fight",
+        "sha": "fae2c40a25c05c88650d99e50f6e8c8627dff20d",
+        "title": "Fix npm audit findings: bump build tooling, drop @types/node"
+      },
+      {
+        "repo": "linuxserver/Heimdall",
+        "sha": "877a8a39240861618cecbb7baa81aba633633e5e",
+        "title": "Update npm lockfile to fix npm audit advisories"
+      },
+      {
+        "repo": "valentinMachado/valentinMachado.github.io",
+        "sha": "49f697153b91bff2d6418ffacb7d185029cf0629",
+        "title": "build(deps): drop unused packages, move tooling to devDependencies, audit fix"
+      },
+      {
+        "repo": "unctad-infovis/2023-intranet",
+        "sha": "ddf4cd493a09ef1968f205d8d1ae4dcbc653dde6",
+        "title": "chore: fix GitHub security advisories (npm audit fix --force + code updates)"
+      },
+      {
+        "repo": "nestolobo/escapethealgorithm",
+        "sha": "a68e09e79f0b59c4b9afce21e927df33660beeb4",
+        "title": "Update build dependencies to clear high-severity audit alerts"
+      },
+      {
+        "repo": "marvinok26/rpc-website",
+        "sha": "41d651fec5a1a306d7fce39a80e547c64091fd2f",
+        "title": "Fix non-breaking npm dependency vulnerabilities (78 -> 37 advisories)"
+      },
+      {
+        "repo": "ndamulelonemakh/global-voice",
+        "sha": "b3ad1c3ceea2dd8ca8760f9f008b8047bf8faa5f",
+        "title": "fix(deps): update transitive webpack dependencies to clear high advisories (#4)"
+      },
+      {
+        "repo": "CCNDA/docs.ccnda.org",
+        "sha": "18b3dee038e65b9e2222a1fa1974d85cdfe7276c",
+        "title": "\u4f9d Dependabot \u8b66\u793a\u66f4\u65b0\u76f8\u4f9d\u5957\u4ef6\uff08npm audit fix\uff09\u4e26\u628a webpack \u56fa\u5b9a\u5728 5.99.x"
+      },
+      {
+        "repo": "otherworld-dev/Budget",
+        "sha": "17ead0d51bf14a983352819445ff5440550f26bf",
+        "title": "chore(deps): npm audit fix for build and test tooling"
+      },
+      {
+        "repo": "TRMA2025/trma-admin",
+        "sha": "19b291eaa9060a98c0b687a853a367c918ac8d3a",
+        "title": "Bucket C (admin): npm audit fix (safe) + webpack@5.74.0 pin to keep the build green"
+      },
+      {
+        "repo": "nasa-jpl/JEME",
+        "sha": "175439d799d3b2b247706af65b2833e24cb0017b",
+        "title": "Clear the Dependabot security alerts in the npm dependencies"
+      },
+      {
+        "repo": "userajk/GulfSpoon-Claude-Web",
+        "sha": "770dcf6801e5b76cb68bcc35cfa830030e187779",
+        "title": "fix: unblock Hostinger build (Turbopack PostCSS panic)"
+      },
+      {
+        "repo": "cvelasquez-agile/contador-daniela-campos",
+        "sha": "499b70873785bea927a8a28fc5de4acc0b45ea55",
+        "title": "fix(build): force webpack, upgrade Next.js, patch all audited vulnerabilities"
+      },
+      {
+        "repo": "prosperjohn9/weather-app",
+        "sha": "81aba557844d76b052a39d1fff13e379e85b4ffc",
+        "title": "Update build dependencies to clear npm audit (#3)"
+      },
+      {
+        "repo": "open-e2ee/design",
+        "sha": "75689af34ea39469f6e029927a9873710da02425",
+        "title": "Patch React Server Components RCE in the design site (#95)"
+      },
+      {
+        "repo": "vman-tool/vman3-frontend",
+        "sha": "81b7b9597034df2b4b12dfb73a6f1b695ce6fe0f",
+        "title": "Apply npm audit fix for 9 open Dependabot alerts (vite, webpack-dev-middleware, @modelcontextprotocol/sdk)"
+      },
+      {
+        "repo": "ayushhagarwal/ReactJS_Tailwind_Boiler",
+        "sha": "3ce1da70362f84ce853a4a1141b4cbb9ec2907c7",
+        "title": "Bind the dev server to localhost and upgrade react-scripts to 5.0.1"
+      },
+      {
+        "repo": "GreenShoesLLC/quodsi_lucidchart_package",
+        "sha": "4abd4d986ae7c51589d17fd715bb4598deaa092d",
+        "title": "chore(lucid): npm audit fix (24 findings to 3)"
+      },
+      {
+        "repo": "db-ux-design-system/core-web",
+        "sha": "4b8f8d3695b1d877a7c25e76559e17a57404e3a7",
+        "title": "fix: stabilize @angular-devkit/build-angular peer resolution (#8172)"
+      },
+      {
+        "repo": "cardtechie/cardalmanac-app",
+        "sha": "12d79dddf8052f6fbad4ba38059fadefd3d74829",
+        "title": "fix: pin webpack back to keep laravel-mix compatible (#472)"
+      },
+      {
+        "repo": "rshaker/context-detect",
+        "sha": "10fe60afcdb078f8eeec24108957e2ed723accec",
+        "title": "Fix dependency vulnerabilities and repair the prod test pipeline"
+      },
+      {
+        "repo": "shopgate/theme-ios11",
+        "sha": "04a723da86e702bf3a0c59193567631594dc7970",
+        "title": "CURB-6353 Update vulnerable build dependencies"
+      },
+      {
+        "repo": "shopgate/pwa",
+        "sha": "21f9aa31eb84c3461343c74d84f7b1dbde1e399c",
+        "title": "CURB-6353 Update vulnerable build dependencies"
+      },
+      {
+        "repo": "Veyz26/whoisveyansiz.com",
+        "sha": "ad963d27927d4df97ada0a14d459544a77c9b76b",
+        "title": "Build with webpack so Hostinger's build succeeds; update Next.js to 16.4.5"
+      },
+      {
+        "repo": "loicvdb98-sys/projet-fin-de-session-",
+        "sha": "555849d420b6a2a9716eada128cc81a12db600c7",
+        "title": "chore(deps): npm audit a zero (serveur de developpement Vite)"
+      },
+      {
+        "repo": "hotspotaerial/maladrone_georeferencing",
+        "sha": "10cfbbc543d651ee524f99c42bfcee3544db056a",
+        "title": "Fix dependency vulnerabilities and remove redundant workflows"
+      },
+      {
+        "repo": "IATI/iatipublisher",
+        "sha": "c7c59dff794ec499cb86fbe1a2edd093070c818c",
+        "title": "fix: resolve npm audit vulnerabilities (48 -> 31)"
+      },
+      {
+        "repo": "sammotea/accidentalCreative",
+        "sha": "e278bf64341403eb0373dc55911ebe9c977fd379",
+        "title": "[ v1.1.00 ] Upgrade to Next 16, fix security vulnerabilities."
+      },
+      {
+        "repo": "MichaelCrowe11/synapse-lang",
+        "sha": "bda01d8ad30635b56a73591e8c9b8668647a883c",
+        "title": "chore(vscode-extension): npm audit fix, lockfile only"
+      },
+      {
+        "repo": "lukaspustina/mhost",
+        "sha": "4c0adf5de8bc30ffc7a2df15aa7d18720808d277",
+        "title": "chore(website): npm audit fix, 29 findings down to 25"
+      },
+      {
+        "repo": "ybaltus/sf-mangatrackr",
+        "sha": "ad27ea6ec00cbc7877671cd4700f23cbeeca60bf",
+        "title": "fix: corriger 31 vulnerabilites npm sans version majeure"
+      },
+      {
+        "repo": "code-evolve/to-caption",
+        "sha": "cff837071cdfab547f0e14df30014833fa10d603",
+        "title": "build(deps): update fast-uri and serialize-javascript"
+      },
+      {
+        "repo": "kmartin26/pigeon-sync",
+        "sha": "36aadd87cad40ea4e830a272709aa278297578bc",
+        "title": "chore(deps): address Dependabot updates and npm audit vulnerabilities (#12)"
+      },
+      {
+        "repo": "kaulmegha/kaulmegha.github.io",
+        "sha": "6c2d8f5f3280da5689bdd3b8a1717e7bed079f4a",
+        "title": "Fix npm audit vulnerabilities and switch to @angular/build"
+      },
+      {
+        "repo": "datapkt/AVIATION",
+        "sha": "a48d3096e44bb11302d9c2d415158c0e4e7e3356",
+        "title": "Security: update build tooling, drop unused packages (npm audit: 17 -> 0)"
+      },
+      {
+        "repo": "Ryu0118/swift-readability",
+        "sha": "2aca99481a2064b1e3db25edbc8fb49b6f1e060f",
+        "title": "Merge pull request #12 from Ryu0118/chore/npm-audit-fix"
+      },
+      {
+        "repo": "humlab-speech/container-agent",
+        "sha": "ea50ac0273c9789f8656fef25725e73c0df8d0e7",
+        "title": "fix(security): simple-git 4, nanoid 5, copy-webpack-plugin 14"
+      }
+    ]
+  }
+]

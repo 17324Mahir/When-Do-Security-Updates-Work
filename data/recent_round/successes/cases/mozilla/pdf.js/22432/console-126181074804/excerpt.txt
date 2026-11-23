@@ -1,0 +1,7 @@
+2026-11-03T20:23:10.9161413Z d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e
+2026-11-03T20:23:11.4024227Z d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e
+2026-11-03T20:23:17.2965109Z ##[group]Run npm ci
+2026-11-03T20:23:21.7068705Z added 925 packages, and audited 926 packages in 4s
+2026-11-03T20:23:21.8251883Z ##[group]Run npx gulp typestest
+2026-11-03T20:23:26.0258517Z [20:23:26] Finished 'types' after 3.6 s
+2026-11-03T20:23:27.0118811Z [20:23:27] Finished 'typestest' after 4.6 s

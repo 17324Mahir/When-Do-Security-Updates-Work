@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Aether%2Fetherpad+repo%3Atypicode%2Fjson-server+repo%3Aprocessing%2Fp5.js+repo%3ALeaflet%2FLeaflet+is%3Apr+is%3Aunmerged+is%3Aclosed+status%3Afailure+author%3Aapp%2Fdependabot+closed%3A2025-01-01..2026-11-22&per_page=100&sort=updated&order=desc",
+  "collected_at": "2026-11-22T16:07:20.671532Z",
+  "http_status": 200,
+  "sha256": "e51ee3c1ac25a922054ed7027dc16648fc8783d78d520570996a4ccef243c130",
+  "size_bytes": 2082554,
+  "server_date": "Sun, 22 Nov 2026 16:07:05 GMT",
+  "etag": null,
+  "rate_limit_remaining": "2",
+  "rate_limit_reset": "1795363628",
+  "retry_after": null
+}

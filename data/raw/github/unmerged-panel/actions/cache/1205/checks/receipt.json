@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/cache/pull/1205/checks",
+  "collected_at": "2026-11-22T16:06:44.175424Z",
+  "http_status": 200,
+  "sha256": "06237ee69e61a736eaea7f7b968c43445bfb375c2fcf30c5dd9d40f283bb0bde",
+  "size_bytes": 185264,
+  "server_date": "Sun, 22 Nov 2026 16:06:43 GMT",
+  "etag": "W/\"2d659821b54b1bfaa1e4385d1ae82e55\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

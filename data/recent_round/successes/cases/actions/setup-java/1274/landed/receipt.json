@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/setup-java/commit/b24925bc49b74c38e5a106894c14cfd876ac1ab5.json",
+  "collected_at": "2026-11-22T17:17:44.859546Z",
+  "http_status": 200,
+  "sha256": "80e59708b63d6bfb332a5a02435e8043480a29f56e9542b0d112554a2afe1033",
+  "size_bytes": 46304,
+  "server_date": "Sun, 22 Nov 2026 17:17:44 GMT",
+  "etag": "W/\"80e59708b63d6bfb332a5a02435e8043\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

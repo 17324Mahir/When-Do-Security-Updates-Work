@@ -1,0 +1,17 @@
+{
+  "source_url": "https://api.github.com/repos/msx752/SharpTicker/pulls/243",
+  "sha256": "6a43a7e1d32fdb2e7ad1fe0e6b526e98083002e5f98e5ded23febbb974b13782",
+  "data": {
+    "html_url": "https://github.com/msx752/SharpTicker/pull/243",
+    "title": "Build(deps): dashboard npm security updates (echarts 6, vue-echarts 8, vue-tsc 3, Vuetify 3.8.12, npm audit fix)",
+    "state": "closed",
+    "merged": true,
+    "base": "2432de70c631a35a9812a2f5008970b265609c81",
+    "head": "9c143412e686360a1b408e955b0b467453034beb",
+    "merge_commit_sha": "aa69cb8df58d081dd730153ae0d3b0588f07dc65",
+    "advisory_ids": [
+      "GHSA-fgmj-fm8m-jvvx",
+      "GHSA-g3hv-75wg-m249"
+    ]
+  }
+}

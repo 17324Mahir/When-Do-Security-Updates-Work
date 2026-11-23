@@ -1,0 +1,10 @@
+repo_id,snapshot_id,reason
+eslint/eslint,eslint/eslint@2a8eea8e5847f4103d90d667a2b08edf9795545f,Absent at repository root: package-lock.json
+node-red/node-red,node-red/node-red@8365310ca7cd8095382c39c7562e4eb8598386de,Absent at repository root: package-lock.json
+RocketChat/Rocket.Chat,RocketChat/Rocket.Chat@9d6cf479510b53da3d8bb22e5edd3608cd1d4921,Absent at repository root: package-lock.json
+ether/etherpad,ether/etherpad@4120ecb3cbb623dca4942a8ecbd0b482b7ea604a,"Absent at repository root: package.json, package-lock.json"
+gruntjs/grunt,gruntjs/grunt@e1bb073f108dd7b69b257a91f025994d5bd495b1,Absent at repository root: package-lock.json
+11ty/eleventy,11ty/eleventy@163a425113e19fcb1ffff4903af16b0f1d68484c,Absent at repository root: package-lock.json
+jasmine/jasmine,jasmine/jasmine@409d2e29e5195d91c9ff381bccfb7cbecacb6419,Absent at repository root: package-lock.json
+istanbuljs/nyc,istanbuljs/nyc@ab7c53b2f340b458789a746dff2abd3e2e4790c3,Absent at repository root: package-lock.json
+Automattic/mongoose,Automattic/mongoose@91533a0b8ae6200ddfd7bb157066f9db11a47e72,Absent at repository root: package-lock.json

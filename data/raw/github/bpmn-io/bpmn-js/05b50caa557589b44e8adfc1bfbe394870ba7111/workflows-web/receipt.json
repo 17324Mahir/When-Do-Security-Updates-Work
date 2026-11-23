@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/bpmn-io/bpmn-js/tree/05b50caa557589b44e8adfc1bfbe394870ba7111/.github/workflows",
+  "collected_at": "2026-11-22T16:02:43.035830Z",
+  "http_status": 200,
+  "sha256": "d5f2583e1e92c2561cd4e85936e8b7c1f184c6cad59df1d32d424cf01d7b8205",
+  "size_bytes": 1172,
+  "server_date": "Sun, 22 Nov 2026 16:02:42 GMT",
+  "etag": "W/\"d5f2583e1e92c2561cd4e85936e8b7c1\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

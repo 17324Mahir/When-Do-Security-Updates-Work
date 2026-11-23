@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/jquery/jquery/c98597eaf5e144ee5e549cb41984687cd1033068/package.json",
+  "collected_at": "2026-11-22T15:45:48.756096Z",
+  "http_status": 200,
+  "sha256": "a0aa201529c35515b1174225425438227dbe18c76b30556f8f96b8b90babc8db",
+  "size_bytes": 5697,
+  "server_date": "Sun, 22 Nov 2026 15:45:48 GMT",
+  "etag": "\"0dc2369229bd381b78768464254255ba96779f0b0f3f1bb7e1055102757bdd17\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

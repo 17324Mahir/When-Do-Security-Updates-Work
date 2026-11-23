@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "istanbuljs/babel-plugin-istanbul",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "a9db2f3e9cf165c11097cfe5a1618b8f5ac7cbcf7f2e22195d7c483c8ea9adc2",
+  "retrieved_at": "2026-11-22T18:41:58.987599Z"
+}

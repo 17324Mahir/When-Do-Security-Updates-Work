@@ -1,0 +1,272 @@
+pack	5f388c68f5b805fb174d9a67c711d4cb7f6767e7
+PILOT_OS PRETTY_NAME="Debian GNU/Linux 12 (bookworm)" x86_64
+PILOT_VERSIONS v20.11.1 npm 10.2.4
+PILOT_GIT git version 2.39.2
+PILOT_BEGIN
+npm WARN deprecated to-iso-string@0.0.2: to-iso-string has been deprecated, use @segment/to-iso-string instead.
+npm WARN deprecated formatio@1.1.1: This package is unmaintained. Use @sinonjs/formatio instead
+npm WARN deprecated samsam@1.1.2: This package has been deprecated in favour of @sinonjs/samsam
+npm WARN deprecated minimatch@0.3.0: Please update to minimatch 3.0.2 or higher to avoid a RegExp DoS issue
+npm WARN deprecated mkdirp@0.3.0: Legacy versions of mkdirp are no longer supported. Please update to mkdirp 1.x. (Note that the API surface has changed to use Promises in 1.x.)
+npm WARN deprecated mkdirp@0.5.1: Legacy versions of mkdirp are no longer supported. Please update to mkdirp 1.x. (Note that the API surface has changed to use Promises in 1.x.)
+npm WARN deprecated jade@0.26.3: Jade has been renamed to pug, please install the latest version of pug instead of jade
+npm WARN deprecated sinon@1.17.7: 16.1.1
+npm WARN deprecated sinon@9.2.4: 16.1.1
+
+> jquery@4.0.0-pre prepare
+> husky install
+
+husky - Git hooks installed
+
+added 529 packages in 24s
+PILOT_PHASE resolver 0
+
+> jquery@4.0.0-pre build
+> node ./build/command.js
+
+[16:31:31] jquery.js v4.0.0-pre+dfc693e created.
+[16:31:31] jquery.min.js v4.0.0-pre+dfc693e with jquery.min.map created.
+PILOT_PHASE build 0
+
+> jquery@4.0.0-pre pretest
+> npm run qunit-fixture && npm run babel:tests && npm run npmcopy
+
+
+> jquery@4.0.0-pre qunit-fixture
+> node build/tasks/qunit-fixture.js
+
+Updated ./test/data/qunit-fixture.js
+
+> jquery@4.0.0-pre babel:tests
+> babel test/data/core/jquery-iterability-transpiled-es6.js --out-file test/data/core/jquery-iterability-transpiled.js
+
+
+> jquery@4.0.0-pre npmcopy
+> node build/tasks/npmcopy.js
+
+bootstrap/dist/css/bootstrap.css → bootstrap/bootstrap.css
+bootstrap/dist/css/bootstrap.min.css → bootstrap/bootstrap.min.css
+bootstrap/dist/css/bootstrap.min.css.map → bootstrap/bootstrap.min.css.map
+core-js-bundle/minified.js → core-js-bundle/core-js-bundle.js
+core-js-bundle/LICENSE → core-js-bundle/LICENSE
+native-promise-only/lib/npo.src.js → npo/npo.js
+qunit/qunit/qunit.js → qunit/qunit.js
+qunit/qunit/qunit.css → qunit/qunit.css
+qunit/LICENSE.txt → qunit/LICENSE.txt
+requirejs/require.js → requirejs/require.js
+sinon/pkg/sinon.js → sinon/sinon.js
+sinon/LICENSE → sinon/LICENSE.txt
+
+> jquery@4.0.0-pre test
+> npm run build:all && npm run lint && npm run test:browserless && npm run test:browser && npm run test:esmodules && npm run test:slim && npm run test:no-deprecated && npm run test:selector-native
+
+
+> jquery@4.0.0-pre build:all
+> node -e "require('./build/tasks/build.js').buildDefaultFiles()"
+
+[16:31:40] jquery.module.js v4.0.0-pre+dfc693e created.
+[16:31:42] jquery.module.min.js v4.0.0-pre+dfc693e with jquery.module.min.map created.
+[16:31:42] jquery.factory.js v4.0.0-pre+dfc693e created.
+[16:31:42] jquery.js v4.0.0-pre+dfc693e created.
+[16:31:43] jquery.factory.module.js v4.0.0-pre+dfc693e created.
+[16:31:43] jquery.slim.js v4.0.0-pre+slim.dfc693e created.
+[16:31:43] jquery.min.js v4.0.0-pre+dfc693e with jquery.min.map created.
+[16:31:43] jquery.slim.module.js v4.0.0-pre+slim.dfc693e created.
+[16:31:44] jquery.factory.slim.module.js v4.0.0-pre+slim.dfc693e created.
+[16:31:44] jquery.factory.slim.js v4.0.0-pre+slim.dfc693e created.
+[16:31:44] jquery.slim.min.js v4.0.0-pre+slim.dfc693e with jquery.slim.min.map created.
+[16:31:44] jquery.slim.module.min.js v4.0.0-pre+slim.dfc693e with jquery.slim.module.min.map created.
+
+Sizes
+   raw     gz Filename
+ 78960  27720 dist/jquery.min.js
+ 56248  19621 dist/jquery.slim.min.js
+ 78866  27693 dist-module/jquery.module.min.js
+ 56154  19598 dist-module/jquery.slim.module.min.js
+
+Saved cache for master.
+
+> jquery@4.0.0-pre lint
+> concurrently -r "npm:lint:dev" "npm:lint:json"
+
+
+> jquery@4.0.0-pre lint:json
+> jsonlint --quiet package.json
+
+
+> jquery@4.0.0-pre lint:dev
+> eslint --cache .
+
+
+> jquery@4.0.0-pre test:browserless
+> npm run pretest && npm run build:all && node build/tasks/node_smoke_tests.js && node build/tasks/promises_aplus_tests.js && npm run test:unit -- -b jsdom -m basic
+
+
+> jquery@4.0.0-pre pretest
+> npm run qunit-fixture && npm run babel:tests && npm run npmcopy
+
+
+> jquery@4.0.0-pre qunit-fixture
+> node build/tasks/qunit-fixture.js
+
+Updated ./test/data/qunit-fixture.js
+
+> jquery@4.0.0-pre babel:tests
+> babel test/data/core/jquery-iterability-transpiled-es6.js --out-file test/data/core/jquery-iterability-transpiled.js
+
+
+> jquery@4.0.0-pre npmcopy
+> node build/tasks/npmcopy.js
+
+bootstrap/dist/css/bootstrap.css → bootstrap/bootstrap.css
+bootstrap/dist/css/bootstrap.min.css → bootstrap/bootstrap.min.css
+bootstrap/dist/css/bootstrap.min.css.map → bootstrap/bootstrap.min.css.map
+core-js-bundle/minified.js → core-js-bundle/core-js-bundle.js
+core-js-bundle/LICENSE → core-js-bundle/LICENSE
+native-promise-only/lib/npo.src.js → npo/npo.js
+qunit/qunit/qunit.js → qunit/qunit.js
+qunit/qunit/qunit.css → qunit/qunit.css
+qunit/LICENSE.txt → qunit/LICENSE.txt
+requirejs/require.js → requirejs/require.js
+sinon/pkg/sinon.js → sinon/sinon.js
+sinon/LICENSE → sinon/LICENSE.txt
+
+> jquery@4.0.0-pre build:all
+> node -e "require('./build/tasks/build.js').buildDefaultFiles()"
+
+[16:32:09] jquery.module.js v4.0.0-pre+dfc693e created.
+[16:32:09] jquery.js v4.0.0-pre+dfc693e created.
+[16:32:10] jquery.factory.js v4.0.0-pre+dfc693e created.
+[16:32:10] jquery.module.min.js v4.0.0-pre+dfc693e with jquery.module.min.map created.
+[16:32:10] jquery.factory.module.js v4.0.0-pre+dfc693e created.
+[16:32:10] jquery.min.js v4.0.0-pre+dfc693e with jquery.min.map created.
+[16:32:10] jquery.slim.module.js v4.0.0-pre+slim.dfc693e created.
+[16:32:10] jquery.factory.slim.js v4.0.0-pre+slim.dfc693e created.
+[16:32:10] jquery.slim.js v4.0.0-pre+slim.dfc693e created.
+[16:32:10] jquery.factory.slim.module.js v4.0.0-pre+slim.dfc693e created.
+[16:32:11] jquery.slim.min.js v4.0.0-pre+slim.dfc693e with jquery.slim.min.map created.
+[16:32:11] jquery.slim.module.min.js v4.0.0-pre+slim.dfc693e with jquery.slim.module.min.map created.
+
+Sizes
+   raw     gz Filename
+ 78960  27720 dist/jquery.min.js
+ 56248  19621 dist/jquery.slim.min.js
+ 78866  27693 dist-module/jquery.module.min.js
+ 56154  19598 dist-module/jquery.slim.module.min.js
+
+master @dfc693ea25fe85e5f29da23752b0c7c8d285fbf0
+   raw     gz Filename
+     0      0 dist/jquery.min.js
+     0      0 dist/jquery.slim.min.js
+     0      0 dist-module/jquery.module.min.js
+     0      0 dist-module/jquery.slim.module.min.js
+
+last run
+   raw     gz Filename
+     0      0 dist/jquery.min.js
+     0      0 dist/jquery.slim.min.js
+     0      0 dist-module/jquery.module.min.js
+     0      0 dist-module/jquery.slim.module.min.js
+
+Saved cache for master.
+node:internal/errors:932
+  const err = new Error(message);
+              ^
+
+Error: Command failed: node "./test/node_smoke_tests/module/factory/iterable_with_native_symbol.js" "jquery/factory"
+Aborted
+
+    at ChildProcess.exithandler (node:child_process:422:12)
+    at ChildProcess.emit (node:events:518:28)
+    at maybeClose (node:internal/child_process:1105:16)
+    at Socket.<anonymous> (node:internal/child_process:457:11)
+    at Socket.emit (node:events:518:28)
+    at Pipe.<anonymous> (node:net:337:12) {
+  code: 134,
+  killed: false,
+  signal: null,
+  cmd: 'node "./test/node_smoke_tests/module/factory/iterable_with_native_symbol.js" "jquery/factory"',
+  stdout: '',
+  stderr: 'Aborted\n'
+}
+
+Node.js v20.11.1
+PILOT_PHASE tests 1
+
+> jquery@4.0.0-pre test:promises_aplus
+> npm run build:main && node build/tasks/promises_aplus_tests.js
+
+
+> jquery@4.0.0-pre build:main
+> node -e "require('./build/tasks/build.js').build()"
+
+[16:32:45] jquery.js v4.0.0-pre+dfc693e created.
+[16:32:45] jquery.min.js v4.0.0-pre+dfc693e with jquery.min.map created.
+
+
+
+  ․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․jQuery.Deferred exception TypeError: Thenable self-resolution
+    at mightThrow (/work/source/dist/jquery.factory.js:3280:17)
+    at Window.process (/work/source/dist/jquery.factory.js:3343:12)
+    at Timeout.task [as _onTimeout] (/work/source/node_modules/jsdom/lib/jsdom/browser/Window.js:552:19)
+    at listOnTimeout (node:internal/timers:573:17)
+    at process.processTimers (node:internal/timers:514:7) undefined
+․jQuery.Deferred exception TypeError: Thenable self-resolution
+    at mightThrow (/work/source/dist/jquery.factory.js:3280:17)
+    at Window.process (/work/source/dist/jquery.factory.js:3343:12)
+    at Timeout.task [as _onTimeout] (/work/source/node_modules/jsdom/lib/jsdom/browser/Window.js:552:19)
+    at listOnTimeout (node:internal/timers:573:17)
+    at process.processTimers (node:internal/timers:514:7) undefined
+jQuery.Deferred exception TypeError: Thenable self-resolution
+    at mightThrow (/work/source/dist/jquery.factory.js:3280:17)
+    at Window.process (/work/source/dist/jquery.factory.js:3343:12)
+    at Timeout.task [as _onTimeout] (/work/source/node_modules/jsdom/lib/jsdom/browser/Window.js:552:19)
+    at listOnTimeout (node:internal/timers:573:17)
+    at process.processTimers (node:internal/timers:514:7) undefined
+․․jQuery.Deferred exception TypeError: Thenable self-resolution
+    at mightThrow (/work/source/dist/jquery.factory.js:3280:17)
+    at Window.process (/work/source/dist/jquery.factory.js:3343:12)
+    at Timeout.task [as _onTimeout] (/work/source/node_modules/jsdom/lib/jsdom/browser/Window.js:552:19)
+    at listOnTimeout (node:internal/timers:573:17)
+    at process.processTimers (node:internal/timers:514:7) undefined
+․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+
+  872 passing (17s)
+
+․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․
+
+  872 passing (19s)
+
+PILOT_PHASE promises_contract 0
+PILOT_INSTALLED []

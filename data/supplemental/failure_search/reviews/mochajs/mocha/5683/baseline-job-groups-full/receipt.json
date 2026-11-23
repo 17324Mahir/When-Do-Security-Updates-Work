@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mochajs/mocha/actions/runs/21754392594/job_groups_batch?attempt=1&offset=0&limit=20",
+  "collected_at": "2026-11-22T16:13:22.337362Z",
+  "http_status": 200,
+  "sha256": "ba6f9e071c6a1da959dcfeab0c608a36e697eadedf85bbf9a86fd6b86a411c75",
+  "size_bytes": 634,
+  "server_date": "Sun, 22 Nov 2026 16:13:22 GMT",
+  "etag": "W/\"ba6f9e071c6a1da959dcfeab0c608a36\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

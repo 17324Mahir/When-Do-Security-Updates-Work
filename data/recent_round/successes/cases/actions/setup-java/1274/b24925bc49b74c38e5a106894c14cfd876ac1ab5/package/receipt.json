@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/setup-java/b24925bc49b74c38e5a106894c14cfd876ac1ab5/package.json",
+  "collected_at": "2026-11-22T17:17:49.131580Z",
+  "http_status": 200,
+  "sha256": "f9c32d5fcada9ffb0bd9404c48abcb8f65828974f1078a19eafa77781c5d0cdf",
+  "size_bytes": 2628,
+  "server_date": "Sun, 22 Nov 2026 17:17:49 GMT",
+  "etag": "\"77d86574b94dbf23c627601ea6702b422e1f88886329e677ec10bd5b0d6afcd5\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

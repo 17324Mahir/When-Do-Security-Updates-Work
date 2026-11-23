@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/orgs/npm/repos?type=public&sort=full_name&direction=asc&per_page=100&page=2",
+  "retrieved_at": "2026-11-22T18:40:28.826660Z",
+  "bytes": 519274,
+  "sha256": "a3cdeb0390a00ea696318ad3a497e9a9027e6402af3b10cba500956852cc00d0"
+}

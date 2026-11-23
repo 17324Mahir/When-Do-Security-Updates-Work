@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/checkout/96d662f603351db8e19584a79449680fe8897bd4/package-lock.json",
+  "collected_at": "2026-11-22T16:17:16.713498Z",
+  "http_status": 200,
+  "sha256": "963db4bca60741b2909ba5f10f44f8cf0fed799b72d244a83640909936e3fae6",
+  "size_bytes": 669056,
+  "server_date": "Sun, 22 Nov 2026 16:17:16 GMT",
+  "etag": "\"b944d2b23450e245640fdf9288b5049840c6ba9d6fa121639be46a33132e7fee\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

@@ -1,0 +1,694 @@
+{
+  "repo": "octokit/graphql-schema",
+  "pr": 1074,
+  "created_at": "2026-10-12T11:08:07Z",
+  "title": "build(deps): bump @graphql-tools/utils, @graphql-codegen/cli and @graphql-codegen/typescript",
+  "base_sha": "82ff2d4780080e6929ebb95608cefa22dfa05ac7",
+  "candidate_sha": "e654a14673c51497f8b784ddfcefba40d649da87",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "@graphql-tools/utils": {
+          "before": [
+            {
+              "version": "10.11.0",
+              "slot": "node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/utils@10.11.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/apollo-engine-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/apollo-engine-loader@8.0.28",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/code-file-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/code-file-loader@8.1.28",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/git-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/git-loader@8.0.32",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/graphql-file-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/graphql-file-loader@8.1.12",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/json-file-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/json-file-loader@8.0.26",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/load/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/load@8.1.8",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/graphql-config/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "graphql-config@5.1.6",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/schema/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-codegen/core@4.0.2",
+                "@graphql-tools/schema@10.0.31",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/graphql-tag-pluck/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/code-file-loader@8.1.28",
+                "@graphql-tools/graphql-tag-pluck@8.3.27",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/import/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/graphql-file-loader@8.1.12",
+                "@graphql-tools/import@7.1.12",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/executor-legacy-ws/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/url-loader@8.0.33",
+                "@graphql-tools/executor-legacy-ws@1.1.25",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/merge/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "graphql-config@5.1.6",
+                "@graphql-tools/merge@9.1.7",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/relay-operation-optimizer/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/typescript@4.1.6",
+                "@graphql-codegen/visitor-plugin-common@5.8.0",
+                "@graphql-tools/relay-operation-optimizer@7.1.1",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/executor/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/url-loader@8.0.33",
+                "@graphql-tools/wrap@10.1.4",
+                "@graphql-tools/delegate@10.2.23",
+                "@graphql-tools/executor@1.5.1",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@graphql-tools/utils": "12.0.3"
+          }
+        },
+        "lodash": {
+          "before": [
+            {
+              "version": "4.17.23",
+              "slot": "node_modules/lodash",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-codegen/plugin-helpers@5.1.1",
+                "lodash@4.17.23"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-f23m-r3pf-42rh",
+                "GHSA-r5fr-rjxr-66jc"
+              ]
+            }
+          ],
+          "after": {}
+        },
+        "@graphql-tools/executor-legacy-ws": {
+          "before": [
+            {
+              "version": "1.1.25",
+              "slot": "node_modules/@graphql-tools/executor-legacy-ws",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/url-loader@8.0.33",
+                "@graphql-tools/executor-legacy-ws@1.1.25"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6fw5-9hq8-w87g"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@graphql-tools/executor-legacy-ws": "1.1.37"
+          }
+        },
+        "@fastify/busboy": {
+          "before": [
+            {
+              "version": "3.2.0",
+              "slot": "node_modules/@fastify/busboy",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@whatwg-node/fetch@0.10.13",
+                "@whatwg-node/node-fetch@0.8.5",
+                "@fastify/busboy@3.2.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-gxm5-99cw-xjw9",
+                "GHSA-x8mw-p69m-v3mx",
+                "GHSA-xjh9-v7x6-24jw"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@fastify/busboy": "3.2.3"
+          }
+        },
+        "brace-expansion": {
+          "before": [
+            {
+              "version": "5.0.4",
+              "slot": "node_modules/brace-expansion",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "graphql-config@5.1.6",
+                "minimatch@10.2.4",
+                "brace-expansion@5.0.4"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-f886-m6hf-6m8v",
+                "GHSA-jxxr-4gwj-5jf2",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            },
+            {
+              "version": "5.0.7",
+              "slot": "node_modules/npm/node_modules/brace-expansion",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "semantic-release@25.0.8",
+                "@semantic-release/npm@13.1.5",
+                "npm@11.18.0",
+                "minimatch@10.2.5",
+                "brace-expansion@5.0.7"
+              ],
+              "registry": false,
+              "bundled": true,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/brace-expansion": "5.0.12",
+            "node_modules/npm/node_modules/brace-expansion": "5.0.7"
+          }
+        },
+        "immutable": {
+          "before": [
+            {
+              "version": "5.1.5",
+              "slot": "node_modules/immutable",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/typescript@4.1.6",
+                "@graphql-codegen/visitor-plugin-common@5.8.0",
+                "@graphql-tools/relay-operation-optimizer@7.1.1",
+                "@ardatan/relay-compiler@13.0.0",
+                "immutable@5.1.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-v56q-mh7h-f735",
+                "GHSA-xvcm-6775-5m9r"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/immutable": "5.1.9"
+          }
+        },
+        "browserslist": {
+          "before": [
+            {
+              "version": "4.28.4",
+              "slot": "node_modules/browserslist",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/code-file-loader@8.1.28",
+                "@graphql-tools/graphql-tag-pluck@8.3.27",
+                "@babel/core@7.29.7",
+                "@babel/helper-compilation-targets@7.29.7",
+                "browserslist@4.28.4"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-73wf-gq98-2v4g",
+                "GHSA-c83g-rgw3-j3cx"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/browserslist": "4.29.3"
+          }
+        },
+        "baseline-browser-mapping": {
+          "before": [
+            {
+              "version": "2.10.38",
+              "slot": "node_modules/baseline-browser-mapping",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/code-file-loader@8.1.28",
+                "@graphql-tools/graphql-tag-pluck@8.3.27",
+                "@babel/core@7.29.7",
+                "@babel/helper-compilation-targets@7.29.7",
+                "browserslist@4.28.4",
+                "baseline-browser-mapping@2.10.38"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-w5vr-8v7q-w6rv"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/baseline-browser-mapping": "2.11.28"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "@ardatan/relay-compiler",
+        "@babel/generator",
+        "@babel/helper-plugin-utils",
+        "@babel/helpers",
+        "@babel/parser",
+        "@babel/plugin-syntax-import-assertions",
+        "@babel/runtime",
+        "@babel/traverse",
+        "@babel/types",
+        "@envelop/core",
+        "@envelop/instrumentation",
+        "@envelop/types",
+        "@fastify/busboy",
+        "@graphql-codegen/add",
+        "@graphql-codegen/cli",
+        "@graphql-codegen/client-preset",
+        "@graphql-codegen/core",
+        "@graphql-codegen/gql-tag-operations",
+        "@graphql-codegen/plugin-helpers",
+        "@graphql-codegen/schema-ast",
+        "@graphql-codegen/typed-document-node",
+        "@graphql-codegen/typescript",
+        "@graphql-codegen/typescript-operations",
+        "@graphql-codegen/visitor-plugin-common",
+        "@graphql-hive/signal",
+        "@graphql-tools/apollo-engine-loader",
+        "@graphql-tools/batch-execute",
+        "@graphql-tools/code-file-loader",
+        "@graphql-tools/delegate",
+        "@graphql-tools/documents",
+        "@graphql-tools/executor",
+        "@graphql-tools/executor-common",
+        "@graphql-tools/executor-graphql-ws",
+        "@graphql-tools/executor-http",
+        "@graphql-tools/executor-legacy-ws",
+        "@graphql-tools/git-loader",
+        "@graphql-tools/github-loader",
+        "@graphql-tools/graphql-file-loader",
+        "@graphql-tools/graphql-tag-pluck",
+        "@graphql-tools/import",
+        "@graphql-tools/json-file-loader",
+        "@graphql-tools/load",
+        "@graphql-tools/merge",
+        "@graphql-tools/optimize",
+        "@graphql-tools/prisma-loader",
+        "@graphql-tools/relay-operation-optimizer",
+        "@graphql-tools/schema",
+        "@graphql-tools/url-loader",
+        "@graphql-tools/utils",
+        "@graphql-tools/wrap",
+        "@inquirer/ansi",
+        "@inquirer/checkbox",
+        "@inquirer/confirm",
+        "@inquirer/core",
+        "@inquirer/editor",
+        "@inquirer/expand",
+        "@inquirer/external-editor",
+        "@inquirer/figures",
+        "@inquirer/input",
+        "@inquirer/number",
+        "@inquirer/password",
+        "@inquirer/prompts",
+        "@inquirer/rawlist",
+        "@inquirer/search",
+        "@inquirer/select",
+        "@inquirer/type",
+        "@jridgewell/sourcemap-codec",
+        "@repeaterjs/repeater",
+        "@types/js-yaml",
+        "@types/node",
+        "@types/ws",
+        "@whatwg-node/disposablestack",
+        "@whatwg-node/fetch",
+        "@whatwg-node/node-fetch",
+        "@whatwg-node/promise-helpers",
+        "agent-base",
+        "aggregate-error",
+        "ansi-escapes",
+        "ansi-styles",
+        "astral-regex",
+        "auto-bind",
+        "base64-js",
+        "baseline-browser-mapping",
+        "bl",
+        "brace-expansion",
+        "browserslist",
+        "buffer",
+        "camel-case",
+        "caniuse-lite",
+        "capital-case",
+        "chalk",
+        "change-case",
+        "change-case-all",
+        "chardet",
+        "clean-stack",
+        "cli-cursor",
+        "cli-spinners",
+        "cli-truncate",
+        "cli-width",
+        "cliui",
+        "clone",
+        "colorette",
+        "constant-case",
+        "cosmiconfig",
+        "cross-fetch",
+        "debounce",
+        "defaults",
+        "dependency-graph",
+        "detect-indent",
+        "dot-case",
+        "dset",
+        "electron-to-chromium",
+        "emoji-regex",
+        "escape-string-regexp",
+        "eventemitter3",
+        "fast-string-truncated-width",
+        "fast-string-width",
+        "fast-wrap-ansi",
+        "fastq",
+        "figures",
+        "get-east-asian-width",
+        "graphql-config",
+        "graphql-request",
+        "graphql-ws",
+        "header-case",
+        "http-proxy-agent",
+        "https-proxy-agent",
+        "iconv-lite",
+        "ieee754",
+        "immutable",
+        "indent-string",
+        "inquirer",
+        "is-fullwidth-code-point",
+        "is-interactive",
+        "is-lower-case",
+        "is-unicode-supported",
+        "is-upper-case",
+        "jiti",
+        "jose",
+        "listr2",
+        "lodash",
+        "lodash.sortby",
+        "log-symbols",
+        "log-update",
+        "lower-case",
+        "lower-case-first",
+        "mimic-fn",
+        "mimic-function",
+        "minimatch",
+        "mute-stream",
+        "no-case",
+        "node-fetch",
+        "node-releases",
+        "onetime",
+        "ora",
+        "p-map",
+        "param-case",
+        "pascal-case",
+        "path-case",
+        "readable-stream",
+        "restore-cursor",
+        "run-async",
+        "rxjs",
+        "scuid",
+        "sentence-case",
+        "signal-exit",
+        "slice-ansi",
+        "snake-case",
+        "sponge-case",
+        "string-width",
+        "strip-ansi",
+        "swap-case",
+        "sync-fetch",
+        "through",
+        "tr46",
+        "ts-log",
+        "tslib",
+        "type-fest",
+        "undici-types",
+        "update-browserslist-db",
+        "upper-case",
+        "upper-case-first",
+        "wcwidth",
+        "webidl-conversions",
+        "whatwg-mimetype",
+        "whatwg-url",
+        "wrap-ansi",
+        "ws",
+        "yaml-ast-parser",
+        "yargs",
+        "yargs-parser"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 38240237031,
+      "name": "npm_and_yarn in /. for @graphql-tools/utils - Update #1622666248",
+      "url": "https://github.com/octokit/graphql-schema/actions/runs/38240237031/job/114780749772",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:07:40 INFO <job_1622666248> Submitting @graphql-tools/utils, @graphql-codegen/cli, @graphql-codegen/typescript pull request for creation",
+          "| created | @graphql-tools/utils ( from 11.0.0 to 12.0.3 ), @graphql-codegen/cli ( from 5.0.7 to 7.4.6 ), @graphql-codegen/typesc... |"
+        ],
+        "dependencies": [
+          "@graphql-tools/utils"
+        ],
+        "full_sha256": "bd6649b13d41527105a753c5b6df183266f7142010dfd4e7edd14aa0f11faffb",
+        "job": 114780749772,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "<= 12.0.0"
+            ],
+            "dependency-name": "@graphql-tools/utils",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/graphql-schema"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "@graphql-tools/utils"
+  ],
+  "intent": ""
+}

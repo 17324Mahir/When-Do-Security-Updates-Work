@@ -1,0 +1,367 @@
+{
+  "repo": "aws-actions/configure-aws-credentials",
+  "pr": 1996,
+  "created_at": "2026-10-06T04:13:08Z",
+  "title": "chore(deps-dev): bump source-map-js from 1.2.1 to 1.2.2",
+  "base_sha": "14754b97ddcd7a1da7d5f7cdb7170d90c58a1105",
+  "candidate_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "source-map-js": {
+          "before": [
+            {
+              "version": "1.2.1",
+              "slot": "node_modules/source-map-js",
+              "path": [
+                "configure-aws-credentials@6.3.0",
+                "@vitest/coverage-v8@5.0.0",
+                "magicast@0.5.5",
+                "source-map-js@1.2.1"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-68fv-2mgg-jv7q"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/source-map-js": "1.2.2"
+          }
+        },
+        "postcss-selector-parser": {
+          "before": [
+            {
+              "version": "7.1.5",
+              "slot": "node_modules/postcss-selector-parser",
+              "path": [
+                "configure-aws-credentials@6.3.0",
+                "generate-license-file@4.2.5",
+                "@npmcli/arborist@10.0.2",
+                "@npmcli/query@5.0.0",
+                "postcss-selector-parser@7.1.5"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-rj75-hqrm-r3gf"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/postcss-selector-parser": "7.1.5"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "source-map-js"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [
+    "172823cc380d82c113d4853dcd244a1272e2b612"
+  ],
+  "bot_jobs": [
+    {
+      "run": 37412568116,
+      "name": "npm_and_yarn in /. for katex - Update #1612077851",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412568116/job/112104047778",
+      "definition": {
+        "created": [],
+        "dependencies": [
+          "katex"
+        ],
+        "full_sha256": "3702787c7b477b1f8235fc8392230308f2da413f4d7eda7ec9d4653b557f6808",
+        "job": 112104047778,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 0.11.0 < 0.18.2"
+            ],
+            "dependency-name": "katex",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.12.0 <= 0.16.20"
+            ],
+            "dependency-name": "katex",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.11.0 < 0.16.10"
+            ],
+            "dependency-name": "katex",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.15.4 < 0.16.10"
+            ],
+            "dependency-name": "katex",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.12.0 < 0.16.10"
+            ],
+            "dependency-name": "katex",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 37412563899,
+      "name": "npm_and_yarn in /. for basic-ftp - Update #1612077755",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412563899/job/112104035460",
+      "definition": {
+        "created": [],
+        "dependencies": [
+          "basic-ftp"
+        ],
+        "full_sha256": "6c2e12df195bde556aac07e17dc81afe8164b20d9a636f7663a5271377e52541",
+        "job": 112104035460,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "<= 6.2.0"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.3.0"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.2.2"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.2.1"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 5.2.0"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.2.0"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 37412563256,
+      "name": "npm_and_yarn in /. for smol-toml - Update #1612077703",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412563256/job/112104033670",
+      "definition": {
+        "created": [],
+        "dependencies": [
+          "smol-toml"
+        ],
+        "full_sha256": "0ab0356c7165bcac294cef343cb4e0b1d4af31f84309211042d661b8e1ae284a",
+        "job": 112104033670,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "<= 1.8.0"
+            ],
+            "dependency-name": "smol-toml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 1.7.0"
+            ],
+            "dependency-name": "smol-toml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.6.1"
+            ],
+            "dependency-name": "smol-toml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 1.3.0"
+            ],
+            "dependency-name": "smol-toml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 37412564397,
+      "name": "npm_and_yarn in /. for postcss-selector-parser - Update #1612077758",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412564397/job/112104036677",
+      "definition": {
+        "created": [
+          "updater | 2026/10/06 04:13:02 INFO <job_1612077758> Submitting postcss-selector-parser pull request for creation",
+          "| created | postcss-selector-parser ( from 7.1.5 to 7.1.6 ) |"
+        ],
+        "dependencies": [
+          "postcss-selector-parser"
+        ],
+        "full_sha256": "e169aa1fc9e6f9222bb2261de025831c8a0baa38c0a1cf9d58fd4683a1a12f34",
+        "job": 112104036677,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "< 7.1.6"
+            ],
+            "dependency-name": "postcss-selector-parser",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.1.0 < 6.1.3",
+              ">= 7.1.0 < 7.1.3"
+            ],
+            "dependency-name": "postcss-selector-parser",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 37412562855,
+      "name": "npm_and_yarn in /. for source-map-js - Update #1612077649",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412562855/job/112104032754",
+      "definition": {
+        "created": [
+          "updater | 2026/10/06 04:13:01 INFO <job_1612077649> Submitting source-map-js pull request for creation",
+          "| created | source-map-js ( from 1.2.1 to 1.2.2 ) |"
+        ],
+        "dependencies": [
+          "source-map-js"
+        ],
+        "full_sha256": "91a3aea52b78d31c6c0d56b2ef76a4c520afdabd6f5b30fa9dbe1aa87f95e47e",
+        "job": 112104032754,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.2.2"
+            ],
+            "dependency-name": "source-map-js",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "postcss-selector-parser",
+    "source-map-js"
+  ],
+  "intent": ""
+}

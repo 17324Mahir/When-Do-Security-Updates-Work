@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/semantic-release/semantic-release/85f590a846dd66ba76d45fa97190e9a5c25821e8/.github/workflows/test.yml",
+  "collected_at": "2026-11-22T18:02:58.257682Z",
+  "http_status": 200,
+  "sha256": "fd03c62a13dd509eff57509b34c89e4dc2793d4f85acd29a1e79a9646c10cc0d",
+  "size_bytes": 2320,
+  "server_date": "Sun, 22 Nov 2026 18:02:58 GMT",
+  "etag": "\"9e47e146362f33cc0dfc53a5338df2be23278dd09c8241d8f1f4445cbf7fbcac\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

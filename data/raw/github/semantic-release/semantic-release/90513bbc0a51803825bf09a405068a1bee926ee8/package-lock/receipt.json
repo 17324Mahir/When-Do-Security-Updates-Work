@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/semantic-release/semantic-release/90513bbc0a51803825bf09a405068a1bee926ee8/package-lock.json",
+  "collected_at": "2026-11-22T16:02:46.616017Z",
+  "http_status": 200,
+  "sha256": "2efbc046a2817c2fa846a93520ba95ae3debcaf3e0d34343606f4bd9894f7978",
+  "size_bytes": 555026,
+  "server_date": "Sun, 22 Nov 2026 16:02:46 GMT",
+  "etag": "\"f029c144cc1ffa44893e6c26fdf6244fcd1ccfd6b96aa912f96e865aa89a190c\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

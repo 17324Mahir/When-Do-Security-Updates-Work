@@ -1,0 +1,157 @@
+{
+  "repo": "npm/cli",
+  "pr": 10076,
+  "base_sha": "e9f182ab8b45f7e2e87da4076e62376e99d7df54",
+  "candidate_sha": "7cb20865c5c7c7c22c898ef61bbfb3fe16668386",
+  "scope": "production and development",
+  "advisory_match_date": "2026-10-05T09:45:14Z",
+  "lock_review": "data/followup/eligibility/reviews/npm--cli/10076.json",
+  "targets": [
+    {
+      "package": "brace-expansion",
+      "advisory": "GHSA-6j4f-fj2g-mc7p",
+      "path": [
+        "npm@11.21.0",
+        "minimatch@10.2.5",
+        "brace-expansion@5.0.9"
+      ],
+      "before": "5.0.9",
+      "after": "5.0.12",
+      "remaining": {
+        "node_modules/tap/node_modules/brace-expansion": "1.1.11"
+      }
+    },
+    {
+      "package": "brace-expansion",
+      "advisory": "GHSA-q2hr-2g5m-vwhr",
+      "path": [
+        "npm@11.21.0",
+        "minimatch@10.2.5",
+        "brace-expansion@5.0.9"
+      ],
+      "before": "5.0.9",
+      "after": "5.0.12",
+      "remaining": {
+        "node_modules/tap/node_modules/brace-expansion": "1.1.11"
+      }
+    },
+    {
+      "package": "brace-expansion",
+      "advisory": "GHSA-qhr7-859c-m2p7",
+      "path": [
+        "npm@11.21.0",
+        "minimatch@10.2.5",
+        "brace-expansion@5.0.9"
+      ],
+      "before": "5.0.9",
+      "after": "5.0.12",
+      "remaining": {
+        "node_modules/tap/node_modules/brace-expansion": "1.1.11"
+      }
+    },
+    {
+      "package": "ip-address",
+      "advisory": "GHSA-2vr4-cq9g-pvrc",
+      "path": [
+        "npm@11.21.0",
+        "make-fetch-happen@15.0.6",
+        "@npmcli/agent@4.0.2",
+        "socks-proxy-agent@8.0.5",
+        "socks@2.8.9",
+        "ip-address@10.5.0"
+      ],
+      "before": "10.5.0",
+      "after": "10.5.0",
+      "remaining": {
+        "node_modules/ip-address": "10.5.0"
+      }
+    },
+    {
+      "package": "ip-address",
+      "advisory": "GHSA-h3mg-xc3c-68pw",
+      "path": [
+        "npm@11.21.0",
+        "make-fetch-happen@15.0.6",
+        "@npmcli/agent@4.0.2",
+        "socks-proxy-agent@8.0.5",
+        "socks@2.8.9",
+        "ip-address@10.5.0"
+      ],
+      "before": "10.5.0",
+      "after": "10.5.0",
+      "remaining": {
+        "node_modules/ip-address": "10.5.0"
+      }
+    },
+    {
+      "package": "ip-address",
+      "advisory": "GHSA-j6r3-76f7-8jcv",
+      "path": [
+        "npm@11.21.0",
+        "make-fetch-happen@15.0.6",
+        "@npmcli/agent@4.0.2",
+        "socks-proxy-agent@8.0.5",
+        "socks@2.8.9",
+        "ip-address@10.5.0"
+      ],
+      "before": "10.5.0",
+      "after": "10.5.0",
+      "remaining": {
+        "node_modules/ip-address": "10.5.0"
+      }
+    },
+    {
+      "package": "ip-address",
+      "advisory": "GHSA-rpw4-54j3-4h4q",
+      "path": [
+        "npm@11.21.0",
+        "make-fetch-happen@15.0.6",
+        "@npmcli/agent@4.0.2",
+        "socks-proxy-agent@8.0.5",
+        "socks@2.8.9",
+        "ip-address@10.5.0"
+      ],
+      "before": "10.5.0",
+      "after": "10.5.0",
+      "remaining": {
+        "node_modules/ip-address": "10.5.0"
+      }
+    },
+    {
+      "package": "undici",
+      "advisory": "GHSA-3wwx-pv8p-q78v",
+      "path": [
+        "npm@11.21.0",
+        "node-gyp@12.4.0",
+        "undici@6.28.0"
+      ],
+      "before": "6.28.0",
+      "after": "6.29.0",
+      "remaining": {}
+    },
+    {
+      "package": "undici",
+      "advisory": "GHSA-r53p-7pc4-xj5r",
+      "path": [
+        "npm@11.21.0",
+        "node-gyp@12.4.0",
+        "undici@6.28.0"
+      ],
+      "before": "6.28.0",
+      "after": "6.29.0",
+      "remaining": {}
+    },
+    {
+      "package": "undici",
+      "advisory": "GHSA-rfgv-xxqx-mfg5",
+      "path": [
+        "npm@11.21.0",
+        "node-gyp@12.4.0",
+        "undici@6.28.0"
+      ],
+      "before": "6.28.0",
+      "after": "6.29.0",
+      "remaining": {}
+    }
+  ]
+}

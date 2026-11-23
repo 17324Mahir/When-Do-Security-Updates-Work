@@ -1,0 +1,153 @@
+repo_id,snapshot_id,commit_sha,parent_location,dependency_name,reason,detail
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/jest,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/@jest/core,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/jest/node_modules/jest-cli,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/@jest/reporters,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/jest-config,ts-node,optional_absent,>=9.0.0
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/jsdom,canvas,optional_absent,^2.5.0
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/ws,bufferutil,optional_absent,^4.0.1
+actions/checkout,actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11,b4ffde65f46336ab88eb53be808477a3936bae11,node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+actions/setup-node,actions/setup-node@d86ebcd40b3cb50b156bfa44dd277faf38282d12,d86ebcd40b3cb50b156bfa44dd277faf38282d12,node_modules/jest,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/setup-node,actions/setup-node@d86ebcd40b3cb50b156bfa44dd277faf38282d12,d86ebcd40b3cb50b156bfa44dd277faf38282d12,node_modules/@jest/core,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/setup-node,actions/setup-node@d86ebcd40b3cb50b156bfa44dd277faf38282d12,d86ebcd40b3cb50b156bfa44dd277faf38282d12,node_modules/jest-cli,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/setup-node,actions/setup-node@d86ebcd40b3cb50b156bfa44dd277faf38282d12,d86ebcd40b3cb50b156bfa44dd277faf38282d12,node_modules/dedent,babel-plugin-macros,optional_absent,^3.1.0
+actions/setup-node,actions/setup-node@d86ebcd40b3cb50b156bfa44dd277faf38282d12,d86ebcd40b3cb50b156bfa44dd277faf38282d12,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+actions/setup-node,actions/setup-node@d86ebcd40b3cb50b156bfa44dd277faf38282d12,d86ebcd40b3cb50b156bfa44dd277faf38282d12,node_modules/@jest/reporters,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/setup-node,actions/setup-node@d86ebcd40b3cb50b156bfa44dd277faf38282d12,d86ebcd40b3cb50b156bfa44dd277faf38282d12,node_modules/jest-config,ts-node,optional_absent,>=9.0.0
+jquery/jquery,jquery/jquery@c98597eaf5e144ee5e549cb41984687cd1033068,c98597eaf5e144ee5e549cb41984687cd1033068,node_modules/@swc/core,@swc/helpers,optional_absent,^0.5.0
+jquery/jquery,jquery/jquery@c98597eaf5e144ee5e549cb41984687cd1033068,c98597eaf5e144ee5e549cb41984687cd1033068,node_modules/jsdom,canvas,optional_absent,^2.5.0
+jquery/jquery,jquery/jquery@c98597eaf5e144ee5e549cb41984687cd1033068,c98597eaf5e144ee5e549cb41984687cd1033068,node_modules/ws,bufferutil,optional_absent,^4.0.1
+jquery/jquery,jquery/jquery@c98597eaf5e144ee5e549cb41984687cd1033068,c98597eaf5e144ee5e549cb41984687cd1033068,node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+axios/axios,axios/axios@1542719bc7300f885df202942eff986a3d826372,1542719bc7300f885df202942eff986a3d826372,node_modules/@rollup/plugin-babel,@types/babel__core,optional_absent,^7.1.9
+axios/axios,axios/axios@1542719bc7300f885df202942eff986a3d826372,1542719bc7300f885df202942eff986a3d826372,node_modules/ts-node,@swc/core,optional_absent,>=1.2.50
+axios/axios,axios/axios@1542719bc7300f885df202942eff986a3d826372,1542719bc7300f885df202942eff986a3d826372,node_modules/ts-node,@swc/wasm,optional_absent,>=1.2.50
+axios/axios,axios/axios@1542719bc7300f885df202942eff986a3d826372,1542719bc7300f885df202942eff986a3d826372,node_modules/ws,bufferutil,optional_absent,^4.0.1
+axios/axios,axios/axios@1542719bc7300f885df202942eff986a3d826372,1542719bc7300f885df202942eff986a3d826372,node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+axios/axios,axios/axios@1542719bc7300f885df202942eff986a3d826372,1542719bc7300f885df202942eff986a3d826372,node_modules/puppeteer-core/node_modules/ws,bufferutil,optional_absent,^4.0.1
+axios/axios,axios/axios@1542719bc7300f885df202942eff986a3d826372,1542719bc7300f885df202942eff986a3d826372,node_modules/puppeteer-core/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+actions/cache,actions/cache@a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,node_modules/jest,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/cache,actions/cache@a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,node_modules/@jest/core,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/cache,actions/cache@a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,node_modules/jest-cli,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/cache,actions/cache@a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+actions/cache,actions/cache@a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,node_modules/@jest/reporters,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/cache,actions/cache@a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,a0a285ffd40c6a10ffdc97b0d846cb2c42fa447b,node_modules/jest-config,ts-node,optional_absent,>=9.0.0
+actions/setup-python,actions/setup-python@e9d6f990972a57673cdb72ec29e19d42ba28880f,e9d6f990972a57673cdb72ec29e19d42ba28880f,node_modules/jest,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/setup-python,actions/setup-python@e9d6f990972a57673cdb72ec29e19d42ba28880f,e9d6f990972a57673cdb72ec29e19d42ba28880f,node_modules/@jest/core,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/setup-python,actions/setup-python@e9d6f990972a57673cdb72ec29e19d42ba28880f,e9d6f990972a57673cdb72ec29e19d42ba28880f,node_modules/jest-cli,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/setup-python,actions/setup-python@e9d6f990972a57673cdb72ec29e19d42ba28880f,e9d6f990972a57673cdb72ec29e19d42ba28880f,node_modules/dedent,babel-plugin-macros,optional_absent,^3.1.0
+actions/setup-python,actions/setup-python@e9d6f990972a57673cdb72ec29e19d42ba28880f,e9d6f990972a57673cdb72ec29e19d42ba28880f,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+actions/setup-python,actions/setup-python@e9d6f990972a57673cdb72ec29e19d42ba28880f,e9d6f990972a57673cdb72ec29e19d42ba28880f,node_modules/@jest/reporters,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+actions/setup-python,actions/setup-python@e9d6f990972a57673cdb72ec29e19d42ba28880f,e9d6f990972a57673cdb72ec29e19d42ba28880f,node_modules/jest-config,ts-node,optional_absent,>=9.0.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/jest,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/pg,pg-native,optional_absent,>=3.0.1
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/vite,less,optional_absent,*
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/vite,lightningcss,optional_absent,^1.21.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/vite,stylus,optional_absent,*
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/vite,sugarss,optional_absent,*
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/vue-qrcode,@vue/composition-api,optional_absent,^1.0.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/ws,bufferutil,optional_absent,^4.0.1
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/ws,utf-8-validate,optional_absent,>=5.0.2
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/@jest/core,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/jest-cli,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/mqtt/node_modules/ws,bufferutil,optional_absent,^4.0.1
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/mqtt/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/vue-demi,@vue/composition-api,optional_absent,^1.0.0-rc.1
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/@jest/reporters,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/jest-config,ts-node,optional_absent,>=9.0.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/engine.io/node_modules/ws,bufferutil,optional_absent,^4.0.1
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/engine.io/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/socket.io-adapter/node_modules/ws,bufferutil,optional_absent,^4.0.1
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/socket.io-adapter/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/engine.io-client/node_modules/ws,bufferutil,optional_absent,^4.0.1
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/engine.io-client/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/@aws-sdk/util-user-agent-node,aws-crt,optional_absent,>=1.0.0
+louislam/uptime-kuma,louislam/uptime-kuma@f1e2ee74eae73225271b5d4936e86619309909df,f1e2ee74eae73225271b5d4936e86619309909df,node_modules/dedent,babel-plugin-macros,optional_absent,^3.1.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/@nestjs/core,@nestjs/microservices,optional_absent,^10.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/@nestjs/core,@nestjs/platform-express,optional_absent,^10.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/@nestjs/platform-fastify,@fastify/view,optional_absent,^7.0.0 || ^8.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/@nestjs/testing,@nestjs/microservices,optional_absent,^10.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/@nestjs/testing,@nestjs/platform-express,optional_absent,^10.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/jest,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/ts-node,@swc/core,optional_absent,>=1.2.50
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/ts-node,@swc/wasm,optional_absent,>=1.2.50
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/@jest/core,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/jest-cli,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/@jest/reporters,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/ws,bufferutil,optional_absent,^4.0.1
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+homebridge/homebridge-config-ui-x,homebridge/homebridge-config-ui-x@6a71bec2768df3dea261036dbdc5ec4e97197538,6a71bec2768df3dea261036dbdc5ec4e97197538,node_modules/dedent,babel-plugin-macros,optional_absent,^3.1.0
+hakimel/reveal.js,hakimel/reveal.js@5ee1f729bd67e71a53057d29cb56762db8025426,5ee1f729bd67e71a53057d29cb56762db8025426,node_modules/@rollup/plugin-babel,@types/babel__core,optional_absent,^7.1.9
+hakimel/reveal.js,hakimel/reveal.js@5ee1f729bd67e71a53057d29cb56762db8025426,5ee1f729bd67e71a53057d29cb56762db8025426,node_modules/@puppeteer/browsers,typescript,optional_absent,>= 4.7.4
+hakimel/reveal.js,hakimel/reveal.js@5ee1f729bd67e71a53057d29cb56762db8025426,5ee1f729bd67e71a53057d29cb56762db8025426,node_modules/puppeteer-core,typescript,optional_absent,>= 4.7.4
+hakimel/reveal.js,hakimel/reveal.js@5ee1f729bd67e71a53057d29cb56762db8025426,5ee1f729bd67e71a53057d29cb56762db8025426,node_modules/ws,bufferutil,optional_absent,^4.0.1
+hakimel/reveal.js,hakimel/reveal.js@5ee1f729bd67e71a53057d29cb56762db8025426,5ee1f729bd67e71a53057d29cb56762db8025426,node_modules/ws,utf-8-validate,optional_absent,>=5.0.2
+hakimel/reveal.js,hakimel/reveal.js@5ee1f729bd67e71a53057d29cb56762db8025426,5ee1f729bd67e71a53057d29cb56762db8025426,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+typicode/json-server,typicode/json-server@702377c13a52079f418fe8e889c57a6034f7cdd5,702377c13a52079f418fe8e889c57a6034f7cdd5,node_modules/jest-config,ts-node,optional_absent,>=9.0.0
+typicode/json-server,typicode/json-server@702377c13a52079f418fe8e889c57a6034f7cdd5,702377c13a52079f418fe8e889c57a6034f7cdd5,node_modules/jsdom,canvas,optional_absent,^2.5.0
+typicode/json-server,typicode/json-server@702377c13a52079f418fe8e889c57a6034f7cdd5,702377c13a52079f418fe8e889c57a6034f7cdd5,node_modules/ws,bufferutil,optional_absent,^4.0.1
+typicode/json-server,typicode/json-server@702377c13a52079f418fe8e889c57a6034f7cdd5,702377c13a52079f418fe8e889c57a6034f7cdd5,node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+processing/p5.js,processing/p5.js@0e7ba5328eee830f3993e509e16a8d355113a071,0e7ba5328eee830f3993e509e16a8d355113a071,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+processing/p5.js,processing/p5.js@0e7ba5328eee830f3993e509e16a8d355113a071,0e7ba5328eee830f3993e509e16a8d355113a071,node_modules/puppeteer-core/node_modules/ws,bufferutil,optional_absent,^4.0.1
+processing/p5.js,processing/p5.js@0e7ba5328eee830f3993e509e16a8d355113a071,0e7ba5328eee830f3993e509e16a8d355113a071,node_modules/puppeteer-core/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+Leaflet/Leaflet,Leaflet/Leaflet@bbd264704b05036a281bd44513cf1760d8336b9d,bbd264704b05036a281bd44513cf1760d8336b9d,node_modules/ws,bufferutil,optional_absent,^4.0.1
+Leaflet/Leaflet,Leaflet/Leaflet@bbd264704b05036a281bd44513cf1760d8336b9d,bbd264704b05036a281bd44513cf1760d8336b9d,node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+mozilla/pdf.js,mozilla/pdf.js@231c79800b4e0bb5b705353a98c7e8c8cff70393,231c79800b4e0bb5b705353a98c7e8c8cff70393,node_modules/postcss-load-config,ts-node,optional_absent,>=9.0.0
+mozilla/pdf.js,mozilla/pdf.js@231c79800b4e0bb5b705353a98c7e8c8cff70393,231c79800b4e0bb5b705353a98c7e8c8cff70393,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+mozilla/pdf.js,mozilla/pdf.js@231c79800b4e0bb5b705353a98c7e8c8cff70393,231c79800b4e0bb5b705353a98c7e8c8cff70393,node_modules/ws,bufferutil,optional_absent,^4.0.1
+mozilla/pdf.js,mozilla/pdf.js@231c79800b4e0bb5b705353a98c7e8c8cff70393,231c79800b4e0bb5b705353a98c7e8c8cff70393,node_modules/ws,utf-8-validate,optional_absent,>=5.0.2
+videojs/video.js,videojs/video.js@af0fca3623d231e0bccd40d8f10e4306f071d332,af0fca3623d231e0bccd40d8f10e4306f071d332,.,,v1_metadata_limit,v1 requires maps do not enumerate peers or retain every edge type
+bpmn-io/bpmn-js,bpmn-io/bpmn-js@05b50caa557589b44e8adfc1bfbe394870ba7111,05b50caa557589b44e8adfc1bfbe394870ba7111,node_modules/ws,bufferutil,optional_absent,^4.0.1
+bpmn-io/bpmn-js,bpmn-io/bpmn-js@05b50caa557589b44e8adfc1bfbe394870ba7111,05b50caa557589b44e8adfc1bfbe394870ba7111,node_modules/ws,utf-8-validate,optional_absent,>=5.0.2
+bpmn-io/bpmn-js,bpmn-io/bpmn-js@05b50caa557589b44e8adfc1bfbe394870ba7111,05b50caa557589b44e8adfc1bfbe394870ba7111,node_modules/engine.io/node_modules/ws,bufferutil,optional_absent,^4.0.1
+bpmn-io/bpmn-js,bpmn-io/bpmn-js@05b50caa557589b44e8adfc1bfbe394870ba7111,05b50caa557589b44e8adfc1bfbe394870ba7111,node_modules/engine.io/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+bpmn-io/bpmn-js,bpmn-io/bpmn-js@05b50caa557589b44e8adfc1bfbe394870ba7111,05b50caa557589b44e8adfc1bfbe394870ba7111,node_modules/socket.io-adapter/node_modules/ws,bufferutil,optional_absent,^4.0.1
+bpmn-io/bpmn-js,bpmn-io/bpmn-js@05b50caa557589b44e8adfc1bfbe394870ba7111,05b50caa557589b44e8adfc1bfbe394870ba7111,node_modules/socket.io-adapter/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+bpmn-io/bpmn-js,bpmn-io/bpmn-js@05b50caa557589b44e8adfc1bfbe394870ba7111,05b50caa557589b44e8adfc1bfbe394870ba7111,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+highlightjs/highlight.js,highlightjs/highlight.js@8b88a7d4c3e88f157a87b8d50088af329d700eeb,8b88a7d4c3e88f157a87b8d50088af329d700eeb,node_modules/jsdom,canvas,optional_absent,^2.5.0
+highlightjs/highlight.js,highlightjs/highlight.js@8b88a7d4c3e88f157a87b8d50088af329d700eeb,8b88a7d4c3e88f157a87b8d50088af329d700eeb,node_modules/ws,bufferutil,optional_absent,^4.0.1
+highlightjs/highlight.js,highlightjs/highlight.js@8b88a7d4c3e88f157a87b8d50088af329d700eeb,8b88a7d4c3e88f157a87b8d50088af329d700eeb,node_modules/ws,utf-8-validate,optional_absent,>=5.0.2
+markedjs/marked,markedjs/marked@05cbf5f0f35cfd9668340a0b24f6d43371a46281,05cbf5f0f35cfd9668340a0b24f6d43371a46281,node_modules/recheck,recheck-linux-x64,optional_absent,4.4.5
+markedjs/marked,markedjs/marked@05cbf5f0f35cfd9668340a0b24f6d43371a46281,05cbf5f0f35cfd9668340a0b24f6d43371a46281,node_modules/recheck,recheck-macos-x64,optional_absent,4.4.5
+markedjs/marked,markedjs/marked@05cbf5f0f35cfd9668340a0b24f6d43371a46281,05cbf5f0f35cfd9668340a0b24f6d43371a46281,node_modules/recheck,recheck-windows-x64,optional_absent,4.4.5
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/@pmmmwh/react-refresh-webpack-plugin,@types/webpack,optional_absent,4.x || 5.x
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/@pmmmwh/react-refresh-webpack-plugin,sockjs-client,optional_absent,^1.4.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/@pmmmwh/react-refresh-webpack-plugin,webpack-hot-middleware,optional_absent,2.x
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/@pmmmwh/react-refresh-webpack-plugin,webpack-plugin-serve,optional_absent,0.x || 1.x
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/dedent,babel-plugin-macros,optional_absent,^3.1.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/eslint-plugin-jest,@typescript-eslint/eslint-plugin,optional_absent,^5.0.0 || ^6.0.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/html-webpack-plugin,@rspack/core,optional_absent,0.x || 1.x
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/jest,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/jest-environment-jsdom,canvas,optional_absent,^2.5.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/jsdom,canvas,optional_absent,^2.11.2
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/react-redux,@types/react-dom,optional_absent,^16.8 || ^17.0 || ^18.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/react-redux,react-native,optional_absent,>=0.59
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/sass-loader,fibers,optional_absent,>= 3.1.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/sass-loader,node-sass,optional_absent,^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/sass-loader,sass-embedded,optional_absent,*
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/@jest/core,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/jest-cli,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/jest-environment-jsdom/node_modules/jsdom,canvas,optional_absent,^2.5.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/ws,bufferutil,optional_absent,^4.0.1
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/ws,utf-8-validate,optional_absent,>=5.0.2
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/@jest/reporters,node-notifier,optional_absent,^8.0.1 || ^9.0.0 || ^10.0.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/jest-config,ts-node,optional_absent,>=9.0.0
+swagger-api/swagger-ui,swagger-api/swagger-ui@c65690b54707dda192bb0d181caffcab63e40eb6,c65690b54707dda192bb0d181caffcab63e40eb6,node_modules/@octokit/request/node_modules/node-fetch,encoding,optional_absent,^0.1.0
+semantic-release/semantic-release,semantic-release/semantic-release@90513bbc0a51803825bf09a405068a1bee926ee8,90513bbc0a51803825bf09a405068a1bee926ee8,node_modules/ava,@ava/typescript,optional_absent,*
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/node-fetch,encoding,optional_absent,^0.1.0
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/ws,bufferutil,optional_absent,^4.0.1
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/engine.io/node_modules/ws,bufferutil,optional_absent,^4.0.1
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/engine.io/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/socket.io-adapter/node_modules/ws,bufferutil,optional_absent,^4.0.1
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/socket.io-adapter/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/puppeteer-core/node_modules/ws,bufferutil,optional_absent,^4.0.1
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/puppeteer-core/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/devtools/node_modules/node-fetch,encoding,optional_absent,^0.1.0
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/devtools/node_modules/ws,bufferutil,optional_absent,^4.0.1
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/devtools/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/cross-fetch/node_modules/node-fetch,encoding,optional_absent,^0.1.0
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/engine.io-client/node_modules/ws,bufferutil,optional_absent,^4.0.1
+mochajs/mocha,mochajs/mocha@645469e1920e2e86458ff068e74eef2e2915083e,645469e1920e2e86458ff068e74eef2e2915083e,node_modules/engine.io-client/node_modules/ws,utf-8-validate,optional_absent,^5.0.2
+nodemailer/nodemailer,nodemailer/nodemailer@4233f6f89e5d432ade6b6d3e5c578996ddeb831e,4233f6f89e5d432ade6b6d3e5c578996ddeb831e,node_modules/@aws-sdk/util-user-agent-node,aws-crt,optional_absent,>=1.0.0

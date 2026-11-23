@@ -1,0 +1,28 @@
+{
+  "id": 112110089445,
+  "status": 200,
+  "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414527409/job/112110089445",
+  "expected_tree": "33c9a4f523c599bd7a8a3ff6298aee61ce7f94d9",
+  "checkout": [
+    "0abf1f82f0412ad4b6e7afed9156d7b8ce79f830"
+  ],
+  "commands": [
+    "##[group]Run ./",
+    "##[group]Run aws sts get-caller-identity"
+  ],
+  "environment": [
+    "Image: ubuntu-24.04"
+  ],
+  "outcomes": [],
+  "diagnostics": [],
+  "checkout_trees": {
+    "0abf1f82f0412ad4b6e7afed9156d7b8ce79f830": "33c9a4f523c599bd7a8a3ff6298aee61ce7f94d9"
+  },
+  "tree_match": true,
+  "raw_sha256": "4681db39ba3a98acdfc53e35e77ee83c09fcb54d9693a7634b7fb754284376ae",
+  "arm": "baseline",
+  "name": "Package dist files",
+  "job_conclusion": "success",
+  "workflow": "Run post-release integration test",
+  "workflow_id": 181659317
+}

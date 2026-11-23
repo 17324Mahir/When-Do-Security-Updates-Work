@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/axios/axios",
+  "collected_at": "2026-11-22T15:45:50.074980Z",
+  "http_status": 200,
+  "sha256": "20c16824bf6d634ed9647159738fc379592336452bf8b046ee96924a57b22899",
+  "size_bytes": 5961,
+  "server_date": "Sun, 22 Nov 2026 15:45:50 GMT",
+  "etag": "W/\"e45298d51b9340cf0c6dc3aa232652b1769c8a640e53af55e550ff091f4c6b85\"",
+  "rate_limit_remaining": "14",
+  "rate_limit_reset": "1795363208",
+  "retry_after": null
+}

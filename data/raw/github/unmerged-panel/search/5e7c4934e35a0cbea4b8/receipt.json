@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=is%3Apr+is%3Aunmerged+is%3Aclosed+closed%3A2024-01-01..2024-12-31+in%3Atitle+%22word-wrap%22+repo%3Aactions%2Fcheckout+repo%3Aactions%2Fsetup-node+repo%3Aeslint%2Feslint+repo%3Ajquery%2Fjquery+repo%3Aaxios%2Faxios+repo%3Aactions%2Fcache+repo%3Aactions%2Fsetup-python&per_page=100&sort=created&order=asc",
+  "collected_at": "2026-11-22T16:04:53.450707Z",
+  "http_status": 200,
+  "sha256": "6d09a052ad498e6933e6b2cbf246e151e92e425c016ef6dea67b6897d2576d09",
+  "size_bytes": 9142,
+  "server_date": "Sun, 22 Nov 2026 16:04:53 GMT",
+  "etag": null,
+  "rate_limit_remaining": "2",
+  "rate_limit_reset": "1795363504",
+  "retry_after": null
+}

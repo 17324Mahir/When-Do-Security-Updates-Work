@@ -1,0 +1,73 @@
+{
+  "rank": 4,
+  "repo": "octokit/webhooks",
+  "pr": 1052,
+  "base_sha": "7dd7fa56498a827a08b71919fae89428f5e8e283",
+  "candidate_sha": "5cb0f89b6d27d4eaa8b5898d3c7750da5ea0b838",
+  "package": "undici",
+  "advisory": "GHSA-2gqq-gqf2-x968",
+  "clearance_review": "data/followup/eligibility/reviews/octokit--webhooks/1052.json",
+  "changed_file": "package-lock.json",
+  "outcome": "SUCCESS",
+  "gate": "install_build_test",
+  "reason": "Same Ubuntu 24.04 and Node 24 workflow installed the root lock, built the webhooks definitions and schemas, checked the same 273 named payloads and completed test.mts. Node and npm minor releases differed.",
+  "verified_lanes": [
+    {
+      "baseline": {
+        "job": 97958924038,
+        "url": "https://github.com/octokit/webhooks/actions/runs/32896063556/job/97958924038",
+        "name": "CI Checks",
+        "workflow_id": 17028,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "7dd7fa56498a827a08b71919fae89428f5e8e283",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: 24",
+          "node: v24.19.0",
+          "npm: 11.17.0",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm ci",
+          "##[group]Run npm test",
+          "> npm run build && npm run build:schema && npm run validate -- --continue-on-error && tsx test.mts",
+          "Payload 'workflow_run/requested.payload.json' matches schema"
+        ],
+        "schema_examples_checked": 273
+      },
+      "candidate": {
+        "job": 110453314521,
+        "url": "https://github.com/octokit/webhooks/actions/runs/36887161980/job/110453314521",
+        "name": "CI Checks",
+        "workflow_id": 17028,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "5cb0f89b6d27d4eaa8b5898d3c7750da5ea0b838",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: 24",
+          "node: v24.21.0",
+          "npm: 11.19.0",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm ci",
+          "##[group]Run npm test",
+          "> npm run build && npm run build:schema && npm run validate -- --continue-on-error && tsx test.mts",
+          "Payload 'workflow_run/requested.payload.json' matches schema"
+        ],
+        "schema_examples_checked": 273
+      }
+    }
+  ],
+  "partial_evidence": {},
+  "baseline_ci": [
+    "https://github.com/octokit/webhooks/actions/runs/32896063556/job/97958924038"
+  ],
+  "candidate_ci": [
+    "https://github.com/octokit/webhooks/actions/runs/36887161980/job/110453314521"
+  ]
+}

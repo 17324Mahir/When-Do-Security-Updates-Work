@@ -1,0 +1,22 @@
+{
+  "job_id": 110455543901,
+  "source": "GitHub connector fetch_workflow_job_logs",
+  "url": "https://api.github.com/repos/microsoft/vscode/actions/jobs/110455543901/logs",
+  "job_url": "https://github.com/microsoft/vscode/actions/runs/36788887365/job/110455543901",
+  "collected_at": "2026-11-22T17:29:23.899393+00:00",
+  "http_status": 200,
+  "size_bytes": 556,
+  "sha256": "d21db131cf46603e4eb4a4844ea26c75375d92f75fb6d40a3cd26f77e8f743d6",
+  "full_decoded_utf8_sha256": "c67d0f5b28c540bc41ea4dbe60decf7e3dade8043854054712f8fbc046be249e",
+  "full_decoded_utf8_bytes": 958233,
+  "full_line_count": 6952,
+  "excerpt_line_numbers": [
+    35,
+    221,
+    1972,
+    2046,
+    3125,
+    3126,
+    6356
+  ]
+}

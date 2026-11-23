@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/dependency-review-action/2f920dad77d7f4f2ea876b66287b896de40dda79/package.json",
+  "collected_at": "2026-11-22T17:17:55.116264Z",
+  "http_status": 200,
+  "sha256": "20fe0927b968221d5ed2523be5cd00c8a44ffbb2a2e1a75ae26be2c32691094e",
+  "size_bytes": 2050,
+  "server_date": "Sun, 22 Nov 2026 17:17:55 GMT",
+  "etag": "\"39d2f8149e37f9a8b7f36d3381eb566a47d1197cbb2c875fc88f2b5f439349f3\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

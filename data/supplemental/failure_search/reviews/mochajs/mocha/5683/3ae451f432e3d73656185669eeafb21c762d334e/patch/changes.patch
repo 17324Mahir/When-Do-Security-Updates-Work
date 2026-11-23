@@ -1,0 +1,112 @@
+From 5567aed50a00b63074d5c7703c6d8196dee92088 Mon Sep 17 00:00:00 2001
+From: Copilot <198982749+Copilot@users.noreply.github.com>
+Date: Fri, 6 Feb 2026 06:26:07 -0800
+Subject: [PATCH 1/2] chore: use OIDC to publish to npm (#5681)
+
+Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>
+Co-authored-by: mark-wiemer <7833360+mark-wiemer@users.noreply.github.com>
+---
+ .github/workflows/release-please.yml | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+diff --git a/.github/workflows/release-please.yml b/.github/workflows/release-please.yml
+index 01029fe472..077c75edb3 100644
+--- a/.github/workflows/release-please.yml
++++ b/.github/workflows/release-please.yml
+@@ -7,6 +7,7 @@ on:
+ 
+ permissions:
+   contents: read
++  id-token: write
+ 
+ jobs:
+   release_please:
+@@ -30,8 +31,6 @@ jobs:
+     environment: npm
+     needs: release_please
+     if: needs.release_please.outputs.releaseCreated
+-    permissions:
+-      id-token: write
+     steps:
+       - uses: actions/checkout@v6
+         with:
+@@ -41,6 +40,9 @@ jobs:
+           node-version: "22"
+           registry-url: "https://registry.npmjs.org"
+ 
++      - name: Upgrade npm for OIDC support
++        run: npm install -g npm@latest
++
+       - name: Install dependencies
+         run: npm ci --ignore-scripts --force --no-fund --no-audit
+ 
+
+From bbd0ace3a489fd562e9881c50532d6e18db7eadc Mon Sep 17 00:00:00 2001
+From: "github-actions[bot]"
+ <41898282+github-actions[bot]@users.noreply.github.com>
+Date: Fri, 6 Feb 2026 06:39:09 -0800
+Subject: [PATCH 2/2] chore(main): release 12.0.0-beta-8 (#5684)
+
+Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+---
+ .github/release-please/manifest.json | 2 +-
+ CHANGELOG.md                         | 7 +++++++
+ package-lock.json                    | 4 ++--
+ package.json                         | 2 +-
+ 4 files changed, 11 insertions(+), 4 deletions(-)
+
+diff --git a/.github/release-please/manifest.json b/.github/release-please/manifest.json
+index e04b17f407..037e4cfaf5 100644
+--- a/.github/release-please/manifest.json
++++ b/.github/release-please/manifest.json
+@@ -1 +1 @@
+-{".":"12.0.0-beta-7"}
++{".":"12.0.0-beta-8"}
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6cf095f792..e1c168ba3a 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## [12.0.0-beta-8](https://github.com/mochajs/mocha/compare/v12.0.0-beta-7...v12.0.0-beta-8) (2026-02-06)
++
++
++### 🧹 Chores
++
++* use OIDC to publish to npm ([#5681](https://github.com/mochajs/mocha/issues/5681)) ([5567aed](https://github.com/mochajs/mocha/commit/5567aed50a00b63074d5c7703c6d8196dee92088))
++
+ ## [12.0.0-beta-7](https://github.com/mochajs/mocha/compare/v12.0.0-beta-6...v12.0.0-beta-7) (2026-02-03)
+ 
+ 
+diff --git a/package-lock.json b/package-lock.json
+index 7e694c2b4a..bd8cb5cac6 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -1,12 +1,12 @@
+ {
+   "name": "mocha",
+-  "version": "12.0.0-beta-7",
++  "version": "12.0.0-beta-8",
+   "lockfileVersion": 3,
+   "requires": true,
+   "packages": {
+     "": {
+       "name": "mocha",
+-      "version": "12.0.0-beta-7",
++      "version": "12.0.0-beta-8",
+       "license": "MIT",
+       "dependencies": {
+         "browser-stdout": "^1.3.1",
+diff --git a/package.json b/package.json
+index a5e79b838c..1c3e701289 100644
+--- a/package.json
++++ b/package.json
+@@ -1,6 +1,6 @@
+ {
+   "name": "mocha",
+-  "version": "12.0.0-beta-7",
++  "version": "12.0.0-beta-8",
+   "type": "commonjs",
+   "description": "Classic, reliable, trusted test framework for Node.js and the browser",
+   "keywords": [

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/gruntjs/grunt/e1bb073f108dd7b69b257a91f025994d5bd495b1/package.json",
+  "collected_at": "2026-11-22T16:02:46.031726Z",
+  "http_status": 200,
+  "sha256": "98b9ede9a4c6832d50f700bd0629ae87fb55df7d34966b0a5292d9526aa7a10b",
+  "size_bytes": 1406,
+  "server_date": "Sun, 22 Nov 2026 16:02:46 GMT",
+  "etag": "\"908d3046e388799c3ad5620f93cbbf01b3e05a10fb46a7dfa1101ebe8f1bc3ca\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

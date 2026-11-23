@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/semantic-release/semantic-release/tree/90513bbc0a51803825bf09a405068a1bee926ee8/.github/workflows",
+  "collected_at": "2026-11-22T16:02:47.104665Z",
+  "http_status": 200,
+  "sha256": "92287c95cd26932dc050bb73d9086f65e1eac65e94eb49251a0ce4f6353322f6",
+  "size_bytes": 884,
+  "server_date": "Sun, 22 Nov 2026 16:02:47 GMT",
+  "etag": "W/\"92287c95cd26932dc050bb73d9086f65\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

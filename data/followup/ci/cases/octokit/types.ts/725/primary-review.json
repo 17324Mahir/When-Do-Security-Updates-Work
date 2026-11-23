@@ -1,0 +1,75 @@
+{
+  "rank": 7,
+  "repo": "octokit/types.ts",
+  "pr": 725,
+  "base_sha": "c4b93f2fed6515aa00e8dccf290d4ade41c3b4af",
+  "candidate_sha": "46f484459086f7f3db8225e63abaf12ae2035a16",
+  "package": "markdown-it",
+  "advisory": "GHSA-253c-mchw-3w2r",
+  "clearance_review": "data/followup/eligibility/reviews/octokit--types.ts/725.json",
+  "changed_file": "package-lock.json",
+  "outcome": "SUCCESS",
+  "gate": "install_build_test",
+  "reason": "Same Ubuntu 24.04 and Node 24 workflow installed and built this type-definition package and completed its unchanged TypeScript test project. Node and npm minor releases differed.",
+  "verified_lanes": [
+    {
+      "baseline": {
+        "job": 99124990732,
+        "url": "https://github.com/octokit/types.ts/actions/runs/33261836106/job/99124990732",
+        "name": "test",
+        "workflow_id": 7374,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "c4b93f2fed6515aa00e8dccf290d4ade41c3b4af",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: 24",
+          "node: v24.19.0",
+          "npm: 11.17.0",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm ci",
+          "##[group]Run npm run build",
+          "node scripts/build.mjs && tsc -p tsconfig.json",
+          "##[group]Run npm test",
+          "tsc --generateTrace ./traces --project tsconfig.test.json"
+        ],
+        "schema_examples_checked": 0
+      },
+      "candidate": {
+        "job": 111156414585,
+        "url": "https://github.com/octokit/types.ts/actions/runs/37106661230/job/111156414585",
+        "name": "test",
+        "workflow_id": 7374,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "46f484459086f7f3db8225e63abaf12ae2035a16",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: 24",
+          "node: v24.21.0",
+          "npm: 11.19.0",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm ci",
+          "##[group]Run npm run build",
+          "node scripts/build.mjs && tsc -p tsconfig.json",
+          "##[group]Run npm test",
+          "tsc --generateTrace ./traces --project tsconfig.test.json"
+        ],
+        "schema_examples_checked": 0
+      }
+    }
+  ],
+  "partial_evidence": {},
+  "baseline_ci": [
+    "https://github.com/octokit/types.ts/actions/runs/33261836106/job/99124990732"
+  ],
+  "candidate_ci": [
+    "https://github.com/octokit/types.ts/actions/runs/37106661230/job/111156414585"
+  ]
+}

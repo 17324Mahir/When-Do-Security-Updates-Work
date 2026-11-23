@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/configure-aws-credentials/actions/runs/38346141909/jobs?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:51:02.192884Z",
+  "http_status": 200,
+  "sha256": "57556e84056b77b09cdf86c652dcc26bd274207b0a967b2b3a9f6dc464196c05",
+  "bytes": 1479
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/swagger-api/swagger-ui/e720988c985cdfdac8e332ad60f9b709305b17ec/package-lock.json",
+  "collected_at": "2026-11-22T16:08:57.727368Z",
+  "http_status": 200,
+  "sha256": "6b87a4f444edde5fe5511652a620297c0fb387605b828efb9fc31595d609c339",
+  "size_bytes": 1097799,
+  "server_date": "Sun, 22 Nov 2026 16:08:57 GMT",
+  "etag": "\"11fa44c3eb58fd1b30ff7a099102bfbcb15c106d2356ed6808ddfd0049bec572\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

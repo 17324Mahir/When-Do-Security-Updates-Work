@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/markedjs/marked/commits/master?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:42.733894Z",
+  "http_status": 200,
+  "sha256": "2834d44f2d07fcd3ba401dbaee85387500062ac823ec6aa1668234c3b388f887",
+  "size_bytes": 126459,
+  "server_date": "Sun, 22 Nov 2026 16:02:42 GMT",
+  "etag": "W/\"2834d44f2d07fcd3ba401dbaee853875\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

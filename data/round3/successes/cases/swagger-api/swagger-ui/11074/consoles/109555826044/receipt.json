@@ -1,0 +1,27 @@
+{
+  "url": "https://api.github.com/repos/swagger-api/swagger-ui/actions/jobs/109555826044/logs",
+  "collected_at": "2026-11-22T18:04:46.774431+00:00",
+  "job": 109555826044,
+  "full_sha256": "6dad5393cfebe0471c277fc53f048064fe0542aa30e746c85ef56a76b3c0ca84",
+  "full_bytes": 38224,
+  "line_numbers": [
+    109,
+    121,
+    152,
+    163,
+    190,
+    280,
+    283,
+    304,
+    323,
+    334,
+    357,
+    373,
+    391,
+    392,
+    406,
+    407
+  ],
+  "excerpt_sha256": "bf1143eb9d1ea913e6a4ee45c374f1a39bbbc37a98156c55738c7e28677fb5ef",
+  "excerpt_bytes": 1235
+}

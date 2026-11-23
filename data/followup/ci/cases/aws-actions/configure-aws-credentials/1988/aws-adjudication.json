@@ -1,0 +1,49 @@
+{
+  "rank": 6,
+  "repo": "aws-actions/configure-aws-credentials",
+  "pr": "1988",
+  "decision": "SUCCESS",
+  "reason": "Both verified trees passed npm ci, TypeScript compilation and the unchanged 212-test suite; named advisory cleared.",
+  "details": {
+    "arms": [
+      {
+        "job": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730196",
+        "result": "success",
+        "tree": "ed5006a770078477dcc44368d9969f14fa7fce62",
+        "source_revision": "488db2424be700cc4c08b63a5b4b11a130c24849",
+        "checkout": [
+          "a5b6e36bc68d42355a74f4ff9130221c6732ce07"
+        ],
+        "subsequent_checkout": null,
+        "full_log_sha256": "a85e113de7d2e36847610465a995082795ae2de30bcd892541c9ea85e7714ef4",
+        "tests_passed": 212,
+        "build": "TypeScript"
+      },
+      {
+        "job": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099159463/job/111135111837",
+        "result": "success",
+        "tree": "480992616e183a07a42a5668fd75ceb802a1a7d1",
+        "source_revision": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "checkout": [
+          "0fa8320255b02f00a69d225135d4a2318de2949f"
+        ],
+        "subsequent_checkout": null,
+        "full_log_sha256": "fc47dbd635138b5ec8500949dd179d30de1a50c20f84cc49bcbc575952a3aaf3",
+        "tests_passed": 212,
+        "build": "TypeScript"
+      }
+    ],
+    "files": [
+      "package-lock.json"
+    ],
+    "package_scripts": {
+      "build": "tsc",
+      "clean": "del-cli coverage test-reports node_modules",
+      "license": "generate-license-file --config ./.generatelicensefile.json",
+      "lint": "biome check --error-on-warnings ./src ./test && markdownlint -i node_modules -i CHANGELOG.md '**/*.md'",
+      "lint:fix": "biome check --write ./src ./test && markdownlint -i node_modules -i CHANGELOG.md -f '**/*.md'",
+      "package": "esbuild src/index.ts --bundle --platform=node --target=node24 --outfile=dist/index.js && esbuild src/cleanup/index.ts --bundle --platform=node --target=node24 --outfile=dist/cleanup/index.js && npm run license",
+      "test": "npm run lint && vitest run && npm run build"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "repo_id": "highlightjs/highlight.js",
+  "git_origin": "https://github.com/highlightjs/highlight.js.git",
+  "branch_at_collection": "main",
+  "branch_tip": "35f98874f935d3e4b98dbbbef9895c5fbc7d9b4c",
+  "start_sha": "8b88a7d4c3e88f157a87b8d50088af329d700eeb",
+  "end_sha": "62f8a60a302718b625fa6f81a0aae35cdf824fea",
+  "window_end_utc": "2024-12-31T23:59:59Z",
+  "first_parent_lock_changes": 4,
+  "chronological_cap": 100,
+  "captured_changes": 4,
+  "collected_at": "2026-11-22T16:04:58.112779Z",
+  "changes_sha256": "1d51b72cd9e7ed6dc978f40e9a28fa256d97181a1dfdffaca971bb3783311af9",
+  "all_lock_change_shas": [
+    "221b049e0b9bdec67cbc59a8e13aaaa3505bdf0f",
+    "366a8bd012f33a8f56edfceb9f244fa1f672732f",
+    "40883e19c506f8de50199129d25d2e3d3afa5f4d",
+    "048ba65758e963a59a935635ffabc99b875bbe15"
+  ]
+}

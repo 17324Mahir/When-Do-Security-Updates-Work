@@ -1,0 +1,32 @@
+{
+  "case_id": "checkout-1698",
+  "arm": "baseline",
+  "sha": "0ad4b8fadaa221de15dcec353f45205ec38ea70b",
+  "image": "node@sha256:e06aae17c40c7a6b5296ca6f942a02e6737ae61bbbf3e2158624bb0f887991b5",
+  "versions": [
+    "v20.11.1",
+    "10.2.4"
+  ],
+  "gate": "offline npm ci --ignore-scripts --dry-run",
+  "peer_release_cutoff": "2024-04-23T17:04:36.000Z",
+  "input_sha256": {
+    "package.json": "7075a6bd46495feea03c8bce00b46a51f8e716e13e779cd7166c94d1d506c554",
+    "package-lock.json": "f1a387b0f49fa5525ed0c932d42546071b1602db53e7c15047b9ee9bf264b64e"
+  },
+  "cache_sha256": {
+    "cache/_cacache/index-v5/81/e7/d9e3a621cd85ad2be67c143bfc4a0ed59a7385d7b846687982bdd9628705": "14fa03ad8335708736c383b0e5f4dafb4ee7b88e2fd19ed0e9cb517c9c7067b4",
+    "cache/_cacache/content-v2/sha512/aa/91/317c0bec8371c369e9ca3440e8f078db8d1ffaecfb83443d6cd4cb4ecb8835c5535cb179bbce12156731cd9229a46327c64a310a604d9fb06344a658e774": "f7940d1b31bd657fa053b7aa33c5049c7fd3c3c2aea076fd36a0313c5beb05df",
+    "cache/_cacache/index-v5/44/67/8042e8b78593a42df486c68bd5d1b5e5e4e25f58dbd7938f704d41915b83": "87b905c83c22370fa97e97f76dd9c3e78bbcc3682970faeff0c90c579e1568d5",
+    "cache/_cacache/content-v2/sha512/2b/9d/3c03db5435f2f32a2674582471d3f0d4b3303851df9c90191aaa36b827f640dfcf69680069043197c67cbb62ae6c52de1dffc211d869a752b22ab1a63399": "a942be9cafbdeadf51be697c1cb07c3a962a1f34916d4632c4a397994da52f70",
+    "cache/_cacache/index-v5/a8/82/da13e7622a7c537487b3c2bdfbd393f9719a13691f4685cedb94cb3d7497": "250eff8d5f4a69e268b9f8025fb01339924698e28bad5bac0bed5320f9b4d480",
+    "cache/_cacache/content-v2/sha512/74/02/8fed286f239c51173b89a16f1c1fc1bec3e8cadc0fa27a0e229bb8ead118a713b64edcd0231156d3d4738a387296754fa910cc85d719dc2754d4b5e826a0": "37a6bda7186b1dc5b0e6012a51dc651021c314f27277d49f9077183190c75016"
+  },
+  "log_sha256": "575d9667484f2677c83e1bdad4283b9d775deae3bf0e9dd41ed65a6cc7b3d147",
+  "exit_code": 0,
+  "command": "docker run --rm --interactive --pull never --platform linux/amd64 --network none --read-only --user 1000:1000 --tmpfs /work:rw,nosuid,nodev,size=384m,uid=1000,gid=1000 --tmpfs /tmp:rw,nosuid,nodev,size=32m --cpus 0.6 --memory 768m --pids-limit 96 --cap-drop ALL --security-opt no-new-privileges=true node@sha256:e06aae17c40c7a6b5296ca6f942a02e6737ae61bbbf3e2158624bb0f887991b5 sh -c 'set -eu\ncd /work\ntar xf -\nexport HOME=/work\nexport npm_config_cache=/work/cache\nnode --version\nnpm --version\nnpm ci --offline --ignore-scripts --dry-run --no-audit --no-fund\n'",
+  "npm_codes": [],
+  "uncached_urls": [],
+  "peer_conflict": [],
+  "installed_peer": [],
+  "evidence_path": "data/audit/peer_preflight/baseline-0ad4b8fadaa2/20261122T163002156131Z"
+}

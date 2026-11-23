@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "aws-actions/amazon-ecs-render-task-definition",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "7e7f78ea680a16515e2e593015d9d899ec60c9bfc3242591309a8199a0cd8e6a",
+  "retrieved_at": "2026-11-22T18:41:19.398883Z"
+}

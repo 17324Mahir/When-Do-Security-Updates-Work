@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/jquery/jquery/pull/5418/checks",
+  "collected_at": "2026-11-22T16:06:40.843626Z",
+  "http_status": 200,
+  "sha256": "3ee01b7d66ec0c24396318c36f4130553c5338a6fc6fc1a06b1755e0bdca3009",
+  "size_bytes": 186098,
+  "server_date": "Sun, 22 Nov 2026 16:06:40 GMT",
+  "etag": "W/\"99a161a24e635730bc090c03126e050a\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

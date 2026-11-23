@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/microsoft/vscode-js-debug/167d8bb7fb66d03c603b00b23501c1c701db2440/.github/workflows/ci.yml",
+  "collected_at": "2026-11-22T18:04:07.441250Z",
+  "http_status": 200,
+  "sha256": "78bc823ee41d439932b415d860fa85c6194dd5ef22be41b07aee128993145186",
+  "size_bytes": 1855,
+  "server_date": "Sun, 22 Nov 2026 18:04:07 GMT",
+  "etag": "\"9c369dc8f8fe72cfabcfa00ec0fd517defd5866de7e96f5201e6d685a2224c1f\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

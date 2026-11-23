@@ -1,0 +1,16 @@
+2026-09-30T08:30:47.0010293Z 1993766fcc08f57ed3d68a8eb938e9a76b03edd9
+2026-09-30T08:30:47.1180277Z 1993766fcc08f57ed3d68a8eb938e9a76b03edd9
+2026-09-30T08:30:48.1584582Z ##[group]Run npm ci
+2026-09-30T08:31:34.3302223Z added 2187 packages, and audited 2188 packages in 46s
+2026-09-30T08:31:45.1277601Z ##[group]Run npm run test:unit
+2026-09-30T08:31:58.1405103Z Tests:       12 skipped, 866 passed, 878 total
+2026-09-30T08:31:58.1709102Z ##[group]Run npm run build
+2026-09-30T08:32:01.2420220Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 2031 ms
+2026-09-30T08:32:14.3092855Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 11138 ms
+2026-09-30T08:32:21.7860184Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 18507 ms
+2026-09-30T08:32:24.3347117Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 20535 ms
+2026-09-30T08:32:35.6562003Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 31731 ms
+2026-09-30T08:32:36.3980539Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 32264 ms
+2026-09-30T08:32:36.4170007Z ##[group]Run npm run test:artifact
+2026-09-30T08:32:48.3978640Z Test Suites: 3 passed, 3 total
+2026-09-30T08:32:48.3979377Z Tests:       3 passed, 3 total

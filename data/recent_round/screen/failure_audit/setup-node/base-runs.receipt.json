@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/repos/actions/setup-node/actions/runs?head_sha=94196ee1d15439c1b6651cd87ef14e88ec435966&per_page=100",
+  "github_cli_exit": 0,
+  "received_sha256": "f4a6cb779ab63821d0932960ee80204a4d68ad464f05c75ca408b8da40764d62",
+  "archived_sha256": "c0ee2eea50e2e50d6951affbb53587db008e885afeaace61015eccb59a908b49"
+}

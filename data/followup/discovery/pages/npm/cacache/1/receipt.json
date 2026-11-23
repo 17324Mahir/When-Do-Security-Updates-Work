@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/cacache",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "afb3f724980f99e46970b4d02466758e8f85850ae87d1dda1350e740eadc3e4c",
+  "retrieved_at": "2026-11-22T18:42:22.419820Z"
+}

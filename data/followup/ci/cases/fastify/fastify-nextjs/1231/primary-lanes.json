@@ -1,0 +1,782 @@
+{
+  "Lint": {
+    "baseline": {
+      "id": 112179959490,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179959490",
+      "expected_tree": "e179ede0c6e0a0ab7ac97249386f881140b79764",
+      "checkout": [
+        "8f82579c644a09d21a5c4d8233e0471de1795475"
+      ],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm run lint"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node: v22.23.3",
+        "npm: 10.9.9",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 385 packages, and audited 386 packages in 10s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "8f82579c644a09d21a5c4d8233e0471de1795475": "e179ede0c6e0a0ab7ac97249386f881140b79764"
+      },
+      "tree_match": true,
+      "raw_sha256": "910a8d41b98323ccd025e5adf9b6cf7edcd35a85f8abb8af9d78aa9acb4db64d",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node ",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Lint",
+          "success"
+        ],
+        [
+          "Post Setup Node ",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 113894821323,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821323",
+      "expected_tree": "aa29aebc91b36f955b301a0f335b17c8086be2af",
+      "checkout": [
+        "8a5cf25e0949252bfb103db73ef77fd27e22d435"
+      ],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm run lint"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node: v22.23.3",
+        "npm: 10.9.9",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 385 packages, and audited 386 packages in 12s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "8a5cf25e0949252bfb103db73ef77fd27e22d435": "aa29aebc91b36f955b301a0f335b17c8086be2af"
+      },
+      "tree_match": true,
+      "raw_sha256": "253be0f20d15a43d6f4afe9995dd00b6d51542e205100c0287409bd38ce99d02",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node ",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Lint",
+          "success"
+        ],
+        [
+          "Post Setup Node ",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  },
+  "Run tests for next 12 with node 20 on ubuntu-latest": {
+    "baseline": {
+      "id": 112179960032,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960032",
+      "expected_tree": "e179ede0c6e0a0ab7ac97249386f881140b79764",
+      "checkout": [
+        "8f82579c644a09d21a5c4d8233e0471de1795475"
+      ],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm i --ignore-scripts next@12",
+        "##[group]Run npm test",
+        "> @fastify/nextjs@11.0.0 test",
+        "> npm run test:unit && npm run test:typescript",
+        "> @fastify/nextjs@11.0.0 test:unit",
+        "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+        "> @fastify/nextjs@11.0.0 build:prod",
+        "> cross-env NODE_ENV=production next build",
+        "> @fastify/nextjs@11.0.0 test:typescript"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 385 packages, and audited 386 packages in 7s",
+        "info  - Compiled successfully",
+        "# tests 25",
+        "# pass 25",
+        "# fail 0",
+        "Targets:    1 passed, 1 total",
+        "Test files: 1 passed, 1 total",
+        "Assertions: 1 passed, 1 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "8f82579c644a09d21a5c4d8233e0471de1795475": "e179ede0c6e0a0ab7ac97249386f881140b79764"
+      },
+      "tree_match": true,
+      "raw_sha256": "63b2029200adf3d532d155cee63ce69c976188e897df0daaa13d0dab30b53b86",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node 20",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Install next 12 (if necessary)",
+          "success"
+        ],
+        [
+          "Run tests",
+          "success"
+        ],
+        [
+          "Post Setup Node 20",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 113894821386,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821386",
+      "expected_tree": "aa29aebc91b36f955b301a0f335b17c8086be2af",
+      "checkout": [
+        "8a5cf25e0949252bfb103db73ef77fd27e22d435"
+      ],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm i --ignore-scripts next@12",
+        "##[group]Run npm test",
+        "> @fastify/nextjs@11.0.0 test",
+        "> npm run test:unit && npm run test:typescript",
+        "> @fastify/nextjs@11.0.0 test:unit",
+        "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+        "> @fastify/nextjs@11.0.0 build:prod",
+        "> cross-env NODE_ENV=production next build",
+        "> @fastify/nextjs@11.0.0 test:typescript"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 385 packages, and audited 386 packages in 13s",
+        "info  - Compiled successfully",
+        "# tests 25",
+        "# pass 25",
+        "# fail 0",
+        "Targets:    1 passed, 1 total",
+        "Test files: 1 passed, 1 total",
+        "Assertions: 1 passed, 1 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "8a5cf25e0949252bfb103db73ef77fd27e22d435": "aa29aebc91b36f955b301a0f335b17c8086be2af"
+      },
+      "tree_match": true,
+      "raw_sha256": "7be1210bb91537c2dcc953924cb8672ca26d044ed7b7da0de9208e377fb12f67",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node 20",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Install next 12 (if necessary)",
+          "success"
+        ],
+        [
+          "Run tests",
+          "success"
+        ],
+        [
+          "Post Setup Node 20",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  },
+  "Run tests for next 12 with node 24 on macos-latest": {
+    "baseline": {
+      "id": 112179960003,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960003",
+      "expected_tree": "e179ede0c6e0a0ab7ac97249386f881140b79764",
+      "checkout": [
+        "8f82579c644a09d21a5c4d8233e0471de1795475"
+      ],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm i --ignore-scripts next@12",
+        "##[group]Run npm test",
+        "> @fastify/nextjs@11.0.0 test",
+        "> npm run test:unit && npm run test:typescript",
+        "> @fastify/nextjs@11.0.0 test:unit",
+        "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+        "> @fastify/nextjs@11.0.0 build:prod",
+        "> cross-env NODE_ENV=production next build",
+        "> @fastify/nextjs@11.0.0 test:typescript"
+      ],
+      "environment": [
+        "Image: macos-26-arm64",
+        "node-version: 24",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 384 packages, and audited 385 packages in 13s",
+        "info  - Compiled successfully",
+        "ℹ tests 25",
+        "ℹ pass 25",
+        "ℹ fail 0",
+        "Targets:    1 passed, 1 total",
+        "Test files: 1 passed, 1 total",
+        "Assertions: 1 passed, 1 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "8f82579c644a09d21a5c4d8233e0471de1795475": "e179ede0c6e0a0ab7ac97249386f881140b79764"
+      },
+      "tree_match": true,
+      "raw_sha256": "145098a81b77b41bdd0cc0465cf4764a4cbbb61eb2b1b5a7f056137609189bbd",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node 24",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Install next 12 (if necessary)",
+          "success"
+        ],
+        [
+          "Run tests",
+          "success"
+        ],
+        [
+          "Post Setup Node 24",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 113894821403,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821403",
+      "expected_tree": "aa29aebc91b36f955b301a0f335b17c8086be2af",
+      "checkout": [
+        "8a5cf25e0949252bfb103db73ef77fd27e22d435"
+      ],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm i --ignore-scripts next@12",
+        "##[group]Run npm test",
+        "> @fastify/nextjs@11.0.0 test",
+        "> npm run test:unit && npm run test:typescript",
+        "> @fastify/nextjs@11.0.0 test:unit",
+        "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+        "> @fastify/nextjs@11.0.0 build:prod",
+        "> cross-env NODE_ENV=production next build",
+        "> @fastify/nextjs@11.0.0 test:typescript"
+      ],
+      "environment": [
+        "Image: macos-26-arm64",
+        "node-version: 24",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 384 packages, and audited 385 packages in 10s",
+        "info  - Compiled successfully",
+        "ℹ tests 25",
+        "ℹ pass 25",
+        "ℹ fail 0",
+        "Targets:    1 passed, 1 total",
+        "Test files: 1 passed, 1 total",
+        "Assertions: 1 passed, 1 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "8a5cf25e0949252bfb103db73ef77fd27e22d435": "aa29aebc91b36f955b301a0f335b17c8086be2af"
+      },
+      "tree_match": true,
+      "raw_sha256": "5c8e03188288b68251987b142c7ef418e713b868382f7fd82fd120940ec349a7",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node 24",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Install next 12 (if necessary)",
+          "success"
+        ],
+        [
+          "Run tests",
+          "success"
+        ],
+        [
+          "Post Setup Node 24",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  },
+  "Run tests for next 13 with node 24 on windows-latest": {
+    "baseline": {
+      "id": 112178812260,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812260",
+      "expected_tree": "e179ede0c6e0a0ab7ac97249386f881140b79764",
+      "checkout": [],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm test",
+        "> @fastify/nextjs@11.0.0 test",
+        "> npm run test:unit && npm run test:typescript",
+        "> @fastify/nextjs@11.0.0 test:unit",
+        "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+        "> @fastify/nextjs@11.0.0 build:prod",
+        "> cross-env NODE_ENV=production next build",
+        "> @fastify/nextjs@11.0.0 test:typescript"
+      ],
+      "environment": [
+        "Image: windows-2025-vs2026",
+        "node-version: 24",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 384 packages, and audited 385 packages in 23s",
+        "- info Compiled successfully",
+        "ℹ tests 25",
+        "ℹ pass 25",
+        "ℹ fail 0",
+        "Targets:    1 passed, 1 total",
+        "Test files: 1 passed, 1 total",
+        "Assertions: 1 passed, 1 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {},
+      "tree_match": false,
+      "raw_sha256": "7a13384b08d78f9c630c3c3a350ea0f811ff2612030030b274cf084b512a105e",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node 24",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Install next 12 (if necessary)",
+          "skipped"
+        ],
+        [
+          "Run tests",
+          "success"
+        ],
+        [
+          "Post Setup Node 24",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 113894821409,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821409",
+      "expected_tree": "aa29aebc91b36f955b301a0f335b17c8086be2af",
+      "checkout": [],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm test",
+        "> @fastify/nextjs@11.0.0 test",
+        "> npm run test:unit && npm run test:typescript",
+        "> @fastify/nextjs@11.0.0 test:unit",
+        "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+        "> @fastify/nextjs@11.0.0 build:prod",
+        "> cross-env NODE_ENV=production next build",
+        "> @fastify/nextjs@11.0.0 test:typescript"
+      ],
+      "environment": [
+        "Image: windows-2025-vs2026",
+        "node-version: 24",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 384 packages, and audited 385 packages in 23s",
+        "- info Compiled successfully",
+        "ℹ tests 25",
+        "ℹ pass 25",
+        "ℹ fail 0",
+        "Targets:    1 passed, 1 total",
+        "Test files: 1 passed, 1 total",
+        "Assertions: 1 passed, 1 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {},
+      "tree_match": false,
+      "raw_sha256": "db9912a14fc06af6345d63cc2e76b447c2f7956f43362fae5c1136253222c538",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node 24",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Install next 12 (if necessary)",
+          "skipped"
+        ],
+        [
+          "Run tests",
+          "success"
+        ],
+        [
+          "Post Setup Node 24",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  },
+  "Run tests for next 12 with node 22 on macos-latest": {
+    "baseline": {
+      "id": 112179959965,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179959965",
+      "expected_tree": "e179ede0c6e0a0ab7ac97249386f881140b79764",
+      "checkout": [
+        "8f82579c644a09d21a5c4d8233e0471de1795475"
+      ],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm i --ignore-scripts next@12",
+        "##[group]Run npm test",
+        "> @fastify/nextjs@11.0.0 test",
+        "> npm run test:unit && npm run test:typescript",
+        "> @fastify/nextjs@11.0.0 test:unit",
+        "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+        "> @fastify/nextjs@11.0.0 build:prod",
+        "> cross-env NODE_ENV=production next build",
+        "> @fastify/nextjs@11.0.0 test:typescript"
+      ],
+      "environment": [
+        "Image: macos-26-arm64",
+        "node-version: 22",
+        "node: v22.23.3",
+        "npm: 10.9.9",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 384 packages, and audited 385 packages in 12s",
+        "info  - Compiled successfully",
+        "# tests 25",
+        "# pass 25",
+        "# fail 0",
+        "Targets:    1 passed, 1 total",
+        "Test files: 1 passed, 1 total",
+        "Assertions: 1 passed, 1 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "8f82579c644a09d21a5c4d8233e0471de1795475": "e179ede0c6e0a0ab7ac97249386f881140b79764"
+      },
+      "tree_match": true,
+      "raw_sha256": "d3611574d28ccf128477fd2d7dc69ca01cf4bf04236f36eb0aff01181ef688ef",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node 22",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Install next 12 (if necessary)",
+          "success"
+        ],
+        [
+          "Run tests",
+          "success"
+        ],
+        [
+          "Post Setup Node 22",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 113894821431,
+      "status": 200,
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821431",
+      "expected_tree": "aa29aebc91b36f955b301a0f335b17c8086be2af",
+      "checkout": [
+        "8a5cf25e0949252bfb103db73ef77fd27e22d435"
+      ],
+      "commands": [
+        "##[group]Run npm i --ignore-scripts",
+        "##[group]Run npm i --ignore-scripts next@12",
+        "##[group]Run npm test",
+        "> @fastify/nextjs@11.0.0 test",
+        "> npm run test:unit && npm run test:typescript",
+        "> @fastify/nextjs@11.0.0 test:unit",
+        "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+        "> @fastify/nextjs@11.0.0 build:prod",
+        "> cross-env NODE_ENV=production next build",
+        "> @fastify/nextjs@11.0.0 test:typescript"
+      ],
+      "environment": [
+        "Image: macos-26-arm64",
+        "node-version: 22",
+        "node: v22.23.3",
+        "npm: 10.9.9",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 384 packages, and audited 385 packages in 13s",
+        "info  - Compiled successfully",
+        "# tests 25",
+        "# pass 25",
+        "# fail 0",
+        "Targets:    1 passed, 1 total",
+        "Test files: 1 passed, 1 total",
+        "Assertions: 1 passed, 1 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "8a5cf25e0949252bfb103db73ef77fd27e22d435": "aa29aebc91b36f955b301a0f335b17c8086be2af"
+      },
+      "tree_match": true,
+      "raw_sha256": "9e394b893e1144a2b21e9e316c7c906b4a4f7e49b115265772b0bd688c6e2947",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Check out repo",
+          "success"
+        ],
+        [
+          "Setup Node 22",
+          "success"
+        ],
+        [
+          "Install dependencies",
+          "success"
+        ],
+        [
+          "Install next 12 (if necessary)",
+          "success"
+        ],
+        [
+          "Run tests",
+          "success"
+        ],
+        [
+          "Post Setup Node 22",
+          "success"
+        ],
+        [
+          "Post Check out repo",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  }
+}

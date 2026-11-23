@@ -1,0 +1,582 @@
+{
+  "repo": "octokit/rest.js",
+  "pr": 645,
+  "created_at": "2026-10-03T11:24:55Z",
+  "title": "build(deps): Bump brace-expansion from 5.0.7 to 5.0.12",
+  "base_sha": "cd9cb8cd4965d99c7dac8c87d249308956250be3",
+  "candidate_sha": "0c260bf73129c53e64df5dc001566521b0e9c0f9",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "brace-expansion": {
+          "before": [
+            {
+              "version": "5.0.7",
+              "slot": "node_modules/brace-expansion",
+              "path": [
+                "@octokit/rest@0.0.0-development",
+                "glob@13.0.6",
+                "minimatch@10.2.4",
+                "brace-expansion@5.0.7"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/brace-expansion": "5.0.12"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "brace-expansion"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37119524052,
+      "name": "npm_and_yarn in /. for brace-expansion - Update #1606602200",
+      "url": "https://github.com/octokit/rest.js/actions/runs/37119524052/job/111192780483",
+      "definition": {
+        "created": [
+          "updater | 2026/10/03 11:24:47 INFO <job_1606602200> Submitting brace-expansion pull request for creation",
+          "| created | brace-expansion ( from 5.0.7 to 5.0.12 ) |"
+        ],
+        "dependencies": [
+          "brace-expansion"
+        ],
+        "full_sha256": "4cc094889ecbc90871579a386663aa4e55dd4d482919dc59c5023d92748cb1cb",
+        "job": 111192780483,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.12",
+              ">= 3.0.0 < 3.0.9",
+              ">= 2.0.0 < 2.1.7",
+              "< 1.1.21"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.11",
+              ">= 3.0.0 < 3.0.8",
+              ">= 2.0.0 < 2.1.6",
+              "< 1.1.20"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.10",
+              ">= 3.0.0 < 3.0.7",
+              ">= 2.0.0 < 2.1.5",
+              "< 1.1.19"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.1.18",
+              ">= 2.0.0 < 2.1.4",
+              ">= 3.0.0 < 3.0.6",
+              ">= 4.0.0 < 5.0.9"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.8",
+              ">= 3.0.0 < 3.0.3",
+              ">= 2.0.0 < 2.1.3",
+              "< 1.1.17"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 < 5.0.7",
+              "< 1.1.16",
+              ">= 2.0.0 < 2.1.2"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 < 5.0.6"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.5",
+              ">= 3.0.0 < 3.0.2",
+              ">= 2.0.0 < 2.0.3",
+              "< 1.1.13"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.0.0 <= 2.0.1",
+              ">= 1.0.0 <= 1.1.11",
+              "= 3.0.0",
+              "= 4.0.0"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.1.7"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/rest.js"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 37119524038,
+      "name": "npm_and_yarn in /docs for axios - Update #1606602201",
+      "url": "https://github.com/octokit/rest.js/actions/runs/37119524038/job/111192780512",
+      "definition": {
+        "created": [
+          "updater | 2026/10/03 11:24:58 INFO <job_1606602201> Submitting axios pull request for creation",
+          "| created | axios ( from 1.18.1 to 1.20.0 ) |"
+        ],
+        "dependencies": [
+          "axios"
+        ],
+        "full_sha256": "1e44f6feaa7e600cdcaa47b0e0eeaf2bbd57c9efd8f04ef9afb77e661702c642",
+        "job": 111192780512,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.12.0 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.15.2 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.15.0 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.17.0 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.7.0 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.27.2 < 0.34.0",
+              ">= 1.0.0 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.16.1 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.28.0 < 0.34.0",
+              ">= 1.15.1 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.13.0 < 1.20.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.15.1 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.15.2 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 0.33.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.13.0 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.7.0 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.31.1 < 0.33.0",
+              ">= 1.15.2 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.31.1 < 0.33.0",
+              ">= 1.15.1 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.8.0 < 0.33.0",
+              ">= 1.0.0 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.18.0",
+              "< 0.33.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.15.0 < 1.18.0",
+              ">= 0.31.0 < 0.33.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.28.0 < 0.33.0",
+              ">= 1.0.0 < 1.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.16.0",
+              "<= 0.31.1"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.7.0 < 1.16.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.15.2",
+              ">= 0.19.0 < 0.31.1"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.16.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 0.31.1",
+              ">= 1.15.0 < 1.16.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 1.15.2"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.15.1"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.15.1",
+              "<= 0.31.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.15.2"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.15.0",
+              "< 0.31.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.13.0 < 1.13.2"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 1.14.1",
+              "= 0.30.4"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 <= 1.13.4",
+              "<= 0.30.2"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.12.0",
+              ">= 0.28.0 < 0.30.2"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 1.10.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.8.2",
+              "< 0.30.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.3.2 <= 1.7.3"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.6.0",
+              ">= 0.8.1 < 0.28.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 0.21.2"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 0.21.1"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 0.18.0"
+            ],
+            "dependency-name": "axios",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/docs"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/rest.js"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "axios",
+    "brace-expansion"
+  ],
+  "intent": ""
+}

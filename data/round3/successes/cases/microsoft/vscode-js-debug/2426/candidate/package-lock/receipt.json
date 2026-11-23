@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/microsoft/vscode-js-debug/167d8bb7fb66d03c603b00b23501c1c701db2440/package-lock.json",
+  "collected_at": "2026-11-22T18:04:07.068980Z",
+  "http_status": 200,
+  "sha256": "224a179307ccc644b2e88171dc74955add8e6daa842b956f44c25a969a14c6ba",
+  "size_bytes": 1106716,
+  "server_date": "Sun, 22 Nov 2026 18:04:06 GMT",
+  "etag": "\"027c35ebed4b250fc3b94a5b85340608caaa2c13b8ba1e890263205fc39f738b\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

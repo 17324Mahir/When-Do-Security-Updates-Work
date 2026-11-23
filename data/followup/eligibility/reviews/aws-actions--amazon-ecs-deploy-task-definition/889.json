@@ -1,0 +1,67 @@
+{
+  "repo": "aws-actions/amazon-ecs-deploy-task-definition",
+  "pr": 889,
+  "created_at": "2026-10-06T05:52:35Z",
+  "title": "chore: Bump globals from 17.11.0 to 17.13.0",
+  "base_sha": "350e47f1f5cec7e3e25a27745352216bb2be23d6",
+  "candidate_sha": "df82e366be9b3067d749ac88dd40bbf70cac7f11",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "globals"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37420651501,
+      "name": "npm_and_yarn in /. - Update #1612235689",
+      "url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37420651501/job/112129033036",
+      "definition": {
+        "created": [
+          "updater | 2026/10/06 05:52:29 INFO <job_1612235689> Submitting globals pull request for creation",
+          "updater | 2026/10/06 05:52:37 INFO <job_1612235689> Submitting @aws-sdk/client-codedeploy pull request for creation",
+          "updater | 2026/10/06 05:52:57 INFO <job_1612235689> Submitting @aws-sdk/client-ecs pull request for creation",
+          "updater | 2026/10/06 05:53:15 INFO <job_1612235689> Submitting eslint pull request for creation",
+          "updater | 2026/10/06 05:53:22 INFO <job_1612235689> Submitting @eslint/js pull request for creation",
+          "updater | 2026/10/06 05:53:27 INFO <job_1612235689> Submitting @vercel/ncc pull request for creation",
+          "updater | 2026/10/06 05:53:32 INFO <job_1612235689> Submitting yaml pull request for creation",
+          "updater | 2026/10/06 05:53:38 INFO <job_1612235689> Submitting @actions/core pull request for creation",
+          "updater | 2026/10/06 05:53:50 INFO <job_1612235689> Submitting jest pull request for creation",
+          "| created | globals ( from 17.11.0 to 17.13.0 )                      |",
+          "| created | @aws-sdk/client-codedeploy ( from 3.1076.0 to 3.1146.0 ) |",
+          "| created | @aws-sdk/client-ecs ( from 3.1086.0 to 3.1146.0 )        |",
+          "| created | eslint ( from 10.11.0 to 10.12.0 )                       |",
+          "| created | @eslint/js ( from 9.39.2 to 10.0.1 )                     |",
+          "| created | @vercel/ncc ( from 0.38.4 to 0.45.0 )                    |",
+          "| created | yaml ( from 2.9.0 to 2.9.1 )                             |",
+          "| created | @actions/core ( from 2.0.1 to 3.0.1 )                    |",
+          "| created | jest ( from 29.7.0 to 30.5.2 )                           |"
+        ],
+        "dependencies": null,
+        "full_sha256": "42640c14f46ccbd461174bd2a3d37f8f6c539645ed3f477f6be057314299bf45",
+        "job": 112129033036,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/amazon-ecs-deploy-task-definition"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

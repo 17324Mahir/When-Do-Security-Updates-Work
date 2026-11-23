@@ -1,0 +1,22 @@
+{
+  "rank": 9,
+  "repo": "octokit/rest.js",
+  "pr": 646,
+  "base_sha": "cd9cb8cd4965d99c7dac8c87d249308956250be3",
+  "candidate_sha": "54bcc5f14deb0a1b49a4f5d4276baf8a9d36e14f",
+  "package": "axios",
+  "advisory": "GHSA-3pq3-5fj3-cg6v",
+  "clearance_review": "data/followup/eligibility/reviews/octokit--rest.js/646.json",
+  "changed_file": "docs/package-lock.json",
+  "outcome": "UNKNOWN",
+  "gate": "changed_docs_package_unexercised",
+  "reason": "The changed lock belongs to the standalone docs/Gatsby project. The upstream candidate jobs installed and tested the root package. No job demonstrated installation and build of the changed docs package.",
+  "verified_lanes": [],
+  "partial_evidence": {},
+  "baseline_ci": [
+    "https://github.com/octokit/rest.js/actions/runs/30707657741/job/91389448694"
+  ],
+  "candidate_ci": [
+    "https://github.com/octokit/rest.js/actions/runs/37119586596/job/111192946541"
+  ]
+}

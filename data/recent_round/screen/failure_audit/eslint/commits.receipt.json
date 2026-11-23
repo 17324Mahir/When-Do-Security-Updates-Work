@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/repos/eslint/eslint/pulls/21476/commits?per_page=100",
+  "github_cli_exit": 0,
+  "received_sha256": "f0b6c6dd8e855c354de15b2456222fc4c0bde52c1b75bff024e1028fa8c0a050",
+  "archived_sha256": "fa789256aa2b0b2e12d9d5e248c61eb3537438b3df4d97213dd44e40e07479e1"
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/jasmine/jasmine/commits/main?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:48.501212Z",
+  "http_status": 200,
+  "sha256": "3916d8a895dabe954082b38cc52b39f1a9bd4b2fdbbb38cc7ce1ad6054ffab0d",
+  "size_bytes": 48702,
+  "server_date": "Sun, 22 Nov 2026 16:02:48 GMT",
+  "etag": "W/\"3916d8a895dabe954082b38cc52b39f1\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

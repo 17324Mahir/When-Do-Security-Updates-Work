@@ -1,0 +1,3257 @@
+{
+  "baseline": {
+    "revision": "89ddb14d60e682855e3fea4be85b3c56485de310",
+    "tree": "0b0e4940cf1cd5888d2eadc9c32047792299c5f7",
+    "run_heads": {
+      "89ddb14d60e682855e3fea4be85b3c56485de310": "exact",
+      "ca81bd90d6d0c85cd900dccdc4f130559a047676": "pr_head_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 39074619138,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/39074619138"
+      },
+      {
+        "id": 38091280375,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/38091280375"
+      },
+      {
+        "id": 37160868586,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/37160868586"
+      },
+      {
+        "id": 36276014605,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/36276014605"
+      },
+      {
+        "id": 35473038067,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/35473038067"
+      },
+      {
+        "id": 34722464852,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/34722464852"
+      },
+      {
+        "id": 33995572202,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/33995572202"
+      },
+      {
+        "id": 33278297289,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/33278297289"
+      },
+      {
+        "id": 32602204291,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/32602204291"
+      },
+      {
+        "id": 31911904478,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/31911904478"
+      },
+      {
+        "id": 31281537680,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/31281537680"
+      },
+      {
+        "id": 30721475707,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/30721475707"
+      },
+      {
+        "id": 30177758422,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/30177758422"
+      },
+      {
+        "id": 29663559595,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/29663559595"
+      },
+      {
+        "id": 29170601181,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/29170601181"
+      },
+      {
+        "id": 28721789349,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/28721789349"
+      },
+      {
+        "id": 28303907004,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/28303907004"
+      },
+      {
+        "id": 27886033291,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/27886033291"
+      },
+      {
+        "id": 27481172192,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/27481172192"
+      },
+      {
+        "id": 27075798397,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/27075798397"
+      },
+      {
+        "id": 26696691212,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/26696691212"
+      },
+      {
+        "id": 26345285732,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/26345285732"
+      },
+      {
+        "id": 25974641896,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/25974641896"
+      },
+      {
+        "id": 25613375011,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/25613375011"
+      },
+      {
+        "id": 25263387705,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "schedule",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/25263387705"
+      },
+      {
+        "id": 25237272709,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "Release",
+        "event": "push",
+        "workflow_id": 40608028,
+        "path": ".github/workflows/release.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272709"
+      },
+      {
+        "id": 25237272705,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "CodeQL",
+        "event": "push",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272705"
+      },
+      {
+        "id": 25237272685,
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "name": "Tests",
+        "event": "push",
+        "workflow_id": 6840373,
+        "path": ".github/workflows/test.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685"
+      },
+      {
+        "id": 25026444812,
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "name": "CodeQL",
+        "event": "pull_request",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444812"
+      },
+      {
+        "id": 25026444826,
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "name": "Tests",
+        "event": "pull_request",
+        "workflow_id": 6840373,
+        "path": ".github/workflows/test.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 74006026073,
+        "name": "release",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Release",
+        "workflow_id": 40608028,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 25237272709,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272709/job/74006026073",
+        "steps": []
+      },
+      {
+        "id": 74006025986,
+        "name": "npm test",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006025986",
+        "steps": []
+      },
+      {
+        "id": 74006025989,
+        "name": "Native installer / ubuntu-22.04",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006025989",
+        "steps": []
+      },
+      {
+        "id": 74006025997,
+        "name": "Native installer / ubuntu-latest",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006025997",
+        "steps": []
+      },
+      {
+        "id": 74006026009,
+        "name": "Native installer / ubuntu-24.04-arm",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026009",
+        "steps": []
+      },
+      {
+        "id": 74006026094,
+        "name": "PyPI / ubuntu-latest / 3.12",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026094",
+        "steps": []
+      },
+      {
+        "id": 74006026123,
+        "name": "PyPI / macos-latest / 3.13",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026123",
+        "steps": []
+      },
+      {
+        "id": 74006026124,
+        "name": "PyPI / windows-latest / 3.13",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026124",
+        "steps": []
+      },
+      {
+        "id": 74006026126,
+        "name": "PyPI / macos-latest / 3.11",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026126",
+        "steps": []
+      },
+      {
+        "id": 74006026130,
+        "name": "PyPI / windows-latest / 3.11",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026130",
+        "steps": []
+      },
+      {
+        "id": 74006026133,
+        "name": "PyPI / macos-latest / 3.10",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026133",
+        "steps": []
+      },
+      {
+        "id": 74006026136,
+        "name": "PyPI / ubuntu-latest / 3.10",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026136",
+        "steps": []
+      },
+      {
+        "id": 74006026138,
+        "name": "PyPI / ubuntu-latest / 3.13",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026138",
+        "steps": []
+      },
+      {
+        "id": 74006026150,
+        "name": "PyPI / ubuntu-latest / 3.11",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026150",
+        "steps": []
+      },
+      {
+        "id": 74006026156,
+        "name": "PyPI / windows-latest / 3.12",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026156",
+        "steps": []
+      },
+      {
+        "id": 74006026161,
+        "name": "PyPI / macos-latest / 3.12",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026161",
+        "steps": []
+      },
+      {
+        "id": 74006026162,
+        "name": "PyPI / ubuntu-22.04 / 3.12",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026162",
+        "steps": []
+      },
+      {
+        "id": 74006026166,
+        "name": "PyPI / windows-latest / 3.10",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026166",
+        "steps": []
+      },
+      {
+        "id": 74006026167,
+        "name": "PyPI / ubuntu-22.04 / 3.10",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026167",
+        "steps": []
+      },
+      {
+        "id": 74006026168,
+        "name": "PyPI / ubuntu-24.04-arm / 3.12",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026168",
+        "steps": []
+      },
+      {
+        "id": 74006026170,
+        "name": "PyPI / ubuntu-24.04-arm / 3.10",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026170",
+        "steps": []
+      },
+      {
+        "id": 74006026171,
+        "name": "PyPI / ubuntu-24.04-arm / 3.11",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026171",
+        "steps": []
+      },
+      {
+        "id": 74006026173,
+        "name": "PyPI / ubuntu-22.04 / 3.13",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026173",
+        "steps": []
+      },
+      {
+        "id": 74006026174,
+        "name": "PyPI / ubuntu-24.04-arm / 3.13",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026174",
+        "steps": []
+      },
+      {
+        "id": 74006026176,
+        "name": "PyPI / ubuntu-22.04 / 3.11",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006026176",
+        "steps": []
+      },
+      {
+        "id": 73429422178,
+        "name": "npm test",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422178",
+        "steps": []
+      },
+      {
+        "id": 73429422219,
+        "name": "Native installer / ubuntu-latest",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422219",
+        "steps": []
+      },
+      {
+        "id": 73429422253,
+        "name": "Native installer / ubuntu-22.04",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422253",
+        "steps": []
+      },
+      {
+        "id": 73429422254,
+        "name": "Native installer / ubuntu-24.04-arm",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422254",
+        "steps": []
+      },
+      {
+        "id": 73429422361,
+        "name": "PyPI / windows-latest / 3.10",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422361",
+        "steps": []
+      },
+      {
+        "id": 73429422379,
+        "name": "PyPI / windows-latest / 3.13",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422379",
+        "steps": []
+      },
+      {
+        "id": 73429422382,
+        "name": "PyPI / ubuntu-latest / 3.12",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422382",
+        "steps": []
+      },
+      {
+        "id": 73429422383,
+        "name": "PyPI / ubuntu-latest / 3.13",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422383",
+        "steps": []
+      },
+      {
+        "id": 73429422384,
+        "name": "PyPI / ubuntu-latest / 3.10",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422384",
+        "steps": []
+      },
+      {
+        "id": 73429422388,
+        "name": "PyPI / macos-latest / 3.12",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422388",
+        "steps": []
+      },
+      {
+        "id": 73429422410,
+        "name": "PyPI / ubuntu-latest / 3.11",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422410",
+        "steps": []
+      },
+      {
+        "id": 73429422428,
+        "name": "PyPI / windows-latest / 3.12",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422428",
+        "steps": []
+      },
+      {
+        "id": 73429422459,
+        "name": "PyPI / macos-latest / 3.11",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422459",
+        "steps": []
+      },
+      {
+        "id": 73429422461,
+        "name": "PyPI / macos-latest / 3.13",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422461",
+        "steps": []
+      },
+      {
+        "id": 73429422467,
+        "name": "PyPI / windows-latest / 3.11",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422467",
+        "steps": []
+      },
+      {
+        "id": 73429422485,
+        "name": "PyPI / ubuntu-22.04 / 3.10",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422485",
+        "steps": []
+      },
+      {
+        "id": 73429422502,
+        "name": "PyPI / macos-latest / 3.10",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422502",
+        "steps": []
+      },
+      {
+        "id": 73429422545,
+        "name": "PyPI / ubuntu-22.04 / 3.12",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422545",
+        "steps": []
+      },
+      {
+        "id": 73429422611,
+        "name": "PyPI / ubuntu-24.04-arm / 3.13",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422611",
+        "steps": []
+      },
+      {
+        "id": 73429422660,
+        "name": "PyPI / ubuntu-24.04-arm / 3.12",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422660",
+        "steps": []
+      },
+      {
+        "id": 73429422676,
+        "name": "PyPI / ubuntu-22.04 / 3.13",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422676",
+        "steps": []
+      },
+      {
+        "id": 73429422730,
+        "name": "PyPI / ubuntu-22.04 / 3.11",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422730",
+        "steps": []
+      },
+      {
+        "id": 73429422768,
+        "name": "PyPI / ubuntu-24.04-arm / 3.10",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422768",
+        "steps": []
+      },
+      {
+        "id": 73429422771,
+        "name": "PyPI / ubuntu-24.04-arm / 3.11",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422771",
+        "steps": []
+      }
+    ],
+    "external": [
+      {
+        "sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/setup-sam/runs/73429673641"
+      }
+    ]
+  },
+  "candidate": {
+    "revision": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+    "tree": "20f05113856d82d635a91619dca349205a2933c3",
+    "run_heads": {
+      "7bdcf912b975ef0853213bd379fec5a0e747152d": "exact"
+    },
+    "runs": [
+      {
+        "id": 38027812485,
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "name": "CodeQL",
+        "event": "pull_request",
+        "workflow_id": 7086577,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-714d25ebf8",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812485"
+      },
+      {
+        "id": 38027812413,
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "name": "Tests",
+        "event": "pull_request",
+        "workflow_id": 6840373,
+        "path": ".github/workflows/test.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-714d25ebf8",
+        "conclusion": "failure",
+        "html_url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 114142286494,
+        "name": "npm test",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "failure",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286494",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test",
+            "failure"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "skipped"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286625,
+        "name": "Native installer / ubuntu-24.04-arm",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286625",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.104.0",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version; should use cache)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.104.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286637,
+        "name": "PyPI / ubuntu-24.04-arm / 3.10",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286637",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.130.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286671,
+        "name": "PyPI / windows-latest / 3.10",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286671",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "skipped"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "skipped"
+          ],
+          [
+            "Test official installer (latest version)",
+            "skipped"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "skipped"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286687,
+        "name": "PyPI / ubuntu-latest / 3.11",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286687",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286688,
+        "name": "PyPI / ubuntu-22.04 / 3.12",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286688",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286697,
+        "name": "PyPI / ubuntu-22.04 / 3.11",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286697",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286698,
+        "name": "Native installer / ubuntu-latest",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286698",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.104.0",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version; should use cache)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.104.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286701,
+        "name": "PyPI / macos-latest / 3.12",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286701",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "skipped"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "skipped"
+          ],
+          [
+            "Test official installer (latest version)",
+            "skipped"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "skipped"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286705,
+        "name": "PyPI / windows-latest / 3.11",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286705",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "skipped"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "skipped"
+          ],
+          [
+            "Test official installer (latest version)",
+            "skipped"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "skipped"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286728,
+        "name": "PyPI / macos-latest / 3.11",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286728",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "skipped"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "skipped"
+          ],
+          [
+            "Test official installer (latest version)",
+            "skipped"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "skipped"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286748,
+        "name": "PyPI / ubuntu-22.04 / 3.10",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286748",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286749,
+        "name": "PyPI / macos-latest / 3.13",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286749",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "skipped"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "skipped"
+          ],
+          [
+            "Test official installer (latest version)",
+            "skipped"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "skipped"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286753,
+        "name": "PyPI / ubuntu-latest / 3.12",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286753",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286765,
+        "name": "PyPI / macos-latest / 3.10",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286765",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "skipped"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "skipped"
+          ],
+          [
+            "Test official installer (latest version)",
+            "skipped"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "skipped"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286768,
+        "name": "PyPI / windows-latest / 3.13",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286768",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "skipped"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "skipped"
+          ],
+          [
+            "Test official installer (latest version)",
+            "skipped"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "skipped"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286778,
+        "name": "PyPI / ubuntu-24.04-arm / 3.11",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286778",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.130.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286794,
+        "name": "PyPI / ubuntu-24.04-arm / 3.13",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286794",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.130.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286808,
+        "name": "PyPI / ubuntu-latest / 3.10",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286808",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.18.2",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286809,
+        "name": "Native installer / ubuntu-22.04",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286809",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.104.0",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version; should use cache)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.104.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286815,
+        "name": "PyPI / ubuntu-22.04 / 3.13",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286815",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286819,
+        "name": "PyPI / windows-latest / 3.12",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286819",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "skipped"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "skipped"
+          ],
+          [
+            "Test official installer (latest version)",
+            "skipped"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "skipped"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142286845,
+        "name": "PyPI / ubuntu-24.04-arm / 3.12",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-24.04-arm"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286845",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.130.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "skipped"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 114142287414,
+        "name": "PyPI / ubuntu-latest / 3.13",
+        "head_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 38027812413,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142287414",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Test official installer (pinned version)",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.71.0",
+            "success"
+          ],
+          [
+            "Test official installer (latest version)",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run sam --version | grep -F 1.128.0",
+            "success"
+          ],
+          [
+            "Run ./",
+            "success"
+          ],
+          [
+            "Run version=$(curl https://pypi.org/pypi/aws-sam-cli/json | jq -r .info.version)",
+            "success"
+          ],
+          [
+            "Run sam init --name sam-app --runtime nodejs20.x --dependency-manager npm --app-template hello-world",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Run sam build",
+            "success"
+          ],
+          [
+            "Run sam build --use-container",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-python@v6",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v6",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/setup-sam/runs/114142462996"
+      }
+    ]
+  }
+}

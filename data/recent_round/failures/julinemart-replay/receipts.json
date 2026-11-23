@@ -1,0 +1,66 @@
+{
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--interactive",
+    "--pull=never",
+    "--platform",
+    "linux/amd64",
+    "--network",
+    "none",
+    "--read-only",
+    "--user",
+    "1000:1000",
+    "--tmpfs",
+    "/work:rw,nosuid,nodev,size=128m,uid=1000,gid=1000",
+    "--tmpfs",
+    "/tmp:rw,nosuid,nodev,size=48m",
+    "--memory",
+    "768m",
+    "--pids-limit",
+    "96",
+    "--cpus",
+    "1",
+    "--cap-drop",
+    "ALL",
+    "--security-opt",
+    "no-new-privileges=true",
+    "node@sha256:5ec23b7c622b00547753bc6ffd78085dd868a68aeb41c8e0a1418f033e13d96d",
+    "sh",
+    "-c",
+    "set -eu; cd /work; tar xf -; export HOME=/work; node --version; npm --version; npm ci --ignore-scripts --offline --dry-run --no-audit --no-fund"
+  ],
+  "records": [
+    {
+      "arm": "base",
+      "sha": "55aa5b6438967c7437d908bce4edfee0b32f0835",
+      "inputs": {
+        "package.json": "436eeb5219e8613f7fb82f2162fca03fa44b26b88c66e0064e73af27e5bcd203",
+        "package-lock.json": "bfe108234dcfa3f2a5c90692dd58625dc8d39a5a90ede89fea7c44c9e3b8cf77"
+      },
+      "exit_code": 1,
+      "log_sha256": "61e0a62ffce1c2631ffd9c0e0f6fa7fe4c43fab05db7fb19ed59573f2d1e7a50"
+    },
+    {
+      "arm": "bad",
+      "sha": "a555e50c8f9c938025e8015574e1c1463015b477",
+      "inputs": {
+        "package.json": "3fd87392a544fc57c77723bf5aaae77a307c3cea2d177685618fcb4134970e8c",
+        "package-lock.json": "33a5a00e9b726afa472977b1590ae3d7592a2800a38e6c3cde27b4df17d76dc8"
+      },
+      "exit_code": 1,
+      "log_sha256": "5bcfec971feada588f2ce03d8c4f8d634e135ebe3d965369375b6e64f293790c"
+    },
+    {
+      "arm": "repair",
+      "sha": "e83bb7306f7f46cb5e802a9337f99140cba927f2",
+      "inputs": {
+        "package.json": "56e0c3f6bd009e80dedd2ba432e178ff6fc61767086755077dd55f0ab2297bbd",
+        "package-lock.json": "33a5a00e9b726afa472977b1590ae3d7592a2800a38e6c3cde27b4df17d76dc8"
+      },
+      "exit_code": 0,
+      "log_sha256": "7e267f428b0653a991db4aadaa2f93e16711aa6f2a7ffdebc02c1dbd3113d6cf"
+    }
+  ]
+}

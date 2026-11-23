@@ -1,0 +1,23 @@
+2026-11-19T15:47:22.1737782Z Uses: actions/reusable-workflows/.github/workflows/basic-validation.yml@refs/heads/main (e9d8b5a26aba5d8c9e1d44aa475ac98d0256ae29)
+2026-11-19T15:47:23.0233216Z 702995e6d6a59235cc16ca827a9f384bbe40c9cf
+2026-11-19T15:47:23.0782813Z 702995e6d6a59235cc16ca827a9f384bbe40c9cf
+2026-11-19T15:47:24.6054227Z ##[group]Run npm ci --ignore-scripts
+2026-11-19T15:48:10.5379342Z added 434 packages, and audited 435 packages in 46s
+2026-11-19T15:48:10.7213694Z 21 vulnerabilities (1 low, 19 moderate, 1 high)
+2026-11-19T15:48:14.6754205Z ##[group]Run npm run build
+2026-11-19T15:48:15.0508057Z ncc: Compiling file index.js into ESM
+2026-11-19T15:48:21.3355131Z ncc: Compiling file index.js into ESM
+2026-11-19T15:48:26.9361651Z ##[group]Run npm test
+2026-11-19T15:48:41.9236305Z Test Suites: 11 passed, 11 total
+2026-11-19T15:48:41.9236982Z Tests:       249 passed, 249 total
+2026-11-19T15:48:42.0673250Z ##[group]Run npm audit --audit-level=high
+2026-11-19T15:48:44.0122118Z fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags - https://github.com/advisories/GHSA-474x-hrwr-fgx4
+2026-11-19T15:48:44.0124914Z Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal - https://github.com/advisories/GHSA-3g3m-2fjr-6pw4
+2026-11-19T15:48:44.0139891Z minimatch has potential denial of service via globparts amplification - https://github.com/advisories/GHSA-g3hv-75wg-m249
+2026-11-19T15:48:44.0164385Z undici vulnerable to Denial of Service via unbounded memory in the EventSource parser - https://github.com/advisories/GHSA-4qv8-2p9j-2685
+2026-11-19T15:48:44.0166397Z undici vulnerable to Denial of Service via unhandled error on excessive content-encodings - https://github.com/advisories/GHSA-xjj6-f33q-929c
+2026-11-19T15:48:44.0168577Z undici vulnerable to TLS certificate validation bypass via dropped tls options in Agent - https://github.com/advisories/GHSA-2m5v-pch6-74hx
+2026-11-19T15:48:44.0170538Z undici vulnerable to Denial of Service via TLS 1.2 certificate-changing renegotiation - https://github.com/advisories/GHSA-qrxm-fqhp-jwvm
+2026-11-19T15:48:44.0172561Z undici WebSocket client vulnerable to Denial of Service via unbounded automatic PONG buffering - https://github.com/advisories/GHSA-9fm3-97px-rjf6
+2026-11-19T15:48:44.0174790Z 21 vulnerabilities (1 low, 19 moderate, 1 high)
+2026-11-19T15:48:44.0474775Z ##[error]Process completed with exit code 1.

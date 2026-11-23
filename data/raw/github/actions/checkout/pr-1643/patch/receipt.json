@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/checkout/pull/1643.patch",
+  "collected_at": "2026-11-22T15:47:00.809423Z",
+  "http_status": 200,
+  "sha256": "c564dc4c47c55fe216cf24d03ffc2243a26e162fd2ff2a0c90e3f8b7f82ae11f",
+  "size_bytes": 1990,
+  "server_date": "Sun, 22 Nov 2026 15:47:00 GMT",
+  "etag": "W/\"c564dc4c47c55fe216cf24d03ffc2243\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

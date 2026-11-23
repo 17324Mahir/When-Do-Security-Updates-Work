@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/swagger-api/apidom/e8b1061cabdc9789324e93584a24d41d6c820b90/package.json",
+  "collected_at": "2026-11-22T18:04:04.963241Z",
+  "http_status": 200,
+  "sha256": "8e1fa73159ab395cef3b00bb13e86c8a7b89e55bfdef17682336b22a0e1ca55e",
+  "size_bytes": 5853,
+  "server_date": "Sun, 22 Nov 2026 18:04:04 GMT",
+  "etag": "\"97a6026579a6e1b86af54554ceb4d62b910a61393bb720a18b37902a8e16252a\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

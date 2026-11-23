@@ -1,0 +1,1702 @@
+[
+  {
+    "head": "e9eee6f81f9b4bdc7737d5482e00d7d0c562f883",
+    "parents": [
+      "c65690b54707dda192bb0d181caffcab63e40eb6"
+    ],
+    "base": "c65690b54707dda192bb0d181caffcab63e40eb6",
+    "committed_at": "2024-01-01T11:58:45+00:00",
+    "before": {
+      "package-lock.json": "4ebf22f14c3258cc9ec3b7d984a22418ed343484",
+      "package.json": "191af0d4076afd6c8cb3088406a8120e47128c9c"
+    },
+    "after": {
+      "package-lock.json": "f187867f14fab3f397ee88756a9e674bb8bd5ea7",
+      "package.json": "ccecb97740137dd11c7adeac57256b44bd475867"
+    },
+    "message": "chore(deps-dev): bump terser-webpack-plugin from 5.3.9 to 5.3.10 (#9448)"
+  },
+  {
+    "head": "0bdd560b5597a3f3c58653f20224e27bfe05932e",
+    "parents": [
+      "e9eee6f81f9b4bdc7737d5482e00d7d0c562f883"
+    ],
+    "base": "e9eee6f81f9b4bdc7737d5482e00d7d0c562f883",
+    "committed_at": "2024-01-01T12:04:19+00:00",
+    "before": {
+      "package-lock.json": "f187867f14fab3f397ee88756a9e674bb8bd5ea7",
+      "package.json": "ccecb97740137dd11c7adeac57256b44bd475867"
+    },
+    "after": {
+      "package-lock.json": "d5272f9f920b4307f4191a485616b7c2c3e80dcb",
+      "package.json": "1b807c693fbc8a3021ddf97970a9f3f364d7bf44"
+    },
+    "message": "chore(deps-dev): bump sass from 1.69.5 to 1.69.6 (#9449)"
+  },
+  {
+    "head": "c13388bae1a3d58a47564ebb18ff37e976eec05d",
+    "parents": [
+      "0bdd560b5597a3f3c58653f20224e27bfe05932e"
+    ],
+    "base": "0bdd560b5597a3f3c58653f20224e27bfe05932e",
+    "committed_at": "2024-01-02T11:34:30+00:00",
+    "before": {
+      "package-lock.json": "d5272f9f920b4307f4191a485616b7c2c3e80dcb",
+      "package.json": "1b807c693fbc8a3021ddf97970a9f3f364d7bf44"
+    },
+    "after": {
+      "package-lock.json": "0a776d1c48626f714822223841ceb5dfeb81c248",
+      "package.json": "89d683508bec990fb2c12dc33d70f7257b1253be"
+    },
+    "message": "chore(deps-dev): bump sass-loader from 13.3.2 to 13.3.3 (#9451)"
+  },
+  {
+    "head": "45948a54b97aed057c6f1bc883e2aeef29da9e68",
+    "parents": [
+      "c13388bae1a3d58a47564ebb18ff37e976eec05d"
+    ],
+    "base": "c13388bae1a3d58a47564ebb18ff37e976eec05d",
+    "committed_at": "2024-01-04T12:30:23+00:00",
+    "before": {
+      "package-lock.json": "0a776d1c48626f714822223841ceb5dfeb81c248",
+      "package.json": "89d683508bec990fb2c12dc33d70f7257b1253be"
+    },
+    "after": {
+      "package-lock.json": "58ad053f2141fdb40aacceede2a3fcc5db88c199",
+      "package.json": "a0ce721810433f43a4c0a4bf041abc0f07bd045c"
+    },
+    "message": "chore(deps): bump @braintree/sanitize-url from 6.0.4 to 7.0.0 (#9450)\n\nBumps [@braintree/sanitize-url](https://github.com/braintree/sanitize-url) from 6.0.4 to 7.0.0.\r\n- [Changelog](https://github.com/braintree/sanitize-url/blob/main/CHANGELOG.md)\r\n- [Commits](https://github.com/braintree/sanitize-url/compare/v6.0.4...v7.0.0)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: \"@braintree/sanitize-url\"\r\n  dependency-type: direct:production\r\n  update-type: version-update:semver-major\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "432cd8b4adb43591297e98affc422c18f01db024",
+    "parents": [
+      "45948a54b97aed057c6f1bc883e2aeef29da9e68"
+    ],
+    "base": "45948a54b97aed057c6f1bc883e2aeef29da9e68",
+    "committed_at": "2024-01-04T12:35:26+00:00",
+    "before": {
+      "package-lock.json": "58ad053f2141fdb40aacceede2a3fcc5db88c199",
+      "package.json": "a0ce721810433f43a4c0a4bf041abc0f07bd045c"
+    },
+    "after": {
+      "package-lock.json": "71d2ed479a35df86203d9f236ce067de0d1debfb",
+      "package.json": "d55b788d522323a7262eaf31068732b33c74d9a1"
+    },
+    "message": "chore(deps): bump react-redux from 8.1.3 to 9.0.4 (#9436)\n\nBumps [react-redux](https://github.com/reduxjs/react-redux) from 8.1.3 to 9.0.4.\r\n- [Release notes](https://github.com/reduxjs/react-redux/releases)\r\n- [Changelog](https://github.com/reduxjs/react-redux/blob/master/CHANGELOG.md)\r\n- [Commits](https://github.com/reduxjs/react-redux/compare/v8.1.3...v9.0.4)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: react-redux\r\n  dependency-type: direct:production\r\n  update-type: version-update:semver-major\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "1981f583ad54082220c22a9d71f10b4b639f1a74",
+    "parents": [
+      "432cd8b4adb43591297e98affc422c18f01db024"
+    ],
+    "base": "432cd8b4adb43591297e98affc422c18f01db024",
+    "committed_at": "2024-01-04T12:40:38+00:00",
+    "before": {
+      "package-lock.json": "71d2ed479a35df86203d9f236ce067de0d1debfb",
+      "package.json": "d55b788d522323a7262eaf31068732b33c74d9a1"
+    },
+    "after": {
+      "package-lock.json": "df7cd599319660d8bb9e4109e812e128066d249c",
+      "package.json": "9d763c336cd39705fc2bae8a27edee248cc7912e"
+    },
+    "message": "chore(deps-dev): bump @babel/core from 7.23.5 to 7.23.7 (#9452)\n\nBumps [@babel/core](https://github.com/babel/babel/tree/HEAD/packages/babel-core) from 7.23.5 to 7.23.7.\r\n- [Release notes](https://github.com/babel/babel/releases)\r\n- [Changelog](https://github.com/babel/babel/blob/main/CHANGELOG.md)\r\n- [Commits](https://github.com/babel/babel/commits/v7.23.7/packages/babel-core)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: \"@babel/core\"\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-patch\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "f7bd96f453d1d40b01f8db4a075b93268d98a930",
+    "parents": [
+      "1981f583ad54082220c22a9d71f10b4b639f1a74"
+    ],
+    "base": "1981f583ad54082220c22a9d71f10b4b639f1a74",
+    "committed_at": "2024-01-04T12:47:55+00:00",
+    "before": {
+      "package-lock.json": "df7cd599319660d8bb9e4109e812e128066d249c",
+      "package.json": "9d763c336cd39705fc2bae8a27edee248cc7912e"
+    },
+    "after": {
+      "package-lock.json": "513f7f19d2374f9e3d83659e481592641cc7f37b",
+      "package.json": "a02eeaf84b1f8054d87e2b76f07d607027924c73"
+    },
+    "message": "chore(deps): bump swagger-client from v3.24.6 to v3.25.0 (#9454)"
+  },
+  {
+    "head": "faba3cb2df49848aad8c4d56ffdfc95dcc56fa34",
+    "parents": [
+      "d5a51463ffca15915d543e9f8d7e1c16155ab50c"
+    ],
+    "base": "d5a51463ffca15915d543e9f8d7e1c16155ab50c",
+    "committed_at": "2024-01-05T11:12:19+00:00",
+    "before": {
+      "package-lock.json": "513f7f19d2374f9e3d83659e481592641cc7f37b",
+      "package.json": "a02eeaf84b1f8054d87e2b76f07d607027924c73"
+    },
+    "after": {
+      "package-lock.json": "ccb8fc48681aa37103523692abb65e11a5de3a00",
+      "package.json": "7f5c48812a7cfd5f24eadd1356d59d6b713f73e5"
+    },
+    "message": "chore(deps-dev): bump @commitlint/cli from 18.4.3 to 18.4.4 (#9457)"
+  },
+  {
+    "head": "aeea11d74afa191555ea98e0549f3416779c4b5d",
+    "parents": [
+      "faba3cb2df49848aad8c4d56ffdfc95dcc56fa34"
+    ],
+    "base": "faba3cb2df49848aad8c4d56ffdfc95dcc56fa34",
+    "committed_at": "2024-01-05T11:17:38+00:00",
+    "before": {
+      "package-lock.json": "ccb8fc48681aa37103523692abb65e11a5de3a00",
+      "package.json": "7f5c48812a7cfd5f24eadd1356d59d6b713f73e5"
+    },
+    "after": {
+      "package-lock.json": "de92ef7a28d9a3412001d2e40b887f7652ecc31f",
+      "package.json": "8416f93e44b44181b7e8b42899188800a40da24b"
+    },
+    "message": "chore(deps-dev): bump cypress from 13.6.1 to 13.6.2 (#9458)"
+  },
+  {
+    "head": "1b6b4f358a24284562fc7cd95a13a66b8e416a9a",
+    "parents": [
+      "aeea11d74afa191555ea98e0549f3416779c4b5d"
+    ],
+    "base": "aeea11d74afa191555ea98e0549f3416779c4b5d",
+    "committed_at": "2024-01-05T11:22:09+00:00",
+    "before": {
+      "package-lock.json": "de92ef7a28d9a3412001d2e40b887f7652ecc31f",
+      "package.json": "8416f93e44b44181b7e8b42899188800a40da24b"
+    },
+    "after": {
+      "package-lock.json": "659ba36866b420fdfda44c65ebd066da5ec51dea",
+      "package.json": "5cf33116aad61a96dbbd036c10e48a8969dfbf81"
+    },
+    "message": "chore(deps-dev): bump cssnano from 6.0.2 to 6.0.3 (#9459)"
+  },
+  {
+    "head": "4588e49d8c9f63a334e52e796cdab5e98e100cfb",
+    "parents": [
+      "1b6b4f358a24284562fc7cd95a13a66b8e416a9a"
+    ],
+    "base": "1b6b4f358a24284562fc7cd95a13a66b8e416a9a",
+    "committed_at": "2024-01-05T11:26:34+00:00",
+    "before": {
+      "package-lock.json": "659ba36866b420fdfda44c65ebd066da5ec51dea",
+      "package.json": "5cf33116aad61a96dbbd036c10e48a8969dfbf81"
+    },
+    "after": {
+      "package-lock.json": "88407352cb1199ce6d090203841f9bf252a2f6b9",
+      "package.json": "48d264bfc2667b1bef75e6ad24a057e1f1a1fdd4"
+    },
+    "message": "chore(deps): bump classnames from 2.3.2 to 2.5.1 (#9460)"
+  },
+  {
+    "head": "15fb96065851b4bdbbf59c003fe837bdde3b08eb",
+    "parents": [
+      "4588e49d8c9f63a334e52e796cdab5e98e100cfb"
+    ],
+    "base": "4588e49d8c9f63a334e52e796cdab5e98e100cfb",
+    "committed_at": "2024-01-05T11:31:28+00:00",
+    "before": {
+      "package-lock.json": "88407352cb1199ce6d090203841f9bf252a2f6b9",
+      "package.json": "48d264bfc2667b1bef75e6ad24a057e1f1a1fdd4"
+    },
+    "after": {
+      "package-lock.json": "38979cc0405bce1a928510835be54ed1a026c14d",
+      "package.json": "82b68ea171aaf8435b70aed51249dd39dbfc9798"
+    },
+    "message": "chore(deps-dev): bump sass from 1.69.6 to 1.69.7 (#9461)"
+  },
+  {
+    "head": "1f427a83e2726d8a06d228971e64aa1cd59f175b",
+    "parents": [
+      "532f8de2e2d40dbc1cde3531b1cac05bc33f59af"
+    ],
+    "base": "532f8de2e2d40dbc1cde3531b1cac05bc33f59af",
+    "committed_at": "2024-01-08T11:41:09+00:00",
+    "before": {
+      "package-lock.json": "38979cc0405bce1a928510835be54ed1a026c14d",
+      "package.json": "82b68ea171aaf8435b70aed51249dd39dbfc9798"
+    },
+    "after": {
+      "package-lock.json": "814f82f9777295c94104db84f87751f237f337eb",
+      "package.json": "bc57030043c6012262e31b466c696820dee08b59"
+    },
+    "message": "chore(deps-dev): bump postcss from 8.4.32 to 8.4.33 (#9467)"
+  },
+  {
+    "head": "e720988c985cdfdac8e332ad60f9b709305b17ec",
+    "parents": [
+      "1f427a83e2726d8a06d228971e64aa1cd59f175b"
+    ],
+    "base": "1f427a83e2726d8a06d228971e64aa1cd59f175b",
+    "committed_at": "2024-01-08T11:45:57+00:00",
+    "before": {
+      "package-lock.json": "814f82f9777295c94104db84f87751f237f337eb",
+      "package.json": "bc57030043c6012262e31b466c696820dee08b59"
+    },
+    "after": {
+      "package-lock.json": "3f2a8e3ecdeb1c7fa818d93cc6dd08ab0094bfdb",
+      "package.json": "48bad6b3eb099d8006cbbd754567967a9e452227"
+    },
+    "message": "chore(deps): bump @babel/runtime-corejs3 from 7.23.6 to 7.23.7 (#9468)"
+  },
+  {
+    "head": "da0c0959f181636f1d13b1b36b39a1c2189cd5cb",
+    "parents": [
+      "e720988c985cdfdac8e332ad60f9b709305b17ec"
+    ],
+    "base": "e720988c985cdfdac8e332ad60f9b709305b17ec",
+    "committed_at": "2024-01-08T12:37:52+00:00",
+    "before": {
+      "package-lock.json": "3f2a8e3ecdeb1c7fa818d93cc6dd08ab0094bfdb",
+      "package.json": "48bad6b3eb099d8006cbbd754567967a9e452227"
+    },
+    "after": {
+      "package-lock.json": "0e5ce363a6225a157afe2ba008c97b43a9cd9aea",
+      "package.json": "8d53eac861227f038d09b7ac80a71df3e2dd3f85"
+    },
+    "message": "chore(deps-dev): update release-it to latest version (#9470)"
+  },
+  {
+    "head": "ba93596058941409cfe9cc1dd59fb84e1058e72c",
+    "parents": [
+      "da0c0959f181636f1d13b1b36b39a1c2189cd5cb"
+    ],
+    "base": "da0c0959f181636f1d13b1b36b39a1c2189cd5cb",
+    "committed_at": "2024-01-08T12:54:37+00:00",
+    "before": {
+      "package-lock.json": "0e5ce363a6225a157afe2ba008c97b43a9cd9aea",
+      "package.json": "8d53eac861227f038d09b7ac80a71df3e2dd3f85"
+    },
+    "after": {
+      "package-lock.json": "503646db20442ce687c17db1f3e450a9e2591e8f",
+      "package.json": "6159d98f62a7636c660c07c28faaf66d4ea61675"
+    },
+    "message": "chore(release): cut the v5.11.0 release"
+  },
+  {
+    "head": "c0d6c9ef3f142f37fd7dfd6a473e8f1da69d064b",
+    "parents": [
+      "ba93596058941409cfe9cc1dd59fb84e1058e72c"
+    ],
+    "base": "ba93596058941409cfe9cc1dd59fb84e1058e72c",
+    "committed_at": "2024-01-08T13:00:14+00:00",
+    "before": {
+      "package-lock.json": "503646db20442ce687c17db1f3e450a9e2591e8f",
+      "package.json": "6159d98f62a7636c660c07c28faaf66d4ea61675"
+    },
+    "after": {
+      "package-lock.json": "f032bdb31b8bd4a5fadbe8acbc8fe75f40c826e1",
+      "package.json": "c1179103be611cd41c869c394133a2db8e35bb88"
+    },
+    "message": "chore(deps): bump dompurify from 3.0.6 to 3.0.8 (#9472)"
+  },
+  {
+    "head": "6cc6ec1e212793efd88867e8d62569a07fb35bec",
+    "parents": [
+      "c0d6c9ef3f142f37fd7dfd6a473e8f1da69d064b"
+    ],
+    "base": "c0d6c9ef3f142f37fd7dfd6a473e8f1da69d064b",
+    "committed_at": "2024-01-08T13:04:25+00:00",
+    "before": {
+      "package-lock.json": "f032bdb31b8bd4a5fadbe8acbc8fe75f40c826e1",
+      "package.json": "c1179103be611cd41c869c394133a2db8e35bb88"
+    },
+    "after": {
+      "package-lock.json": "40290e568082c658d27eaa8c124da8a08fe927f6",
+      "package.json": "181a972ae4f0d9da9bc1a46c35d843fce9028a90"
+    },
+    "message": "chore(deps-dev): bump @commitlint/config-conventional (#9471)"
+  },
+  {
+    "head": "08734ecd17a48af80a88a244b3e55b0118549eee",
+    "parents": [
+      "6cc6ec1e212793efd88867e8d62569a07fb35bec"
+    ],
+    "base": "6cc6ec1e212793efd88867e8d62569a07fb35bec",
+    "committed_at": "2024-01-09T11:37:23+00:00",
+    "before": {
+      "package-lock.json": "40290e568082c658d27eaa8c124da8a08fe927f6",
+      "package.json": "181a972ae4f0d9da9bc1a46c35d843fce9028a90"
+    },
+    "after": {
+      "package-lock.json": "075b3459b4087eec2e2df1edab126e0eba20a8ad",
+      "package.json": "fa12ec1605f504786a2676cf46436905bf9df37f"
+    },
+    "message": "chore(deps-dev): bump eslint-plugin-jest from 27.6.0 to 27.6.1 (#9474)"
+  },
+  {
+    "head": "8561a392d410d84af306bb9b00130c3c3d276de4",
+    "parents": [
+      "08734ecd17a48af80a88a244b3e55b0118549eee"
+    ],
+    "base": "08734ecd17a48af80a88a244b3e55b0118549eee",
+    "committed_at": "2024-01-09T11:42:47+00:00",
+    "before": {
+      "package-lock.json": "075b3459b4087eec2e2df1edab126e0eba20a8ad",
+      "package.json": "fa12ec1605f504786a2676cf46436905bf9df37f"
+    },
+    "after": {
+      "package-lock.json": "960d1759521416f3874289feb30de35fc2186760",
+      "package.json": "940f4e31e77f11fb5f2bf8ae04ad9141e8292c24"
+    },
+    "message": "chore(deps-dev): bump @babel/preset-env from 7.23.7 to 7.23.8 (#9475)"
+  },
+  {
+    "head": "22b52e39daf53ae3d249ba93969f288702d2776e",
+    "parents": [
+      "8561a392d410d84af306bb9b00130c3c3d276de4"
+    ],
+    "base": "8561a392d410d84af306bb9b00130c3c3d276de4",
+    "committed_at": "2024-01-09T11:47:25+00:00",
+    "before": {
+      "package-lock.json": "960d1759521416f3874289feb30de35fc2186760",
+      "package.json": "940f4e31e77f11fb5f2bf8ae04ad9141e8292c24"
+    },
+    "after": {
+      "package-lock.json": "4e617717f4bbe5737379fc6727c48963d56da34c",
+      "package.json": "940f4e31e77f11fb5f2bf8ae04ad9141e8292c24"
+    },
+    "message": "chore(deps): bump follow-redirects from 1.15.3 to 1.15.4 (#9476)"
+  },
+  {
+    "head": "ced65c37121c3b6aca501c97530aad6e727ae434",
+    "parents": [
+      "22b52e39daf53ae3d249ba93969f288702d2776e"
+    ],
+    "base": "22b52e39daf53ae3d249ba93969f288702d2776e",
+    "committed_at": "2024-01-10T11:57:02+00:00",
+    "before": {
+      "package-lock.json": "4e617717f4bbe5737379fc6727c48963d56da34c",
+      "package.json": "940f4e31e77f11fb5f2bf8ae04ad9141e8292c24"
+    },
+    "after": {
+      "package-lock.json": "1c946f3d357d914acd888febe11246f0935ea0ca",
+      "package.json": "f1bc6deae15e9cebe0c645052040f4dac83a9e5a"
+    },
+    "message": "chore(deps-dev): bump css-loader from 6.8.1 to 6.9.0 (#9480)"
+  },
+  {
+    "head": "a7ea80db67e74a2cac4ef1b182029e5f05f30e26",
+    "parents": [
+      "ced65c37121c3b6aca501c97530aad6e727ae434"
+    ],
+    "base": "ced65c37121c3b6aca501c97530aad6e727ae434",
+    "committed_at": "2024-01-10T12:02:02+00:00",
+    "before": {
+      "package-lock.json": "1c946f3d357d914acd888febe11246f0935ea0ca",
+      "package.json": "f1bc6deae15e9cebe0c645052040f4dac83a9e5a"
+    },
+    "after": {
+      "package-lock.json": "eb88d89ed8c6a89508c91e3c50c7a7ef34d12462",
+      "package.json": "4530c19dbb9441843abb05962da1d7a99d151de8"
+    },
+    "message": "chore(deps-dev): bump local-web-server from 5.3.0 to 5.3.1 (#9479)"
+  },
+  {
+    "head": "c98180cfb19d3ca8d0afc857169f7ebc1a3de54a",
+    "parents": [
+      "a7ea80db67e74a2cac4ef1b182029e5f05f30e26"
+    ],
+    "base": "a7ea80db67e74a2cac4ef1b182029e5f05f30e26",
+    "committed_at": "2024-01-11T11:19:18+00:00",
+    "before": {
+      "package-lock.json": "eb88d89ed8c6a89508c91e3c50c7a7ef34d12462",
+      "package.json": "4530c19dbb9441843abb05962da1d7a99d151de8"
+    },
+    "after": {
+      "package-lock.json": "7b94b91e26af710a6c1706deb67c6e3b74457215",
+      "package.json": "7442451264cdf7a26577a9794ff9f14b543061db"
+    },
+    "message": "chore(deps): bump @babel/runtime-corejs3 from 7.23.7 to 7.23.8 (#9482)"
+  },
+  {
+    "head": "79b1c8d3e65e72ac50a3b42410e0b19e9624419e",
+    "parents": [
+      "c98180cfb19d3ca8d0afc857169f7ebc1a3de54a"
+    ],
+    "base": "c98180cfb19d3ca8d0afc857169f7ebc1a3de54a",
+    "committed_at": "2024-01-11T11:24:51+00:00",
+    "before": {
+      "package-lock.json": "7b94b91e26af710a6c1706deb67c6e3b74457215",
+      "package.json": "7442451264cdf7a26577a9794ff9f14b543061db"
+    },
+    "after": {
+      "package-lock.json": "989f84e84a49ceb30e10bdd20adba0a186219ef1",
+      "package.json": "2c79907cb68b69ee9a3ad868b9601f6973bb74bc"
+    },
+    "message": "chore(deps-dev): bump open from 10.0.2 to 10.0.3 (#9483)"
+  },
+  {
+    "head": "995fb6ada123f0f8f7c3758eb5d77c04fb4db744",
+    "parents": [
+      "79b1c8d3e65e72ac50a3b42410e0b19e9624419e"
+    ],
+    "base": "79b1c8d3e65e72ac50a3b42410e0b19e9624419e",
+    "committed_at": "2024-01-12T11:15:24+00:00",
+    "before": {
+      "package-lock.json": "989f84e84a49ceb30e10bdd20adba0a186219ef1",
+      "package.json": "2c79907cb68b69ee9a3ad868b9601f6973bb74bc"
+    },
+    "after": {
+      "package-lock.json": "c2508ce9a1928e7508aa601c16ec05b187acad21",
+      "package.json": "42443ed291d81036db604ea5aab394e094d7ddc4"
+    },
+    "message": "chore(deps): bump redux from 5.0.0 to 5.0.1 (#9485)"
+  },
+  {
+    "head": "e9ace698fcd6bfe27e5ce6d770c16bff6bf9eebc",
+    "parents": [
+      "995fb6ada123f0f8f7c3758eb5d77c04fb4db744"
+    ],
+    "base": "995fb6ada123f0f8f7c3758eb5d77c04fb4db744",
+    "committed_at": "2024-01-12T11:20:17+00:00",
+    "before": {
+      "package-lock.json": "c2508ce9a1928e7508aa601c16ec05b187acad21",
+      "package.json": "42443ed291d81036db604ea5aab394e094d7ddc4"
+    },
+    "after": {
+      "package-lock.json": "c055411dc39d601a188d0e33b5d5c58f9ddf22c7",
+      "package.json": "74ad9f6468bf3bcca71711b353432a9c9c9491b8"
+    },
+    "message": "chore(deps-dev): bump mini-css-extract-plugin from 2.7.6 to 2.7.7 (#9486)"
+  },
+  {
+    "head": "bed17b324f91434b75a0d6ec9742c2c7c9987c42",
+    "parents": [
+      "e9ace698fcd6bfe27e5ce6d770c16bff6bf9eebc"
+    ],
+    "base": "e9ace698fcd6bfe27e5ce6d770c16bff6bf9eebc",
+    "committed_at": "2024-01-12T11:25:25+00:00",
+    "before": {
+      "package-lock.json": "c055411dc39d601a188d0e33b5d5c58f9ddf22c7",
+      "package.json": "74ad9f6468bf3bcca71711b353432a9c9c9491b8"
+    },
+    "after": {
+      "package-lock.json": "14d76fc82f5e79af356211c21b776af6b4214d5a",
+      "package.json": "5e8b7b1b90f42676c8e0c3bd926b04bc4b7f6e10"
+    },
+    "message": "chore(deps-dev): bump @babel/plugin-transform-runtime (#9487)"
+  },
+  {
+    "head": "b292f574a9e1f924d09502978d61ba97f9253232",
+    "parents": [
+      "bed17b324f91434b75a0d6ec9742c2c7c9987c42"
+    ],
+    "base": "bed17b324f91434b75a0d6ec9742c2c7c9987c42",
+    "committed_at": "2024-01-15T11:49:15+00:00",
+    "before": {
+      "package-lock.json": "14d76fc82f5e79af356211c21b776af6b4214d5a",
+      "package.json": "5e8b7b1b90f42676c8e0c3bd926b04bc4b7f6e10"
+    },
+    "after": {
+      "package-lock.json": "ea588ad06ebc3f3ad509735df5dca1ba6b898498",
+      "package.json": "eefe9cb64140ee21e243a1570078aad3f2d2cdb3"
+    },
+    "message": "chore(deps-dev): bump prettier from 3.1.1 to 3.2.2 (#9490)"
+  },
+  {
+    "head": "c1cbb6724717045c91caaa25091647c483aef3e9",
+    "parents": [
+      "b292f574a9e1f924d09502978d61ba97f9253232"
+    ],
+    "base": "b292f574a9e1f924d09502978d61ba97f9253232",
+    "committed_at": "2024-01-15T11:55:17+00:00",
+    "before": {
+      "package-lock.json": "ea588ad06ebc3f3ad509735df5dca1ba6b898498",
+      "package.json": "eefe9cb64140ee21e243a1570078aad3f2d2cdb3"
+    },
+    "after": {
+      "package-lock.json": "f86ec293ebbc1571fed938ce4e60d693f4eebe2f",
+      "package.json": "7076b0718c5c124ee7499e2f2616b63a676e01ac"
+    },
+    "message": "chore(deps-dev): bump @babel/register from 7.22.15 to 7.23.7 (#9491)"
+  },
+  {
+    "head": "797ed1ddec926279d804f8aeb00cdf192d209f0d",
+    "parents": [
+      "c1cbb6724717045c91caaa25091647c483aef3e9"
+    ],
+    "base": "c1cbb6724717045c91caaa25091647c483aef3e9",
+    "committed_at": "2024-01-15T12:00:58+00:00",
+    "before": {
+      "package-lock.json": "f86ec293ebbc1571fed938ce4e60d693f4eebe2f",
+      "package.json": "7076b0718c5c124ee7499e2f2616b63a676e01ac"
+    },
+    "after": {
+      "package-lock.json": "f7def6665f2ff9285a24c44346836f9ec7fd677d",
+      "package.json": "28a9b2369029066b4659548b12a84adb77396f7a"
+    },
+    "message": "chore(deps-dev): bump eslint-plugin-jest from 27.6.1 to 27.6.3 (#9492)"
+  },
+  {
+    "head": "1759832a9f05dfd0a8b2f7db6c0112f43cb2fb6b",
+    "parents": [
+      "797ed1ddec926279d804f8aeb00cdf192d209f0d"
+    ],
+    "base": "797ed1ddec926279d804f8aeb00cdf192d209f0d",
+    "committed_at": "2024-01-16T11:14:38+00:00",
+    "before": {
+      "package-lock.json": "f7def6665f2ff9285a24c44346836f9ec7fd677d",
+      "package.json": "28a9b2369029066b4659548b12a84adb77396f7a"
+    },
+    "after": {
+      "package-lock.json": "2223a79671f68d67b45cc453cb8ad7c4f9bf91ef",
+      "package.json": "ca4a53c7100b26349b04227b1c699f690de367f6"
+    },
+    "message": "chore(deps): bump react-redux from 9.0.4 to 9.1.0 (#9493)"
+  },
+  {
+    "head": "cfe2825f42688a0fa79c8f1ae4cb6314c06dc1c6",
+    "parents": [
+      "1759832a9f05dfd0a8b2f7db6c0112f43cb2fb6b"
+    ],
+    "base": "1759832a9f05dfd0a8b2f7db6c0112f43cb2fb6b",
+    "committed_at": "2024-01-16T11:19:30+00:00",
+    "before": {
+      "package-lock.json": "2223a79671f68d67b45cc453cb8ad7c4f9bf91ef",
+      "package.json": "ca4a53c7100b26349b04227b1c699f690de367f6"
+    },
+    "after": {
+      "package-lock.json": "11c295eb95101b15ce5c4eb5b054afd67e08f784",
+      "package.json": "e74649ced9787f798a02b38c08ccd20a7a132f4f"
+    },
+    "message": "chore(deps): bump reselect from 5.0.1 to 5.1.0 (#9494)"
+  },
+  {
+    "head": "c2ef843089a65d30232b90eb73cd136ce6a12053",
+    "parents": [
+      "cfe2825f42688a0fa79c8f1ae4cb6314c06dc1c6"
+    ],
+    "base": "cfe2825f42688a0fa79c8f1ae4cb6314c06dc1c6",
+    "committed_at": "2024-01-17T12:00:53+00:00",
+    "before": {
+      "package-lock.json": "11c295eb95101b15ce5c4eb5b054afd67e08f784",
+      "package.json": "e74649ced9787f798a02b38c08ccd20a7a132f4f"
+    },
+    "after": {
+      "package-lock.json": "ce89991aef1b1d019c7e537cc347462b4ae7398f",
+      "package.json": "e92d8c8e40763b41982376c6ea78477bc179e2a1"
+    },
+    "message": "chore(deps-dev): bump cypress from 13.6.2 to 13.6.3 (#9498)"
+  },
+  {
+    "head": "61bf24c3682bd405fea8ef5e2692fe1c72c4cabd",
+    "parents": [
+      "c2ef843089a65d30232b90eb73cd136ce6a12053"
+    ],
+    "base": "c2ef843089a65d30232b90eb73cd136ce6a12053",
+    "committed_at": "2024-01-18T11:35:08+00:00",
+    "before": {
+      "package-lock.json": "ce89991aef1b1d019c7e537cc347462b4ae7398f",
+      "package.json": "e92d8c8e40763b41982376c6ea78477bc179e2a1"
+    },
+    "after": {
+      "package-lock.json": "511929a2bee9fb470ff5b438685a7e229aa73d42",
+      "package.json": "b88ac0886da4bfcc94fb80e1e46fb892279776a5"
+    },
+    "message": "chore(deps-dev): bump sass from 1.69.7 to 1.70.0 (#9502)"
+  },
+  {
+    "head": "7a7db87dd1d8559f31faf8dcc612af13e5d4dd12",
+    "parents": [
+      "61bf24c3682bd405fea8ef5e2692fe1c72c4cabd"
+    ],
+    "base": "61bf24c3682bd405fea8ef5e2692fe1c72c4cabd",
+    "committed_at": "2024-01-18T14:17:18+00:00",
+    "before": {
+      "package-lock.json": "511929a2bee9fb470ff5b438685a7e229aa73d42",
+      "package.json": "b88ac0886da4bfcc94fb80e1e46fb892279776a5"
+    },
+    "after": {
+      "package-lock.json": "2763f09d5c0ae4df07baee2f9aabd4b9cc70083d",
+      "package.json": "db9b5c5c6c7442c4d85f110e7a13c2b880fc1efc"
+    },
+    "message": "chore(deps-dev): bump sass-loader from 13.3.3 to 14.0.0 (#9497)\n\nBumps [sass-loader](https://github.com/webpack-contrib/sass-loader) from 13.3.3 to 14.0.0.\r\n- [Release notes](https://github.com/webpack-contrib/sass-loader/releases)\r\n- [Changelog](https://github.com/webpack-contrib/sass-loader/blob/master/CHANGELOG.md)\r\n- [Commits](https://github.com/webpack-contrib/sass-loader/compare/v13.3.3...v14.0.0)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: sass-loader\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-major\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "48c6cf672263b64ef0322e506909f8dbf513652d",
+    "parents": [
+      "7a7db87dd1d8559f31faf8dcc612af13e5d4dd12"
+    ],
+    "base": "7a7db87dd1d8559f31faf8dcc612af13e5d4dd12",
+    "committed_at": "2024-01-19T11:53:26+00:00",
+    "before": {
+      "package-lock.json": "2763f09d5c0ae4df07baee2f9aabd4b9cc70083d",
+      "package.json": "db9b5c5c6c7442c4d85f110e7a13c2b880fc1efc"
+    },
+    "after": {
+      "package-lock.json": "7676bd61a529bd58158d6884b8068fcafe20df5a",
+      "package.json": "f5ab3bd7ddb14a71a3df32b9dee1b8de8941128f"
+    },
+    "message": "chore(deps-dev): bump prettier from 3.2.2 to 3.2.4 (#9503)"
+  },
+  {
+    "head": "8759856d66faeb9e119e5e772b2a26312f22ca58",
+    "parents": [
+      "48c6cf672263b64ef0322e506909f8dbf513652d"
+    ],
+    "base": "48c6cf672263b64ef0322e506909f8dbf513652d",
+    "committed_at": "2024-01-19T11:58:24+00:00",
+    "before": {
+      "package-lock.json": "7676bd61a529bd58158d6884b8068fcafe20df5a",
+      "package.json": "f5ab3bd7ddb14a71a3df32b9dee1b8de8941128f"
+    },
+    "after": {
+      "package-lock.json": "abc16de9c76b21011c4bfda79f548f62e5c09535",
+      "package.json": "616bb1a5e4618c98e91ad100a6e8a47de2e1c0b1"
+    },
+    "message": "chore(deps-dev): bump autoprefixer from 10.4.16 to 10.4.17 (#9504)"
+  },
+  {
+    "head": "6dbaf349a7d73dbb935c06489a4934ac7cdc11a5",
+    "parents": [
+      "8759856d66faeb9e119e5e772b2a26312f22ca58"
+    ],
+    "base": "8759856d66faeb9e119e5e772b2a26312f22ca58",
+    "committed_at": "2024-01-22T11:45:09+00:00",
+    "before": {
+      "package-lock.json": "abc16de9c76b21011c4bfda79f548f62e5c09535",
+      "package.json": "616bb1a5e4618c98e91ad100a6e8a47de2e1c0b1"
+    },
+    "after": {
+      "package-lock.json": "228808accc0e64b5e34b261f28e29e9b41c6bd5b",
+      "package.json": "1444e56b130eb4424113e8907b6a11d2cfd86702"
+    },
+    "message": "chore(deps-dev): bump @commitlint/cli from 18.4.4 to 18.5.0 (#9505)"
+  },
+  {
+    "head": "33b9f48dbe27f76ca69400b0109427db083e1931",
+    "parents": [
+      "6dbaf349a7d73dbb935c06489a4934ac7cdc11a5"
+    ],
+    "base": "6dbaf349a7d73dbb935c06489a4934ac7cdc11a5",
+    "committed_at": "2024-01-23T11:25:14+00:00",
+    "before": {
+      "package-lock.json": "228808accc0e64b5e34b261f28e29e9b41c6bd5b",
+      "package.json": "1444e56b130eb4424113e8907b6a11d2cfd86702"
+    },
+    "after": {
+      "package-lock.json": "40a166f0234db4a21b4a81ba3b53d039e7a18ceb",
+      "package.json": "185985d6a8a363105b96fd9d99a6b02f2ad10ccd"
+    },
+    "message": "chore(deps-dev): bump @commitlint/config-conventional (#9509)"
+  },
+  {
+    "head": "b58589d9a41ab9df7941636404193e5515c72a4c",
+    "parents": [
+      "33b9f48dbe27f76ca69400b0109427db083e1931"
+    ],
+    "base": "33b9f48dbe27f76ca69400b0109427db083e1931",
+    "committed_at": "2024-01-24T11:10:26+00:00",
+    "before": {
+      "package-lock.json": "40a166f0234db4a21b4a81ba3b53d039e7a18ceb",
+      "package.json": "185985d6a8a363105b96fd9d99a6b02f2ad10ccd"
+    },
+    "after": {
+      "package-lock.json": "66654ee6e116a56bfac3036ce4356e2474abc4b8",
+      "package.json": "e094cf88dba93e198acf46f90d20df221e577d22"
+    },
+    "message": "chore(deps-dev): bump css-loader from 6.9.0 to 6.9.1 (#9512)"
+  },
+  {
+    "head": "1d3f3cdba37b711a3a3d3f609741041701ffb7a4",
+    "parents": [
+      "b58589d9a41ab9df7941636404193e5515c72a4c"
+    ],
+    "base": "b58589d9a41ab9df7941636404193e5515c72a4c",
+    "committed_at": "2024-01-25T11:58:55+00:00",
+    "before": {
+      "package-lock.json": "66654ee6e116a56bfac3036ce4356e2474abc4b8",
+      "package.json": "e094cf88dba93e198acf46f90d20df221e577d22"
+    },
+    "after": {
+      "package-lock.json": "e0629f9857738572e523f42aff4acccbd33f3583",
+      "package.json": "401f98f41b35586894c0a652c36fe229c9f85f0d"
+    },
+    "message": "chore(deps-dev): bump @commitlint/cli from 18.5.0 to 18.6.0 (#9514)"
+  },
+  {
+    "head": "a65502067e7808c8c8d3c1f742bac46fb28e3868",
+    "parents": [
+      "1d3f3cdba37b711a3a3d3f609741041701ffb7a4"
+    ],
+    "base": "1d3f3cdba37b711a3a3d3f609741041701ffb7a4",
+    "committed_at": "2024-01-26T12:01:19+00:00",
+    "before": {
+      "package-lock.json": "e0629f9857738572e523f42aff4acccbd33f3583",
+      "package.json": "401f98f41b35586894c0a652c36fe229c9f85f0d"
+    },
+    "after": {
+      "package-lock.json": "795c64a19f8500dda472b1f5ad63657f9217a545",
+      "package.json": "8cfb1bbaadab0017f458374636b90bc5c665fe5c"
+    },
+    "message": "chore(deps-dev): bump @babel/core from 7.23.7 to 7.23.9 (#9518)"
+  },
+  {
+    "head": "dc58777d228b709a4bfa154c6bf3406918a08188",
+    "parents": [
+      "56c087cec5f61f631b0fee10ae7c11f9fab0079a"
+    ],
+    "base": "56c087cec5f61f631b0fee10ae7c11f9fab0079a",
+    "committed_at": "2024-01-26T12:20:26+00:00",
+    "before": {
+      "package-lock.json": "795c64a19f8500dda472b1f5ad63657f9217a545",
+      "package.json": "8cfb1bbaadab0017f458374636b90bc5c665fe5c"
+    },
+    "after": {
+      "package-lock.json": "6a98cc1b3d610cfe22dfc86ec59a2c4fdaa609e5",
+      "package.json": "c4fa9f8c8c6b656f9bd4fc916122ad8e575eda50"
+    },
+    "message": "chore(deps-dev): bump jsdom from 23.0.1 to 24.0.0 (#9507)\n\nBumps [jsdom](https://github.com/jsdom/jsdom) from 23.0.1 to 24.0.0.\r\n- [Release notes](https://github.com/jsdom/jsdom/releases)\r\n- [Changelog](https://github.com/jsdom/jsdom/blob/main/Changelog.md)\r\n- [Commits](https://github.com/jsdom/jsdom/compare/23.0.1...24.0.0)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: jsdom\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-major\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\r\nCo-authored-by: Vladimír Gorej <vladimir.gorej@gmail.com>"
+  },
+  {
+    "head": "fff3cec40e27f81800becf28a62eb80908764e51",
+    "parents": [
+      "dc58777d228b709a4bfa154c6bf3406918a08188"
+    ],
+    "base": "dc58777d228b709a4bfa154c6bf3406918a08188",
+    "committed_at": "2024-01-26T12:26:59+00:00",
+    "before": {
+      "package-lock.json": "6a98cc1b3d610cfe22dfc86ec59a2c4fdaa609e5",
+      "package.json": "c4fa9f8c8c6b656f9bd4fc916122ad8e575eda50"
+    },
+    "after": {
+      "package-lock.json": "0e7695f0852d0c075cf5eb843dad5792a7c0bbe2",
+      "package.json": "04239949727af7f14ced2b7c560921f63745d35c"
+    },
+    "message": "chore(deps-dev): bump postcss-loader from 7.3.3 to 8.0.0 (#9506)\n\nBumps [postcss-loader](https://github.com/webpack-contrib/postcss-loader) from 7.3.3 to 8.0.0.\r\n- [Release notes](https://github.com/webpack-contrib/postcss-loader/releases)\r\n- [Changelog](https://github.com/webpack-contrib/postcss-loader/blob/master/CHANGELOG.md)\r\n- [Commits](https://github.com/webpack-contrib/postcss-loader/compare/v7.3.3...v8.0.0)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: postcss-loader\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-major\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "8a53e7c6ec3d43a3d9600a80bb99a9aa3364f06d",
+    "parents": [
+      "fff3cec40e27f81800becf28a62eb80908764e51"
+    ],
+    "base": "fff3cec40e27f81800becf28a62eb80908764e51",
+    "committed_at": "2024-01-26T12:43:52+00:00",
+    "before": {
+      "package-lock.json": "0e7695f0852d0c075cf5eb843dad5792a7c0bbe2",
+      "package.json": "04239949727af7f14ced2b7c560921f63745d35c"
+    },
+    "after": {
+      "package-lock.json": "10881a612834cbd9f2f01139ec59b3e323f32f75",
+      "package.json": "baad03c05eb79047c0499123eca327df1e8c15b7"
+    },
+    "message": "chore(release): cut the v5.11.1 release"
+  },
+  {
+    "head": "0eddc1563b387fb15bf3bb56b7916128d728554b",
+    "parents": [
+      "f9ecb01aa8afb686b3d0fcb04a249632f3af3436"
+    ],
+    "base": "f9ecb01aa8afb686b3d0fcb04a249632f3af3436",
+    "committed_at": "2024-01-29T08:56:01+00:00",
+    "before": {
+      "package-lock.json": "10881a612834cbd9f2f01139ec59b3e323f32f75",
+      "package.json": "baad03c05eb79047c0499123eca327df1e8c15b7"
+    },
+    "after": {
+      "package-lock.json": "27cbe8e4e54ce14b8c70f177d3568e88a99ed415",
+      "package.json": "3451795c43c0bc8afe5df08137a247b7eff777d6"
+    },
+    "message": "chore(release): cut the v5.11.2 release"
+  },
+  {
+    "head": "c7788458ba1665ce9d457288c1aff07057641727",
+    "parents": [
+      "71dc5475e9e2c4a4f366fd60ad7e2712a3904032"
+    ],
+    "base": "71dc5475e9e2c4a4f366fd60ad7e2712a3904032",
+    "committed_at": "2024-01-29T11:30:02+00:00",
+    "before": {
+      "package-lock.json": "27cbe8e4e54ce14b8c70f177d3568e88a99ed415",
+      "package.json": "3451795c43c0bc8afe5df08137a247b7eff777d6"
+    },
+    "after": {
+      "package-lock.json": "80e98790fd98774725864253ed4d7568568176fa",
+      "package.json": "ccbc1955d68dbd6c8bace83aa5041bb3707037a3"
+    },
+    "message": "chore(deps-dev): bump @babel/cli from 7.23.4 to 7.23.9 (#9527)"
+  },
+  {
+    "head": "a3962f13d8a1d890a54c99aeffe73dcd66a55e62",
+    "parents": [
+      "c7788458ba1665ce9d457288c1aff07057641727"
+    ],
+    "base": "c7788458ba1665ce9d457288c1aff07057641727",
+    "committed_at": "2024-01-29T11:34:48+00:00",
+    "before": {
+      "package-lock.json": "80e98790fd98774725864253ed4d7568568176fa",
+      "package.json": "ccbc1955d68dbd6c8bace83aa5041bb3707037a3"
+    },
+    "after": {
+      "package-lock.json": "45e3cf42b7d7f07c0df4779efb7182550c7c0c5a",
+      "package.json": "9b6e35dcc3f850f945da5b5e1b84d5fd621f548b"
+    },
+    "message": "chore(deps-dev): bump release-it from 17.0.1 to 17.0.3 (#9529)"
+  },
+  {
+    "head": "5970831a05d492550681c4fee3b65bbe0f3cbae1",
+    "parents": [
+      "a3962f13d8a1d890a54c99aeffe73dcd66a55e62"
+    ],
+    "base": "a3962f13d8a1d890a54c99aeffe73dcd66a55e62",
+    "committed_at": "2024-01-29T11:39:21+00:00",
+    "before": {
+      "package-lock.json": "45e3cf42b7d7f07c0df4779efb7182550c7c0c5a",
+      "package.json": "9b6e35dcc3f850f945da5b5e1b84d5fd621f548b"
+    },
+    "after": {
+      "package-lock.json": "608dafc1c5029091ba234fe561161bd35a50fbd9",
+      "package.json": "edbc998e912fb4fac246aacb7df70df62ee47b99"
+    },
+    "message": "chore(deps-dev): bump @babel/plugin-transform-runtime (#9528)"
+  },
+  {
+    "head": "991b3623f180033231e5afd29d4abf9e2258790a",
+    "parents": [
+      "5970831a05d492550681c4fee3b65bbe0f3cbae1"
+    ],
+    "base": "5970831a05d492550681c4fee3b65bbe0f3cbae1",
+    "committed_at": "2024-01-30T11:50:51+00:00",
+    "before": {
+      "package-lock.json": "608dafc1c5029091ba234fe561161bd35a50fbd9",
+      "package.json": "edbc998e912fb4fac246aacb7df70df62ee47b99"
+    },
+    "after": {
+      "package-lock.json": "8a40a5caed5265bb34a15fb5982e82b5bf3f87c9",
+      "package.json": "aad24a66b54927262414976ea99c99fd159c4b47"
+    },
+    "message": "chore(deps-dev): bump @babel/preset-env from 7.23.8 to 7.23.9 (#9531)"
+  },
+  {
+    "head": "77c4c86f43491faca7eaf530393ef50c3b7858ab",
+    "parents": [
+      "991b3623f180033231e5afd29d4abf9e2258790a"
+    ],
+    "base": "991b3623f180033231e5afd29d4abf9e2258790a",
+    "committed_at": "2024-01-30T11:56:31+00:00",
+    "before": {
+      "package-lock.json": "8a40a5caed5265bb34a15fb5982e82b5bf3f87c9",
+      "package.json": "aad24a66b54927262414976ea99c99fd159c4b47"
+    },
+    "after": {
+      "package-lock.json": "8d2888bb5d87872b4babbe780f2fa0f04003e139",
+      "package.json": "6812fc418597b5268c9b7002de5371382728775c"
+    },
+    "message": "chore(deps-dev): bump @babel/eslint-parser from 7.23.3 to 7.23.9 (#9532)"
+  },
+  {
+    "head": "71459685d3b6c0bb649afc5fac567845554a9d31",
+    "parents": [
+      "77c4c86f43491faca7eaf530393ef50c3b7858ab"
+    ],
+    "base": "77c4c86f43491faca7eaf530393ef50c3b7858ab",
+    "committed_at": "2024-01-30T12:01:09+00:00",
+    "before": {
+      "package-lock.json": "8d2888bb5d87872b4babbe780f2fa0f04003e139",
+      "package.json": "6812fc418597b5268c9b7002de5371382728775c"
+    },
+    "after": {
+      "package-lock.json": "45ec4393e864d65df0ba2181b50b313d49d8af9f",
+      "package.json": "194730e9965ff240437cc59298622a833a595384"
+    },
+    "message": "chore(deps-dev): bump @commitlint/config-conventional (#9533)"
+  },
+  {
+    "head": "f3e9bb1b539dc67b7414d07faa254cf97f8e40ef",
+    "parents": [
+      "71459685d3b6c0bb649afc5fac567845554a9d31"
+    ],
+    "base": "71459685d3b6c0bb649afc5fac567845554a9d31",
+    "committed_at": "2024-01-31T11:19:31+00:00",
+    "before": {
+      "package-lock.json": "45ec4393e864d65df0ba2181b50b313d49d8af9f",
+      "package.json": "194730e9965ff240437cc59298622a833a595384"
+    },
+    "after": {
+      "package-lock.json": "3c4b61dea49d93bb1a4605089d1672c0d5109a0e",
+      "package.json": "d9b1fa6c7a52ac034b02b7194e22f215e54cc88f"
+    },
+    "message": "chore(deps-dev): bump cypress from 13.6.3 to 13.6.4 (#9536)"
+  },
+  {
+    "head": "f05e5b2360bb01d5053e58523e482efef5de22f5",
+    "parents": [
+      "f3e9bb1b539dc67b7414d07faa254cf97f8e40ef"
+    ],
+    "base": "f3e9bb1b539dc67b7414d07faa254cf97f8e40ef",
+    "committed_at": "2024-01-31T11:25:16+00:00",
+    "before": {
+      "package-lock.json": "3c4b61dea49d93bb1a4605089d1672c0d5109a0e",
+      "package.json": "d9b1fa6c7a52ac034b02b7194e22f215e54cc88f"
+    },
+    "after": {
+      "package-lock.json": "eadacabece3e1769e1fc84642772a353f8281902",
+      "package.json": "103bf75653a1b22e2688d978cd3449e5122ca48e"
+    },
+    "message": "chore(deps-dev): bump css-loader from 6.9.1 to 6.10.0 (#9537)"
+  },
+  {
+    "head": "e90a4d8dfcd9c2a6990dee0f9ea632e3e18ad07a",
+    "parents": [
+      "f05e5b2360bb01d5053e58523e482efef5de22f5"
+    ],
+    "base": "f05e5b2360bb01d5053e58523e482efef5de22f5",
+    "committed_at": "2024-01-31T11:31:21+00:00",
+    "before": {
+      "package-lock.json": "eadacabece3e1769e1fc84642772a353f8281902",
+      "package.json": "103bf75653a1b22e2688d978cd3449e5122ca48e"
+    },
+    "after": {
+      "package-lock.json": "da3651d69ee66738e5d0593fbc153cc4c67d2c19",
+      "package.json": "df4ef44c0f1e2e5a34c61440f92ce54e81f70dc2"
+    },
+    "message": "chore(deps-dev): bump lint-staged from 15.2.0 to 15.2.1 (#9538)"
+  },
+  {
+    "head": "a51bf6dbab4524df21589e7142023d29ab840f03",
+    "parents": [
+      "e90a4d8dfcd9c2a6990dee0f9ea632e3e18ad07a"
+    ],
+    "base": "e90a4d8dfcd9c2a6990dee0f9ea632e3e18ad07a",
+    "committed_at": "2024-02-01T11:26:14+00:00",
+    "before": {
+      "package-lock.json": "da3651d69ee66738e5d0593fbc153cc4c67d2c19",
+      "package.json": "df4ef44c0f1e2e5a34c61440f92ce54e81f70dc2"
+    },
+    "after": {
+      "package-lock.json": "f65129a1c548f903922f853c1ed441f500a90059",
+      "package.json": "b6e9310a3f2d3a1bd64695b88268096140063011"
+    },
+    "message": "chore(deps-dev): bump postcss-loader from 8.0.0 to 8.1.0 (#9541)"
+  },
+  {
+    "head": "41fc61aa2ecb0ad961542652d051ddd823bd4b28",
+    "parents": [
+      "a51bf6dbab4524df21589e7142023d29ab840f03"
+    ],
+    "base": "a51bf6dbab4524df21589e7142023d29ab840f03",
+    "committed_at": "2024-02-01T11:31:33+00:00",
+    "before": {
+      "package-lock.json": "f65129a1c548f903922f853c1ed441f500a90059",
+      "package.json": "b6e9310a3f2d3a1bd64695b88268096140063011"
+    },
+    "after": {
+      "package-lock.json": "b7b95a8cccc31195e6cb51d76095bd8e6af9ce8e",
+      "package.json": "22b67693561ca7caa8a0f459f0e252fa9cb46391"
+    },
+    "message": "chore(deps-dev): bump sass-loader from 14.0.0 to 14.1.0 (#9543)"
+  },
+  {
+    "head": "12d1f6bb73daff749150178c7444c911f1918008",
+    "parents": [
+      "41fc61aa2ecb0ad961542652d051ddd823bd4b28"
+    ],
+    "base": "41fc61aa2ecb0ad961542652d051ddd823bd4b28",
+    "committed_at": "2024-02-02T11:07:21+00:00",
+    "before": {
+      "package-lock.json": "b7b95a8cccc31195e6cb51d76095bd8e6af9ce8e",
+      "package.json": "22b67693561ca7caa8a0f459f0e252fa9cb46391"
+    },
+    "after": {
+      "package-lock.json": "0032755a13f264161b92291d475ce49a92b907ae",
+      "package.json": "1ca43b84c00a060b0b48365335d114d2f84a3b77"
+    },
+    "message": "chore(deps-dev): bump mini-css-extract-plugin from 2.7.7 to 2.8.0 (#9547)"
+  },
+  {
+    "head": "5dce8d5c4552963852c6c99301cf5abbbb0745a1",
+    "parents": [
+      "12d1f6bb73daff749150178c7444c911f1918008"
+    ],
+    "base": "12d1f6bb73daff749150178c7444c911f1918008",
+    "committed_at": "2024-02-02T11:12:49+00:00",
+    "before": {
+      "package-lock.json": "0032755a13f264161b92291d475ce49a92b907ae",
+      "package.json": "1ca43b84c00a060b0b48365335d114d2f84a3b77"
+    },
+    "after": {
+      "package-lock.json": "76cc2b0338ef2b21d0d02516a1b278add7831ac2",
+      "package.json": "2b32a8ec17e58d51dd2e0a78ca4b2c711acdf791"
+    },
+    "message": "chore(deps-dev): bump @babel/eslint-parser from 7.23.9 to 7.23.10 (#9546)"
+  },
+  {
+    "head": "4a2c86de4f86f4c1a709addbd6695e19f5d41ea3",
+    "parents": [
+      "5dce8d5c4552963852c6c99301cf5abbbb0745a1"
+    ],
+    "base": "5dce8d5c4552963852c6c99301cf5abbbb0745a1",
+    "committed_at": "2024-02-05T11:21:44+00:00",
+    "before": {
+      "package-lock.json": "76cc2b0338ef2b21d0d02516a1b278add7831ac2",
+      "package.json": "2b32a8ec17e58d51dd2e0a78ca4b2c711acdf791"
+    },
+    "after": {
+      "package-lock.json": "81f376dffe0383fed31e02c26d5b60c8aeb41f18",
+      "package.json": "f41cf61bc1da4f6d9d494f11c3ca8563986c8e99"
+    },
+    "message": "chore(deps-dev): bump prettier from 3.2.4 to 3.2.5 (#9552)"
+  },
+  {
+    "head": "6362bc3a849f84420ee2d845a9c63e27bbe7416a",
+    "parents": [
+      "4a2c86de4f86f4c1a709addbd6695e19f5d41ea3"
+    ],
+    "base": "4a2c86de4f86f4c1a709addbd6695e19f5d41ea3",
+    "committed_at": "2024-02-06T11:07:50+00:00",
+    "before": {
+      "package-lock.json": "81f376dffe0383fed31e02c26d5b60c8aeb41f18",
+      "package.json": "f41cf61bc1da4f6d9d494f11c3ca8563986c8e99"
+    },
+    "after": {
+      "package-lock.json": "6c412038d412336f1023f920689fdc926218b3f0",
+      "package.json": "c6f3994b48060cc4863e4f6d7b0e16f072c9f7fd"
+    },
+    "message": "chore(deps-dev): bump postcss from 8.4.33 to 8.4.34 (#9553)"
+  },
+  {
+    "head": "4404857236ddfdc8879a595dbce6be0410491652",
+    "parents": [
+      "a88bed51306f5eec45508a483c7fdb7eb9e91a77"
+    ],
+    "base": "a88bed51306f5eec45508a483c7fdb7eb9e91a77",
+    "committed_at": "2024-02-07T15:24:11+00:00",
+    "before": {
+      "package-lock.json": "6c412038d412336f1023f920689fdc926218b3f0",
+      "package.json": "c6f3994b48060cc4863e4f6d7b0e16f072c9f7fd"
+    },
+    "after": {
+      "package-lock.json": "9055f4e555190ba2819484be5138237dc87393f8",
+      "package.json": "be881f1515b8b1a466a90a84e42e369e2edd1ae7"
+    },
+    "message": "chore(release): cut the v5.11.3 release"
+  },
+  {
+    "head": "35f05816886993550a232410856018d493bfa4ba",
+    "parents": [
+      "b081848230b74d991eb5a576c1b8454cb8688840"
+    ],
+    "base": "b081848230b74d991eb5a576c1b8454cb8688840",
+    "committed_at": "2024-02-08T10:08:52+00:00",
+    "before": {
+      "package-lock.json": "9055f4e555190ba2819484be5138237dc87393f8",
+      "package.json": "be881f1515b8b1a466a90a84e42e369e2edd1ae7"
+    },
+    "after": {
+      "package-lock.json": "958ee32f9d4427799b2cf7ef06a514d5ebaf6d34",
+      "package.json": "c1aa98e5eafb7818daaadcffcdb4d211e4342b68"
+    },
+    "message": "chore(deps-dev): bump husky from 8.0.3 to 9.0.10 (#9558)\n\nCloses #9551"
+  },
+  {
+    "head": "37f033c6a2fd66f31dd1f7d6cd42a395ce9b6c09",
+    "parents": [
+      "35f05816886993550a232410856018d493bfa4ba"
+    ],
+    "base": "35f05816886993550a232410856018d493bfa4ba",
+    "committed_at": "2024-02-08T10:13:27+00:00",
+    "before": {
+      "package-lock.json": "958ee32f9d4427799b2cf7ef06a514d5ebaf6d34",
+      "package.json": "c1aa98e5eafb7818daaadcffcdb4d211e4342b68"
+    },
+    "after": {
+      "package-lock.json": "85e4bd1e5c1096dedb180d21751aa49088b41352",
+      "package.json": "d4218197b775209585828d9a9a90dc0b559ee068"
+    },
+    "message": "chore(deps): bump @babel/runtime-corejs3 from 7.23.8 to 7.23.9 (#9557)\n\nBumps [@babel/runtime-corejs3](https://github.com/babel/babel/tree/HEAD/packages/babel-runtime-corejs3) from 7.23.8 to 7.23.9.\r\n- [Release notes](https://github.com/babel/babel/releases)\r\n- [Changelog](https://github.com/babel/babel/blob/main/CHANGELOG.md)\r\n- [Commits](https://github.com/babel/babel/commits/v7.23.9/packages/babel-runtime-corejs3)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: \"@babel/runtime-corejs3\"\r\n  dependency-type: direct:production\r\n  update-type: version-update:semver-patch\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "63c9ee4052c84110a6410a5bf2a9d4a47120dc42",
+    "parents": [
+      "37f033c6a2fd66f31dd1f7d6cd42a395ce9b6c09"
+    ],
+    "base": "37f033c6a2fd66f31dd1f7d6cd42a395ce9b6c09",
+    "committed_at": "2024-02-09T09:26:49+00:00",
+    "before": {
+      "package-lock.json": "85e4bd1e5c1096dedb180d21751aa49088b41352",
+      "package.json": "d4218197b775209585828d9a9a90dc0b559ee068"
+    },
+    "after": {
+      "package-lock.json": "df12f43eaa096881f767dc7fa1f9098e6ff988b5",
+      "package.json": "9eb8a77f0ab5253d3d31aec9e896c01782009e2f"
+    },
+    "message": "chore(deps-dev): bump webpack from 5.89.0 to 5.90.1 (#9559)\n\nBumps [webpack](https://github.com/webpack/webpack) from 5.89.0 to 5.90.1.\r\n- [Release notes](https://github.com/webpack/webpack/releases)\r\n- [Commits](https://github.com/webpack/webpack/compare/v5.89.0...v5.90.1)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: webpack\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-minor\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "dcb7cbc8c965e2b25ef80a6d3ebe5e969452b45d",
+    "parents": [
+      "63c9ee4052c84110a6410a5bf2a9d4a47120dc42"
+    ],
+    "base": "63c9ee4052c84110a6410a5bf2a9d4a47120dc42",
+    "committed_at": "2024-02-09T09:31:50+00:00",
+    "before": {
+      "package-lock.json": "df12f43eaa096881f767dc7fa1f9098e6ff988b5",
+      "package.json": "9eb8a77f0ab5253d3d31aec9e896c01782009e2f"
+    },
+    "after": {
+      "package-lock.json": "fb61bbbe477371303b721d9a696f359049319485",
+      "package.json": "61d53c2053cf80b044236756139462a851f0becc"
+    },
+    "message": "chore(deps-dev): bump lint-staged from 15.2.1 to 15.2.2 (#9560)"
+  },
+  {
+    "head": "2a5e6ff6a40c6b80612e09c3918b4e71df5de4b0",
+    "parents": [
+      "dcb7cbc8c965e2b25ef80a6d3ebe5e969452b45d"
+    ],
+    "base": "dcb7cbc8c965e2b25ef80a6d3ebe5e969452b45d",
+    "committed_at": "2024-02-09T09:36:59+00:00",
+    "before": {
+      "package-lock.json": "fb61bbbe477371303b721d9a696f359049319485",
+      "package.json": "61d53c2053cf80b044236756139462a851f0becc"
+    },
+    "after": {
+      "package-lock.json": "b1fe72fe93e39c6529f35f68609853b90b035927",
+      "package.json": "ada27e99e820c81375151f7040b8e79f3f976279"
+    },
+    "message": "chore(deps-dev): bump postcss from 8.4.34 to 8.4.35 (#9561)"
+  },
+  {
+    "head": "0115054aa3b0de04496b22bb30abfd6bd9be2218",
+    "parents": [
+      "6bb76c2c28d3d7d69a56c9f81ff7d50669d8b88b"
+    ],
+    "base": "6bb76c2c28d3d7d69a56c9f81ff7d50669d8b88b",
+    "committed_at": "2024-02-13T11:21:33+00:00",
+    "before": {
+      "package-lock.json": "b1fe72fe93e39c6529f35f68609853b90b035927",
+      "package.json": "ada27e99e820c81375151f7040b8e79f3f976279"
+    },
+    "after": {
+      "package-lock.json": "b3b4a2a16f31dd0d312d8e0a5f409a714bd71515",
+      "package.json": "0ab4ce0e013cd2e01e0571833b5247e9c158d303"
+    },
+    "message": "chore(deps-dev): bump @commitlint/cli from 18.6.0 to 18.6.1 (#9579)"
+  },
+  {
+    "head": "8b0991c5cc796d3ef62ed4841b19f0de2500aead",
+    "parents": [
+      "0aed3bc831615265bba9a3dfdc591c2d2481b3a4"
+    ],
+    "base": "0aed3bc831615265bba9a3dfdc591c2d2481b3a4",
+    "committed_at": "2024-02-14T09:34:32+00:00",
+    "before": {
+      "package-lock.json": "b3b4a2a16f31dd0d312d8e0a5f409a714bd71515",
+      "package.json": "0ab4ce0e013cd2e01e0571833b5247e9c158d303"
+    },
+    "after": {
+      "package-lock.json": "24b4f468f09133c172aecb60d078c07ff2bfed88",
+      "package.json": "cbcd9672896c5d1f6ac7011aead96a4d834607ce"
+    },
+    "message": "chore(release): cut the v5.11.4 release"
+  },
+  {
+    "head": "49788f0d0ea9c59b1eb411a4d172d6fe7038e0d3",
+    "parents": [
+      "7addbd0eb511cb150b10635527f01afdbf1e473e"
+    ],
+    "base": "7addbd0eb511cb150b10635527f01afdbf1e473e",
+    "committed_at": "2024-02-14T11:08:35+00:00",
+    "before": {
+      "package-lock.json": "24b4f468f09133c172aecb60d078c07ff2bfed88",
+      "package.json": "b4b945b37564cd5f2750e500d4122de28c89ef03"
+    },
+    "after": {
+      "package-lock.json": "f8cd4b6c7dfad4f79df392f6626fda8992a9f5b0",
+      "package.json": "36e571a4d60dafedb0c7faa8e4eb48cfd393bc36"
+    },
+    "message": "chore(deps-dev): bump webpack-dev-server from 4.15.1 to 5.0.1 (#9589)\n\nCloses #9587"
+  },
+  {
+    "head": "ae7e821835232eab8676fc1263bfff4f691dc8dd",
+    "parents": [
+      "49788f0d0ea9c59b1eb411a4d172d6fe7038e0d3"
+    ],
+    "base": "49788f0d0ea9c59b1eb411a4d172d6fe7038e0d3",
+    "committed_at": "2024-02-14T11:19:37+00:00",
+    "before": {
+      "package-lock.json": "f8cd4b6c7dfad4f79df392f6626fda8992a9f5b0",
+      "package.json": "36e571a4d60dafedb0c7faa8e4eb48cfd393bc36"
+    },
+    "after": {
+      "package-lock.json": "f727733dfa7d84b22332e4cb415ab1a178a55224",
+      "package.json": "3d84ae92c62e1d8e9899a1d7cf4ba6eba6523b0f"
+    },
+    "message": "chore(deps-dev): bump husky from 9.0.10 to 9.0.11 (#9590)"
+  },
+  {
+    "head": "56eb13f440314820f27aead713a6e820736e718d",
+    "parents": [
+      "ae7e821835232eab8676fc1263bfff4f691dc8dd"
+    ],
+    "base": "ae7e821835232eab8676fc1263bfff4f691dc8dd",
+    "committed_at": "2024-02-14T11:24:39+00:00",
+    "before": {
+      "package-lock.json": "f727733dfa7d84b22332e4cb415ab1a178a55224",
+      "package.json": "3d84ae92c62e1d8e9899a1d7cf4ba6eba6523b0f"
+    },
+    "after": {
+      "package-lock.json": "54838f9a628e55d96e863e800e951fbd92d80b66",
+      "package.json": "dd796e8719e32af87fb0d26446ef9d8b9bac8929"
+    },
+    "message": "chore(deps-dev): bump @commitlint/config-conventional (#9592)"
+  },
+  {
+    "head": "f04a5424893722d382afc3a718230d278803bccb",
+    "parents": [
+      "56eb13f440314820f27aead713a6e820736e718d"
+    ],
+    "base": "56eb13f440314820f27aead713a6e820736e718d",
+    "committed_at": "2024-02-14T11:29:10+00:00",
+    "before": {
+      "package-lock.json": "54838f9a628e55d96e863e800e951fbd92d80b66",
+      "package.json": "dd796e8719e32af87fb0d26446ef9d8b9bac8929"
+    },
+    "after": {
+      "package-lock.json": "6ed4f4548806bd86149548ee6de3c82f4a717400",
+      "package.json": "ddfe721f79f32edc25b33bff1e4a6e49e7dcf8a4"
+    },
+    "message": "chore(deps-dev): bump eslint-plugin-jest from 27.6.3 to 27.8.0 (#9591)"
+  },
+  {
+    "head": "3a45b386618ab8eec15cd2f6c3ac04625babeb61",
+    "parents": [
+      "0ce05095af3862dc86a5cab91905614f087ba0f2"
+    ],
+    "base": "0ce05095af3862dc86a5cab91905614f087ba0f2",
+    "committed_at": "2024-02-15T09:03:54+00:00",
+    "before": {
+      "package-lock.json": "6ed4f4548806bd86149548ee6de3c82f4a717400",
+      "package.json": "ddfe721f79f32edc25b33bff1e4a6e49e7dcf8a4"
+    },
+    "after": {
+      "package-lock.json": "0fbb6128a7cd4e08bd66074dc1e7627ac1e5267b",
+      "package.json": "6a125f764ce03ab0b6cdc68c299757d5f8e66d25"
+    },
+    "message": "chore(release): cut the v5.11.5 release"
+  },
+  {
+    "head": "5b3a80c19155d09871538eb34b6fe4c28cd09ab6",
+    "parents": [
+      "16fef9633898854448e3545515af41c11286a52e"
+    ],
+    "base": "16fef9633898854448e3545515af41c11286a52e",
+    "committed_at": "2024-02-15T10:36:53+00:00",
+    "before": {
+      "package-lock.json": "0fbb6128a7cd4e08bd66074dc1e7627ac1e5267b",
+      "package.json": "6a125f764ce03ab0b6cdc68c299757d5f8e66d25"
+    },
+    "after": {
+      "package-lock.json": "14c5a564e09f98d3d259afd3b366b947903cf3c6",
+      "package.json": "7746d8aeb5d5b5cf2d12e27cd944afe681e73d15"
+    },
+    "message": "chore(release): cut the v5.11.6 release"
+  },
+  {
+    "head": "edb4bc9fa9bbcb76ed003f3b0c6e33d733a7322d",
+    "parents": [
+      "5b3a80c19155d09871538eb34b6fe4c28cd09ab6"
+    ],
+    "base": "5b3a80c19155d09871538eb34b6fe4c28cd09ab6",
+    "committed_at": "2024-02-15T12:05:03+00:00",
+    "before": {
+      "package-lock.json": "14c5a564e09f98d3d259afd3b366b947903cf3c6",
+      "package.json": "7746d8aeb5d5b5cf2d12e27cd944afe681e73d15"
+    },
+    "after": {
+      "package-lock.json": "b3302116502455a87cb11d5f4a5a914e24ebf766",
+      "package.json": "c91bdff24a21dd1050352fe563ecf4ce16f1fcce"
+    },
+    "message": "chore(deps-dev): bump release-it from 17.0.3 to 17.0.5 (#9603)"
+  },
+  {
+    "head": "a93ce4ed7d1e3e42d9140625f9996e55a7c82d3c",
+    "parents": [
+      "b411d6bab9a85786e2851a8bf998ebd5020ab686"
+    ],
+    "base": "b411d6bab9a85786e2851a8bf998ebd5020ab686",
+    "committed_at": "2024-02-16T09:37:18+00:00",
+    "before": {
+      "package-lock.json": "b3302116502455a87cb11d5f4a5a914e24ebf766",
+      "package.json": "c91bdff24a21dd1050352fe563ecf4ce16f1fcce"
+    },
+    "after": {
+      "package-lock.json": "b3a829f2cd203a2791f2671154f7fd07e8f2e74f",
+      "package.json": "143f7f51e100dcd1fe4b70a667b2854b54a26327"
+    },
+    "message": "chore(release): cut the v5.11.7 release"
+  },
+  {
+    "head": "b87dd26f8a1f2d1549b6da794762e54ac98094e5",
+    "parents": [
+      "a93ce4ed7d1e3e42d9140625f9996e55a7c82d3c"
+    ],
+    "base": "a93ce4ed7d1e3e42d9140625f9996e55a7c82d3c",
+    "committed_at": "2024-02-16T11:10:30+00:00",
+    "before": {
+      "package-lock.json": "b3a829f2cd203a2791f2671154f7fd07e8f2e74f",
+      "package.json": "143f7f51e100dcd1fe4b70a667b2854b54a26327"
+    },
+    "after": {
+      "package-lock.json": "c0cd6b1ed03292ef125ec75258aee33f1498dab9",
+      "package.json": "87812da1709e057efd2d2e45d054e000d8073755"
+    },
+    "message": "chore(deps-dev): bump webpack from 5.90.1 to 5.90.2 (#9608)"
+  },
+  {
+    "head": "8a1018a2d3a69178269c9f5010e81aa28efc5a29",
+    "parents": [
+      "b87dd26f8a1f2d1549b6da794762e54ac98094e5"
+    ],
+    "base": "b87dd26f8a1f2d1549b6da794762e54ac98094e5",
+    "committed_at": "2024-02-16T11:17:11+00:00",
+    "before": {
+      "package-lock.json": "c0cd6b1ed03292ef125ec75258aee33f1498dab9",
+      "package.json": "87812da1709e057efd2d2e45d054e000d8073755"
+    },
+    "after": {
+      "package-lock.json": "3170f4aa1ecb5bdb2ece6f49b517ccf95cc5d985",
+      "package.json": "827cee7080f003602da67cae6a86efc23b5602e5"
+    },
+    "message": "chore(deps-dev): bump sass from 1.70.0 to 1.71.0 (#9609)"
+  },
+  {
+    "head": "7b8e97e2db067991df1d31de8dbac866213fb267",
+    "parents": [
+      "8a1018a2d3a69178269c9f5010e81aa28efc5a29"
+    ],
+    "base": "8a1018a2d3a69178269c9f5010e81aa28efc5a29",
+    "committed_at": "2024-02-16T18:42:59+00:00",
+    "before": {
+      "package-lock.json": "3170f4aa1ecb5bdb2ece6f49b517ccf95cc5d985",
+      "package.json": "827cee7080f003602da67cae6a86efc23b5602e5"
+    },
+    "after": {
+      "package-lock.json": "d1da4b3eaeb00d7fbdb2ef5dbac0ffb09f7b4a26",
+      "package.json": "827cee7080f003602da67cae6a86efc23b5602e5"
+    },
+    "message": "chore(deps): bump undici from 5.28.2 to 5.28.3 (#9610)"
+  },
+  {
+    "head": "aa7a9c28a41d7924d3313fb49efe27fba4ebb45f",
+    "parents": [
+      "886789d17604ac42b1b6e15929d2e48bf0e86bc9"
+    ],
+    "base": "886789d17604ac42b1b6e15929d2e48bf0e86bc9",
+    "committed_at": "2024-02-19T11:49:01+00:00",
+    "before": {
+      "package-lock.json": "d1da4b3eaeb00d7fbdb2ef5dbac0ffb09f7b4a26",
+      "package.json": "827cee7080f003602da67cae6a86efc23b5602e5"
+    },
+    "after": {
+      "package-lock.json": "e5a3a6e82dbcfdac9d7b0fe99eed770691bd8ffe",
+      "package.json": "3fb6c7ff6f250fa195ffd3d712c95a8e522f7c1d"
+    },
+    "message": "chore(deps-dev): bump release-it from 17.0.5 to 17.1.1 (#9616)"
+  },
+  {
+    "head": "7c9196d841023760e2fbe79d2537070e3173ff84",
+    "parents": [
+      "aa7a9c28a41d7924d3313fb49efe27fba4ebb45f"
+    ],
+    "base": "aa7a9c28a41d7924d3313fb49efe27fba4ebb45f",
+    "committed_at": "2024-02-19T11:54:22+00:00",
+    "before": {
+      "package-lock.json": "e5a3a6e82dbcfdac9d7b0fe99eed770691bd8ffe",
+      "package.json": "3fb6c7ff6f250fa195ffd3d712c95a8e522f7c1d"
+    },
+    "after": {
+      "package-lock.json": "ca97fcb099d82b8713abe80234e225db6d9215ed",
+      "package.json": "179ba5ab99bdf894e42c0872143fc607ae196eeb"
+    },
+    "message": "chore(deps-dev): bump webpack-dev-server from 5.0.1 to 5.0.2 (#9617)"
+  },
+  {
+    "head": "59fa12685ef812b0520c18c4302231ebd9b92877",
+    "parents": [
+      "7c9196d841023760e2fbe79d2537070e3173ff84"
+    ],
+    "base": "7c9196d841023760e2fbe79d2537070e3173ff84",
+    "committed_at": "2024-02-19T11:58:49+00:00",
+    "before": {
+      "package-lock.json": "ca97fcb099d82b8713abe80234e225db6d9215ed",
+      "package.json": "179ba5ab99bdf894e42c0872143fc607ae196eeb"
+    },
+    "after": {
+      "package-lock.json": "e5742a7d5ba1118c6dc924599cf3617a23a143a7",
+      "package.json": "0b8c2ee404b392cfc8ef1f8ea0e11e09db03b274"
+    },
+    "message": "chore(deps-dev): bump eslint-plugin-jest from 27.8.0 to 27.9.0 (#9618)"
+  },
+  {
+    "head": "13205b440c038baa974915b55a8b5269f08fe2a8",
+    "parents": [
+      "59fa12685ef812b0520c18c4302231ebd9b92877"
+    ],
+    "base": "59fa12685ef812b0520c18c4302231ebd9b92877",
+    "committed_at": "2024-02-20T11:38:04+00:00",
+    "before": {
+      "package-lock.json": "e5742a7d5ba1118c6dc924599cf3617a23a143a7",
+      "package.json": "0b8c2ee404b392cfc8ef1f8ea0e11e09db03b274"
+    },
+    "after": {
+      "package-lock.json": "98d420c1cff4404b4150e97fe4f04440c75bef53",
+      "package.json": "430a0bb3ced5c57c93cacb18246abbcabf18f453"
+    },
+    "message": "chore(deps-dev): bump webpack from 5.90.2 to 5.90.3 (#9622)"
+  },
+  {
+    "head": "b80459847c57143902ba42fe17b28f5293c115fe",
+    "parents": [
+      "13205b440c038baa974915b55a8b5269f08fe2a8"
+    ],
+    "base": "13205b440c038baa974915b55a8b5269f08fe2a8",
+    "committed_at": "2024-02-20T11:43:10+00:00",
+    "before": {
+      "package-lock.json": "98d420c1cff4404b4150e97fe4f04440c75bef53",
+      "package.json": "430a0bb3ced5c57c93cacb18246abbcabf18f453"
+    },
+    "after": {
+      "package-lock.json": "f07295036b9d6c189539dff3d9cb6b08d68a15db",
+      "package.json": "e5111a4116498bfdb94eac37a52d85551d8d3bed"
+    },
+    "message": "chore(deps-dev): bump sass-loader from 14.1.0 to 14.1.1 (#9624)"
+  },
+  {
+    "head": "e635b34793eaba63ee53891a54a7849503917a16",
+    "parents": [
+      "b80459847c57143902ba42fe17b28f5293c115fe"
+    ],
+    "base": "b80459847c57143902ba42fe17b28f5293c115fe",
+    "committed_at": "2024-02-20T11:48:01+00:00",
+    "before": {
+      "package-lock.json": "f07295036b9d6c189539dff3d9cb6b08d68a15db",
+      "package.json": "e5111a4116498bfdb94eac37a52d85551d8d3bed"
+    },
+    "after": {
+      "package-lock.json": "c574d0233c24df702015237d986cf5cf75831b5a",
+      "package.json": "64136651f9750706bf0bb0b9fe95077c3142dabb"
+    },
+    "message": "chore(deps-dev): bump postcss-preset-env from 9.3.0 to 9.4.0 (#9623)"
+  },
+  {
+    "head": "256e71f8a15dfd4f468e514d7f3dbca1fc427f51",
+    "parents": [
+      "e635b34793eaba63ee53891a54a7849503917a16"
+    ],
+    "base": "e635b34793eaba63ee53891a54a7849503917a16",
+    "committed_at": "2024-02-21T12:05:12+00:00",
+    "before": {
+      "package-lock.json": "c574d0233c24df702015237d986cf5cf75831b5a",
+      "package.json": "64136651f9750706bf0bb0b9fe95077c3142dabb"
+    },
+    "after": {
+      "package-lock.json": "d3a7afe2aceb7e6074b44cd64a2f55a58c7a62b9",
+      "package.json": "9936cc9ad20bdd330d804aaadf2e07e0e71ba38f"
+    },
+    "message": "chore(deps): bump dompurify from 3.0.8 to 3.0.9 (#9627)"
+  },
+  {
+    "head": "7b3bf99181453aed926273002c2bfd51166d599f",
+    "parents": [
+      "256e71f8a15dfd4f468e514d7f3dbca1fc427f51"
+    ],
+    "base": "256e71f8a15dfd4f468e514d7f3dbca1fc427f51",
+    "committed_at": "2024-02-21T12:10:52+00:00",
+    "before": {
+      "package-lock.json": "d3a7afe2aceb7e6074b44cd64a2f55a58c7a62b9",
+      "package.json": "9936cc9ad20bdd330d804aaadf2e07e0e71ba38f"
+    },
+    "after": {
+      "package-lock.json": "cb22a107109717853d5ba3465b187cb9e8d817f6",
+      "package.json": "d38321b539b6f37d2cb39627cb6a6e8f39f7f369"
+    },
+    "message": "chore(deps-dev): bump cypress from 13.6.4 to 13.6.5 (#9628)"
+  },
+  {
+    "head": "d9baa3dd826f8abbd116ef2e377e5080a03e948f",
+    "parents": [
+      "7b3bf99181453aed926273002c2bfd51166d599f"
+    ],
+    "base": "7b3bf99181453aed926273002c2bfd51166d599f",
+    "committed_at": "2024-02-21T12:16:21+00:00",
+    "before": {
+      "package-lock.json": "cb22a107109717853d5ba3465b187cb9e8d817f6",
+      "package.json": "d38321b539b6f37d2cb39627cb6a6e8f39f7f369"
+    },
+    "after": {
+      "package-lock.json": "5ea41b5d8232fb4ae85e178663c30f9c83f0d89e",
+      "package.json": "dc5ca1635b4693ab16281401965b7ee070b8a170"
+    },
+    "message": "chore(deps-dev): bump sass from 1.71.0 to 1.71.1 (#9626)"
+  },
+  {
+    "head": "cfb7ca9a07bf5745667d6ec965513887741a0bfc",
+    "parents": [
+      "d9baa3dd826f8abbd116ef2e377e5080a03e948f"
+    ],
+    "base": "d9baa3dd826f8abbd116ef2e377e5080a03e948f",
+    "committed_at": "2024-02-22T11:46:04+00:00",
+    "before": {
+      "package-lock.json": "5ea41b5d8232fb4ae85e178663c30f9c83f0d89e",
+      "package.json": "dc5ca1635b4693ab16281401965b7ee070b8a170"
+    },
+    "after": {
+      "package-lock.json": "c8fc26ae51b93e3c886be01a885d56ffaf9394b9",
+      "package.json": "88fc0be472a3c50787f5333cf9b28671c48a4ef3"
+    },
+    "message": "chore(deps): bump swagger-client from 3.25.1 to 3.25.3 (#9631)"
+  },
+  {
+    "head": "adff345fc3c0baef8a740af6b5d5f00cc45a3bf3",
+    "parents": [
+      "34700ccd9e2f2cc83d3d74e678d025686cd1c96a"
+    ],
+    "base": "34700ccd9e2f2cc83d3d74e678d025686cd1c96a",
+    "committed_at": "2024-02-23T11:08:23+00:00",
+    "before": {
+      "package-lock.json": "c8fc26ae51b93e3c886be01a885d56ffaf9394b9",
+      "package.json": "88fc0be472a3c50787f5333cf9b28671c48a4ef3"
+    },
+    "after": {
+      "package-lock.json": "27ac8233cd5190d47e30e5d5481346e125b1da3a",
+      "package.json": "ff58255604dddb2426c71b0e2874583b7d56c05c"
+    },
+    "message": "chore(deps-dev): bump cypress from 13.6.5 to 13.6.6 (#9634)"
+  },
+  {
+    "head": "925ff51d1857fc7d0df5da5301d86082688f9934",
+    "parents": [
+      "adff345fc3c0baef8a740af6b5d5f00cc45a3bf3"
+    ],
+    "base": "adff345fc3c0baef8a740af6b5d5f00cc45a3bf3",
+    "committed_at": "2024-02-23T11:14:03+00:00",
+    "before": {
+      "package-lock.json": "27ac8233cd5190d47e30e5d5481346e125b1da3a",
+      "package.json": "ff58255604dddb2426c71b0e2874583b7d56c05c"
+    },
+    "after": {
+      "package-lock.json": "e4bac44ecc0f4dc1e9f7f8203752a6863ac86283",
+      "package.json": "59845f34819db6a05ae66a77f2b40808dd841474"
+    },
+    "message": "chore(deps-dev): bump cssnano from 6.0.3 to 6.0.4 (#9635)"
+  },
+  {
+    "head": "da3d4a9946a218e1f51e879357bafcf09983aadc",
+    "parents": [
+      "925ff51d1857fc7d0df5da5301d86082688f9934"
+    ],
+    "base": "925ff51d1857fc7d0df5da5301d86082688f9934",
+    "committed_at": "2024-02-23T11:46:00+00:00",
+    "before": {
+      "package-lock.json": "e4bac44ecc0f4dc1e9f7f8203752a6863ac86283",
+      "package.json": "59845f34819db6a05ae66a77f2b40808dd841474"
+    },
+    "after": {
+      "package-lock.json": "859b60567e378b68098c182b69b3f6244c62359f",
+      "package.json": "c8910ea9f7a56de6eb57da7f32af93aa515d4e34"
+    },
+    "message": "chore(release): cut the v5.11.8 release"
+  },
+  {
+    "head": "2fc28539dd347812e3895ea8822d77b32e7915c0",
+    "parents": [
+      "ed025c486f6edab13fba1a93d61b8d42599cbda1"
+    ],
+    "base": "ed025c486f6edab13fba1a93d61b8d42599cbda1",
+    "committed_at": "2024-02-26T11:13:08+00:00",
+    "before": {
+      "package-lock.json": "859b60567e378b68098c182b69b3f6244c62359f",
+      "package.json": "c8910ea9f7a56de6eb57da7f32af93aa515d4e34"
+    },
+    "after": {
+      "package-lock.json": "3306c254661a47fc390729def01e71ca7ffb03e4",
+      "package.json": "87f92c6c2e5773dc5cecafeee8349226b83dab67"
+    },
+    "message": "chore(deps-dev): bump eslint from 8.56.0 to 8.57.0 (#9642)"
+  },
+  {
+    "head": "50738a4779be71bbc7fdf6df988c9f11c1f47ddc",
+    "parents": [
+      "2fc28539dd347812e3895ea8822d77b32e7915c0"
+    ],
+    "base": "2fc28539dd347812e3895ea8822d77b32e7915c0",
+    "committed_at": "2024-02-26T11:18:35+00:00",
+    "before": {
+      "package-lock.json": "3306c254661a47fc390729def01e71ca7ffb03e4",
+      "package.json": "87f92c6c2e5773dc5cecafeee8349226b83dab67"
+    },
+    "after": {
+      "package-lock.json": "420eaff53938161ee4f4ad155392f7f3a666e4fe",
+      "package.json": "bc3017fe0361478975651bdbdf151d991839f049"
+    },
+    "message": "chore(deps-dev): bump cssnano from 6.0.4 to 6.0.5 (#9643)"
+  },
+  {
+    "head": "df3d297065206e0e783b0419436b72c1f498deef",
+    "parents": [
+      "50738a4779be71bbc7fdf6df988c9f11c1f47ddc"
+    ],
+    "base": "50738a4779be71bbc7fdf6df988c9f11c1f47ddc",
+    "committed_at": "2024-02-26T11:23:54+00:00",
+    "before": {
+      "package-lock.json": "420eaff53938161ee4f4ad155392f7f3a666e4fe",
+      "package.json": "bc3017fe0361478975651bdbdf151d991839f049"
+    },
+    "after": {
+      "package-lock.json": "26b1318c1d7788e80b1ae9bc4d8d8969fed3345d",
+      "package.json": "363ba573e2efbbf7dcba1eb021734df64bfe0af6"
+    },
+    "message": "chore(deps-dev): bump open from 10.0.3 to 10.0.4 (#9644)"
+  },
+  {
+    "head": "92d0b2f0c80c5ee36cb0f72bacec48892a278841",
+    "parents": [
+      "df3d297065206e0e783b0419436b72c1f498deef"
+    ],
+    "base": "df3d297065206e0e783b0419436b72c1f498deef",
+    "committed_at": "2024-02-28T11:54:31+00:00",
+    "before": {
+      "package-lock.json": "26b1318c1d7788e80b1ae9bc4d8d8969fed3345d",
+      "package.json": "363ba573e2efbbf7dcba1eb021734df64bfe0af6"
+    },
+    "after": {
+      "package-lock.json": "ed3e4b64b7f5bdbfddb3fbe1fa7ed9a63e94a96d",
+      "package.json": "16770a7dccd1a7725dd4fcd62bd35c725bf57d28"
+    },
+    "message": "chore(deps-dev): bump @babel/plugin-transform-runtime (#9651)"
+  },
+  {
+    "head": "8eb3e042950f4ae47d252d6e8586b5b0b0449dbe",
+    "parents": [
+      "92d0b2f0c80c5ee36cb0f72bacec48892a278841"
+    ],
+    "base": "92d0b2f0c80c5ee36cb0f72bacec48892a278841",
+    "committed_at": "2024-02-29T11:08:55+00:00",
+    "before": {
+      "package-lock.json": "ed3e4b64b7f5bdbfddb3fbe1fa7ed9a63e94a96d",
+      "package.json": "16770a7dccd1a7725dd4fcd62bd35c725bf57d28"
+    },
+    "after": {
+      "package-lock.json": "7636606d8dec940798cb8c72ff2600f9402d8ab8",
+      "package.json": "02f709aae4337ac744c84f29c7c0708b27a31107"
+    },
+    "message": "chore(deps-dev): bump mini-css-extract-plugin from 2.8.0 to 2.8.1 (#9653)"
+  },
+  {
+    "head": "0e638cd224bb5e1e6c88ec62fe5141bc875167fe",
+    "parents": [
+      "8eb3e042950f4ae47d252d6e8586b5b0b0449dbe"
+    ],
+    "base": "8eb3e042950f4ae47d252d6e8586b5b0b0449dbe",
+    "committed_at": "2024-03-01T11:48:04+00:00",
+    "before": {
+      "package-lock.json": "7636606d8dec940798cb8c72ff2600f9402d8ab8",
+      "package.json": "02f709aae4337ac744c84f29c7c0708b27a31107"
+    },
+    "after": {
+      "package-lock.json": "d7b90be08d2b0631628a787d8f0e818050d90c93",
+      "package.json": "fdfa5d84c0977740951aa2c3b523c38e11426fc3"
+    },
+    "message": "chore(deps): bump @babel/runtime-corejs3 from 7.23.9 to 7.24.0 (#9657)"
+  }
+]

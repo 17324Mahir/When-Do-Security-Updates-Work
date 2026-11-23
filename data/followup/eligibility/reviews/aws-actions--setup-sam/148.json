@@ -1,0 +1,143 @@
+{
+  "repo": "aws-actions/setup-sam",
+  "pr": 148,
+  "created_at": "2026-10-10T05:31:41Z",
+  "title": "chore(deps): bump @fastify/busboy and @actions/http-client",
+  "base_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+  "candidate_sha": "7bdcf912b975ef0853213bd379fec5a0e747152d",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "undici": {
+          "before": [
+            {
+              "version": "5.29.0",
+              "slot": "node_modules/undici",
+              "path": [
+                "setup-sam@0.1.0",
+                "@actions/http-client@2.2.3",
+                "undici@5.29.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-2mjp-6q6p-2qxm",
+                "GHSA-35p6-xmwp-9g52",
+                "GHSA-4992-7rv2-5pvq",
+                "GHSA-8xcm-r25x-g524",
+                "GHSA-g8m3-5g58-fq7m",
+                "GHSA-g9mf-h72j-4rw9",
+                "GHSA-m8rv-5g2x-5cg5",
+                "GHSA-p88m-4jfj-68fv",
+                "GHSA-r53p-7pc4-xj5r",
+                "GHSA-v3r7-h72x-cjcm",
+                "GHSA-v9p9-hfj2-hcw8",
+                "GHSA-vrm6-8vpv-qv8q",
+                "GHSA-vxpw-j846-p89q"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@actions/cache/node_modules/undici": "5.29.0",
+            "node_modules/@actions/core/node_modules/undici": "5.29.0",
+            "node_modules/@actions/tool-cache/node_modules/undici": "5.29.0",
+            "node_modules/undici": "6.29.0"
+          }
+        },
+        "@fastify/busboy": {
+          "before": [
+            {
+              "version": "2.1.1",
+              "slot": "node_modules/@fastify/busboy",
+              "path": [
+                "setup-sam@0.1.0",
+                "@actions/http-client@2.2.3",
+                "undici@5.29.0",
+                "@fastify/busboy@2.1.1"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-gxm5-99cw-xjw9",
+                "GHSA-x8mw-p69m-v3mx"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@fastify/busboy": "2.1.1"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "@actions/http-client",
+        "undici"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 38027751625,
+      "name": "npm_and_yarn in /. for @fastify/busboy - Update #1620341905",
+      "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027751625/job/114142108536",
+      "definition": {
+        "created": [
+          "updater | 2026/10/10 05:31:32 INFO <job_1620341905> Submitting @fastify/busboy, @actions/http-client pull request for creation",
+          "| created | @fastify/busboy ( from 2.1.1 to removed ), @actions/http-client ( from 2.2.3 to 4.0.1 ) |"
+        ],
+        "dependencies": [
+          "@fastify/busboy"
+        ],
+        "full_sha256": "dd62f5af1152f7a486426cd4aef0ea8a4403b3953546e1df4d7b3f08921d8c5e",
+        "job": 114142108536,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "< 3.2.2"
+            ],
+            "dependency-name": "@fastify/busboy",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 3.2.1"
+            ],
+            "dependency-name": "@fastify/busboy",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.1.0 < 3.2.1"
+            ],
+            "dependency-name": "@fastify/busboy",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/setup-sam"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "@fastify/busboy"
+  ],
+  "intent": ""
+}

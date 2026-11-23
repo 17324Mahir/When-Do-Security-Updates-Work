@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/bpmn-io/bpmn-js/05b50caa557589b44e8adfc1bfbe394870ba7111/package-lock.json",
+  "collected_at": "2026-11-22T16:02:42.366599Z",
+  "http_status": 200,
+  "sha256": "3c99436ee403ff4f9321f1605195d6100f0c087f243da47effa22e3578bac77e",
+  "size_bytes": 1041225,
+  "server_date": "Sun, 22 Nov 2026 16:02:42 GMT",
+  "etag": "\"17f2be50e0027be25778cb9f2435ba69407f7940ac238fc4bdc94bd5cefefc4a\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

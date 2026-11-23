@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/npm/cli/actions/runs?head_sha=7cb20865c5c7c7c22c898ef61bbfb3fe16668386&per_page=100&page=1",
+  "captured_at": "2026-11-22T18:49:13.279088Z",
+  "http_status": 200,
+  "sha256": "0a918ea93b707cc39fdb1c3044e1c8dd50e01b38f22d935d25fae6bc314f1460",
+  "bytes": 34756
+}

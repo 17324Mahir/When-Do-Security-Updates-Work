@@ -1,0 +1,88 @@
+{
+  "baseline": {
+    "id": 112179960136,
+    "status": 200,
+    "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960136",
+    "expected_tree": "e179ede0c6e0a0ab7ac97249386f881140b79764",
+    "checkout": [
+      "8f82579c644a09d21a5c4d8233e0471de1795475"
+    ],
+    "commands": [
+      "##[group]Run npm i --ignore-scripts",
+      "##[group]Run npm test",
+      "> @fastify/nextjs@11.0.0 test",
+      "> npm run test:unit && npm run test:typescript",
+      "> @fastify/nextjs@11.0.0 test:unit",
+      "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+      "> @fastify/nextjs@11.0.0 build:prod",
+      "> cross-env NODE_ENV=production next build",
+      "> @fastify/nextjs@11.0.0 test:typescript"
+    ],
+    "environment": [
+      "Image: ubuntu-24.04",
+      "node-version: 22",
+      "node: v22.23.3",
+      "npm: 10.9.9",
+      "yarn: 1.22.22"
+    ],
+    "outcomes": [
+      "added 385 packages, and audited 386 packages in 12s",
+      "- info Compiled successfully",
+      "# tests 25",
+      "# pass 25",
+      "# fail 0",
+      "Targets:    1 passed, 1 total",
+      "Test files: 1 passed, 1 total",
+      "Assertions: 1 passed, 1 total"
+    ],
+    "diagnostics": [],
+    "checkout_trees": {
+      "8f82579c644a09d21a5c4d8233e0471de1795475": "e179ede0c6e0a0ab7ac97249386f881140b79764"
+    },
+    "tree_match": true,
+    "raw_sha256": "cd128be392a3ea0e44ffb25ddb380b1c493c14681cf029d3e238207d5b99c4c6"
+  },
+  "candidate": {
+    "id": 113894821600,
+    "status": 200,
+    "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821600",
+    "expected_tree": "aa29aebc91b36f955b301a0f335b17c8086be2af",
+    "checkout": [
+      "8a5cf25e0949252bfb103db73ef77fd27e22d435"
+    ],
+    "commands": [
+      "##[group]Run npm i --ignore-scripts",
+      "##[group]Run npm test",
+      "> @fastify/nextjs@11.0.0 test",
+      "> npm run test:unit && npm run test:typescript",
+      "> @fastify/nextjs@11.0.0 test:unit",
+      "> npm run build:prod && standard && cross-env NODE_ENV=production c8 node --test",
+      "> @fastify/nextjs@11.0.0 build:prod",
+      "> cross-env NODE_ENV=production next build",
+      "> @fastify/nextjs@11.0.0 test:typescript"
+    ],
+    "environment": [
+      "Image: ubuntu-24.04",
+      "node-version: 22",
+      "node: v22.23.3",
+      "npm: 10.9.9",
+      "yarn: 1.22.22"
+    ],
+    "outcomes": [
+      "added 385 packages, and audited 386 packages in 10s",
+      "- info Compiled successfully",
+      "# tests 25",
+      "# pass 25",
+      "# fail 0",
+      "Targets:    1 passed, 1 total",
+      "Test files: 1 passed, 1 total",
+      "Assertions: 1 passed, 1 total"
+    ],
+    "diagnostics": [],
+    "checkout_trees": {
+      "8a5cf25e0949252bfb103db73ef77fd27e22d435": "aa29aebc91b36f955b301a0f335b17c8086be2af"
+    },
+    "tree_match": true,
+    "raw_sha256": "8c905e4840ffcc0d1c5969d9ac9ccf83a8850cfe87433bde2e52faf0ec4f1f5a"
+  }
+}

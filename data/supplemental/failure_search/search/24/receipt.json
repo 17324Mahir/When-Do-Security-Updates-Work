@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3A11ty%2Feleventy+repo%3Amochajs%2Fmocha+repo%3Ajasmine%2Fjasmine+repo%3Aistanbuljs%2Fnyc+is%3Apr+is%3Aunmerged+is%3Aclosed+status%3Afailure+author%3Aapp%2Fdependabot+closed%3A2025-01-01..2026-11-22&per_page=100&sort=updated&order=desc",
+  "collected_at": "2026-11-22T16:07:23.008255Z",
+  "http_status": 200,
+  "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+  "size_bytes": 79,
+  "server_date": "Sun, 22 Nov 2026 16:07:22 GMT",
+  "etag": null,
+  "rate_limit_remaining": "6",
+  "rate_limit_reset": "1795363692",
+  "retry_after": null
+}

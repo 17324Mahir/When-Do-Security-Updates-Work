@@ -1,0 +1,8 @@
+2026-11-03T19:35:32.1189422Z 6d76a841c1836dd201aaa249a7943cbaaf8f1c99
+2026-11-03T19:35:32.8349095Z 6d76a841c1836dd201aaa249a7943cbaaf8f1c99
+2026-11-03T19:35:39.8229845Z ##[group]Run npm ci
+2026-11-03T19:36:00.3034496Z added 925 packages, and audited 926 packages in 20s
+2026-11-03T19:36:00.3593622Z 20 vulnerabilities (19 moderate, 1 high)
+2026-11-03T19:36:00.4181083Z ##[group]Run npx gulp typestest
+2026-11-03T19:36:06.7444241Z [19:36:06] Finished 'types' after 5.51 s
+2026-11-03T19:36:08.2047759Z [19:36:08] Finished 'typestest' after 6.99 s

@@ -1,0 +1,676 @@
+[
+  {
+    "query": "\"npm audit fix\" \"fix build\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22npm+audit+fix%22+%22fix+build%22&per_page=45",
+    "total": 261,
+    "rows": [
+      {
+        "repo": "doc-detective/github-action",
+        "sha": "86d4634916443a95243e393c1fcbe20722c5ef24",
+        "title": "Merge pull request #111 from doc-detective/claude/npm-audit-fix"
+      },
+      {
+        "repo": "inth3shadows/tree-sitter-typescript",
+        "sha": "2eae62f4b6492d5275f7fddeec7d40ca33c177e1",
+        "title": "Merge #11: dependabot group bump + npm audit fix"
+      },
+      {
+        "repo": "azwandi/tesla-malaysia-faq",
+        "sha": "4e509ac467a2e8adce7981f38f2bc09d702ae09d",
+        "title": "chore(deps): apply npm audit fix for security advisories"
+      },
+      {
+        "repo": "dmakeienko/adel",
+        "sha": "ac1848f51d4133ccecdf6d618a3595b2bb7eb237",
+        "title": "Merge pull request #75 from dmakeienko/chore/npm-audit-fix"
+      },
+      {
+        "repo": "arigberkowitz/frontdesk-ai",
+        "sha": "f91cbda246ca789cc8c2cf689e4dcfb4ca4c9edf",
+        "title": "sec(deps): Next 16.4.4 + npm audit fix (build blocks on 16.4.0) (#41)"
+      },
+      {
+        "repo": "kwtsms/kwtsms-msexcel",
+        "sha": "08c0bda8730d9dde7930d39983cc9063c6813469",
+        "title": "Dependencies: npm audit fix (build tooling only; built add-in unchanged) (#1)"
+      },
+      {
+        "repo": "wristband-dev/wristband-website",
+        "sha": "2720af1b75bf084b90be39a9cbd2f75540a3fbba",
+        "title": "Refactor01 (#6)"
+      },
+      {
+        "repo": "narumiruna/pi-vscode",
+        "sha": "91aa2cd692559756f4912612c0eb8d291c0a0293",
+        "title": "Merge pull request #139 from narumiruna/narumi/fix/npm-audit"
+      },
+      {
+        "repo": "Mishtuk/GLucak-Website-",
+        "sha": "43c6125aae6bf8dafaeb624e90e7c7e77ede0c7c",
+        "title": "OV1: Astro 7.4.12, engines node >=22.23.4, npm audit fix (build-time only, sharp unchanged)"
+      },
+      {
+        "repo": "sean761/clean-links-gmail",
+        "sha": "3ea4e48c9aa6fff7943b7dce30e7565897f950c0",
+        "title": "chore: npm audit fix (build-tool dependencies only)"
+      },
+      {
+        "repo": "irinfox/worknstay_korea",
+        "sha": "869e3615fa85a624c440676dc26440c565714ad4",
+        "title": "chore(deps): npm audit fix (build-time dependency bump)"
+      },
+      {
+        "repo": "mjordi/swiss-construction-compliance",
+        "sha": "d3387d406d04936ab8f57acb9e36d84d40474e35",
+        "title": "fix(deps): bump next to 16.4.6 and apply npm audit fixes (#207)"
+      },
+      {
+        "repo": "swwallowws/ready-set",
+        "sha": "421a20499d0ca2eee80dd9d323a2670da00d4e93",
+        "title": "extension: npm audit fix (build tooling only)"
+      },
+      {
+        "repo": "shirperetz/brainblocks-learn-client",
+        "sha": "774a9552a0e1d48c5eb9d45dab8bcb733fd9f582",
+        "title": "npm audit fix (build tools only; site libraries already 0)"
+      },
+      {
+        "repo": "swwallowws/ableton-session-notes",
+        "sha": "b295db25476f16d6414a381731ca294be2a00f2d",
+        "title": "npm audit fix (build tooling only)"
+      },
+      {
+        "repo": "zeplin/zeplin-html-to-pdf",
+        "sha": "cc686cbaf92030b60696c55eee961b6ff05a2e54",
+        "title": "build(deps): upgrade vulnerable packages (#63)"
+      },
+      {
+        "repo": "indranil-coder-tech/SAIT-AUA",
+        "sha": "80cab8ca3387b868d5345e0225cfaf4d30e9a96c",
+        "title": "fix: resolve npm audit fix build failure, restore compatible Next 14 LTS and security overrides"
+      },
+      {
+        "repo": "hpeppitt/recipe-app",
+        "sha": "fd816726c6a5f807e6ee02d9a2fc23060085f836",
+        "title": "RL-039: Production dependencies have no known critical or high advisories that npm audit fix can resolve (#26)"
+      },
+      {
+        "repo": "swwallowws/starling",
+        "sha": "4906a8ebe8015849f94039c857726ccb0f664f8c",
+        "title": "studio: npm audit fix (build and test tooling only)"
+      },
+      {
+        "repo": "jdsimcoe/teaLeaf.js",
+        "sha": "800bc3b86cdb353513e66046960397e5f9477e59",
+        "title": "npm audit fix; build on prepare so GitHub installs ship dist"
+      },
+      {
+        "repo": "hemanth181818/KortexLP",
+        "sha": "a40b05127c2649076ac38378e2ae9c0692134235",
+        "title": "deps: npm audit fix (build tools only; the site is static)"
+      },
+      {
+        "repo": "tariiq222/liwan",
+        "sha": "5be56147dc7f8e4322616db07aa98923c1b24ef4",
+        "title": "Merge pull request #92 from tariiq222/codex/build-npm-audit-fixes"
+      },
+      {
+        "repo": "mscraftsman/devcon2019",
+        "sha": "b5b40fdcec241c67260fab944335a642c53be10c",
+        "title": "fix(web): run npm audit fix, replace deprecated node-sass with sass, and fix build/lint issues"
+      },
+      {
+        "repo": "el-varquez/inv-management-w-pos-frontend",
+        "sha": "131dcb843337cedbb3b2e30989f781928f822a13",
+        "title": "Merge pull request #41 from el-varquez/build/npm-audit-fix"
+      },
+      {
+        "repo": "Vinhnt06/TriVerity",
+        "sha": "f57d68aac803473df34112c51507436d486b0374",
+        "title": "Frontend: npm audit fix; build tools to devDependencies (F12)"
+      },
+      {
+        "repo": "KaenBlaze/Health-Assistant",
+        "sha": "a7e8b809dff5ebceec09d657ec2f091cd595789e",
+        "title": "chore(frontend): npm audit fix build-chain advisories"
+      },
+      {
+        "repo": "carsonxdd/mcpvpers",
+        "sha": "24bef728b6f7bd6633a8db13ca508e98a3461db2",
+        "title": "Bump next to 16.4.5 and apply npm audit fix"
+      },
+      {
+        "repo": "AIsabella-Coaching/AIsabella-ai-website",
+        "sha": "c92e82c2947463ed8b5e3331ea61b9a46b1781ec",
+        "title": "chore(deps): Sicherheitsupdates \u2013 http-cache-semantics 4.3.0, source-map-js 1.2.2, sharp 0.35.5 (npm audit fix, Build-Ausgabe identisch)"
+      },
+      {
+        "repo": "opsight-intelligence/opsight-website",
+        "sha": "4beba6b2f6c7c83eacc678949b4d21d08c3b469f",
+        "title": "fix(build): restore the lock file the Pages runner can install [v0.38.3]"
+      },
+      {
+        "repo": "rajeshvarma-git/FlyMasters-Latest",
+        "sha": "fea3134b360bd72deef873bb02c40d9853940c22",
+        "title": "chore(deps): apply non-breaking npm audit fixes, move serve to devDependencies"
+      },
+      {
+        "repo": "health-assistant-io/health-assistant",
+        "sha": "a70fae7980c08a0fda309980a264e2a6650ef666",
+        "title": "chore(frontend): npm audit fix build-chain advisories"
+      },
+      {
+        "repo": "StefTzor/steftzor.github.io",
+        "sha": "4e13cd6aaac98c966c621e633eb8f3238a103990",
+        "title": "Security: npm audit fix (build tools); Dependabot config for Actions"
+      },
+      {
+        "repo": "iBLOC/neuron",
+        "sha": "7dd364ce6bda7dcf27fee7ab21b2eed1c397458c",
+        "title": "chore(docs): npm audit fix - close 5 high / 1 moderate advisories"
+      },
+      {
+        "repo": "tumeloledwaba579-jpg/dlinteriors",
+        "sha": "ae49618abf76495828ef14d2c2c0e7bacc5a8365",
+        "title": "Apply safe npm audit fixes (js-yaml, nanoid); document why esbuild/sharp/undici are left alone"
+      },
+      {
+        "repo": "restruct/silverstripe-asset_icons",
+        "sha": "36a81d5e06e14b8e073de1238e7bdb3f768a6122",
+        "title": "Bump build tooling in package-lock.json to clear Dependabot alerts (npm audit fix)"
+      },
+      {
+        "repo": "mmmtweb2/lando",
+        "sha": "71b4af81c1cdc117b46f95f638100ebad82db25e",
+        "title": "fix: restore missing legal-page routes and AiContent heading fields; npm audit fix (client)"
+      },
+      {
+        "repo": "microsoft/opensource.microsoft.com",
+        "sha": "2453caa1254739476c92045db47981732482eb77",
+        "title": "Fix build types and update dependencies"
+      },
+      {
+        "repo": "magicswissweed/MagicSwissWeed2.0",
+        "sha": "afb7de641095fe732e6bef4741e083b4fe3e7c3a",
+        "title": "frontend: current base images, no source maps, npm audit fixes"
+      },
+      {
+        "repo": "ayanalidar/guardianx-academy-pro",
+        "sha": "6e3766a1e3c521160f5514bc39b8d017b352776d",
+        "title": "fix(build): align prisma CLI 6.19.2 with @prisma/client - npm audit fix had silently downgraded the CLI to 6.12.0, breaking prisma generate during Vercel postinstall (prod deploy failure eb0e1b0)"
+      },
+      {
+        "repo": "RingM-app/totem-virtual",
+        "sha": "ae79b42157b4f4d86c33e82bf3e58b9b446684f4",
+        "title": "npm audit fix (build tooling: vite, postcss, babel, nanoid\u2026)"
+      },
+      {
+        "repo": "ithtelab/ithte",
+        "sha": "19157241a582fa543a02253c05962f91d8b27715",
+        "title": "chore(security): run mimosa deep scan + npm audit, fix build-toolchain deps"
+      },
+      {
+        "repo": "oazvedo/software-hamgueria",
+        "sha": "c725b6139681f33b2e1db65fa9461fc9747591ec",
+        "title": "fix(build): pin patched dependencies and fail CI on known vulnerabilities"
+      },
+      {
+        "repo": "LinusBolls/splid-js",
+        "sha": "9be4ec444655ddf28c94f7a424e5bf8dfd47f79b",
+        "title": "Fix ci + update deps (#92)"
+      },
+      {
+        "repo": "bfa-14/mokaco-web-mantine",
+        "sha": "755a865077ca8339d213047ba5b5c36c199392e8",
+        "title": "npm audit fix: build-time packages shell-quote, source-map-js and postcss-selector-parser (QA3)"
+      },
+      {
+        "repo": "RadVladdy/bitcoineconomy-ai",
+        "sha": "096d33fdcbbcdc4b7d8c2529b784d77acdb18867",
+        "title": "Security: esbuild 0.27.7 -> 0.28.2 (GHSA-g7r4-m6w7-qqqr)"
+      }
+    ],
+    "sha256": "a878319dc9b26def041670e87a4cd70abe4f213224fa773cd51159868e981238"
+  },
+  {
+    "query": "\"npm audit\" \"fix build after\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22npm+audit%22+%22fix+build+after%22&per_page=45",
+    "total": 2,
+    "rows": [
+      {
+        "repo": "JaimeTR/coucou-v2",
+        "sha": "904695996cf528d0134da9671b118dd2c626b8ae",
+        "title": "windows: fix build after desktop/WhatsApp WIP, bump TLS/zip crates and npm dev deps for advisories"
+      },
+      {
+        "repo": "rodrigofrumento/mkcafe",
+        "sha": "02dc3991148c69fc10a6e07d08ca478af0dc2fab",
+        "title": "Fix build after laravel-mix 6 upgrade and patch npm vulnerabilities"
+      }
+    ],
+    "sha256": "0b6d15bc21ae37fe5059bcfc6b3e7ee1d6e30fa758949190ff293dae20cd90dc"
+  },
+  {
+    "query": "\"security\" \"vue-tsc\" \"broke\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22security%22+%22vue-tsc%22+%22broke%22&per_page=45",
+    "total": 35,
+    "rows": [
+      {
+        "repo": "mmy-lana/channelcast",
+        "sha": "833b94d0ce9e9995a9c7017e635f04313cf0a7d2",
+        "title": "feat(phase-1): relational types, supabase client, uuid util, and db migration"
+      },
+      {
+        "repo": "RobertHernandezArenas/beils-belleza-honesta-dashboard",
+        "sha": "3d7e420a643df48d396c46a509f7fde2a307a719",
+        "title": "chore(deps): upgrade to Node 26-compatible stack and remove unused dependencies"
+      },
+      {
+        "repo": "BentBr/r_data_core",
+        "sha": "66b33b48bcabbe32f677ae13a8c62fe10450920e",
+        "title": "fix(deps): clear three frontend security advisories"
+      },
+      {
+        "repo": "robertzengcn/aiFetchly",
+        "sha": "31f5d6e9a79cd2c7f2a121928be19790994ce524",
+        "title": "fix: close three POP3 security advisories (D8)"
+      },
+      {
+        "repo": "lin-snow/Ech0",
+        "sha": "405b33c64463a68bedb57bd94681f93309c2e998",
+        "title": "chore(deps): refresh Go toolchain, backend modules, and frontend deps"
+      },
+      {
+        "repo": "stefanBid/sb-template-nuxt",
+        "sha": "8101de456c07992dc9cbd0c44f98a2d70cb0322c",
+        "title": "fix(deps): update nuxt to 4.6.4 (security) and minor/patch dependencies (#127)"
+      },
+      {
+        "repo": "zapsh/zap",
+        "sha": "5769a46bd47dc0673a9d002ae0cd830b791bdbbf",
+        "title": "feat: add file manager search (recursive filename search) \u2014 audit item 3 (#39)"
+      },
+      {
+        "repo": "vswk001/Taxa",
+        "sha": "7a108dfe12070a1a6f0c9318b901a5c8fd459b35",
+        "title": "fix: comprehensive data-loss, security, and performance overhaul"
+      },
+      {
+        "repo": "zapsh/zap",
+        "sha": "42dcaff15b8a87b28c69cad4169008df40a10cc6",
+        "title": "feat: support pseudo-static (rewrite) + anti-hotlink for sites (M9) (#38)"
+      },
+      {
+        "repo": "EPFL-ENAC/co2-calculator",
+        "sha": "26197421194588f0207a464b31431aaff9e64ff6",
+        "title": "test: mint a real auth cookie for files suites broken by AuthFirstRoute (#2266) (#2376)"
+      },
+      {
+        "repo": "rafactx/api-docs-starter",
+        "sha": "58ca2dd087787d715ff64beb16ed4639fc648c2d",
+        "title": "Bring repo hygiene to a maintained-project baseline (#3)"
+      },
+      {
+        "repo": "mrveiss/AutoBot-AI",
+        "sha": "f72de7ea1b027a3dc140ef677398fd17bd79a34c",
+        "title": "fix(frontend): make a worktree able to verify frontend work, then use it on three leftovers (#16912, #16513, #16494, #16704) (#17321)"
+      },
+      {
+        "repo": "gjovanov/roomler-ai",
+        "sha": "f7963ce2d5c801e55c661e0f1b361ca397ffc5ea",
+        "title": "fix(permissions): raise the UI mask ceiling from bit 30 to bit 52 (#888)"
+      },
+      {
+        "repo": "mattstrayer/pypx",
+        "sha": "fa3b73f523571bae46f6ba737782ed8eaa7ad804",
+        "title": "fix(deps): update all dependencies and fix the CI failures blocking Renovate (#316)"
+      },
+      {
+        "repo": "jp2195/vantage",
+        "sha": "606270e587717fa2ce0c625f9357acf0b1dbf4a7",
+        "title": "Update the NATS subchart to 2.x (#23)"
+      },
+      {
+        "repo": "overnightworks/presentator",
+        "sha": "10e3b0569206e95cfd4126b73d68d5d1813404b3",
+        "title": "P5b: mount webauth SecurityHeadersMiddleware (HSTS, CSP, microphone-only) (#184)"
+      },
+      {
+        "repo": "arthu-pr/nuxt-compose-icons",
+        "sha": "028e79f0094052acc45ddc499d68d5d763bf4cab",
+        "title": "Auto PR: dev to main (#457)"
+      },
+      {
+        "repo": "volverjs/ui-vue",
+        "sha": "9e347f783faf23f75a33a2ed14e131548e7b6fe4",
+        "title": "Release of v0.0.21 (#167)"
+      },
+      {
+        "repo": "volverjs/ui-vue",
+        "sha": "45f2db6d7426499c5fa0df0e734435df3cd06eb9",
+        "title": "Release of v0.0.20 (#165)"
+      },
+      {
+        "repo": "volverjs/ui-vue",
+        "sha": "7fbc0701937ebbc0e142e7e90d1225b7abad3aa6",
+        "title": "Release of v0.0.19 (#163)"
+      },
+      {
+        "repo": "volverjs/ui-vue",
+        "sha": "72437b4029931892ba492c79e9f95cbcdfa33686",
+        "title": "Release of v0.0.18 (#160)"
+      },
+      {
+        "repo": "ku5ic/claude-kit",
+        "sha": "ca78f28934d5a9248388293ad22f87d46d337f73",
+        "title": "feat: /code, five audit kinds, and the guard and hook fixes the branch's own audits found (#17)"
+      },
+      {
+        "repo": "mind2soft/prospera",
+        "sha": "3d3800013abfc01dd8e17aa7d9397020609ab0f6",
+        "title": "chore(audit): full security, resiliency, UX, workflow & code-quality audit (#53)"
+      },
+      {
+        "repo": "el-j/nexus-orchestrator",
+        "sha": "5beef87434cb16a81083f36fcc434ea49db15de0",
+        "title": "chore: merge main back into develop (v0.13.0) (#169)"
+      },
+      {
+        "repo": "el-j/nexus-orchestrator",
+        "sha": "a1be15c73b8efe379d88bed772cf4d5c3cc01535",
+        "title": "chore: merge main back into develop (v0.12.0) (#155)"
+      },
+      {
+        "repo": "el-j/nexus-orchestrator",
+        "sha": "6430096139dc75b1a3e89a8b07baac2717f6e0fe",
+        "title": "chore: merge main back into develop (v0.11.0) (#142)"
+      },
+      {
+        "repo": "el-j/nexus-orchestrator",
+        "sha": "be80909141a5f6fccf7765ef1e3163248e367a01",
+        "title": "chore: merge main back into develop (0.10.0 docs + release tooling) (#103)"
+      },
+      {
+        "repo": "imbue-ai/datalib",
+        "sha": "702c9a1b0aa578d61833365aa82d76ae5117882e",
+        "title": "deps: Bazel 9.2, Rust 1.98, doltlite 0.50.3, qmd 2.8.3, AG Grid 36, Vite 8 (#252)"
+      },
+      {
+        "repo": "mrveiss/AutoBot-AI",
+        "sha": "db35e493f658021f61242530672f63b2edca862f",
+        "title": "fix(ai-ml): the dynamic model loads consult the pinned registry, and every B615 suppression is enumerated with its reason (#13034) (#17974)"
+      },
+      {
+        "repo": "NMOX/NMOX-Studio",
+        "sha": "0de8bf766fc97bfc9135a3b010908f7ef9a53105",
+        "title": "v3.13.0: the refresh \u2014 what the product generates, vendors and pins, measured and moved; Hetzner in the Ops Hub; three reviews (#861)"
+      },
+      {
+        "repo": "el-j/nexus-orchestrator",
+        "sha": "10fa2138cbf54f8c4620bf661d01c3f9e57c66a8",
+        "title": "chore: merge main back into develop (v0.10.0) (#109)"
+      },
+      {
+        "repo": "basic-automation/basicautomation.io",
+        "sha": "f0198650890b8601887710efa7f6bf1ebbac9e19",
+        "title": "routine 2026-09-26: CSP nonces, real-browser axe + console gate, measured Web Vitals, font split, rate limit fixed again, and last night's unshipped work (#2)"
+      },
+      {
+        "repo": "ardss/pickdone",
+        "sha": "8ff01ce4926c8a90e3e095a980ab755896b917e7",
+        "title": "refactor+fix: workflow wave 4 (deep) - 35 confirmed findings across 5 domains (#134)"
+      },
+      {
+        "repo": "achieveai/LmDotnetTools",
+        "sha": "86852e0690ea303f14773e8767d519ea37ae39e1",
+        "title": "Bug batch: agent visibility, deferred questions, wait interrupts, workspace previews, math/diagram rendering (#791)"
+      },
+      {
+        "repo": "kinotic-ai/kinotic",
+        "sha": "7a725ca99a1f50c9e9d0d726fd49ffe097349344",
+        "title": "Split the JS client into management-api and system-api, rename the zones (#456)"
+      }
+    ],
+    "sha256": "6ed571cdbbc6bbe146fd9d87a5f5751aab62a45f3da7b9c167a9605f9f208a8c"
+  },
+  {
+    "query": "\"security bump\" \"rollup\" \"build broke\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22security+bump%22+%22rollup%22+%22build+broke%22&per_page=45",
+    "total": 0,
+    "rows": [],
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "query": "\"npm audit fix\" \"test failures\"",
+    "url": "https://api.github.com/search/commits?q=committer-date%3A2026-08-24..2026-11-23+%22npm+audit+fix%22+%22test+failures%22&per_page=45",
+    "total": 90,
+    "rows": [
+      {
+        "repo": "Shivaworks07/tradevision-ai",
+        "sha": "e99ff3da40e2e4947b65a954bf1e9ab145024209",
+        "title": "Merge pull request #24 from Shivaworks07/fix/ci-integration-tests-and-npm-audit"
+      },
+      {
+        "repo": "RasimAghayev/fe-react-personal-portfolio-responsive",
+        "sha": "c2f870f66378072f01c0810520e9a1d64efd7893",
+        "title": "fix: apply non-breaking npm audit fixes (82 -> 73 vulnerabilities)"
+      },
+      {
+        "repo": "daiqiongzhao-bit/Juju",
+        "sha": "6e8c679f3b13079ef382250b39303675f4063601",
+        "title": "chore(deps): harden dependencies - audit fix + major upgrades"
+      },
+      {
+        "repo": "ourdao/ourdao-frontend",
+        "sha": "c741e231b3839f218bcaf700e56ddf6bd79af851",
+        "title": "Bump next and eslint-config-next to ^16.3.6 to fix critical advisories (#418)"
+      },
+      {
+        "repo": "hendrik77/my_holiday",
+        "sha": "fa2fd77a0db179776d0c4ea50f1ca6f444552028",
+        "title": "chore: npm audit fix \u2014 resolve 7 transitive dependency vulnerabilities"
+      },
+      {
+        "repo": "loganlewisw1112-create/Autonomous-Drone-Simulator",
+        "sha": "f03fbbc0807adf5ccf9d3d0ac49af62a3b99f7fa",
+        "title": "Clear the dependency-audit gate: npm audit fix (lockfile only) (#75)"
+      },
+      {
+        "repo": "Kayforkind/NavigatorsLab-PDF-Studio",
+        "sha": "91a59f54878eecf1bbb9649cb3e10d1654874e03",
+        "title": "Fix package builds, Windows test failures, and dev-only audit alerts"
+      },
+      {
+        "repo": "dakshtandel-9/CompareMyTrip",
+        "sha": "fc228ade9d68ab9214999aa54c3fcece3975465d",
+        "title": "Fix critical issues: Next.js 16.3.8, booking emails, App Check groundwork, tests"
+      },
+      {
+        "repo": "dakshtandel-9/CompareMyTrip",
+        "sha": "2bbdb970390e140eb5375bcfe049ba3a4d73883d",
+        "title": "Fix critical issues: Next.js 16.3.8, booking emails, App Check groundwork, tests"
+      },
+      {
+        "repo": "jclind/pump-track",
+        "sha": "61429e3aac5e829664df03daa2fe4e72d7d4298e",
+        "title": "chore(deps): non-breaking npm audit fix for root and functions"
+      },
+      {
+        "repo": "ukind/pi-babysitter",
+        "sha": "dc8567cf9ae73354f6725bc6d69cf272d084ac4c",
+        "title": "Raise the Node floor to 22.19.0 for the 1.5.0 host (F020 follow-up)"
+      },
+      {
+        "repo": "smithdavedesign/Github-HQ",
+        "sha": "48c813bbd4605a3544b744e8e09b5966f11413db",
+        "title": "feat(factory): Copilot tier + reviewer, deps-audit, morning role report, OpenClaw lockdown (Phase 69)"
+      },
+      {
+        "repo": "orchestraboard/orchestra-daemon",
+        "sha": "736dd88a304ae5fc40fc632105b2a46ce798c792",
+        "title": "chore: public-readiness pass \u2014 green CI, community files, repo hygiene, orchestra demo"
+      },
+      {
+        "repo": "avishkarukmal0-ux/claude-ai",
+        "sha": "810bb429225fd06baf9b9076be2343cd43055e7e",
+        "title": "ci: add build/test workflow (+ DB-backed auth/sync); chore(deps): non-breaking frontend audit fix (9->2)"
+      },
+      {
+        "repo": "Aberfort/SEO-Content-Control-Center",
+        "sha": "772e4a4c0dbe7acec896c16390b6b98722f7ddfb",
+        "title": "fix: resolve 10 npm audit vulnerabilities blocking CI"
+      },
+      {
+        "repo": "fl9mdasif/ai-reply",
+        "sha": "43beb747dc26ef79171add05dd719343cf2fc26c",
+        "title": "feat(core-api): M9 Hardening \u2014 isolation suite, failure-injection tests, audit"
+      },
+      {
+        "repo": "Ntumba9/kwanomzi-lodge",
+        "sha": "552ee6476c67751c1f73046b9be038be70807a66",
+        "title": "chore: security audit \u2014 headers, patch vulnerable zod, fix stale test"
+      },
+      {
+        "repo": "IParikh1/Polished",
+        "sha": "c2b22d7506cfb3251f74cc3913c06b2ce11d2d9c",
+        "title": "Security hardening sweep, dependency fixes, and public landing page"
+      },
+      {
+        "repo": "orchestraboard/orchestra-cloud-dashboard",
+        "sha": "455ed3a47f277cdc38adda589c663c5a2d635299",
+        "title": "chore: public-readiness pass \u2014 green CI, community files, repo hygiene, orchestra demo"
+      },
+      {
+        "repo": "vyborovamaria3-maker/claude-project",
+        "sha": "64e28ba90fb66da0ee284270705be596f88140a5",
+        "title": "security(deps): pin patched effect@3.22.1 in the subscription production tree (GHSA-7589-6fvf-x4pw)"
+      },
+      {
+        "repo": "ReinerKnudsen/chaplaincy-domain",
+        "sha": "accdf59851861545be6c21e1af43c1c4917fb9dd",
+        "title": "chore: apply npm audit fix to app and functions"
+      },
+      {
+        "repo": "edgeorgie/ask-edgeorgie-mcp",
+        "sha": "dd80d5c5e00401fa89f388a85139f74241c73d71",
+        "title": "ci: fail the build on a high-severity advisory in a SHIPPED dependency (#17)"
+      },
+      {
+        "repo": "CryptoJones/OSApplyTrack",
+        "sha": "17f759cf7590f35e55f4dd81d520cd550eae30b2",
+        "title": "fix(ci): clear the three dependency advisories that turned main red (#459)"
+      },
+      {
+        "repo": "klustech/Flashloan-Aabitrage",
+        "sha": "5e8704adcd171b193626fc5c2ecc4b6eed12820a",
+        "title": "Make security and test gates blocking for CI and production deploys"
+      },
+      {
+        "repo": "thegoddamnbeckster/Chronicle",
+        "sha": "18f83a8e01c053b70337259369aae29ffefa6501",
+        "title": "fix(scan,build): type-scope folder-path matching, fix nullability warnings, resolve build issues"
+      },
+      {
+        "repo": "Je-Joestar24/riseupkidssales",
+        "sha": "5b8e5dff62abca57adfe6332bda0bf97a3f7b41e",
+        "title": "chore(security): automated scanning and dependency vulnerability triage"
+      },
+      {
+        "repo": "civitas-cerebrum/element-interactions",
+        "sha": "22404ee860c1a6876df7e32c000a3dd85504232f",
+        "title": "Unblock the merge gate: separate the audit, patch the advisories"
+      },
+      {
+        "repo": "contentstack/launch-cli",
+        "sha": "85242d077c324794f5c5d8ff9243002e4cbafb0f",
+        "title": "fix(deps): repair broken lockfile resolution and bump nyc/shx to clear inflight (+Claude)"
+      },
+      {
+        "repo": "govindkailas/family-tree-social",
+        "sha": "eab7c84aa26fc655a0c9de14fea0717989c9588f",
+        "title": "Fix build, lint, and test failures on main"
+      },
+      {
+        "repo": "CloudNimble/Breakdance",
+        "sha": "4312d0439538d4d51ba1a8a30ad98c79f17777be",
+        "title": ".NET 11 Support (#32)"
+      },
+      {
+        "repo": "s1logisticssystems/vacuum-pads",
+        "sha": "8850a3535e38746af5afac1c833e3b68d265a902",
+        "title": "hardening: run containers as non-root and clear high-severity advisories"
+      },
+      {
+        "repo": "cassius-software/Crimson-Noir-AI-Agent-City",
+        "sha": "95e457f05ad4542b8f0373b9c6abccedabcdbcee",
+        "title": "Fix the laptop run's test failures: Node 24 Web Locks in the in-page harness, the Windows scanner at reads, the audit bump"
+      },
+      {
+        "repo": "iandancanondijo-cell/MallChain",
+        "sha": "cdc7effd616f981189d97606052b46c416dd17c5",
+        "title": "fix: remove unused react-router-dom, bump vitest 3->4, sync shared-ui deps"
+      },
+      {
+        "repo": "Kormiloio/Halyard",
+        "sha": "25c718060a7f59e3b7c290e67b5f6d45cfd9b74b",
+        "title": "fix(ci): close the two remaining red audit jobs (#17)"
+      },
+      {
+        "repo": "robinAKL/agent-room",
+        "sha": "6e06e44765eb8b7d17b0a633f292eea1df7157b8",
+        "title": "fix(deps): update vulnerable dependencies within their semver ranges (#61)"
+      },
+      {
+        "repo": "TRThurman/EXPRESSsuite",
+        "sha": "4b780bd8b0219fc3bcf228ddc80e1bb276924aeb",
+        "title": "ci: run the dependency audit as its own job"
+      },
+      {
+        "repo": "yixinxiao7/triplanner",
+        "sha": "4318c851a5be07ad707f5096eab8ba3d74e7cad7",
+        "title": "fix(ci): refresh lockfiles to clear npm audit high-severity gate"
+      },
+      {
+        "repo": "Shivaworks07/tradevision-ai",
+        "sha": "9386ed42e4c51d583a560c7c66d6db533b88c13d",
+        "title": "Fix real root cause of both integration-test failures (Decimal128 vs string comparison); add npm audit fix to this PR"
+      },
+      {
+        "repo": "SmartDropLabs/smartdrop-backend",
+        "sha": "6acfecbaabc4a292edce0ed0f7663e5579dc0dfc",
+        "title": "fix: migrate stellar-sdk to @stellar/stellar-sdk to clear the remaining high-severity audit finding"
+      },
+      {
+        "repo": "dagonet/open-brain",
+        "sha": "62787654954bd12d0d9e3f1ca3fd028a9e7ee6eb",
+        "title": "fix(cli): report why server calls fail, make api_key optional, fix install docs (#81)"
+      },
+      {
+        "repo": "Morrow707/Forge",
+        "sha": "d619c07d660628f13b5791d5f53a94f6cb3ae620",
+        "title": "Clear four production advisories that were blocking the Render deploy"
+      },
+      {
+        "repo": "madfam-org/pravara-mes",
+        "sha": "1b3ed467736374f6cc3dc863452c74e00e5c02b0",
+        "title": "fix(deps): clear all 26 npm audit findings in apps/pravara-ui (26 -> 0) (#37)"
+      },
+      {
+        "repo": "madfam-org/pravara-mes",
+        "sha": "723e6092b8207207c78143ef0211636aedd85a87",
+        "title": "fix(deps): clear all 26 npm audit findings in apps/pravara-ui (26 -> 0) (#36)"
+      },
+      {
+        "repo": "bambooproductslimited-lab/BPL-OS-system-v1.0",
+        "sha": "a9aa78e6e5b08fc6b6d8876d5b7c3ae8559d98ab",
+        "title": "Security review: fix IDOR, secret fallbacks, webhook fail-open, CSV injection"
+      },
+      {
+        "repo": "mehdilhy/rustyleaf",
+        "sha": "c2a87a9dab39e4b8b81aa72440322cca291acac8",
+        "title": "release: 0.0.2 \u2014 real-source tests, docs accuracy fixes, docs site, dead dep cleanup (#4)"
+      }
+    ],
+    "sha256": "9465059127a2532779a57c6474a096bd850d67fa69c9da95a8e4eefd86b9a23e"
+  }
+]

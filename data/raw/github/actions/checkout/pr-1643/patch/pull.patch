@@ -1,0 +1,50 @@
+From 1c514d542e63723a7a86b189d2e67672e0997953 Mon Sep 17 00:00:00 2001
+From: "dependabot[bot]" <49699333+dependabot[bot]@users.noreply.github.com>
+Date: Tue, 5 Mar 2024 18:21:22 +0000
+Subject: [PATCH] Bump word-wrap from 1.2.3 to 1.2.5
+
+Bumps [word-wrap](https://github.com/jonschlinkert/word-wrap) from 1.2.3 to 1.2.5.
+- [Release notes](https://github.com/jonschlinkert/word-wrap/releases)
+- [Commits](https://github.com/jonschlinkert/word-wrap/compare/1.2.3...1.2.5)
+
+---
+updated-dependencies:
+- dependency-name: word-wrap
+  dependency-type: indirect
+...
+
+Signed-off-by: dependabot[bot] <support@github.com>
+---
+ package-lock.json | 12 ++++++------
+ 1 file changed, 6 insertions(+), 6 deletions(-)
+
+diff --git a/package-lock.json b/package-lock.json
+index 77a32b8ba..493a5d37c 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -9129,9 +9129,9 @@
+       }
+     },
+     "node_modules/word-wrap": {
+-      "version": "1.2.3",
+-      "resolved": "https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.3.tgz",
+-      "integrity": "sha512-Hz/mrNwitNRh/HUAtM/VT/5VH+ygD6DV7mYKZAtHOrbs8U7lvPS6xf7EJKMF0uW1KJCl0H701g3ZGus+muE5vQ==",
++      "version": "1.2.5",
++      "resolved": "https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.5.tgz",
++      "integrity": "sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA==",
+       "dev": true,
+       "engines": {
+         "node": ">=0.10.0"
+@@ -16055,9 +16055,9 @@
+       }
+     },
+     "word-wrap": {
+-      "version": "1.2.3",
+-      "resolved": "https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.3.tgz",
+-      "integrity": "sha512-Hz/mrNwitNRh/HUAtM/VT/5VH+ygD6DV7mYKZAtHOrbs8U7lvPS6xf7EJKMF0uW1KJCl0H701g3ZGus+muE5vQ==",
++      "version": "1.2.5",
++      "resolved": "https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.5.tgz",
++      "integrity": "sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA==",
+       "dev": true
+     },
+     "wrap-ansi": {

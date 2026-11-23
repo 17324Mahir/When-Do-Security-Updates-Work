@@ -1,0 +1,24 @@
+{
+  "repo": "octokit/types.ts",
+  "pr": 730,
+  "created_at": "2026-10-12T11:37:49Z",
+  "title": "chore(deps): update dependency handlebars to v4.7.10 [security]",
+  "base_sha": "c4b93f2fed6515aa00e8dccf290d4ade41c3b4af",
+  "candidate_sha": "99b91fae2a21cd97e6a31ef825f98593c96ccaf6",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "handlebars"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

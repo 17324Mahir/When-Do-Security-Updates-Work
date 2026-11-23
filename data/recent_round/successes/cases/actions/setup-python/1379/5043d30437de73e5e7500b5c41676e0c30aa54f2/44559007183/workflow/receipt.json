@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/setup-python/5043d30437de73e5e7500b5c41676e0c30aa54f2/.github/workflows/basic-validation.yml",
+  "collected_at": "2026-11-22T17:18:22.698785Z",
+  "http_status": 200,
+  "sha256": "c26993909b1b17082e935144c2beb108460746be235f96e9e1491216fe1dd64b",
+  "size_bytes": 323,
+  "server_date": "Sun, 22 Nov 2026 17:18:22 GMT",
+  "etag": "\"223766f00379d2d370b9045741a3e6bd0c9995795845ac15154973db3d36c7b7\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

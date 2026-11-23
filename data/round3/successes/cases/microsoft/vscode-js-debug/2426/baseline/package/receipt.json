@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/microsoft/vscode-js-debug/bccbbafdcb6bb96ab0706f411a1e66681d5bc4de/package.json",
+  "collected_at": "2026-11-22T18:04:04.223196Z",
+  "http_status": 200,
+  "sha256": "ad54c822d80ef51f9e2ebaa103497252f87810ec528d9d1345602590d742cb9b",
+  "size_bytes": 5098,
+  "server_date": "Sun, 22 Nov 2026 18:04:04 GMT",
+  "etag": "\"a5ed3f1bba621415592bf059dd08882ee6e2aa09ac0f3f192e478f6469de4ed8\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

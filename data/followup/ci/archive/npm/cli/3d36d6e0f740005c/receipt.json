@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/npm/cli/commits/c84ccaf1374b14160031db94c3787de9909ea622/check-runs?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:49:08.495136Z",
+  "http_status": 200,
+  "sha256": "a84760e361b432710af78e14ecf07d104c04655e975242030552ee2402750009",
+  "bytes": 141051
+}

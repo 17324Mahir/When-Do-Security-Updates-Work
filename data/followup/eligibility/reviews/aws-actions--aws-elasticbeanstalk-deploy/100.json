@@ -1,0 +1,193 @@
+{
+  "repo": "aws-actions/aws-elasticbeanstalk-deploy",
+  "pr": 100,
+  "created_at": "2026-10-17T12:07:26Z",
+  "title": "chore(deps-dev): bump handlebars from 4.7.9 to 4.7.10",
+  "base_sha": "64a802e1f41fc559cf0a17e3e8e81bd6aaade12e",
+  "candidate_sha": "a85ba7b5ffb303d9d56b2305a609c13eae770316",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "handlebars": {
+          "before": [
+            {
+              "version": "4.7.9",
+              "slot": "node_modules/handlebars",
+              "path": [
+                "aws-elasticbeanstalk-deploy@0.1.0",
+                "ts-jest@29.4.6",
+                "handlebars@4.7.9"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-8r5x-fm3f-whwj",
+                "GHSA-p8wg-vrv2-v86f",
+                "GHSA-xw65-4hp5-5hc7"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/handlebars": "4.7.10"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "handlebars"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [
+    "a85ba7b5ffb303d9d56b2305a609c13eae770316"
+  ],
+  "bot_jobs": [
+    {
+      "run": 39031230278,
+      "name": "npm_and_yarn in /. for handlebars - Update #1632946083",
+      "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/39031230278/job/117391922305",
+      "definition": {
+        "created": [
+          "updater | 2026/10/17 12:07:18 INFO <job_1632946083> Submitting handlebars pull request for creation",
+          "| created | handlebars ( from 4.7.9 to 4.7.10 ) |"
+        ],
+        "dependencies": [
+          "handlebars"
+        ],
+        "full_sha256": "8dd2546fbb7b9b5f1c690d1f32d2094d8df3c12f9189152515351c8b63fd3a41",
+        "job": 117391922305,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 <= 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.6.0 <= 4.7.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.7.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.7.7"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.4.5"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.0.8",
+              ">= 4.0.0 < 4.5.3"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.0.8",
+              ">= 4.0.0 < 4.5.2"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.0",
+              "< 3.0.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.1.0"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.1.0 < 4.1.2",
+              ">= 4.0.0 < 4.0.14",
+              "< 3.0.7"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.0.0"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/aws-elasticbeanstalk-deploy"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "handlebars"
+  ],
+  "intent": ""
+}

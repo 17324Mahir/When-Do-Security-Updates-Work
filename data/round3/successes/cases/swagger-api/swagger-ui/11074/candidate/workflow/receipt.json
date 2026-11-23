@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/swagger-api/swagger-ui/1993766fcc08f57ed3d68a8eb938e9a76b03edd9/.github/workflows/nodejs.yml",
+  "collected_at": "2026-11-22T18:03:00.580965Z",
+  "http_status": 200,
+  "sha256": "df5e751928e157d06fd0e1f7ea1b10129de6456a4a2e98fac1076fc8126fb81d",
+  "size_bytes": 2320,
+  "server_date": "Sun, 22 Nov 2026 18:03:00 GMT",
+  "etag": "\"ba2c821b963db584095346023a819c3ad0ac9786c3506210a94a2fe289a68b33\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

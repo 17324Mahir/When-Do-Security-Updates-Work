@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "started": true,
+    "docker_exit": 0,
+    "phases": {
+      "resolver": "1",
+      "build": "1",
+      "tests": "0"
+    },
+    "installed_versions": [
+      "1.2.3"
+    ],
+    "tests": []
+  },
+  "candidate": {
+    "started": true,
+    "docker_exit": 0,
+    "phases": {
+      "resolver": "1",
+      "build": "1",
+      "tests": "0"
+    },
+    "installed_versions": [
+      "1.2.5"
+    ],
+    "tests": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/write-file-atomic",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "6b83832e9991e1c755ff6b85fed3df20d49c155c9eadbff83058c5c651d8b76b",
+  "retrieved_at": "2026-11-22T18:42:25.741046Z"
+}

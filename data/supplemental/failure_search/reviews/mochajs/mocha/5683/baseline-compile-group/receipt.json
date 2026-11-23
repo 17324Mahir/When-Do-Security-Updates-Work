@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mochajs/mocha/actions/runs/21754392594/graph/matrix/dHNjLnJlc29sdmUtaW5wdXRzfC10c2Muc2NyaXB0LXw=?attempt=1&expanded=true",
+  "collected_at": "2026-11-22T16:12:29.676707Z",
+  "http_status": 404,
+  "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5",
+  "size_bytes": 9,
+  "server_date": "Sun, 22 Nov 2026 16:12:29 GMT",
+  "etag": null,
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

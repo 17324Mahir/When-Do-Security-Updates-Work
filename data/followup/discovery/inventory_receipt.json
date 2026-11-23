@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "1d0cdafffcee5298457878cac47858ae0fd54eaeedd1299800ef2bdf0d8102fc",
+  "start_inclusive": "2026-10-01T00:00:00Z",
+  "end_exclusive": "2026-11-22T00:00:00Z",
+  "row_count": 968,
+  "repositories": 75,
+  "order": [
+    "created_at",
+    "casefold(repo)",
+    "pr"
+  ],
+  "row_sha256": "6dc4192ccd8cdce2d77f5b03d33e0b8f98fc919f126b88f03d9f8f3e926cb5c5",
+  "pages": 81
+}

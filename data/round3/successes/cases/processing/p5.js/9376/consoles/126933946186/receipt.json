@@ -1,0 +1,17 @@
+{
+  "url": "https://api.github.com/repos/processing/p5.js/actions/jobs/126933946186/logs",
+  "collected_at": "2026-11-22T18:05:55.563730+00:00",
+  "job": 126933946186,
+  "full_sha256": "c5f520be4255845ece7c2a539bf039fb5bfc4075ef18252542873c59f49a6b18",
+  "full_bytes": 43149,
+  "line_numbers": [
+    110,
+    122,
+    136,
+    143,
+    157,
+    351
+  ],
+  "excerpt_sha256": "6534fdcdb904779701b33138c10217671b5e09286e2f54cba2b7d4599e15dc7e",
+  "excerpt_bytes": 404
+}

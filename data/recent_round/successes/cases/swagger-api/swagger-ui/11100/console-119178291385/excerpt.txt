@@ -1,0 +1,18 @@
+2026-10-21T10:46:19.8479863Z 029e5ae5e76e2ac008f800d6ab366ae13ce794b4
+2026-10-21T10:46:19.9675170Z 029e5ae5e76e2ac008f800d6ab366ae13ce794b4
+2026-10-21T10:46:20.9014185Z ##[group]Run npm ci
+2026-10-21T10:47:08.3469979Z added 2189 packages, and audited 2190 packages in 47s
+2026-10-21T10:47:08.3847542Z 52 vulnerabilities (25 moderate, 27 high)
+2026-10-21T10:47:18.8846735Z ##[group]Run npm run test:unit
+2026-10-21T10:47:32.6792964Z Test Suites: 3 skipped, 80 passed, 80 of 83 total
+2026-10-21T10:47:32.6793809Z Tests:       12 skipped, 894 passed, 906 total
+2026-10-21T10:47:32.7838999Z ##[group]Run npm run build
+2026-10-21T10:47:35.8078359Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 2021 ms
+2026-10-21T10:47:48.6666578Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 10985 ms
+2026-10-21T10:47:56.7355358Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 18630 ms
+2026-10-21T10:47:59.0862643Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 20615 ms
+2026-10-21T10:48:10.7837611Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 31774 ms
+2026-10-21T10:48:11.6371782Z webpack 5.105.2 compiled [1m[32msuccessfully[39m[22m in 33279 ms
+2026-10-21T10:48:11.6568212Z ##[group]Run npm run test:artifact
+2026-10-21T10:48:24.0240483Z Test Suites: 3 passed, 3 total
+2026-10-21T10:48:24.0241140Z Tests:       3 passed, 3 total

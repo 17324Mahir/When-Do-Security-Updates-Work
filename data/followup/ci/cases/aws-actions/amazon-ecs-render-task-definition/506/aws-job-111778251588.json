@@ -1,0 +1,39 @@
+{
+  "id": 111778251588,
+  "status": 200,
+  "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660352/job/111778251588",
+  "expected_tree": "22b8bf883d19d591cc90efb764b071966bff5f7c",
+  "checkout": [
+    "ff63e9951f551b3faa85b2835e9c6d1a35415bec"
+  ],
+  "commands": [
+    "##[group]Run gh pr checkout 506",
+    "##[group]Run npm ci",
+    "> aws-actions-amazon-ecs-render-task-definition@1.9.0 test",
+    "> ncc build index.js -o dist",
+    "##[group]Run git config --global user.name \"GitHub Actions\""
+  ],
+  "environment": [
+    "Image: ubuntu-24.04",
+    "node-version: 24",
+    "node: v24.21.0",
+    "npm: 11.19.0",
+    "yarn: 1.22.22"
+  ],
+  "outcomes": [
+    "added 365 packages, and audited 366 packages in 6s",
+    "Test Suites: 1 passed, 1 total",
+    "Tests:       32 passed, 32 total"
+  ],
+  "diagnostics": [],
+  "checkout_trees": {
+    "ff63e9951f551b3faa85b2835e9c6d1a35415bec": "22b8bf883d19d591cc90efb764b071966bff5f7c"
+  },
+  "tree_match": true,
+  "raw_sha256": "0493b7749c65472dd2a1d928b57e4f62203c1c6c9863c6cd4629d727936af7d1",
+  "arm": "candidate",
+  "name": "Package distribution file",
+  "job_conclusion": "success",
+  "workflow": "Package",
+  "workflow_id": 108317
+}

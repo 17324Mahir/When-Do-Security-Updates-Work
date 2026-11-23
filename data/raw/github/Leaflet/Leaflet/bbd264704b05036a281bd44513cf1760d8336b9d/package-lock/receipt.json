@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/Leaflet/Leaflet/bbd264704b05036a281bd44513cf1760d8336b9d/package-lock.json",
+  "collected_at": "2026-11-22T16:02:39.435610Z",
+  "http_status": 200,
+  "sha256": "be113bdac4d6f1841d161b4f467a8c487dbfbbf9762528877d90478e1e1ba082",
+  "size_bytes": 249234,
+  "server_date": "Sun, 22 Nov 2026 16:02:39 GMT",
+  "etag": "\"ab12cfea1c356601ef9f6ef6f58fbeeeebc29e8c86a539c59a09e08b37237c56\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

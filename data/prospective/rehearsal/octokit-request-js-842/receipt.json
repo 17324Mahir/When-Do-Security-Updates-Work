@@ -1,0 +1,141 @@
+{
+  "completed_at": "2026-11-23T06:39:55.404643Z",
+  "interpretation": "This control rechecks the two named test jobs. Other build jobs and full security adjudication are documented in the historical ledger.",
+  "metadata": {
+    "repos/octokit/request.js/actions/jobs/111500830644": "ci/metadata/44f0a8b4faad4a99085a73eb94de925cdbc348036cfe5edc1f77d11cf01e1178.json",
+    "repos/octokit/request.js/actions/jobs/111501057050": "ci/metadata/78f92588798fa60b8c4b3c97d2132f40fd7ef69f835fda82344af4e43ec9090a.json",
+    "repos/octokit/request.js/contents/package.json?ref=3cfc1d02eec143046c9dc325737d0bcffd985200": "ci/metadata/4f116a6f6fe58708909907c701de1b2c066a59171a9a8202d1ea310dce0799a9.json",
+    "repos/octokit/request.js/contents/package.json?ref=3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a": "ci/metadata/26024dc114b725a87a17676f23234b6a817ee90bf93e7131f7c3fd5db90b2bc4.json",
+    "repos/octokit/request.js/git/commits/3cfc1d02eec143046c9dc325737d0bcffd985200": "ci/metadata/4d67c9f4254a2a6f190908156187f7dfe99784603ce23c491a6fef381d1d76d9.json",
+    "repos/octokit/request.js/git/commits/853151d00cabee4fca45bc3bf586b788c3ffe956": "ci/metadata/16011be8159c3f931aaadb589fe45b2453335539441abe4458c02279d061ad33.json"
+  },
+  "pr": "https://github.com/octokit/request.js/pull/842",
+  "purpose": "Historical positive control outside prospective enrollment. Two selected Node 20 test jobs and their corresponding lockfiles.",
+  "sides": {
+    "candidate": {
+      "job": {
+        "archived_log": {
+          "captured_at": "2026-11-23T06:39:53.634953Z",
+          "path": "jobs/111501057050/console.gz",
+          "raw_bytes": 20330,
+          "sha256": "1939fb41f8b2b2deefaf7e400d9c0c1bba7b287cca589f8c230b610778051446",
+          "source": "repos/octokit/request.js/actions/jobs/111501057050/logs",
+          "status": "saved"
+        },
+        "checkout": {
+          "line": 130,
+          "sha": "853151d00cabee4fca45bc3bf586b788c3ffe956"
+        },
+        "checkout_match": "identical_git_tree",
+        "component": ".",
+        "conclusion": "success",
+        "expected_tree": "bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9",
+        "job_name": "test_matrix (20)",
+        "manifest_package": "@octokit/request",
+        "manifest_test_script": "vitest run --coverage",
+        "test_scope": "observed_in_changed_root_package",
+        "test_steps": [
+          {
+            "banner": "> @octokit/request@0.0.0-development test",
+            "banner_line": 180,
+            "command": "npm test --ignore-scripts",
+            "command_line": 175,
+            "directories": [
+              {
+                "line": 184,
+                "path": "."
+              }
+            ],
+            "script": "vitest run --coverage",
+            "summaries": [
+              {
+                "line": 200,
+                "text": "Test Files  6 passed (6)"
+              },
+              {
+                "line": 201,
+                "text": "Tests  100 passed | 2 skipped (102)"
+              }
+            ]
+          }
+        ],
+        "url": "https://github.com/octokit/request.js/actions/runs/37224437714/job/111501057050"
+      },
+      "lockfile": {
+        "archive": "objects/81406f91a51a32c063f35d1f007de9add5ce1445",
+        "blob_url": "https://api.github.com/repos/octokit/request.js/git/blobs/81406f91a51a32c063f35d1f007de9add5ce1445",
+        "bytes": 114552,
+        "git_blob": "81406f91a51a32c063f35d1f007de9add5ce1445",
+        "path": "package-lock.json",
+        "revision": "3cfc1d02eec143046c9dc325737d0bcffd985200",
+        "sha256": "245aa6fa42faf9d7f225a6a2e7630afdc2ea29e3ccc52cdb4598883371383e6b",
+        "source": "https://api.github.com/repos/octokit/request.js/contents/package-lock.json?ref=3cfc1d02eec143046c9dc325737d0bcffd985200",
+        "version_at_node_modules_brace_expansion": "2.1.7"
+      }
+    },
+    "parent": {
+      "job": {
+        "archived_log": {
+          "captured_at": "2026-11-23T06:39:47.234930Z",
+          "path": "jobs/111500830644/console.gz",
+          "raw_bytes": 19742,
+          "sha256": "d881d6922ce9325ffa79900afd30478a359319e3f80b277302782fb13e793278",
+          "source": "repos/octokit/request.js/actions/jobs/111500830644/logs",
+          "status": "saved"
+        },
+        "checkout": {
+          "line": 118,
+          "sha": "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a"
+        },
+        "checkout_match": "exact",
+        "component": ".",
+        "conclusion": "success",
+        "expected_tree": null,
+        "job_name": "test_matrix (20)",
+        "manifest_package": "@octokit/request",
+        "manifest_test_script": "vitest run --coverage",
+        "test_scope": "observed_in_changed_root_package",
+        "test_steps": [
+          {
+            "banner": "> @octokit/request@0.0.0-development test",
+            "banner_line": 168,
+            "command": "npm test --ignore-scripts",
+            "command_line": 163,
+            "directories": [
+              {
+                "line": 172,
+                "path": "."
+              }
+            ],
+            "script": "vitest run --coverage",
+            "summaries": [
+              {
+                "line": 190,
+                "text": "Test Files  6 passed (6)"
+              },
+              {
+                "line": 191,
+                "text": "Tests  100 passed | 2 skipped (102)"
+              }
+            ]
+          }
+        ],
+        "url": "https://github.com/octokit/request.js/actions/runs/37224359161/job/111500830644"
+      },
+      "lockfile": {
+        "archive": "objects/cf4a37ed57df01ac44203332f82e52d2d4e38a21",
+        "blob_url": "https://api.github.com/repos/octokit/request.js/git/blobs/cf4a37ed57df01ac44203332f82e52d2d4e38a21",
+        "bytes": 114552,
+        "git_blob": "cf4a37ed57df01ac44203332f82e52d2d4e38a21",
+        "path": "package-lock.json",
+        "revision": "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+        "sha256": "c92b724512ddb35b7a0f73bcebe5a42495aef47d1b36b82a6ea1458f1f8d980d",
+        "source": "https://api.github.com/repos/octokit/request.js/contents/package-lock.json?ref=3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+        "version_at_node_modules_brace_expansion": "2.1.4"
+      }
+    }
+  },
+  "source_ledger": "data/followup/outcomes.csv",
+  "source_rank": "11",
+  "started_at": "2026-11-23T06:39:41.535286Z"
+}

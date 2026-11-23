@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/setup-dotnet/62573f4b60b156cb305166dcca336c2a9574d6ea/.github/workflows/basic-validation.yml",
+  "collected_at": "2026-11-22T18:03:00.344161Z",
+  "http_status": 200,
+  "sha256": "48f99861fbd0fa6edaad506dfaf541c9b07acbb5f91d58a8a5519dfc0788f524",
+  "size_bytes": 362,
+  "server_date": "Sun, 22 Nov 2026 18:03:00 GMT",
+  "etag": "\"adef4ddac2affeec24efd848b10519d22e444c3e06cd841bde8c19d8b5f304dc\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

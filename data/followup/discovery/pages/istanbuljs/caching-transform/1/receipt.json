@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "istanbuljs/caching-transform",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "223c18371d2ad4a9a2208f5b5a377e2713b641b176a7ddf556e71e14bc5d5699",
+  "retrieved_at": "2026-11-22T18:42:02.416158Z"
+}

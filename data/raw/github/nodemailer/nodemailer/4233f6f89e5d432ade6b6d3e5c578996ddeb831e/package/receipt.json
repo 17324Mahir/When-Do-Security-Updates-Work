@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/nodemailer/nodemailer/4233f6f89e5d432ade6b6d3e5c578996ddeb831e/package.json",
+  "collected_at": "2026-11-22T16:02:51.941189Z",
+  "http_status": 200,
+  "sha256": "711319009492d76e30f8836791e0dfc6b0c0451b4d194a8e3e373ae5e409dcff",
+  "size_bytes": 1329,
+  "server_date": "Sun, 22 Nov 2026 16:02:52 GMT",
+  "etag": "\"d5de2a791770bfc2711fc353e9243c34d463423f24510e559cf98b82d78ca380\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

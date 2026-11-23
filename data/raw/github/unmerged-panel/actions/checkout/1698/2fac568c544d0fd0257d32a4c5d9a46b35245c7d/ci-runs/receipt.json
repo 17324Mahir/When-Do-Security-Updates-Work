@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/actions/checkout/actions/runs?head_sha=2fac568c544d0fd0257d32a4c5d9a46b35245c7d&per_page=100",
+  "collected_at": "2026-11-22T16:07:45.622668Z",
+  "http_status": 200,
+  "sha256": "a2790a384d7d281e7395679000c35d27768d89dbd7052f725b8f4688beb59915",
+  "size_bytes": 36,
+  "server_date": "Sun, 22 Nov 2026 16:07:45 GMT",
+  "etag": "W/\"244cefb030b26bf2237b8eeb98ba853275b1a6c190a85a76dda72545f12ec114\"",
+  "rate_limit_remaining": "27",
+  "rate_limit_reset": "1795367111",
+  "retry_after": null
+}

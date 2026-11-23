@@ -1,0 +1,128 @@
+{
+  "repo": "octokit/rest.js",
+  "pr": 650,
+  "created_at": "2026-10-04T18:37:18Z",
+  "title": "build(deps-dev): Bump @babel/core from 7.25.2 to 7.29.7 in /docs",
+  "base_sha": "351ee1dc7d6fe1f65ddf2c1f82b79fb9df9cd7c5",
+  "candidate_sha": "bbbe60ee9288c1eb181961bf971ad58961a7f653",
+  "lockfiles": [
+    {
+      "path": "docs/package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "@babel/core": {
+          "before": [
+            {
+              "version": "7.25.2",
+              "slot": "node_modules/@babel/core",
+              "path": [
+                "octokit-rest.js-docs",
+                "gatsby@5.16.1",
+                "@babel/core@7.25.2"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-4x5r-pxfx-6jf8"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@babel/core": "7.29.7"
+          }
+        },
+        "@babel/helpers": {
+          "before": [
+            {
+              "version": "7.25.0",
+              "slot": "node_modules/@babel/helpers",
+              "path": [
+                "octokit-rest.js-docs",
+                "gatsby@5.16.1",
+                "@babel/core@7.25.2",
+                "@babel/helpers@7.25.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-968p-4wvh-cqc8"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@babel/helpers": "7.29.7"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "@ampproject/remapping",
+        "@babel/code-frame",
+        "@babel/compat-data",
+        "@babel/core",
+        "@babel/generator",
+        "@babel/helper-compilation-targets",
+        "@babel/helper-globals",
+        "@babel/helper-module-imports",
+        "@babel/helper-module-transforms",
+        "@babel/helper-string-parser",
+        "@babel/helper-validator-identifier",
+        "@babel/helper-validator-option",
+        "@babel/helpers",
+        "@babel/parser",
+        "@babel/template",
+        "@babel/traverse",
+        "@babel/types",
+        "@jridgewell/remapping"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37225059458,
+      "name": "npm_and_yarn in /docs for @babel/core - Update #1607999771",
+      "url": "https://github.com/octokit/rest.js/actions/runs/37225059458/job/111502903574",
+      "definition": {
+        "created": [
+          "updater | 2026/10/04 18:37:10 INFO <job_1607999771> Submitting @babel/core pull request for creation",
+          "| created | @babel/core ( from 7.25.2 to 7.29.7 ) |"
+        ],
+        "dependencies": [
+          "@babel/core"
+        ],
+        "full_sha256": "84fcba3164323a7318a8e3e169cdabfc5aafd1c2654504a7209d09641c6abf19",
+        "job": 111502903574,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 8.0.0-alpha.0 < 8.0.0-rc.5",
+              "<= 7.29.0"
+            ],
+            "dependency-name": "@babel/core",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/docs"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/rest.js"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "@babel/core"
+  ],
+  "intent": ""
+}

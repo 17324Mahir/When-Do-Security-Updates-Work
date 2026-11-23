@@ -1,0 +1,75 @@
+{
+  "data": {
+    "repo": "eslint/eslint",
+    "pr": 21476,
+    "pr_url": "https://github.com/eslint/eslint/pull/21476",
+    "title": "fix: update dependency minimatch to v11 [security] - autoclosed",
+    "head_sha": "26b1a003ea8ba614e92ba54f7546dc5f300a9ba9",
+    "merged": false,
+    "merge_sha": "e9cbd3c27bb14fd5c7b8c0d8964752447dda6de4",
+    "state": "closed",
+    "files": [
+      "package.json"
+    ],
+    "changed_files": 1,
+    "runs": [
+      {
+        "id": 42264750984,
+        "name": "CI",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/eslint/eslint/actions/runs/42264750984",
+        "head_sha": "26b1a003ea8ba614e92ba54f7546dc5f300a9ba9"
+      },
+      {
+        "id": 42264750114,
+        "name": "CodeQL",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/eslint/eslint/actions/runs/42264750114",
+        "head_sha": "26b1a003ea8ba614e92ba54f7546dc5f300a9ba9"
+      },
+      {
+        "id": 42264750178,
+        "name": "Types Integration CI",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/eslint/eslint/actions/runs/42264750178",
+        "head_sha": "26b1a003ea8ba614e92ba54f7546dc5f300a9ba9"
+      },
+      {
+        "id": 42264750045,
+        "name": "Pull Request Labeler",
+        "event": "pull_request_target",
+        "conclusion": "success",
+        "html_url": "https://github.com/eslint/eslint/actions/runs/42264750045",
+        "head_sha": "26b1a003ea8ba614e92ba54f7546dc5f300a9ba9"
+      },
+      {
+        "id": 42264750173,
+        "name": "Test Ecosystem Plugins",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/eslint/eslint/actions/runs/42264750173",
+        "head_sha": "26b1a003ea8ba614e92ba54f7546dc5f300a9ba9"
+      }
+    ],
+    "run_count": 5
+  },
+  "projection_sha256": "dffea700b80311bd0a022765eaa9e551c87b14cc448a2fb4be55b7312e9301ae",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/eslint/eslint/pulls/21476",
+      "sha256": "052bc63f7b99b2393fa33123d52011297de1ed3883cd9fccf4ef61ddef5b92ad"
+    },
+    {
+      "url": "https://api.github.com/repos/eslint/eslint/pulls/21476/files?per_page=100",
+      "sha256": "6db9ae75f764cb891d9d8820779ca029332ed8292fb180271a929138b5a680f4"
+    },
+    {
+      "url": "https://api.github.com/repos/eslint/eslint/actions/runs?head_sha=26b1a003ea8ba614e92ba54f7546dc5f300a9ba9&per_page=100",
+      "sha256": "5b38f68835f6926fd26dafac033702a97e022a3df209d6268ea3e06e9d5840b7"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:07.161614Z"
+}

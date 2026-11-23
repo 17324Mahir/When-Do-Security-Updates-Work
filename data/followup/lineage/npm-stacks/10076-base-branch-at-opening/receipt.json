@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/repos/npm/cli/commits?sha=release%2Fv11&until=2026-10-05T09%3A45%3A14Z&per_page=1",
+  "retrieved_at": "2026-11-22T18:45:27.483585Z",
+  "bytes": 3335,
+  "sha256": "40ba1a8f28ed1756b5ad385bc6c65a2ea3502cbb2295301fef14e0cf6fe95adc"
+}

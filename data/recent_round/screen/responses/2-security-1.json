@@ -1,0 +1,89 @@
+{
+  "url": "https://api.github.com/search/issues?q=security+in%3Atitle+is%3Apr+created%3A2026-08-24..2026-11-22+repo%3Aactions%2Fcache+repo%3Aactions%2Fsetup-python+repo%3Anode-red%2Fnode-red+repo%3Alouislam%2Fuptime-kuma+repo%3Ahomebridge%2Fhomebridge-config-ui-x&sort=created&order=asc&per_page=100&page=1",
+  "captured_at": "2026-11-22T17:16:48.663479Z",
+  "response_sha256": "eb7ca99dbe216e155afa83cac37ad6c6e519d4d20c434e902578e22af9acfd02",
+  "projection_sha256": "0b7ee250e3d4fcb885b31cb53b6b30059bf752e732b36e75640b55007e902053",
+  "data": {
+    "total_count": 7,
+    "incomplete_results": false,
+    "items": [
+      {
+        "id": 5274672200,
+        "title": "security: upgrade jsonata to 2.2.1 (CVE-2026-77415)",
+        "html_url": "https://github.com/louislam/uptime-kuma/pull/7781",
+        "repository_url": "https://api.github.com/repos/louislam/uptime-kuma",
+        "number": 7781,
+        "state": "closed",
+        "created_at": "2026-08-28T04:20:44Z",
+        "updated_at": "2026-08-28T04:20:55Z",
+        "closed_at": "2026-08-28T04:20:55Z"
+      },
+      {
+        "id": 5856960510,
+        "title": "ci: add npmscan dependency security check",
+        "html_url": "https://github.com/louislam/uptime-kuma/pull/7973",
+        "repository_url": "https://api.github.com/repos/louislam/uptime-kuma",
+        "number": 7973,
+        "state": "closed",
+        "created_at": "2026-10-14T22:49:26Z",
+        "updated_at": "2026-10-14T22:49:52Z",
+        "closed_at": "2026-10-14T22:49:36Z"
+      },
+      {
+        "id": 5992815635,
+        "title": "ci(security): fix workflows",
+        "html_url": "https://github.com/louislam/uptime-kuma/pull/8014",
+        "repository_url": "https://api.github.com/repos/louislam/uptime-kuma",
+        "number": 8014,
+        "state": "closed",
+        "created_at": "2026-10-23T06:04:26Z",
+        "updated_at": "2026-10-23T06:29:57Z",
+        "closed_at": "2026-10-23T06:29:53Z"
+      },
+      {
+        "id": 6047658606,
+        "title": "fix(security): patch dependencies and rebuild action bundles",
+        "html_url": "https://github.com/actions/cache/pull/1804",
+        "repository_url": "https://api.github.com/repos/actions/cache",
+        "number": 1804,
+        "state": "open",
+        "created_at": "2026-10-26T20:32:15Z",
+        "updated_at": "2026-11-02T23:14:01Z",
+        "closed_at": null
+      },
+      {
+        "id": 6047672143,
+        "title": "fix(security): patch dependencies and rebuild action bundles",
+        "html_url": "https://github.com/actions/setup-python/pull/1381",
+        "repository_url": "https://api.github.com/repos/actions/setup-python",
+        "number": 1381,
+        "state": "open",
+        "created_at": "2026-10-26T20:33:11Z",
+        "updated_at": "2026-10-30T15:57:05Z",
+        "closed_at": null
+      },
+      {
+        "id": 6326764410,
+        "title": "chore: Revise security reporting guidelines",
+        "html_url": "https://github.com/louislam/uptime-kuma/pull/8152",
+        "repository_url": "https://api.github.com/repos/louislam/uptime-kuma",
+        "number": 8152,
+        "state": "closed",
+        "created_at": "2026-11-11T10:46:13Z",
+        "updated_at": "2026-11-11T10:51:12Z",
+        "closed_at": "2026-11-11T10:51:10Z"
+      },
+      {
+        "id": 6329851441,
+        "title": "chore(docker): apply Debian security updates in the release stage",
+        "html_url": "https://github.com/louislam/uptime-kuma/pull/8153",
+        "repository_url": "https://api.github.com/repos/louislam/uptime-kuma",
+        "number": 8153,
+        "state": "closed",
+        "created_at": "2026-11-11T13:49:17Z",
+        "updated_at": "2026-11-16T04:24:54Z",
+        "closed_at": "2026-11-16T04:22:11Z"
+      }
+    ]
+  }
+}

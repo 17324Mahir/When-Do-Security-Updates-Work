@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/hakimel/reveal.js/5ee1f729bd67e71a53057d29cb56762db8025426/package-lock.json",
+  "collected_at": "2026-11-22T16:02:34.020754Z",
+  "http_status": 200,
+  "sha256": "c998b98fbc6f83ee3006216e3d66e722a77fc702a732f37bc45b4f41ac12b485",
+  "size_bytes": 401105,
+  "server_date": "Sun, 22 Nov 2026 16:02:34 GMT",
+  "etag": "\"7530b315a93cf3a9f05dfd32c94a2ca582efde199f84458b619296793b784eea\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/mozilla/pdf.js/actions/runs?head_sha=d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e&per_page=100",
+  "collected_at": "2026-11-22T17:17:50.247290Z",
+  "http_status": 200,
+  "sha256": "690e98b0620d27d2af32028ab47f1639a0e8895dfd61e8939bc64de8b7042069",
+  "size_bytes": 311108,
+  "server_date": "Sun, 22 Nov 2026 17:17:47 GMT",
+  "etag": "W/\"ba01ecf56a640d2dca7220b7a3dad71db484aba66414dedb4052cbe9ade4ed93\"",
+  "rate_limit_remaining": "31",
+  "rate_limit_reset": "1795371339",
+  "retry_after": null
+}

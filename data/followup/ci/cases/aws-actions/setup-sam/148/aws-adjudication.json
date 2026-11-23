@@ -1,0 +1,79 @@
+{
+  "rank": 29,
+  "repo": "aws-actions/setup-sam",
+  "pr": "148",
+  "decision": "UNKNOWN",
+  "reason": "Candidate Jest failed to load @actions/http-client before executing tests. Both passing control jobs have expired logs, no step records and no check summary; affected busboy 2.1.1 also remained.",
+  "details": {
+    "parent_jobs": [
+      {
+        "id": 74006025986,
+        "name": "npm test",
+        "head_sha": "89ddb14d60e682855e3fea4be85b3c56485de310",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25237272685,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006025986",
+        "steps": []
+      },
+      {
+        "id": 73429422178,
+        "name": "npm test",
+        "head_sha": "ca81bd90d6d0c85cd900dccdc4f130559a047676",
+        "workflow": "Tests",
+        "workflow_id": 6840373,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 25026444826,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/setup-sam/actions/runs/25026444826/job/73429422178",
+        "steps": []
+      }
+    ],
+    "candidate": {
+      "id": 114142286494,
+      "status": 200,
+      "url": "https://github.com/aws-actions/setup-sam/actions/runs/38027812413/job/114142286494",
+      "expected_tree": "20f05113856d82d635a91619dca349205a2933c3",
+      "checkout": [
+        "be43e8fde33be6b56418898c3dbd39427f3ba5df"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm test",
+        "> setup-sam@0.1.0 test",
+        "> jest && eslint . && prettier --check ."
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 24",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 444 packages, and audited 445 packages in 5s",
+        "Test Suites: 1 failed, 1 total",
+        "Tests:       0 total"
+      ],
+      "diagnostics": [
+        "Cannot find module '@actions/http-client' from 'test/setup.test.js'",
+        "##[error]Process completed with exit code 1."
+      ],
+      "checkout_trees": {
+        "be43e8fde33be6b56418898c3dbd39427f3ba5df": "20f05113856d82d635a91619dca349205a2933c3"
+      },
+      "tree_match": true,
+      "raw_sha256": "caef2bee3afe9dda4301c3f58c8c3e935adf96dd6323818c65749dfcc6bc01b1"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/orgs/fastify/repos?type=public&sort=full_name&direction=asc&per_page=100&page=2",
+  "retrieved_at": "2026-11-22T18:40:27.095650Z",
+  "bytes": 217087,
+  "sha256": "a5443e9a26fa829064972da8b23d838aa1600766f9ea9c3c42a5bd9979c2374d"
+}

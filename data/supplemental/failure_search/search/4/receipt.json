@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Aaxios%2Faxios+repo%3Aactions%2Fcache+repo%3Aactions%2Fsetup-python+repo%3Anode-red%2Fnode-red+is%3Apr+is%3Aunmerged+is%3Aclosed+status%3Afailure+author%3Aapp%2Fdependabot+closed%3A2025-01-01..2026-11-22&per_page=100&sort=updated&order=desc",
+  "collected_at": "2026-11-22T16:06:59.972660Z",
+  "http_status": 200,
+  "sha256": "f1654bcaf98324a3a563a501665f0f6a00a8213e167d588c63c2d17ec10aed47",
+  "size_bytes": 1361666,
+  "server_date": "Sun, 22 Nov 2026 16:06:58 GMT",
+  "etag": null,
+  "rate_limit_remaining": "4",
+  "rate_limit_reset": "1795363628",
+  "retry_after": null
+}

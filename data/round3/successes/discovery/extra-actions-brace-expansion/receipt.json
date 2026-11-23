@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Adependabot%2Ffetch-metadata+repo%3AAzure%2Flogin+repo%3Atauri-apps%2Ftauri-action+repo%3Agoogle-github-actions%2Fauth+repo%3Adanny-avila%2FLibreChat+is%3Apr+is%3Amerged+merged%3A2026-08-24..2026-11-22+%22brace-expansion%22+in%3Atitle&per_page=75",
+  "retrieved_at": "2026-11-22T18:05:26.784240Z",
+  "bytes": 21209,
+  "sha256": "10f5e0d8e94cc3daf4edbec92e8205009a07b82a6bb31c8747583b325d073e23"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/orgs/webpack-contrib/repos?type=public&sort=full_name&direction=asc&per_page=100&page=1",
+  "retrieved_at": "2026-11-22T18:40:28.223480Z",
+  "bytes": 359302,
+  "sha256": "e70728ba4ffce989abb18896fff52c5efa7e0005ef94de64d2a37eddd1255d4c"
+}

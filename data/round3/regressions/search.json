@@ -1,0 +1,672 @@
+[
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 status:failure \"Bump minimatch\" in:title",
+    "cap": 32,
+    "results": [
+      {
+        "url": "https://github.com/ATG-Anubis/notes-pbv/pull/148",
+        "title": "Bump minimatch and rimraf"
+      },
+      {
+        "url": "https://github.com/d3ward/b2ntp/pull/80",
+        "title": "Bump minimatch and glob"
+      },
+      {
+        "url": "https://github.com/lynckia/licode/pull/2068",
+        "title": "Bump minimatch and mocha"
+      },
+      {
+        "url": "https://github.com/magnusfroste/siliconsoap/pull/6",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/beezelbutt94/Debate-UI-Gemini/pull/156",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/karafra/ai-art/pull/56",
+        "title": "⬆️ Bump minimatch"
+      },
+      {
+        "url": "https://github.com/MBTQ-dev/pinksync_estimator/pull/24",
+        "title": "Bump minimatch, glob and sucrase"
+      },
+      {
+        "url": "https://github.com/Opitien/aidera-landing-page/pull/2",
+        "title": "Bump minimatch and sucrase"
+      },
+      {
+        "url": "https://github.com/stadionHQ/pubhub-contentful-user-guide/pull/8",
+        "title": "Bump minimatch and sucrase"
+      },
+      {
+        "url": "https://github.com/faber-codicis/babytime/pull/2",
+        "title": "Bump minimatch, eslint and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/Suriname-SOC/Suriname-SOC.github.io/pull/7",
+        "title": "Bump minimatch and html-validate"
+      },
+      {
+        "url": "https://github.com/G1TS23/Limber-Campaigns/pull/35",
+        "title": "Bump minimatch and @angular/cli"
+      },
+      {
+        "url": "https://github.com/elliot09alderson/coursey-backend/pull/2",
+        "title": "Bump minimatch and bcrypt"
+      },
+      {
+        "url": "https://github.com/adobecom/milo-pink/pull/24",
+        "title": "Bump minimatch"
+      },
+      {
+        "url": "https://github.com/ddelacruzs/angular-02-bases/pull/2",
+        "title": "Bump minimatch and @angular/cli"
+      },
+      {
+        "url": "https://github.com/LUSKTECH/lusk.co/pull/148",
+        "title": "chore(deps): bump minimatch and eslint"
+      },
+      {
+        "url": "https://github.com/BeOmniscient/karcin-automotive/pull/6",
+        "title": "Bump minimatch and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/Eramirez06/dev-exercise-list-app/pull/5",
+        "title": "Bump minimatch and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/wecode-digital/siteCentric/pull/5",
+        "title": "Bump minimatch and @typescript-eslint/parser"
+      },
+      {
+        "url": "https://github.com/flipova/flipova.github.io/pull/26",
+        "title": "chore(deps): bump minimatch and eslint"
+      },
+      {
+        "url": "https://github.com/kayzen-lyon/sentinel-kayzen/pull/23",
+        "title": "chore(deps): Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/xingexu/cybershieldfblc25/pull/9",
+        "title": "Bump minimatch and sucrase in /frontend"
+      },
+      {
+        "url": "https://github.com/johnconstant99-dev/titlebridge-platform/pull/34",
+        "title": "build(deps): bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/Nyaenya-Devine/devine-nyaenya-portfolio/pull/47",
+        "title": "chore(deps): bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/siddak1234/snoopy/pull/89",
+        "title": "build(deps): bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/Oki022/tursyabg/pull/10",
+        "title": "Bump minimatch and rimraf in /mobile"
+      },
+      {
+        "url": "https://github.com/rfefelipe1/cecistudy/pull/75",
+        "title": "chore(deps): bump minimatch and rimraf"
+      },
+      {
+        "url": "https://github.com/bcoffron/disney-wait-times/pull/150",
+        "title": "build(deps): bump minimatch and rimraf"
+      },
+      {
+        "url": "https://github.com/ematobi1/velocityHub-CRM/pull/9",
+        "title": "Bump minimatch and sucrase in /frontend"
+      },
+      {
+        "url": "https://github.com/shrikrishna-lab/noska/pull/137",
+        "title": "chore(deps): bump minimatch and @sentry/vite-plugin"
+      },
+      {
+        "url": "https://github.com/Milamoo12340/AhkScriptFinder/pull/5",
+        "title": "Bump minimatch, sucrase and drizzle-kit"
+      },
+      {
+        "url": "https://github.com/executiveusa/vallarta-voyage-explorer/pull/75",
+        "title": "chore(deps): Bump minimatch, sucrase and typescript-eslint"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 status:failure \"minimatch\" \"[security]\" in:title",
+    "cap": 32,
+    "results": [
+      {
+        "url": "https://github.com/hmcts/expressjs-template/pull/1182",
+        "title": "Update dependency minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/hmcts/pre-portal/pull/1523",
+        "title": "Update dependency minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/tsamaya/opencage-api-client/pull/772",
+        "title": "Update dependency typedoc>minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/balena-io-modules/etcher-sdk/pull/381",
+        "title": "Update dependency minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/hmcts/et-ccd-callbacks/pull/3577",
+        "title": "Update dependency minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/ampproject/amphtml/pull/40574",
+        "title": "📦 Update dependency minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/ministryofjustice/hmpps-accredited-programmes-ui/pull/1156",
+        "title": "Fix security vulnerability CVE-2026-118764 - minimatch DoS"
+      },
+      {
+        "url": "https://github.com/langwatch/langwatch/pull/9223",
+        "title": "fix(security): fix 2 CVEs (minimatch, glob)"
+      },
+      {
+        "url": "https://github.com/agrivacombd/agriva/pull/204",
+        "title": "Fix minimatch security advisory in ESLint dependencies"
+      },
+      {
+        "url": "https://github.com/clerk/javascript/pull/10721",
+        "title": "chore(ui): Update dependency minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/https-quantumblockchainai-atlassian-net/backstage/pull/12502",
+        "title": "Update dependency minimatch to v9 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/Blazity/enterprise-commerce/pull/140",
+        "title": "chore(deps): update dependency minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/grafana/grafana-github-actions/pull/341",
+        "title": "fix(security/high/gha-otel-export): update dependency minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/voxel51/fiftyone/pull/8745",
+        "title": "chore(deps): update dependency minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/Silvrbckw/turbo-space-dollop/pull/22",
+        "title": "Update dependency minimatch to v5 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/prowler-cloud/prowler/pull/13313",
+        "title": "chore(ui): update dependency minimatch@>=10 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/prowler-cloud/prowler/pull/13311",
+        "title": "chore(ui): update dependency minimatch@<4 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/tessOu56/nx-playground/pull/93",
+        "title": "chore(deps): update dependency minimatch@9 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/tessOu56/nx-playground/pull/92",
+        "title": "chore(deps): update dependency minimatch@6 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/tessOu56/nx-playground/pull/91",
+        "title": "chore(deps): update dependency minimatch@5 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/tessOu56/nx-playground/pull/90",
+        "title": "chore(deps): update dependency minimatch@3 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/opencrvs/opencrvs-core/pull/14307",
+        "title": "chore(deps): update dependency nx>minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/opendatahub-io/data-science-pipelines/pull/488",
+        "title": "chore(deps): update dependency minimatch to v3.1.4 [security]"
+      },
+      {
+        "url": "https://github.com/prowler-cloud/prowler/pull/13312",
+        "title": "chore(ui): update dependency minimatch@>=9 <10 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/opencrvs/opencrvs-core/pull/14304",
+        "title": "chore(deps): update dependency lerna>minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/CodeDredd/pinia-orm/pull/2077",
+        "title": "chore(deps): update overrides minimatch@3 to >=3.1.5 [security]"
+      },
+      {
+        "url": "https://github.com/opencrvs/opencrvs-core/pull/14302",
+        "title": "chore(deps): update dependency @nx/devkit>minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/opencrvs/opencrvs-core/pull/14301",
+        "title": "chore(deps): update dependency @lerna/create>minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/kleros/kleros-v2/pull/2581",
+        "title": "chore(deps): update dependency minimatch to v10 [security]"
+      },
+      {
+        "url": "https://github.com/atlowChemi/vite-svg-2-webfont/pull/696",
+        "title": "chore(deps): update dependency minimatch@<3.1.4 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/launchdarkly/ld-vscode/pull/190",
+        "title": "fix: bump transitive minimatch 9.0.3 -> 9.0.7 (security)"
+      },
+      {
+        "url": "https://github.com/blitz-js/blitzjs.com/pull/878",
+        "title": "🚨 [security] Update minimatch 3.0.8 → 11.0.3 (major)"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 status:failure \"glob\" \"[security]\" in:title",
+    "cap": 32,
+    "results": [
+      {
+        "url": "https://github.com/hmcts/expressjs-template/pull/1181",
+        "title": "Update dependency glob to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/canonical/charmhub.io/pull/2457",
+        "title": "Update dependency glob to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/balena-io-modules/etcher-sdk/pull/380",
+        "title": "Update dependency glob to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/X-oss-byte/Turbo-medusa-engine-/pull/174",
+        "title": "Update dependency glob to v10 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/langwatch/langwatch/pull/9223",
+        "title": "fix(security): fix 2 CVEs (minimatch, glob)"
+      },
+      {
+        "url": "https://github.com/grafana/grafana-aio11y-app/pull/112",
+        "title": "fix(security/high/frontend): update dependency glob to v14 [security]"
+      },
+      {
+        "url": "https://github.com/nocodb/nocodb/pull/14985",
+        "title": "chore(renovate): Security update Update dependency glob to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/Cognigy/mock-server-fork/pull/13",
+        "title": "chore(deps): Update dependency glob to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/contentful/experience-builder/pull/1780",
+        "title": "chore(deps): update dependency glob to v14 [security]"
+      },
+      {
+        "url": "https://github.com/hmcts/prl-citizen-frontend/pull/2458",
+        "title": "SEC-FIX: Update dependency glob to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/signalco-io/signalco/pull/7164",
+        "title": "chore(deps): update dependency glob to v14 [security]"
+      },
+      {
+        "url": "https://github.com/HorizonRepublic/zerly/pull/352",
+        "title": "chore(deps): Update dependency glob to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/https-quantumblockchainai-atlassian-net/backstage/pull/12501",
+        "title": "Update dependency glob to v10 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/jestjs/jest/pull/16530",
+        "title": "fix(deps): update dependency glob to v14 [security]"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon-labs/pull/1434",
+        "title": "chore(deps): update dependency glob to v14 [security]"
+      },
+      {
+        "url": "https://github.com/netresearch/postdirekt-autocomplete-monorepo/pull/217",
+        "title": "chore(deps): update dependency glob to v14 [security]"
+      },
+      {
+        "url": "https://github.com/devrsi0n/chirpy/pull/602",
+        "title": "fix(deps): update dependency glob to v10 [security]"
+      },
+      {
+        "url": "https://github.com/gatsbyjs/gatsby/pull/39665",
+        "title": "fix(deps): update dependency glob to v10 [security]"
+      },
+      {
+        "url": "https://github.com/kirodotdev/KiroCrew/pull/34118",
+        "title": "fix(security): do not read a directory-only glob as a program"
+      },
+      {
+        "url": "https://github.com/storm-software/stormstack/pull/42",
+        "title": "chore(deps): update dependency glob to v10.5.0 [security]"
+      },
+      {
+        "url": "https://github.com/nocodb/nocodb/pull/15003",
+        "title": "chore(renovate): Security update Update dependency glob@>=11.0.0 <11.1.0 to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/nocodb/nocodb/pull/15002",
+        "title": "chore(renovate): Security update Update dependency glob@>=10.2.0 <10.5.0 to v14 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/opencrvs/opencrvs-core/pull/14308",
+        "title": "chore(deps): update dependency read-package-json>glob to v14 [security]"
+      },
+      {
+        "url": "https://github.com/AfikApprisk/juiceshop15.3.0/pull/90",
+        "title": "[Snyk] Security upgrade glob from 10.5.0 to 14.0.2"
+      },
+      {
+        "url": "https://github.com/calcom/cal.diy/pull/30481",
+        "title": "fix(deps): bump glob to 14.0.2 in apps/web for security advisories"
+      },
+      {
+        "url": "https://github.com/mtdev2/toolkit/pull/80",
+        "title": "🚨 [security] [packages/glob] Update minimatch 3.0.4 → 11.0.3 (major)"
+      },
+      {
+        "url": "https://github.com/anolilab/unplugin-favicons/pull/624",
+        "title": "fix(deps): update dependency glob@>=11.0.0 <11.1.0 to v13 [security]"
+      },
+      {
+        "url": "https://github.com/archuadze012-commits/gameroom/pull/165",
+        "title": "🛡️ Sentinel: [security improvement] Migrate vercel.json headers to next.config.ts using glob syntax"
+      },
+      {
+        "url": "https://github.com/Arunimanh07/copilot-sdk2/pull/13",
+        "title": "[Snyk] Security upgrade glob from 11.1.0 to 12.0.0"
+      },
+      {
+        "url": "https://github.com/sonatype-vince/juice-shop-wearedevelopers/pull/115",
+        "title": "[Security] Update glob + @types/glob - Agent P"
+      },
+      {
+        "url": "https://github.com/X-oss-byte/renovation-bot/pull/39",
+        "title": "build(deps): update dependency glob to v10.5.0 [security]"
+      },
+      {
+        "url": "https://github.com/browser-use/browser-use/pull/6070",
+        "title": "fix(security): Allowlist glob `*google.com` matches any host ending in the same letters (`evilgoogle.com`)"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"minimatch is not a function\" \"tests\" \"revert\"",
+    "cap": 32,
+    "results": [
+      {
+        "url": "https://github.com/OpenZeppelin/openzeppelin-confidential-contracts/pull/475",
+        "title": "Run restrictions on `transferAndCall` refunds"
+      },
+      {
+        "url": "https://github.com/openwisp/netjsongraph.js/pull/619",
+        "title": "[deps] Bump jest from 30.4.2 to 30.5.2"
+      },
+      {
+        "url": "https://github.com/julienfroidefond/stripstream/pull/104",
+        "title": "docs: document the accepted minimatch Dependabot exception"
+      },
+      {
+        "url": "https://github.com/Sensinum/strapi-plugin-open-mercato/pull/7",
+        "title": "fix(deps): consolidate Dependabot security fixes"
+      },
+      {
+        "url": "https://github.com/lusoris/SnatchArr/pull/951",
+        "title": "fix(web): resolve every minimatch to 11.0.3 for GHSA-g3hv-75wg-m249"
+      },
+      {
+        "url": "https://github.com/Screendead/penchant/pull/90",
+        "title": "Scope the minimatch override; check the index file against lib/'s queries"
+      },
+      {
+        "url": "https://github.com/cpg25ncu/shared-equipment-reservation-and-maintenance-system/pull/120",
+        "title": "fix(deps): override minimatch to 11.x for GHSA-g3hv-75wg-m249"
+      },
+      {
+        "url": "https://github.com/ngx-signal-forms/ngx-signal-forms/pull/779",
+        "title": "chore(agents): pin the Angular CLI MCP server and tune the sandbox"
+      },
+      {
+        "url": "https://github.com/nuxeo/Nuxeo-Satori-UI/pull/586",
+        "title": "fix(ci): drop the minimatch 11 override that killed `nx affected`"
+      },
+      {
+        "url": "https://github.com/YishenTu/claudian/pull/1955",
+        "title": "fix(deps): patch minimatch advisory and enforce npm/Bun lock parity"
+      },
+      {
+        "url": "https://github.com/AardeYamz/v3.yannislam.org/pull/171",
+        "title": "Fix minimatch DoS alert (#80): move unit tests from Karma to Vitest"
+      },
+      {
+        "url": "https://github.com/handsontable/handsontable/pull/14091",
+        "title": "Bump follow-redirects and vite to clear 12 security alerts"
+      },
+      {
+        "url": "https://github.com/Heinvv10/CredaFlow/pull/276",
+        "title": "chore(deps): fix Sentinel r3 minimatch and vitest findings"
+      },
+      {
+        "url": "https://github.com/openwisp/netjsongraph.js/pull/604",
+        "title": "[deps] Bump jest from 30.4.2 to 30.5.0"
+      },
+      {
+        "url": "https://github.com/ERC20s/threadline/pull/142",
+        "title": "Make the browser test suites pass headlessly and run them in CI"
+      },
+      {
+        "url": "https://github.com/terangi19/sky-drop/pull/106",
+        "title": "security: submit-review ignores client-writable purchases.reviewed; purchases update rule split by role"
+      },
+      {
+        "url": "https://github.com/ronbuening/LensVisualizer/pull/953",
+        "title": "Resolve Dependabot alerts and fix broken math rendering"
+      },
+      {
+        "url": "https://github.com/francovp/cabros-bot/pull/1381",
+        "title": "fix(deps): remediate runtime dependency advisories — audit gate green"
+      },
+      {
+        "url": "https://github.com/lightspeedwp/.github/pull/3785",
+        "title": "Stop a stale node_modules killing the markdown pre-commit"
+      },
+      {
+        "url": "https://github.com/nuxeo/Nuxeo-Satori-UI/pull/587",
+        "title": "fix(ci): drop the minimatch 11 override that killed `nx affected`"
+      },
+      {
+        "url": "https://github.com/fedehub93/pictures-writers/pull/88",
+        "title": "chore(deps): apply the in-range updates and drop the unused packages"
+      },
+      {
+        "url": "https://github.com/lucas42/lucos_notes/pull/515",
+        "title": "Bump the minor-and-patch group across 1 directory with 54 updates"
+      },
+      {
+        "url": "https://github.com/sl3ndrr/m8e-calc/pull/90",
+        "title": "fix(deps): minimatch 11.0.3 für GHSA-g3hv-75wg-m249"
+      },
+      {
+        "url": "https://github.com/Compound-Foundation/webb3-frontend/pull/65",
+        "title": "COM-287: Supply through the wrapper with exact approvals and a USDT reset"
+      },
+      {
+        "url": "https://github.com/saulpatinojr/HCW-HybridCloudWorks/pull/1526",
+        "title": "Dependencies: minimatch 11.0.4 in frontend, functions and scripts (GHSA-g3hv-75wg-m249)"
+      },
+      {
+        "url": "https://github.com/elsa-workflows/elsa-core/pull/9119",
+        "title": "feat(studio): show log persistence mode in the workflow instance viewer"
+      },
+      {
+        "url": "https://github.com/mr3826/easymoderator/pull/259",
+        "title": "fix(mobile): remediate dependency audit advisories and harden the audit policy"
+      },
+      {
+        "url": "https://github.com/OKAMca/stack/pull/590",
+        "title": "fix(deps): resolve open Dependabot alerts"
+      },
+      {
+        "url": "https://github.com/lightspeedwp/.github/pull/2893",
+        "title": "chore: bypass labeling checks for PRs #2867, #2866, and #2893 + fix git shallow clone"
+      },
+      {
+        "url": "https://github.com/thomasluizon/orbit-ui-mobile/pull/2296",
+        "title": "chore(deps): bring every orbit-ui-mobile package current"
+      },
+      {
+        "url": "https://github.com/cosyte/fhir/pull/203",
+        "title": "docs(performance): the benchmarks and gates described, both entry points named, and the limits and R4B stated"
+      },
+      {
+        "url": "https://github.com/apmantza/pi-lens/pull/5130",
+        "title": "fix(deps): bump minimatch to 11 (closes #5129)"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"TypeError\" \"coverage\" \"minimatch\" \"CI\" \"security\"",
+    "cap": 32,
+    "results": [
+      {
+        "url": "https://github.com/opencrvs/opencrvs-core/pull/14304",
+        "title": "chore(deps): update dependency lerna>minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/JamesDimonaco/portfolio/pull/14",
+        "title": "chore(deps): weekly security + dependency update (2026-11-09)"
+      },
+      {
+        "url": "https://github.com/JamesDimonaco/trek-together/pull/35",
+        "title": "chore(deps): weekly security + dependency update (2026-11-09)"
+      },
+      {
+        "url": "https://github.com/dennislee928/-next-mdx-DEMO/pull/36",
+        "title": "fix(security): upgrade 18 vulnerable dependencies"
+      },
+      {
+        "url": "https://github.com/JamesDimonaco/timezone-map/pull/23",
+        "title": "chore(deps): weekly security + dependency update (2026-11-09)"
+      },
+      {
+        "url": "https://github.com/microsoft/vscode-cosmosdb/pull/3479",
+        "title": "chore(deps): resolve remaining dependency vulnerabilities"
+      },
+      {
+        "url": "https://github.com/drudge/node-keychain/pull/21",
+        "title": "1.6.0: promise support, security hardening (callbacks unchanged)"
+      },
+      {
+        "url": "https://github.com/jscraik/rSearch/pull/81",
+        "title": "fix(verification): use npm checks and preserve recovered regressions"
+      },
+      {
+        "url": "https://github.com/LOKE/http-kit/pull/14",
+        "title": "[ENG-341] [ENG-332] Patch HTTP wrapper security"
+      },
+      {
+        "url": "https://github.com/dennislee928/BingX_Nuxt_3/pull/17",
+        "title": "fix(security): upgrade 40 vulnerable dependencies"
+      },
+      {
+        "url": "https://github.com/gregoryharper84-ship-it/WOW-Dashboard/pull/2539",
+        "title": "docs(sirt): SHA-bound independent review of Trigger.dev pilot PR #2507 (09347d89 FAIL/STALE · 85c1f686 HOLD)"
+      },
+      {
+        "url": "https://github.com/mastra-ai/mastra/pull/31098",
+        "title": "chore(templates): update vulnerable dependencies"
+      },
+      {
+        "url": "https://github.com/gregoryharper84-ship-it/WOW-Dashboard/pull/2507",
+        "title": "feat(trigger): isolated DEV-only read-only WOW V17 pilot (no production scheduler)"
+      },
+      {
+        "url": "https://github.com/EVENTSible/eventsible-os/pull/51",
+        "title": "HQ installability, Gig Workspace and navigation recovery"
+      },
+      {
+        "url": "https://github.com/777genius/agent-teams-ai/pull/1200",
+        "title": "test(windows): real packaged teammate launch and Stop through product IPC"
+      },
+      {
+        "url": "https://github.com/ansible/ansible-backstage-plugins/pull/757",
+        "title": "chore(deps): update dependency brace-expansion to v5.0.12 [security] (main)"
+      },
+      {
+        "url": "https://github.com/lombard-finance/sdk/pull/107",
+        "title": "fix(deps): patch dependency advisories"
+      },
+      {
+        "url": "https://github.com/revinet/revi.xyz/pull/1003",
+        "title": "CI(deps/npm): Update linters"
+      },
+      {
+        "url": "https://github.com/algorandfoundation/asa-metadata-registry-ts/pull/146",
+        "title": "fix: replace Node crypto and Buffer with browser-safe code"
+      },
+      {
+        "url": "https://github.com/lombard-finance/sdk/pull/111",
+        "title": "chore: clear medium and low dependency advisories"
+      },
+      {
+        "url": "https://github.com/betagouv/mon-aide-cyber/pull/1518",
+        "title": "[RENOVATE] Update dependency minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/HansImmanuel/serfira/pull/23",
+        "title": "feat(t32): Next.js 16 app shell, login and contract lifecycle"
+      },
+      {
+        "url": "https://github.com/FlolabsInnovationsGroup/robocollective/pull/18",
+        "title": "Bump the npm-security-updates group across 1 directory with 12 updates"
+      },
+      {
+        "url": "https://github.com/AudioJones-Dev/audiojones.com/pull/259",
+        "title": "fix(ci): run the dependency audit on every PR, not behind the admin-key gate"
+      },
+      {
+        "url": "https://github.com/kushb2003/mirage_ai/pull/1",
+        "title": "Security fixes from EXL Agentic Scanner (4 findings)"
+      },
+      {
+        "url": "https://github.com/Pocket/pocket-monorepo/pull/1122",
+        "title": "fix(deps): update dependency locutus to v3 [security]"
+      },
+      {
+        "url": "https://github.com/Haseeb-MernStack/socket.io/pull/2",
+        "title": "chore(deps): bump the npm_and_yarn group across 8 directories with 19 updates"
+      },
+      {
+        "url": "https://github.com/SweetSophia/noosphere/pull/373",
+        "title": "fix(security): patch lint-only minimatch glob amplification"
+      },
+      {
+        "url": "https://github.com/mojaloop/auth-service/pull/182",
+        "title": "fix(security): patch 72 vulnerabilities + update deps, orb, docker"
+      },
+      {
+        "url": "https://github.com/Trancendos/megalinter/pull/6",
+        "title": "chore(deps): bump the npm_and_yarn group across 5 directories with 14 updates"
+      },
+      {
+        "url": "https://github.com/bashirii/learning-react-ul/pull/16",
+        "title": "Bump the npm_and_yarn group across 30 directories with 10 updates"
+      },
+      {
+        "url": "https://github.com/POWERFULMOVES/PMOVES-ToKenism-Multi/pull/71",
+        "title": "chore(deps): P0/P1 security remediation — critical tier cleared, 195-alert package wave"
+      }
+    ]
+  }
+]

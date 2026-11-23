@@ -1,0 +1,151 @@
+{
+  "repo": "fastify/fastify-nextjs",
+  "pr": 1229,
+  "created_at": "2026-10-06T01:36:23Z",
+  "title": "chore: Bump next from 13.4.3 to 16.3.8",
+  "base_sha": "9f5d77ce943ab8c4885bab12a5fe97258e9f079a",
+  "candidate_sha": "482603d6408f5fae435884e18ce9444a21a9a12a",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "postcss": {
+          "before": [
+            {
+              "version": "8.4.14",
+              "slot": "node_modules/postcss",
+              "path": [
+                "@fastify/nextjs@11.0.0",
+                "next@13.4.3",
+                "postcss@8.4.14"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6g55-p6wh-862q",
+                "GHSA-7fh5-64p2-3v2j",
+                "GHSA-fxqj-rqcc-2cmp",
+                "GHSA-qx2v-qp2m-jg93",
+                "GHSA-r28c-9q8g-f849"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/postcss": "8.5.23"
+          }
+        },
+        "zod": {
+          "before": [
+            {
+              "version": "3.21.4",
+              "slot": "node_modules/zod",
+              "path": [
+                "@fastify/nextjs@11.0.0",
+                "next@13.4.3",
+                "zod@3.21.4"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-m95q-7qp3-xv42",
+                "GHSA-mrhx-c7xc-m3w5"
+              ]
+            }
+          ],
+          "after": {}
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "@emnapi/runtime",
+        "@img/colour",
+        "@img/sharp-darwin-arm64",
+        "@img/sharp-darwin-x64",
+        "@img/sharp-freebsd-wasm32",
+        "@img/sharp-libvips-darwin-arm64",
+        "@img/sharp-libvips-darwin-x64",
+        "@img/sharp-libvips-linux-arm",
+        "@img/sharp-libvips-linux-arm64",
+        "@img/sharp-libvips-linux-ppc64",
+        "@img/sharp-libvips-linux-riscv64",
+        "@img/sharp-libvips-linux-s390x",
+        "@img/sharp-libvips-linux-x64",
+        "@img/sharp-libvips-linuxmusl-arm64",
+        "@img/sharp-libvips-linuxmusl-x64",
+        "@img/sharp-linux-arm",
+        "@img/sharp-linux-arm64",
+        "@img/sharp-linux-ppc64",
+        "@img/sharp-linux-riscv64",
+        "@img/sharp-linux-s390x",
+        "@img/sharp-linux-x64",
+        "@img/sharp-linuxmusl-arm64",
+        "@img/sharp-linuxmusl-x64",
+        "@img/sharp-wasm32",
+        "@img/sharp-webcontainers-wasm32",
+        "@img/sharp-win32-arm64",
+        "@img/sharp-win32-ia32",
+        "@img/sharp-win32-x64",
+        "@next/env",
+        "@next/swc-darwin-arm64",
+        "@next/swc-darwin-x64",
+        "@next/swc-linux-arm64-gnu",
+        "@next/swc-linux-arm64-musl",
+        "@next/swc-linux-x64-gnu",
+        "@next/swc-linux-x64-musl",
+        "@next/swc-win32-arm64-msvc",
+        "@next/swc-win32-ia32-msvc",
+        "@next/swc-win32-x64-msvc",
+        "@swc/helpers",
+        "baseline-browser-mapping",
+        "busboy",
+        "detect-libc",
+        "next",
+        "picocolors",
+        "postcss",
+        "semver",
+        "sharp",
+        "streamsearch",
+        "styled-jsx",
+        "tslib",
+        "zod"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [
+    "482603d6408f5fae435884e18ce9444a21a9a12a"
+  ],
+  "bot_jobs": [
+    {
+      "run": 37399620060,
+      "name": "npm_and_yarn in /. - Update #1611816622",
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37399620060/job/112063649649",
+      "definition": {
+        "created": [
+          "updater | 2026/10/06 01:33:31 INFO <job_1611816622> Submitting undici pull request for creation",
+          "updater | 2026/10/06 01:36:12 INFO <job_1611816622> Submitting next pull request for creation",
+          "| created | undici ( from 7.29.1 to 8.11.2 ) |",
+          "| created | next ( from 13.4.3 to 16.3.6 )   |"
+        ],
+        "dependencies": null,
+        "full_sha256": "73a926ebea08d0400a605e1b8ea4d35a83e7743e42bb652c894440523f98a1b8",
+        "job": 112063649649,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "fastify/fastify-nextjs"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

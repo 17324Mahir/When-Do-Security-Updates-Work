@@ -1,0 +1,17 @@
+{
+  "source": "GitHub connector fetch_workflow_job_logs; complete decoded text received, original lines selected without editing",
+  "url": "https://api.github.com/repos/mozilla/pdf.js/actions/jobs/126154590410/logs",
+  "http_status": 200,
+  "collected_at": "2026-11-22T17:25:59.300199+00:00",
+  "size_bytes": 350,
+  "sha256": "41a3ece44d031afd19097dd55d1d29ef9472779d78f1ec8cd4121406bd2707a4",
+  "job_id": 126154590410,
+  "full_decoded_utf8_sha256": "82da844cdebffed0f32586fb2f4ead3be2a1e2a9e3e2f165f90668bcae228e07",
+  "full_decoded_utf8_bytes": 41909,
+  "full_line_count": 348,
+  "excerpt_line_numbers": [
+    213,
+    294,
+    341
+  ]
+}

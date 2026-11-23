@@ -1,0 +1,19 @@
+# Controlled evidence review for checkout #1702
+
+Baseline `9839dc14a02ddc6b6995e69eb3ecb98132fc8b6b` and candidate `767e2edda0c5bd968a1eae23fe1764d2cbfc374f` are an immediate parent and its child. GitHub lists two changed files, the root package manifest and its npm lockfile. The scripts and test sources are identical. Changes @typescript-eslint/parser from ^5.45.0 to ^6.21.0. The unchanged @typescript-eslint/eslint-plugin 5.45.0 requires @typescript-eslint/parser ^5.0.0. At the level of installed paths, 5 changed versions, 5 were added and 9 were removed. [Commit and file list](../../../data/raw/github/unmerged-panel/actions/checkout/1702/head/commit.json) · [Baseline lock](../../../data/raw/github/unmerged-panel/actions/checkout/1702/9839dc14a02ddc6b6995e69eb3ecb98132fc8b6b/package-lock/package-lock.json) · [Candidate lock](../../../data/raw/github/unmerged-panel/actions/checkout/1702/767e2edda0c5bd968a1eae23fe1764d2cbfc374f/package-lock/package-lock.json)
+
+The candidate lock still includes semver 6.3.0. The affected 7.3.5 and 7.3.8 installs were replaced with 7.6.0. This records incomplete clearance of GHSA-c2qf-rxjj-qqgw from the npm development tree. [Advisory](https://github.com/advisories/GHSA-c2qf-rxjj-qqgw)
+
+The author of the combined update links this PR as one of five associated with CI build errors. Its individual archived PR checks page lists no jobs. The historical integration outcome remains UNKNOWN. [Combined update](https://github.com/actions/checkout/pull/1703) · [Archived PR checks](../../../data/raw/github/unmerged-panel/actions/checkout/1702/checks/page.html)
+
+## Resolver preflight
+
+With npm peer metadata available offline, the isolated npm 10.2.4 resolver dry run returned ERESOLVE on the exact candidate. The diagnostic identifies the incompatible peer range described above. A dry run exercises resolution without running package installation or project tests. [Command and exit](../../../data/audit/peer_preflight/checkout-1702/20261122T162857207384Z/result.json) · [Diagnostic](../../../data/audit/peer_preflight/checkout-1702/20261122T162857207384Z/output.log)
+
+## Paired resolver adjudication
+
+The baseline resolves. The candidate upgrades @typescript-eslint/parser to 6.21.0 while its installed eslint plugin 5.45.0 requires parser ^5.0.0. Offline npm 10.2.4 reproduced ERESOLVE. The candidate failed a necessary integration gate. Installation, compilation and assertions require separate execution evidence. Individual security intent remains unestablished. The two arms used identical pinned images, npm flags and peer metadata. Both input file hashes and the per-arm log hash are recorded. [Baseline receipt](../../../data/audit/peer_preflight/baseline-9839dc14a02d/20261122T163002154976Z/result.json) · [Baseline output](../../../data/audit/peer_preflight/baseline-9839dc14a02d/20261122T163002154976Z/output.log) · [Candidate receipt](../../../data/audit/peer_preflight/checkout-1702/20261122T163034825637Z/result.json) · [Candidate output](../../../data/audit/peer_preflight/checkout-1702/20261122T163034825637Z/output.log)
+
+## Full-project replay
+
+The exact parent installed and built successfully, then passed all 76 named tests across seven suites. Both candidate installation modes, ordinary npm ci and its lifecycle-disabled retry, stopped at the same peer conflict with ERESOLVE. The full run independently confirms the resolver failure. Candidate build and tests were never reached. [Baseline log](../../../experiments/results/lockfile-replays/checkout-1702/20261122T162939169072Z/baseline.log) · [Candidate log](../../../experiments/results/lockfile-replays/checkout-1702/20261122T162939169072Z/candidate.log) · [Phase results](../../../experiments/results/lockfile-replays/checkout-1702/20261122T162939169072Z/phase_results.json)

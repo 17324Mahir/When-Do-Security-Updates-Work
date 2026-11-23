@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mochajs/mocha/actions/runs/21756237471/job/62767715021",
+  "collected_at": "2026-11-22T16:10:01.589506Z",
+  "http_status": 200,
+  "sha256": "c3a7478c4b374c7b4acdca99394bacf9072ec27110b081a7cc895b1b229b86cc",
+  "size_bytes": 148639,
+  "server_date": "Sun, 22 Nov 2026 16:10:01 GMT",
+  "etag": "W/\"b351677bb595a24ff8377eafd3dd9af2\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/markedjs/marked/tree/05cbf5f0f35cfd9668340a0b24f6d43371a46281/.github/workflows",
+  "collected_at": "2026-11-22T16:02:44.038185Z",
+  "http_status": 200,
+  "sha256": "5290944c2a91de04c89191ecd61bb48838dae5855cf5730b3c792f0bf33b781d",
+  "size_bytes": 688,
+  "server_date": "Sun, 22 Nov 2026 16:02:43 GMT",
+  "etag": "W/\"5290944c2a91de04c89191ecd61bb488\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

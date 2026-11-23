@@ -1,0 +1,38 @@
+{
+  "repo": "aws-actions/amazon-ecr-login",
+  "pr": 1359,
+  "created_at": "2026-10-14T19:14:58Z",
+  "title": "chore(deps): bump @aws-sdk/credential-providers from 3.1146.0 to 3.1149.0",
+  "base_sha": "af7426afbdd3e0777aa7a889f2f55f7ad3ff7a8b",
+  "candidate_sha": "621868632b730d76665d7dab93fa19f575c1ab66",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "@aws-sdk/core",
+        "@aws-sdk/credential-provider-cognito-identity",
+        "@aws-sdk/credential-provider-env",
+        "@aws-sdk/credential-provider-http",
+        "@aws-sdk/credential-provider-ini",
+        "@aws-sdk/credential-provider-login",
+        "@aws-sdk/credential-provider-node",
+        "@aws-sdk/credential-provider-process",
+        "@aws-sdk/credential-provider-sso",
+        "@aws-sdk/credential-provider-web-identity",
+        "@aws-sdk/credential-providers",
+        "@aws-sdk/nested-clients",
+        "@aws-sdk/signature-v4-multi-region",
+        "@aws-sdk/token-providers",
+        "@smithy/core"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

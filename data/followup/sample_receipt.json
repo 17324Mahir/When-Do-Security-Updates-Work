@@ -1,0 +1,11 @@
+{
+  "locked_at_utc": "2026-11-22T18:48:04.427542Z",
+  "protocol_sha256": "1d0cdafffcee5298457878cac47858ae0fd54eaeedd1299800ef2bdf0d8102fc",
+  "population_sha256": "1bd03c1097644c2e3dfee3bae03ece988627700fc62c5e2a56abc207c878259a",
+  "sample_sha256": "6920b76f6dd7f8e5ecbabd51cf1d075f50df03376c7fd51b4869f10eb15c5e80",
+  "screened_prefix_sha256": "4e828d6ef3651a8970c7a28869af2b9da61337c8a3ac24dbeada0bdbf0fba2d0",
+  "population": 968,
+  "screened_prefix": 194,
+  "eligible": 30,
+  "last_opening": "2026-10-11T16:58:48Z"
+}

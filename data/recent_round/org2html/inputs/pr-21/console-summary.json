@@ -1,0 +1,148 @@
+[
+  {
+    "role": "Production build",
+    "job": 117676497266,
+    "url": "https://github.com/Kyonax/org2html/actions/runs/39127799611/job/117676497266",
+    "checkout": "0abebb9b7476f48dc3e89818fb34b18a31c870f7",
+    "steps": [
+      [
+        "Set up job",
+        "success"
+      ],
+      [
+        "Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Run actions/setup-node@v4",
+        "success"
+      ],
+      [
+        "Run npm ci",
+        "failure"
+      ],
+      [
+        "Type-check",
+        "skipped"
+      ],
+      [
+        "Run npm run build",
+        "skipped"
+      ],
+      [
+        "Upload dist artifact",
+        "skipped"
+      ],
+      [
+        "Post Run actions/setup-node@v4",
+        "skipped"
+      ],
+      [
+        "Post Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Complete job",
+        "success"
+      ]
+    ],
+    "log_lines": [
+      "npm error Missing: esbuild@0.28.2 from lock file",
+      "npm error Missing: @esbuild/aix-ppc64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/android-arm@0.28.2 from lock file",
+      "npm error Missing: @esbuild/android-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/android-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/darwin-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/darwin-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/freebsd-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/freebsd-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-arm@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-ia32@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-loong64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-mips64el@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-ppc64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-riscv64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-s390x@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/netbsd-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/netbsd-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/openbsd-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/openbsd-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/openharmony-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/sunos-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/win32-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/win32-ia32@0.28.2 from lock file",
+      "npm error Missing: @esbuild/win32-x64@0.28.2 from lock file"
+    ]
+  },
+  {
+    "role": "Vitest",
+    "job": 117676497567,
+    "url": "https://github.com/Kyonax/org2html/actions/runs/39127799611/job/117676497567",
+    "checkout": "0abebb9b7476f48dc3e89818fb34b18a31c870f7",
+    "steps": [
+      [
+        "Set up job",
+        "success"
+      ],
+      [
+        "Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Run actions/setup-node@v4",
+        "success"
+      ],
+      [
+        "Run npm ci",
+        "failure"
+      ],
+      [
+        "Run npm test",
+        "skipped"
+      ],
+      [
+        "Post Run actions/setup-node@v4",
+        "skipped"
+      ],
+      [
+        "Post Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Complete job",
+        "success"
+      ]
+    ],
+    "log_lines": [
+      "npm error Missing: esbuild@0.28.2 from lock file",
+      "npm error Missing: @esbuild/aix-ppc64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/android-arm@0.28.2 from lock file",
+      "npm error Missing: @esbuild/android-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/android-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/darwin-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/darwin-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/freebsd-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/freebsd-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-arm@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-ia32@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-loong64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-mips64el@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-ppc64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-riscv64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-s390x@0.28.2 from lock file",
+      "npm error Missing: @esbuild/linux-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/netbsd-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/netbsd-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/openbsd-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/openbsd-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/openharmony-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/sunos-x64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/win32-arm64@0.28.2 from lock file",
+      "npm error Missing: @esbuild/win32-ia32@0.28.2 from lock file",
+      "npm error Missing: @esbuild/win32-x64@0.28.2 from lock file"
+    ]
+  }
+]

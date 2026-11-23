@@ -1,0 +1,266 @@
+{
+  "test_matrix (20)": {
+    "baseline": {
+      "id": 111501461886,
+      "status": 200,
+      "url": "https://github.com/octokit/core.js/actions/runs/37224572859/job/111501461886",
+      "expected_tree": "b4b17ac2389ed350d8f5b65cf2b839fc111374d4",
+      "checkout": [
+        "758e6faaac0cd800221010797cd3594f9e0f83df"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm test --ignore-scripts",
+        "> @octokit/core@0.0.0-development test",
+        "> vitest --coverage"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 193 packages, and audited 194 packages in 3s",
+        "Test Files  12 passed (12)",
+        "Tests  63 passed (63)",
+        "Duration  1.80s (transform 212ms, setup 0ms, import 1.32s, tests 1.41s, environment 2ms)"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "758e6faaac0cd800221010797cd3594f9e0f83df": "b4b17ac2389ed350d8f5b65cf2b839fc111374d4"
+      },
+      "tree_match": true,
+      "raw_sha256": "d1a1cc35e92b0832a957117bbdcece28594ef75f86a4653f8f8259e9cce9f9e8",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v5",
+          "success"
+        ],
+        [
+          "Use Node.js 20",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm test --ignore-scripts",
+          "success"
+        ],
+        [
+          "Post Use Node.js 20",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v5",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 111501676961,
+      "status": 200,
+      "url": "https://github.com/octokit/core.js/actions/runs/37224644248/job/111501676961",
+      "expected_tree": "bfcfe69e28e61ac1af850a655279c8085d81057a",
+      "checkout": [
+        "c33a48473fbd337ab59b8a52a96a90b6a7db6426"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm test --ignore-scripts",
+        "> @octokit/core@0.0.0-development test",
+        "> vitest --coverage"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 193 packages, and audited 194 packages in 3s",
+        "Test Files  12 passed (12)",
+        "Tests  63 passed (63)",
+        "Duration  2.02s (transform 232ms, setup 0ms, import 1.44s, tests 1.60s, environment 2ms)"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "c33a48473fbd337ab59b8a52a96a90b6a7db6426": "bfcfe69e28e61ac1af850a655279c8085d81057a"
+      },
+      "tree_match": true,
+      "raw_sha256": "799614bd47d6961ad8fcf11b968846508bf5f6caed133fbb52a8b35c2bec0bd3",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v5",
+          "success"
+        ],
+        [
+          "Use Node.js 20",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm test --ignore-scripts",
+          "success"
+        ],
+        [
+          "Post Use Node.js 20",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v5",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  },
+  "test": {
+    "baseline": {
+      "id": 111501516037,
+      "status": 200,
+      "url": "https://github.com/octokit/core.js/actions/runs/37224572859/job/111501516037",
+      "expected_tree": "b4b17ac2389ed350d8f5b65cf2b839fc111374d4",
+      "checkout": [
+        "758e6faaac0cd800221010797cd3594f9e0f83df"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm run lint",
+        "##[group]Run npm run test:typescript",
+        "> @octokit/core@0.0.0-development test:typescript",
+        "> npx tsc --noEmit --declaration --noUnusedLocals --module node16 --moduleResolution node16 --allowImportingTsExtensions --exactOptionalPropertyTypes --strict test/typescript-validate.ts"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04"
+      ],
+      "outcomes": [
+        "added 193 packages, and audited 194 packages in 4s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "758e6faaac0cd800221010797cd3594f9e0f83df": "b4b17ac2389ed350d8f5b65cf2b839fc111374d4"
+      },
+      "tree_match": true,
+      "raw_sha256": "9fe0ecd18c6160b38fd9fff460477f651ede7a534658eecb698a040f03ea28f0",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run exit 1",
+          "skipped"
+        ],
+        [
+          "Run actions/checkout@v5",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm run lint",
+          "success"
+        ],
+        [
+          "Run npm run test:typescript",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v5",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 111501735953,
+      "status": 200,
+      "url": "https://github.com/octokit/core.js/actions/runs/37224644248/job/111501735953",
+      "expected_tree": "bfcfe69e28e61ac1af850a655279c8085d81057a",
+      "checkout": [
+        "c33a48473fbd337ab59b8a52a96a90b6a7db6426"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm run lint",
+        "##[group]Run npm run test:typescript",
+        "> @octokit/core@0.0.0-development test:typescript",
+        "> npx tsc --noEmit --declaration --noUnusedLocals --module node16 --moduleResolution node16 --allowImportingTsExtensions --exactOptionalPropertyTypes --strict test/typescript-validate.ts"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04"
+      ],
+      "outcomes": [
+        "added 193 packages, and audited 194 packages in 4s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "c33a48473fbd337ab59b8a52a96a90b6a7db6426": "bfcfe69e28e61ac1af850a655279c8085d81057a"
+      },
+      "tree_match": true,
+      "raw_sha256": "108939c7ea5daf13f8c9ebe6c7d047878a872be99c431b6a4ab778a19412b283",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run exit 1",
+          "skipped"
+        ],
+        [
+          "Run actions/checkout@v5",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm run lint",
+          "success"
+        ],
+        [
+          "Run npm run test:typescript",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v5",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  }
+}

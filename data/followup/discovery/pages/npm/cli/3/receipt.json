@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/cli",
+  "after": "Y3Vyc29yOnYyOpK0MjAyNi0xMC0yN1QwMjozNjoyMFrPAAAAASus04s=",
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "b1e715d141c9d1e55fcf190791c493239c0232af94f4c4eb993784d6daa77b34",
+  "retrieved_at": "2026-11-22T18:42:19.029624Z"
+}

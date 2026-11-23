@@ -1,0 +1,98 @@
+{
+  "data": {
+    "repo": "RocketChat/Rocket.Chat",
+    "pr": 43853,
+    "pr_url": "https://github.com/RocketChat/Rocket.Chat/pull/43853",
+    "title": "fix: remediate open dependency security alerts",
+    "head_sha": "28c1833ebd7484f53daaad1d26379db73b1798a1",
+    "merged": false,
+    "merge_sha": "cdc98356ecc7c4dba43776735131437c81aac2f1",
+    "state": "open",
+    "files": [
+      ".github/actions/update-version-durability/package-lock.json",
+      ".yarn/patches/@bundled-es-modules-glob-npm-13.0.6-secure-glob.patch",
+      ".yarn/patches/@file-type-xml-npm-0.4.4-meteor-main.patch",
+      ".yarn/patches/depcheck-npm-1.4.7-minimatch11.patch",
+      ".yarn/patches/typedoc-npm-0.28.20-minimatch11.patch",
+      ".yarn/patches/zod-npm-4.3.6-a096e305e6.patch",
+      ".yarn/patches/zod-npm-4.6.6-a315596ad3.patch",
+      ".yarnrc.yml",
+      "apps/meteor/package.json",
+      "apps/uikit-playground/package.json",
+      "apps/uikit-playground/src/Components/HomeContainer/ProjectsList/ProjectsThumbnail.tsx",
+      "apps/uikit-playground/src/Components/Routes/ProjectSpecificLayout.tsx",
+      "apps/uikit-playground/src/Pages/SignInSignUp.tsx",
+      "apps/uikit-playground/src/hooks/useAuth.tsx",
+      "docs/bundle-optimization-react-aria.md",
+      "docs/meteor-modern-stack.md",
+      "package.json",
+      "packages/core-typings/package.json",
+      "packages/core-typings/src/zod-locale-exports.test.ts",
+      "packages/http-router/package.json",
+      "packages/lint-config/README.md",
+      "packages/lint-config/package.json",
+      "packages/ui-kit/package.json",
+      "yarn.lock"
+    ],
+    "changed_files": 24,
+    "runs": [
+      {
+        "id": 44841993776,
+        "name": "Code scanning - action",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/RocketChat/Rocket.Chat/actions/runs/44841993776",
+        "head_sha": "28c1833ebd7484f53daaad1d26379db73b1798a1"
+      },
+      {
+        "id": 44841993676,
+        "name": "CI",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/RocketChat/Rocket.Chat/actions/runs/44841993676",
+        "head_sha": "28c1833ebd7484f53daaad1d26379db73b1798a1"
+      },
+      {
+        "id": 44841993414,
+        "name": "UI Preview",
+        "event": "pull_request",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/RocketChat/Rocket.Chat/actions/runs/44841993414",
+        "head_sha": "28c1833ebd7484f53daaad1d26379db73b1798a1"
+      },
+      {
+        "id": 44841993284,
+        "name": "Docs link check",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/RocketChat/Rocket.Chat/actions/runs/44841993284",
+        "head_sha": "28c1833ebd7484f53daaad1d26379db73b1798a1"
+      },
+      {
+        "id": 44841986406,
+        "name": "Code scanning - action",
+        "event": "push",
+        "conclusion": "success",
+        "html_url": "https://github.com/RocketChat/Rocket.Chat/actions/runs/44841986406",
+        "head_sha": "28c1833ebd7484f53daaad1d26379db73b1798a1"
+      }
+    ],
+    "run_count": 5
+  },
+  "projection_sha256": "3af7a4ca66722ff50c7c57557f8716cf98c2646aea16f8c04b84b067751f8aa2",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/RocketChat/Rocket.Chat/pulls/43853",
+      "sha256": "3eaa88ae7d673a438204846a332c40e7a792b2673948b4450289098c7758b439"
+    },
+    {
+      "url": "https://api.github.com/repos/RocketChat/Rocket.Chat/pulls/43853/files?per_page=100",
+      "sha256": "5dde96349d9d189eea4a0c75bdd803094972743e9e94468f85447179557720d3"
+    },
+    {
+      "url": "https://api.github.com/repos/RocketChat/Rocket.Chat/actions/runs?head_sha=28c1833ebd7484f53daaad1d26379db73b1798a1&per_page=100",
+      "sha256": "47d0a588800dc81d05d62e299ad8e80312384ada485e318b9590a479d18de44d"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:02.381596Z"
+}

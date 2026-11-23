@@ -1,0 +1,78 @@
+{
+  "rank": 20,
+  "repo": "aws-actions/amazon-ecs-deploy-task-definition",
+  "pr": "888",
+  "decision": "SUCCESS",
+  "reason": "Both verified trees passed npm ci, ncc distribution compilation and the unchanged 51-test suite; named advisory cleared.",
+  "details": {
+    "arms": [
+      {
+        "job": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/35937044738/job/107436293652",
+        "result": "success",
+        "tree": "73dca2c44e0aeec9bde322993926d6278ec8fc2a",
+        "source_revision": "b5f3dd3ba7c6f0238bd0fbaf38e5e7fdd719983d",
+        "checkout": [
+          "de279779484636c58c85a79570c4133738f37c79"
+        ],
+        "subsequent_checkout": {
+          "job": 107436293652,
+          "branch_pr": 886,
+          "checkout_time": "2026-09-24T00:10:25.5063357Z",
+          "branch_tip_at_checkout": "a7758a0bfd9936a6f7b18054bd58c75c7b5e6dc2",
+          "expected_tree": "73dca2c44e0aeec9bde322993926d6278ec8fc2a",
+          "ancestry": [
+            {
+              "commit": "a7758a0bfd9936a6f7b18054bd58c75c7b5e6dc2",
+              "date": "2026-09-24T00:08:36Z",
+              "tree": "73dca2c44e0aeec9bde322993926d6278ec8fc2a"
+            }
+          ],
+          "timeline": "data/followup/lineage/aws-actions/amazon-ecs-deploy-task-definition/886"
+        },
+        "full_log_sha256": "815ae12da0753c4d2fd4f63066e5fa567e30a9c25ca8e9412e59a04b407b1753",
+        "tests_passed": 51,
+        "build": "ncc distribution"
+      },
+      {
+        "job": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315591466/job/111781398958",
+        "result": "success",
+        "tree": "4235413af78713a0f2ea5cf1b2051f703741b7f0",
+        "source_revision": "4caa5a718982f514a5a51fd55bebcff4b53ca57e",
+        "checkout": [
+          "6250bf3e1d776770bf4764d610870e9220dcf306"
+        ],
+        "subsequent_checkout": {
+          "job": 111781398958,
+          "branch_pr": 888,
+          "checkout_time": "2026-10-05T13:17:05.5971416Z",
+          "branch_tip_at_checkout": "4caa5a718982f514a5a51fd55bebcff4b53ca57e",
+          "expected_tree": "4235413af78713a0f2ea5cf1b2051f703741b7f0",
+          "ancestry": [
+            {
+              "commit": "52e04deba0f452638fe28ff099323a266e4bb10a",
+              "date": "2026-10-05T13:17:22Z",
+              "tree": "1a5302872daf6950c6625a1532cfe5876b9a8a97"
+            },
+            {
+              "commit": "4caa5a718982f514a5a51fd55bebcff4b53ca57e",
+              "date": "2026-10-05T13:16:48Z",
+              "tree": "4235413af78713a0f2ea5cf1b2051f703741b7f0"
+            }
+          ],
+          "timeline": "data/followup/lineage/aws-actions/amazon-ecs-deploy-task-definition/888"
+        },
+        "full_log_sha256": "12099e83e1e6113af1311307b239464f122cd035e11f80237be115b0d2c860f1",
+        "tests_passed": 51,
+        "build": "ncc distribution"
+      }
+    ],
+    "files": [
+      "package-lock.json"
+    ],
+    "package_scripts": {
+      "lint": "eslint **.js",
+      "package": "ncc build index.js -o dist",
+      "test": "eslint **.js && jest --coverage"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/jquery/jquery/contents/.github/workflows?ref=c98597eaf5e144ee5e549cb41984687cd1033068",
+  "collected_at": "2026-11-22T15:45:49.608963Z",
+  "http_status": 200,
+  "sha256": "c3a1ce6abe3fd5a8fac48fe4059f1c8a870b49d75325c1a824b121ecec70b324",
+  "size_bytes": 2063,
+  "server_date": "Sun, 22 Nov 2026 15:45:49 GMT",
+  "etag": "\"d328816c792bdd8b60b553083bba66e5870ab26d\"",
+  "rate_limit_remaining": "15",
+  "rate_limit_reset": "1795363208",
+  "retry_after": null
+}

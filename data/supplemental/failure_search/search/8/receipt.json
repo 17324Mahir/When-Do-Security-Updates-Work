@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Alouislam%2Fuptime-kuma+repo%3Ahomebridge%2Fhomebridge-config-ui-x+repo%3Ahakimel%2Freveal.js+repo%3ARocketChat%2FRocket.Chat+is%3Apr+is%3Aunmerged+is%3Aclosed+status%3Afailure+author%3Aapp%2Fdependabot+closed%3A2025-01-01..2026-11-22&per_page=100&sort=updated&order=desc",
+  "collected_at": "2026-11-22T16:07:03.815146Z",
+  "http_status": 200,
+  "sha256": "3cefb38098bbb774e1b1e7437f5d42748b20aca0fcc2fc2b048a6c59b0f79fdc",
+  "size_bytes": 3176280,
+  "server_date": "Sun, 22 Nov 2026 16:07:01 GMT",
+  "etag": null,
+  "rate_limit_remaining": "3",
+  "rate_limit_reset": "1795363628",
+  "retry_after": null
+}

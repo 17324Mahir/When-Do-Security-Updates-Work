@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/11ty/eleventy/163a425113e19fcb1ffff4903af16b0f1d68484c/package.json",
+  "collected_at": "2026-11-22T16:02:48.681559Z",
+  "http_status": 200,
+  "sha256": "9a27f1f98ac0ad339daf2c00ac515f0a4283bd1494ba104bd72845bb5fd95241",
+  "size_bytes": 3138,
+  "server_date": "Sun, 22 Nov 2026 16:02:48 GMT",
+  "etag": "\"0f008631814cf0aa8f827accff279b1e1581f6c538bc350d137d4ff843a5aaa5\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

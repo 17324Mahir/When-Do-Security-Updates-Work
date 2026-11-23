@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/louislam/uptime-kuma/f1e2ee74eae73225271b5d4936e86619309909df/package-lock.json",
+  "collected_at": "2026-11-22T16:02:33.614448Z",
+  "http_status": 200,
+  "sha256": "009d7afd31f3d25f69e3c2276a1a5e8490e22a690ba64e433de7dfd9bb56eecb",
+  "size_bytes": 857264,
+  "server_date": "Sun, 22 Nov 2026 16:02:33 GMT",
+  "etag": "\"d597e287c70c8bfff81dd710b9a317a5c0943bad1bb45d55ea4bd5972f455871\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

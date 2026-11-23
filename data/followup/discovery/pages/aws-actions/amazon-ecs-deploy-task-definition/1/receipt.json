@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "aws-actions/amazon-ecs-deploy-task-definition",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "fbb54e2d22edef2a7338052d46def43fd3fa04e1353f13a7306fd4a749f87ace",
+  "retrieved_at": "2026-11-22T18:41:18.419835Z"
+}

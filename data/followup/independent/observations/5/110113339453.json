@@ -1,0 +1,35 @@
+{
+  "arm": "baseline",
+  "id": 110113339453,
+  "name": "Run unit tests (ubuntu-latest)",
+  "conclusion": "success",
+  "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/36781720711/job/110113339453",
+  "http": 200,
+  "checkout": [
+    "da5349c938a6b1676d272e0d269f70dc47f234d8"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 541 packages, and audited 542 packages in 8s",
+    "Test Files  8 passed (8)",
+    "Tests  212 passed (212)",
+    "Duration  1.66s (import 59%, transform 20%, tests 15%, worker 6%)"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "##[group]Run npm run test --if-present",
+    "> configure-aws-credentials@6.3.0 test",
+    "> npm run lint && vitest run && npm run build",
+    "> configure-aws-credentials@6.3.0 build",
+    "> tsc"
+  ],
+  "extra": [
+    "##[group]Run npm ci",
+    "npm ci",
+    "##[group]Run npm run test --if-present",
+    "npm run test --if-present",
+    "> npm run lint && vitest run && npm run build",
+    " Test Files  8 passed (8)",
+    "      Tests  212 passed (212)"
+  ]
+}

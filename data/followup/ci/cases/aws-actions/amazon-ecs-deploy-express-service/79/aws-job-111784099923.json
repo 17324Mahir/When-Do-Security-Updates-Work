@@ -1,0 +1,32 @@
+{
+  "id": 111784099923,
+  "status": 200,
+  "url": "https://github.com/aws-actions/amazon-ecs-deploy-express-service/actions/runs/37316394074/job/111784099923",
+  "expected_tree": "5e26d71b02cae7320fc1815ae9386392e58268bf",
+  "checkout": [
+    "3ca9adfaffa1a636a3d2919d3d5db011cae371dd"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "> amazon-ecs-deploy-express-service@1.2.2 test"
+  ],
+  "environment": [
+    "Image: ubuntu-24.04"
+  ],
+  "outcomes": [
+    "added 364 packages, and audited 365 packages in 6s",
+    "Test Suites: 1 passed, 1 total",
+    "Tests:       45 passed, 45 total"
+  ],
+  "diagnostics": [],
+  "checkout_trees": {
+    "3ca9adfaffa1a636a3d2919d3d5db011cae371dd": "5e26d71b02cae7320fc1815ae9386392e58268bf"
+  },
+  "tree_match": true,
+  "raw_sha256": "4cc9f6c2df5a59af4ec4463dee9aa0ebb92849302eb9315a642d5b2324c44b51",
+  "arm": "candidate",
+  "name": "Run Unit Tests",
+  "job_conclusion": "success",
+  "workflow": "Check",
+  "workflow_id": 210671075
+}

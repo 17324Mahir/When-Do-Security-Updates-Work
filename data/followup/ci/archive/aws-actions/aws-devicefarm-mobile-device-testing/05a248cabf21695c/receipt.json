@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/aws-devicefarm-mobile-device-testing/actions/runs?head_sha=a5dbb6ab08e962fe0499c2a42693dfd3285fbd34&per_page=100&page=1",
+  "captured_at": "2026-11-22T18:48:30.459244Z",
+  "http_status": 200,
+  "sha256": "a2790a384d7d281e7395679000c35d27768d89dbd7052f725b8f4688beb59915",
+  "bytes": 36
+}

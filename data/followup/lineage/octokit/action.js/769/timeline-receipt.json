@@ -1,0 +1,8 @@
+{
+  "sha256": "0065fa155bfdc749d5f3cfa596e1c59781e0495b59540cb5a93522ce7f5c56c7",
+  "url": "https://api.github.com/graphql",
+  "repository": "octokit/action.js",
+  "number": "769",
+  "query_sha256": "f5bd83f10b713e1294db96b93f971c2f88eba279ddd2c96af086946c495df793",
+  "retrieved_at": "2026-11-22T18:44:01.504544Z"
+}

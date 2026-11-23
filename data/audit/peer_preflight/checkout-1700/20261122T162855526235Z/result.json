@@ -1,0 +1,8 @@
+{
+  "case_id": "checkout-1700",
+  "head_sha": "96d662f603351db8e19584a79449680fe8897bd4",
+  "exit_code": 0,
+  "command": "docker run --rm --interactive --pull never --platform linux/amd64 --network none --read-only --user 1000:1000 --tmpfs /work:rw,nosuid,nodev,size=384m,uid=1000,gid=1000 --tmpfs /tmp:rw,nosuid,nodev,size=32m --cpus 0.6 --memory 768m --pids-limit 96 --cap-drop ALL --security-opt no-new-privileges=true node@sha256:e06aae17c40c7a6b5296ca6f942a02e6737ae61bbbf3e2158624bb0f887991b5 sh -c 'set -eu\ncd /work\ntar xf -\nexport HOME=/work\nexport npm_config_cache=/work/cache\nnode --version\nnpm --version\nnpm ci --offline --ignore-scripts --dry-run --no-audit --no-fund\n'",
+  "npm_codes": [],
+  "uncached_urls": []
+}

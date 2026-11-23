@@ -1,0 +1,32 @@
+{
+  "arm": "candidate",
+  "id": 111257806515,
+  "name": "CI Checks",
+  "conclusion": "success",
+  "url": "https://github.com/octokit/webhooks/actions/runs/37141865381/job/111257806515",
+  "http": 200,
+  "checkout": [
+    "61eb10ef7ab034e786df18a88929639dabf12845"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 120 packages, and audited 121 packages in 3s"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "##[group]Run npm test",
+    "> npm run -s lint",
+    "> @octokit/webhooks-definitions@0.0.0-development test",
+    "> npm run build && npm run build:schema && npm run validate -- --continue-on-error && tsx test.mts",
+    "> @octokit/webhooks-definitions@0.0.0-development build",
+    "> @octokit/webhooks-definitions@0.0.0-development build:schema",
+    "> npm run -s validate:payloads && npm run -s validate:schema --continue-on-error"
+  ],
+  "extra": [
+    "##[group]Run npm ci",
+    "npm ci",
+    "##[group]Run npm test",
+    "npm test",
+    "> npm run build && npm run build:schema && npm run validate -- --continue-on-error && tsx test.mts"
+  ]
+}

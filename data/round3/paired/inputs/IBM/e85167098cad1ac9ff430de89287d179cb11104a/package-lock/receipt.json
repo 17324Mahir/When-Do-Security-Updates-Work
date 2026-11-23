@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/IBM/data-product-exchange-node-sdk/e85167098cad1ac9ff430de89287d179cb11104a/package-lock.json",
+  "collected_at": "2026-11-22T18:06:08.725548Z",
+  "http_status": 200,
+  "sha256": "ffdc07a3da6d860a8c76f45ce78e0f0bfef9e15ea7c0b95e8a50e294456dc638",
+  "size_bytes": 471079,
+  "server_date": "Sun, 22 Nov 2026 18:06:08 GMT",
+  "etag": "\"5f2908d4ee5264cfaa5ade9563e3820594181c518dce84b8e6ab2170ccc545d4\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

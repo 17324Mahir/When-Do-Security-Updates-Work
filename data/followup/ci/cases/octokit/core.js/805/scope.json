@@ -1,0 +1,35 @@
+{
+  "changed_files": [
+    "package-lock.json"
+  ],
+  "manifests": {
+    "baseline": {
+      "package.json": {
+        "oid": "8ff1d7a3d136f84c4759931aafc2f360b7791680",
+        "name": "@octokit/core",
+        "scripts": {
+          "build": "node scripts/build.mjs && tsc -p tsconfig.json",
+          "lint": "prettier --check '{src,test}/**/*.{ts,md}' README.md package.json",
+          "lint:fix": "prettier --write '{src,test}/**/*.{ts,md}' README.md package.json",
+          "pretest": "npm run -s lint",
+          "test": "vitest --coverage",
+          "test:typescript": "npx tsc --noEmit --declaration --noUnusedLocals --module node16 --moduleResolution node16 --allowImportingTsExtensions --exactOptionalPropertyTypes --strict test/typescript-validate.ts"
+        }
+      }
+    },
+    "candidate": {
+      "package.json": {
+        "oid": "8ff1d7a3d136f84c4759931aafc2f360b7791680",
+        "name": "@octokit/core",
+        "scripts": {
+          "build": "node scripts/build.mjs && tsc -p tsconfig.json",
+          "lint": "prettier --check '{src,test}/**/*.{ts,md}' README.md package.json",
+          "lint:fix": "prettier --write '{src,test}/**/*.{ts,md}' README.md package.json",
+          "pretest": "npm run -s lint",
+          "test": "vitest --coverage",
+          "test:typescript": "npx tsc --noEmit --declaration --noUnusedLocals --module node16 --moduleResolution node16 --allowImportingTsExtensions --exactOptionalPropertyTypes --strict test/typescript-validate.ts"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Node": {
+    "job": 133507383021,
+    "run": 43926531741,
+    "matrix": [
+      "lint - Node (24.x)",
+      "test:browserless - Node (20.x)",
+      "test:browserless - Node (22.x)",
+      "test:browserless - Node (24.x)"
+    ],
+    "steps": [
+      "Set up job",
+      "Checkout",
+      "Use Node.js 24.x",
+      "Install dependencies",
+      "Run tests",
+      "Post Use Node.js 24.x",
+      "Post Checkout",
+      "Complete job"
+    ],
+    "lines": [
+      "2026-11-16T18:13:27.6498418Z Complete job name: test:browserless - Node (24.x)",
+      "2026-11-16T18:13:38.7651706Z ##[group]Run npm ci",
+      "2026-11-16T18:13:38.7652005Z npm ci",
+      "2026-11-16T18:13:43.4052434Z added 750 packages, and audited 751 packages in 5s",
+      "2026-11-16T18:13:43.4605982Z ##[group]Run npm run test:browserless",
+      "2026-11-16T18:13:43.4606312Z npm run test:browserless",
+      "2026-11-16T18:13:43.5341491Z > jquery@4.0.0 test:browserless",
+      "2026-11-16T18:13:45.1619524Z [18:13:45] jquery.js v4.0.0+70b37de created.",
+      "2026-11-16T18:14:10.2818072Z   872 passing (15s)",
+      "2026-11-16T18:14:10.6199524Z   872 passing (15s)",
+      "2026-11-16T18:14:11.9875030Z 14 passed. 1 skipped."
+    ]
+  },
+  "Browser Tests": {
+    "job": 133507382853,
+    "run": 43926531897,
+    "matrix": [
+      "test:browser - Chrome/Firefox",
+      "test:esm - Chrome",
+      "test:firefox - Firefox ESR (new)",
+      "test:firefox - Firefox ESR (old)",
+      "test:ie - IE",
+      "test:no-deprecated - Chrome",
+      "test:safari - Safari",
+      "test:selector-native - Chrome",
+      "test:slim - Chrome"
+    ],
+    "steps": [
+      "Set up job",
+      "Checkout",
+      "Use Node.js 24.x",
+      "Install dependencies",
+      "Run tests",
+      "Post Use Node.js 24.x",
+      "Post Checkout",
+      "Complete job"
+    ],
+    "lines": [
+      "2026-11-16T18:13:35.0676302Z ##[group]Run npm ci",
+      "2026-11-16T18:13:35.0676667Z npm ci",
+      "2026-11-16T18:13:39.4190131Z added 750 packages, and audited 751 packages in 4s",
+      "2026-11-16T18:13:39.5456917Z > npm run pretest && npm run build:main && npm run test:unit -- -b chrome -b firefox --headless",
+      "2026-11-16T18:13:40.1393850Z > jquery@4.0.0 build:main",
+      "2026-11-16T18:13:40.5284610Z [18:13:40] jquery.js v4.0.0+70b37de created.",
+      "2026-11-16T18:14:34.9765945Z 1189 passed. 0 skipped.",
+      "2026-11-16T18:15:10.0371395Z 1190 passed. 0 skipped."
+    ]
+  }
+}

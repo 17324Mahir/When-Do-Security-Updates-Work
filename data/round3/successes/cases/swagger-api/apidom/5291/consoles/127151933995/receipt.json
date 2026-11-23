@@ -1,0 +1,19 @@
+{
+  "url": "https://api.github.com/repos/swagger-api/apidom/actions/jobs/127151933995/logs",
+  "collected_at": "2026-11-22T18:04:54.740590+00:00",
+  "job": 127151933995,
+  "full_sha256": "ac97d71145777775c876cda36256996a45e9df5feddaff711d276aa2672e756d",
+  "full_bytes": 1236456,
+  "line_numbers": [
+    129,
+    141,
+    166,
+    181,
+    195,
+    13133,
+    15173,
+    15179
+  ],
+  "excerpt_sha256": "bf85e97815c86ff28611c16242a0c246de2d89c852ed03a6d6cce6c512044bae",
+  "excerpt_bytes": 662
+}

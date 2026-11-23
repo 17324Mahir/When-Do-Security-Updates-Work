@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/octokit/rest.js/commits/988fe80b92c5d933d6e9efa01c5dfebfaf30faa3/check-runs?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:48:51.535408Z",
+  "http_status": 200,
+  "sha256": "d605604d5ed2bc51fc0a566e8bf0eb432aee97c65fff872b592a1e0643756cea",
+  "bytes": 41329
+}

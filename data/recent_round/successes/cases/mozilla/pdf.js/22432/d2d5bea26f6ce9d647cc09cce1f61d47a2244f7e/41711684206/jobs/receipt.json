@@ -1,0 +1,8 @@
+{
+  "source": "GitHub connector fetch_workflow_run_jobs; normalized structured JSON",
+  "url": "https://api.github.com/repos/mozilla/pdf.js/actions/runs/41711684206/jobs",
+  "http_status": 200,
+  "collected_at": "2026-11-22T17:23:02.615877+00:00",
+  "size_bytes": 3551,
+  "sha256": "a750075ca9f7f2a861f6510fc387ca61ca780b07384291d1131b8175c193275a"
+}

@@ -1,0 +1,35 @@
+{
+  "author": {
+    "date": "2026-10-04T18:26:07Z",
+    "email": "49699333+dependabot[bot]@users.noreply.github.com",
+    "name": "dependabot[bot]"
+  },
+  "committer": {
+    "date": "2026-10-04T18:26:07Z",
+    "email": "noreply@github.com",
+    "name": "GitHub"
+  },
+  "html_url": "https://github.com/octokit/request.js/commit/3cfc1d02eec143046c9dc325737d0bcffd985200",
+  "message": "build(deps-dev): bump brace-expansion from 2.1.4 to 2.1.7\n\nBumps [brace-expansion](https://github.com/juliangruber/brace-expansion) from 2.1.4 to 2.1.7.\n- [Release notes](https://github.com/juliangruber/brace-expansion/releases)\n- [Commits](https://github.com/juliangruber/brace-expansion/compare/v2.1.4...v2.1.7)\n\n---\nupdated-dependencies:\n- dependency-name: brace-expansion\n  dependency-version: 2.1.7\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+  "node_id": "C_kwDOCS5nBtoAKDNjZmMxZDAyZWVjMTQzMDQ2YzlkYzMyNTczN2QwYmNmZmQ5ODUyMDA",
+  "parents": [
+    {
+      "html_url": "https://github.com/octokit/request.js/commit/3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+      "sha": "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+      "url": "https://api.github.com/repos/octokit/request.js/git/commits/3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a"
+    }
+  ],
+  "sha": "3cfc1d02eec143046c9dc325737d0bcffd985200",
+  "tree": {
+    "sha": "bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9",
+    "url": "https://api.github.com/repos/octokit/request.js/git/trees/bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9"
+  },
+  "url": "https://api.github.com/repos/octokit/request.js/git/commits/3cfc1d02eec143046c9dc325737d0bcffd985200",
+  "verification": {
+    "payload": "tree bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9\nparent 3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1791138367 +0000\ncommitter GitHub <noreply@github.com> 1791138367 +0000\n\nbuild(deps-dev): bump brace-expansion from 2.1.4 to 2.1.7\n\nBumps [brace-expansion](https://github.com/juliangruber/brace-expansion) from 2.1.4 to 2.1.7.\n- [Release notes](https://github.com/juliangruber/brace-expansion/releases)\n- [Commits](https://github.com/juliangruber/brace-expansion/compare/v2.1.4...v2.1.7)\n\n---\nupdated-dependencies:\n- dependency-name: brace-expansion\n  dependency-version: 2.1.7\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqwppACRC1aQ7uu5UhlAAAipEQAKOaRM76ecDvofpAZxDxl0I6\nDwqJfrkHTbfLIHRV3OcnR7Gf+OnV91nu3Z/wV7jQzc+i1tLWG3MIy097Wdb2h09O\nxXzJqXAhiYV/r3oqzcYzSDHXATEunM4UOefe8ONbwXJEdsz03ZsJAzG4aThS/5/+\n6vBs/Q5ZTqY141tK2tYDxRCcX0nfKLlu+QiQErWF4B1qyEcMblArvgF2BQRakRYj\nT0OpWk4WJDfGXvLlzHcut1ZIaCbmn99SXgAwG/RuEYQL4+ohQExwGYYeaARkjDz7\noijM4vnmogtWKiCnuTuqeFXLri0khISJmYz4Gc5H+Xk+tW1mELVrv48UI1XJOZoa\npFWwGHc+vT83vVFQUq+OV6U8irN06w06IDd9zUkae73UmkEzsnWQROi1xnal9Eu+\n3g80EC+gU/KWhKzZKPpTE7wK/h5LX/eTH85SBHjCBnF2fz4kRVFv9LpKWALtJ3Ol\nua7TxhMpt7P5sgrnlpmf6q64oyuTPU3yJC3RD0iMdOvLrvyS38cA/g1mPhni5iPW\nRPYHU2U6AFMv7/StdDMGr4ij/uBx2lF9MHvAiYWlu0Qbn8x91mWb2dSGoX5XF6YW\n0NrKPmihHYkZEUF0UeeOw9N+08he3iCAXLapYQxbpjrxBuDTpQRyS9XsiMrP+9o6\nLOJOYyRisQ43XMrEryvD\n=i1X8\n-----END PGP SIGNATURE-----\n",
+    "verified": true,
+    "verified_at": "2026-10-04T18:26:09Z"
+  }
+}

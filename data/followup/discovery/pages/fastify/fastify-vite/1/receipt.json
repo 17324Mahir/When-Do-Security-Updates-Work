@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "fastify/fastify-vite",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "19fbff7d22e67d3ff2a32ab5ee704816053ce8969308c82f3458f93781694249",
+  "retrieved_at": "2026-11-22T18:41:43.929948Z"
+}

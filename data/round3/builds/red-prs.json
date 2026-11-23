@@ -1,0 +1,942 @@
+[
+  {
+    "query": "created:2026-08-24..2026-11-23 is:pr status:failure \"security\" \"vite\" in:title",
+    "total": 735,
+    "url": "https://api.github.com/search/issues?q=created%3A2026-08-24..2026-11-23+is%3Apr+status%3Afailure+%22security%22+%22vite%22+in%3Atitle&per_page=30",
+    "sha256": "e74beeb99a3848ac0d51824050bb67a4ed51cf6ab8b43dc4049bcb79d5c5a3ff",
+    "rows": [
+      {
+        "repo": "melaku-z/ethio-european-date-converter",
+        "pr": 701,
+        "title": "Update dependency vite [SECURITY]",
+        "created": "2026-10-21T09:41:13Z"
+      },
+      {
+        "repo": "intlify/vue-i18n",
+        "pr": 2811,
+        "title": "chore(deps): update dependency vite [security] (v11)",
+        "created": "2026-11-22T12:35:06Z"
+      },
+      {
+        "repo": "g-kari/movabletypetest",
+        "pr": 23,
+        "title": "Update dependency vite to v6 [SECURITY]",
+        "created": "2026-11-06T00:33:03Z"
+      },
+      {
+        "repo": "storybookjs/storybook",
+        "pr": 37642,
+        "title": "Security: Update internal Vite to 7.3.8",
+        "created": "2026-11-22T11:40:38Z"
+      },
+      {
+        "repo": "X-oss-byte/turborepo-sveltekit-start",
+        "pr": 35,
+        "title": "Update dependency vite to v6 [SECURITY]",
+        "created": "2026-10-22T20:40:09Z"
+      },
+      {
+        "repo": "dto-btn/canchat-labs",
+        "pr": 23,
+        "title": "chore(deps): update dependency vite to v6 [security]",
+        "created": "2026-11-19T18:10:51Z"
+      },
+      {
+        "repo": "dnldsht/vue-insta-stories",
+        "pr": 27,
+        "title": "chore(deps): update dependency vite to v6 [security]",
+        "created": "2026-11-13T23:30:10Z"
+      },
+      {
+        "repo": "contentful/marketplace-partner-apps",
+        "pr": 8788,
+        "title": "chore(deps): update dependency vite [security]",
+        "created": "2026-10-20T20:47:22Z"
+      },
+      {
+        "repo": "veganhacktivists/mydailydozen",
+        "pr": 198,
+        "title": "Update dependency vite to v8.3.3 [SECURITY]",
+        "created": "2026-11-17T11:02:04Z"
+      },
+      {
+        "repo": "happyvertical/s-m-r-t.dev",
+        "pr": 422,
+        "title": "chore(deps): update vite to v7.3.5 [SECURITY]",
+        "created": "2026-11-21T01:33:52Z"
+      },
+      {
+        "repo": "rvVcNk2p/katacsere",
+        "pr": 1,
+        "title": "Security: upgrade Vite 2 \u2192 8 and dependencies",
+        "created": "2026-11-03T19:24:35Z"
+      },
+      {
+        "repo": "calungaproject/dfd",
+        "pr": 49,
+        "title": "Update dependency vite to v6.4.4 [SECURITY]",
+        "created": "2026-11-11T12:03:30Z"
+      },
+      {
+        "repo": "AnnoyingDog99/AnnoyingDog99.github.io",
+        "pr": 1594,
+        "title": "Update dependency vite to v8.1.6 [SECURITY]",
+        "created": "2026-11-04T22:00:54Z"
+      },
+      {
+        "repo": "devorg101/react-hello",
+        "pr": 2,
+        "title": "Update dependency vite to v6 [SECURITY]",
+        "created": "2026-09-24T11:53:29Z"
+      },
+      {
+        "repo": "UnbloktTechnology/ComPilot-Examples",
+        "pr": 462,
+        "title": "chore(renovate): Security update Update dependency vite [SECURITY]",
+        "created": "2026-08-26T17:41:05Z"
+      },
+      {
+        "repo": "IBM/aspera-connect-sdk-js",
+        "pr": 142,
+        "title": "chore(deps): update dependency vite to v6 [security]",
+        "created": "2026-11-01T00:28:43Z"
+      },
+      {
+        "repo": "ermos/sumigo",
+        "pr": 63,
+        "title": "chore(deps): Update dependency vite to v6 [SECURITY]",
+        "created": "2026-11-01T16:13:24Z"
+      },
+      {
+        "repo": "VineetBenz/ai-threopy",
+        "pr": 15,
+        "title": "Update dependency vite to v6 [SECURITY]",
+        "created": "2026-09-12T20:23:16Z"
+      },
+      {
+        "repo": "kanriapp/kanri",
+        "pr": 983,
+        "title": "chore(deps): update dependency vite to v8 [security]",
+        "created": "2026-10-23T16:57:10Z"
+      },
+      {
+        "repo": "hokulea/aria-voyager",
+        "pr": 752,
+        "title": "Update dependency vite to v8.1.6 [SECURITY]",
+        "created": "2026-10-21T18:37:34Z"
+      },
+      {
+        "repo": "mainmatter/eurorust.eu",
+        "pr": 929,
+        "title": "Update dependency vite to v7.3.7 [SECURITY]",
+        "created": "2026-10-23T19:37:31Z"
+      },
+      {
+        "repo": "appwrite/demos-for-react",
+        "pr": 32,
+        "title": "chore(deps): update dependency vite to v6 [security]",
+        "created": "2026-11-03T06:35:32Z"
+      },
+      {
+        "repo": "FantasyWiki/FantasyWiki",
+        "pr": 581,
+        "title": "chore(deps): update dependency vite to v8 [security]",
+        "created": "2026-10-21T08:41:16Z"
+      },
+      {
+        "repo": "canonical/charmhub.io",
+        "pr": 2445,
+        "title": "Update dependency vite to v7.3.7 [SECURITY]",
+        "created": "2026-10-22T10:33:21Z"
+      },
+      {
+        "repo": "thekevinscott/UpscalerJS",
+        "pr": 1444,
+        "title": "Update dependency vite to v8.2.4 [SECURITY]",
+        "created": "2026-10-20T21:40:56Z"
+      },
+      {
+        "repo": "hmcts/et-pet-et3",
+        "pr": 764,
+        "title": "Update dependency vite to v8.1.6 [SECURITY]",
+        "created": "2026-10-21T12:03:26Z"
+      },
+      {
+        "repo": "aiharanaoya/react-vite-app",
+        "pr": 577,
+        "title": "Update dependency vite to v8.2.4 [SECURITY]",
+        "created": "2026-10-21T11:51:43Z"
+      },
+      {
+        "repo": "hckr-studio/blendid",
+        "pr": 927,
+        "title": "Update dependency vite to v8.3.3 [SECURITY]",
+        "created": "2026-10-21T19:35:24Z"
+      },
+      {
+        "repo": "kyrub-app/kyrub",
+        "pr": 1150,
+        "title": "fix(security): isolate Vite/build tooling from production dependency graph",
+        "created": "2026-11-17T19:02:30Z"
+      },
+      {
+        "repo": "KeenWill/signalbox",
+        "pr": 2538,
+        "title": "Update dependency vite to v8.2.4 [SECURITY]",
+        "created": "2026-10-21T10:05:30Z"
+      }
+    ]
+  },
+  {
+    "query": "created:2026-08-24..2026-11-23 is:pr status:failure \"security\" \"esbuild\" in:title",
+    "total": 44,
+    "url": "https://api.github.com/search/issues?q=created%3A2026-08-24..2026-11-23+is%3Apr+status%3Afailure+%22security%22+%22esbuild%22+in%3Atitle&per_page=30",
+    "sha256": "70d20d1bf230c0563777eac006ec6d1f4af8b178e55b0c7076a3e264be9bdf1c",
+    "rows": [
+      {
+        "repo": "wasedatime/wasedatime-web",
+        "pr": 523,
+        "title": "chore(deps): update dependency esbuild [security]",
+        "created": "2026-08-26T21:07:03Z"
+      },
+      {
+        "repo": "confluentinc/confluent-kafka-javascript",
+        "pr": 563,
+        "title": "Update dependency esbuild to ^0.25.0 [SECURITY] (master)",
+        "created": "2026-10-25T14:06:42Z"
+      },
+      {
+        "repo": "LiberDevTeam/Liber",
+        "pr": 646,
+        "title": "Update dependency esbuild to v0.25.0 [SECURITY]",
+        "created": "2026-08-26T21:15:42Z"
+      },
+      {
+        "repo": "https-quantumblockchainai-atlassian-net/backstage",
+        "pr": 12494,
+        "title": "Update dependency esbuild to ^0.25.0 [SECURITY]",
+        "created": "2026-10-03T23:13:02Z"
+      },
+      {
+        "repo": "NullVoxPopuli/emberclear",
+        "pr": 1724,
+        "title": "Update dependency esbuild to v0.25.0 [SECURITY]",
+        "created": "2026-08-26T20:48:08Z"
+      },
+      {
+        "repo": "storm-software/stormstack",
+        "pr": 41,
+        "title": "chore(deps): update dependency esbuild to v0.25.0 [security]",
+        "created": "2026-10-03T23:11:00Z"
+      },
+      {
+        "repo": "X-oss-byte/Hi-Licide-dev",
+        "pr": 61,
+        "title": "Update dependency esbuild to ^0.25.0 [SECURITY]",
+        "created": "2026-08-26T16:13:50Z"
+      },
+      {
+        "repo": "svgmoji/svgmoji",
+        "pr": 34,
+        "title": "chore(deps): update dependency esbuild to ^0.25.0 [security]",
+        "created": "2026-08-29T11:58:57Z"
+      },
+      {
+        "repo": "FlatbreadLabs/flatbread",
+        "pr": 272,
+        "title": "fix(deps): update dependency esbuild to v0.28.1 [security]",
+        "created": "2026-08-26T21:05:28Z"
+      },
+      {
+        "repo": "k-dot-greyz/glitch-that-shit",
+        "pr": 28,
+        "title": "test(pr21): GT-PR21 esbuild packager UX/security coverage (ZEN-288)",
+        "created": "2026-10-10T02:12:15Z"
+      },
+      {
+        "repo": "ampproject/amphtml",
+        "pr": 40544,
+        "title": "\ud83d\udce6 Update dependency esbuild to v0.28.1 [SECURITY]",
+        "created": "2026-08-26T16:51:52Z"
+      },
+      {
+        "repo": "ryanjguo/aced",
+        "pr": 220,
+        "title": "Resolve the esbuild security advisory",
+        "created": "2026-11-22T08:39:22Z"
+      },
+      {
+        "repo": "SonarSource/sonar-scanner-azdo",
+        "pr": 643,
+        "title": "Update dependency esbuild to v0.25.0 [SECURITY] - autoclosed",
+        "created": "2026-11-16T13:22:17Z"
+      },
+      {
+        "repo": "sourabhjagga/freellmapi",
+        "pr": 1,
+        "title": "chore(deps): update dependency esbuild to ^0.25.0 [security]",
+        "created": "2026-11-13T03:09:58Z"
+      },
+      {
+        "repo": "studiometa/ui",
+        "pr": 697,
+        "title": "Update dependency esbuild to v0.28.1 [SECURITY] (main)",
+        "created": "2026-10-15T03:10:15Z"
+      },
+      {
+        "repo": "Matheusleal/fs-query-studio",
+        "pr": 33,
+        "title": "chore(deps): upgrade esbuild and vitest ecosystem to patch security vulnerabilities",
+        "created": "2026-11-03T14:46:21Z"
+      },
+      {
+        "repo": "bralton/ralton.dev",
+        "pr": 34,
+        "title": "chore(deps): update dependency @esbuild-kit/core-utils>esbuild to ^0.28.0 [security] - autoclosed",
+        "created": "2026-10-25T23:09:44Z"
+      },
+      {
+        "repo": "element-hq/element-web",
+        "pr": 35669,
+        "title": "Update dependency esbuild@<=0.27.4 to v0.28.1 [SECURITY] - autoclosed",
+        "created": "2026-11-03T13:59:48Z"
+      },
+      {
+        "repo": "RepoKan/continue-standalone",
+        "pr": 8,
+        "title": "chore(deps-dev): bump esbuild from 0.27.4 to 0.27.7 in /packages/terminal-security",
+        "created": "2026-11-17T21:00:46Z"
+      },
+      {
+        "repo": "heygen-com/hyperframes",
+        "pr": 5152,
+        "title": "fix(deps): update dependency esbuild [security] - autoclosed",
+        "created": "2026-10-07T03:12:49Z"
+      },
+      {
+        "repo": "dbatra14/ScaleChef",
+        "pr": 29,
+        "title": "fix(deps): flatten security overrides \u2014 clear ws + withdrawn esbuild advisory",
+        "created": "2026-10-22T10:39:00Z"
+      },
+      {
+        "repo": "Vercroft/scrift-js",
+        "pr": 12,
+        "title": "Chore(deps): Bump esbuild from 0.27.7 to 0.28.2 in the npm-security group across 1 directory",
+        "created": "2026-11-18T13:05:20Z"
+      },
+      {
+        "repo": "shamanic-technologies/human-newsletters-service",
+        "pr": 6,
+        "title": "hotfix: fix(security): clear npm audit (qs, drizzle-kit nested esbuild)",
+        "created": "2026-10-23T07:47:07Z"
+      },
+      {
+        "repo": "bartytime4life/Kansas-Frontier-Matrix",
+        "pr": 4319,
+        "title": "test(security): guard patched esbuild resolution",
+        "created": "2026-09-06T04:58:44Z"
+      },
+      {
+        "repo": "unsubstantiation/LinSCP",
+        "pr": 75,
+        "title": "fix(security): bump esbuild to ^0.25.0 to address GHSA-67mh-4wv8-2f99",
+        "created": "2026-10-29T18:33:15Z"
+      },
+      {
+        "repo": "ordomigato/game-shelf",
+        "pr": 82,
+        "title": "fix(deps): update dev tools and pin esbuild to clear security alerts",
+        "created": "2026-10-21T21:36:44Z"
+      },
+      {
+        "repo": "stack-spot/vscode-async-webview",
+        "pr": 38,
+        "title": "[Snyk] Security upgrade rollup-plugin-esbuild from 5.0.0 to 6.2.0",
+        "created": "2026-10-20T04:24:38Z"
+      },
+      {
+        "repo": "stack-spot/vscode-async-webview",
+        "pr": 36,
+        "title": "[Snyk] Security upgrade rollup-plugin-esbuild from 5.0.0 to 6.2.0",
+        "created": "2026-10-19T21:45:14Z"
+      },
+      {
+        "repo": "finnishtransportagency/ratatiedot-extranet",
+        "pr": 701,
+        "title": "chore(deps): update dependency esbuild to ^0.25.0 [security] - autoclosed",
+        "created": "2026-10-14T12:24:33Z"
+      },
+      {
+        "repo": "senthilkumar979/useThisHook",
+        "pr": 32,
+        "title": "Scorecard remediations: SECURITY.md, esbuild, action pin",
+        "created": "2026-09-28T16:31:34Z"
+      }
+    ]
+  },
+  {
+    "query": "created:2026-08-24..2026-11-23 is:pr status:failure \"security\" \"rollup\" in:title",
+    "total": 155,
+    "url": "https://api.github.com/search/issues?q=created%3A2026-08-24..2026-11-23+is%3Apr+status%3Afailure+%22security%22+%22rollup%22+in%3Atitle&per_page=30",
+    "sha256": "f5124e08c98f97c44cda63a73708b57966dcb7b01449ad6013338d8d217e1de3",
+    "rows": [
+      {
+        "repo": "AjayJagan/feast",
+        "pr": 42,
+        "title": "Update dependency rollup to v2.80.0 [SECURITY]",
+        "created": "2026-11-12T05:10:59Z"
+      },
+      {
+        "repo": "dnldsht/vue-insta-stories",
+        "pr": 26,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-11-13T23:29:58Z"
+      },
+      {
+        "repo": "ISGA/keycloak",
+        "pr": 631,
+        "title": "\ud83d\udea8 [security] Update rollup 4.22.0 \u2192 4.68.8 (minor)",
+        "created": "2026-11-22T08:12:02Z"
+      },
+      {
+        "repo": "classicvalues/classicvalues-website-update",
+        "pr": 474,
+        "title": "Update dependency rollup to v2.80.0 [SECURITY]",
+        "created": "2026-10-03T23:38:26Z"
+      },
+      {
+        "repo": "uraway/react-dropzone-material-ui",
+        "pr": 82,
+        "title": "Update dependency rollup to v2 [SECURITY]",
+        "created": "2026-08-26T15:10:38Z"
+      },
+      {
+        "repo": "TenetPartners/tenet-styled-layout-components",
+        "pr": 491,
+        "title": "Update dependency rollup to v2.80.0 [SECURITY]",
+        "created": "2026-08-28T01:56:14Z"
+      },
+      {
+        "repo": "strongly-labs/strong-js",
+        "pr": 121,
+        "title": "Update dependency rollup to v2.80.0 [SECURITY]",
+        "created": "2026-08-26T18:52:55Z"
+      },
+      {
+        "repo": "codefreak/react-file-manager",
+        "pr": 245,
+        "title": "Update dependency rollup to v2.80.0 [SECURITY]",
+        "created": "2026-08-26T17:02:09Z"
+      },
+      {
+        "repo": "sorolens/sorolens",
+        "pr": 908,
+        "title": "feat(indexer,api,web,security): storage snapshot, stats rollups, secrets redaction, TTL planner",
+        "created": "2026-11-20T13:10:26Z"
+      },
+      {
+        "repo": "favoloso/fflamingo",
+        "pr": 105,
+        "title": "\ud83c\udfd7 Update dependency rollup to v2 [SECURITY]",
+        "created": "2026-08-26T12:07:26Z"
+      },
+      {
+        "repo": "uPortal-Project/uPortal-web-components",
+        "pr": 1072,
+        "title": "chore(deps): update dependency rollup to v3 [security]",
+        "created": "2026-08-26T10:55:22Z"
+      },
+      {
+        "repo": "stolostron/glo-grafana",
+        "pr": 612,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security] (release-1.4)",
+        "created": "2026-11-12T01:00:57Z"
+      },
+      {
+        "repo": "GroceriStar/pdf-export-component",
+        "pr": 451,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-08-26T20:40:47Z"
+      },
+      {
+        "repo": "multei/design",
+        "pr": 410,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-08-26T11:45:39Z"
+      },
+      {
+        "repo": "insights-io/Insight",
+        "pr": 1160,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-08-26T17:56:17Z"
+      },
+      {
+        "repo": "PaulFasola/adoption",
+        "pr": 711,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-08-26T20:40:20Z"
+      },
+      {
+        "repo": "yurikrupnik/mussia8",
+        "pr": 477,
+        "title": "Update dependency rollup to v2.80.0 [SECURITY]",
+        "created": "2026-08-26T16:09:28Z"
+      },
+      {
+        "repo": "always-maap/TS-Collection",
+        "pr": 236,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-08-26T21:39:30Z"
+      },
+      {
+        "repo": "stencila/hub",
+        "pr": 1429,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-08-26T20:58:20Z"
+      },
+      {
+        "repo": "coderkevin/fresh-data",
+        "pr": 218,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-08-26T20:30:49Z"
+      },
+      {
+        "repo": "Mosta-tech-org/actions-ts.wf",
+        "pr": 62,
+        "title": "\ud83d\udea8 [security] Update rollup 4.54.0 \u2192 4.64.5 (minor)",
+        "created": "2026-10-11T14:25:54Z"
+      },
+      {
+        "repo": "TilloTech/tillo-helm-charts-actions",
+        "pr": 2,
+        "title": "feat(deps): update dependency rollup (4.53.3 \u2794 4.59.0) [security]",
+        "created": "2026-10-04T23:31:50Z"
+      },
+      {
+        "repo": "oribella/oribella",
+        "pr": 360,
+        "title": "chore(deps): update dependency rollup to v2.80.0 [security]",
+        "created": "2026-08-26T13:11:43Z"
+      },
+      {
+        "repo": "honeybadger-io/honeybadger-js",
+        "pr": 1700,
+        "title": "chore(deps-dev): bump vite from 4.5.3 to 6.4.5 in /packages/rollup-plugin/examples/vite-vue in the rollup-plugin-examples-security group across 1 directory",
+        "created": "2026-11-19T13:32:43Z"
+      },
+      {
+        "repo": "WebHare/platform",
+        "pr": 254,
+        "title": "Feature/security rollup 6 1 2026 11 12",
+        "created": "2026-11-16T10:00:10Z"
+      },
+      {
+        "repo": "repo-posture/react",
+        "pr": 2636,
+        "title": "[Harness SCS] Security upgrade rollup to version 4.68.5",
+        "created": "2026-11-20T06:53:06Z"
+      },
+      {
+        "repo": "repo-posture/react",
+        "pr": 2610,
+        "title": "[Harness SCS] Security upgrade rollup to version 4.68.4",
+        "created": "2026-11-19T06:53:13Z"
+      },
+      {
+        "repo": "repo-posture/react",
+        "pr": 2607,
+        "title": "[Harness SCS] Security upgrade rollup to version 4.68.4",
+        "created": "2026-11-18T12:13:12Z"
+      },
+      {
+        "repo": "repo-posture/react",
+        "pr": 2532,
+        "title": "[Harness SCS] Security upgrade rollup to version 4.68.3",
+        "created": "2026-11-16T06:53:01Z"
+      },
+      {
+        "repo": "repo-posture/react",
+        "pr": 2547,
+        "title": "[Harness SCS] Security upgrade rollup to version 4.68.3",
+        "created": "2026-11-16T12:13:26Z"
+      }
+    ]
+  },
+  {
+    "query": "created:2026-08-24..2026-11-23 is:pr status:failure \"security\" \"minimatch\" in:title",
+    "total": 263,
+    "url": "https://api.github.com/search/issues?q=created%3A2026-08-24..2026-11-23+is%3Apr+status%3Afailure+%22security%22+%22minimatch%22+in%3Atitle&per_page=30",
+    "sha256": "a6ee7b10583ec49361fec181d17914cab1dd897d2a654701c05762128b42a28d",
+    "rows": [
+      {
+        "repo": "hmcts/expressjs-template",
+        "pr": 1182,
+        "title": "Update dependency minimatch to v11 [SECURITY]",
+        "created": "2026-11-17T21:09:09Z"
+      },
+      {
+        "repo": "hmcts/pre-portal",
+        "pr": 1523,
+        "title": "Update dependency minimatch to v11 [SECURITY]",
+        "created": "2026-11-10T07:43:45Z"
+      },
+      {
+        "repo": "tsamaya/opencage-api-client",
+        "pr": 772,
+        "title": "Update dependency typedoc>minimatch to v11 [SECURITY]",
+        "created": "2026-11-17T10:56:24Z"
+      },
+      {
+        "repo": "balena-io-modules/etcher-sdk",
+        "pr": 381,
+        "title": "Update dependency minimatch to v11 [SECURITY]",
+        "created": "2026-11-03T08:59:00Z"
+      },
+      {
+        "repo": "hmcts/et-ccd-callbacks",
+        "pr": 3577,
+        "title": "Update dependency minimatch to v11 [SECURITY]",
+        "created": "2026-11-02T10:31:14Z"
+      },
+      {
+        "repo": "ampproject/amphtml",
+        "pr": 40574,
+        "title": "\ud83d\udce6 Update dependency minimatch to v11 [SECURITY]",
+        "created": "2026-11-11T16:51:57Z"
+      },
+      {
+        "repo": "ministryofjustice/hmpps-accredited-programmes-ui",
+        "pr": 1156,
+        "title": "Fix security vulnerability CVE-2026-118764 - minimatch DoS",
+        "created": "2026-11-16T16:18:02Z"
+      },
+      {
+        "repo": "langwatch/langwatch",
+        "pr": 9223,
+        "title": "fix(security): fix 2 CVEs (minimatch, glob)",
+        "created": "2026-11-02T08:12:19Z"
+      },
+      {
+        "repo": "agrivacombd/agriva",
+        "pr": 204,
+        "title": "Fix minimatch security advisory in ESLint dependencies",
+        "created": "2026-11-01T10:45:35Z"
+      },
+      {
+        "repo": "clerk/javascript",
+        "pr": 10721,
+        "title": "chore(ui): Update dependency minimatch to v11 [SECURITY]",
+        "created": "2026-11-08T10:44:03Z"
+      },
+      {
+        "repo": "https-quantumblockchainai-atlassian-net/backstage",
+        "pr": 12502,
+        "title": "Update dependency minimatch to v9 [SECURITY]",
+        "created": "2026-10-03T23:20:45Z"
+      },
+      {
+        "repo": "Blazity/enterprise-commerce",
+        "pr": 140,
+        "title": "chore(deps): update dependency minimatch to v11 [security]",
+        "created": "2026-10-31T00:29:11Z"
+      },
+      {
+        "repo": "grafana/grafana-github-actions",
+        "pr": 341,
+        "title": "fix(security/high/gha-otel-export): update dependency minimatch to v11 [security]",
+        "created": "2026-10-31T15:06:24Z"
+      },
+      {
+        "repo": "voxel51/fiftyone",
+        "pr": 8745,
+        "title": "chore(deps): update dependency minimatch to v11 [security]",
+        "created": "2026-10-31T14:12:59Z"
+      },
+      {
+        "repo": "Silvrbckw/turbo-space-dollop",
+        "pr": 22,
+        "title": "Update dependency minimatch to v5 [SECURITY]",
+        "created": "2026-08-29T07:32:41Z"
+      },
+      {
+        "repo": "prowler-cloud/prowler",
+        "pr": 13313,
+        "title": "chore(ui): update dependency minimatch@>=10 to v11 [security]",
+        "created": "2026-11-08T10:53:18Z"
+      },
+      {
+        "repo": "prowler-cloud/prowler",
+        "pr": 13311,
+        "title": "chore(ui): update dependency minimatch@<4 to v11 [security]",
+        "created": "2026-11-08T10:51:21Z"
+      },
+      {
+        "repo": "tessOu56/nx-playground",
+        "pr": 93,
+        "title": "chore(deps): update dependency minimatch@9 to v11 [security]",
+        "created": "2026-11-08T10:53:53Z"
+      },
+      {
+        "repo": "tessOu56/nx-playground",
+        "pr": 92,
+        "title": "chore(deps): update dependency minimatch@6 to v11 [security]",
+        "created": "2026-11-08T10:53:22Z"
+      },
+      {
+        "repo": "tessOu56/nx-playground",
+        "pr": 91,
+        "title": "chore(deps): update dependency minimatch@5 to v11 [security]",
+        "created": "2026-11-08T10:52:51Z"
+      },
+      {
+        "repo": "tessOu56/nx-playground",
+        "pr": 90,
+        "title": "chore(deps): update dependency minimatch@3 to v11 [security]",
+        "created": "2026-11-08T10:52:19Z"
+      },
+      {
+        "repo": "opencrvs/opencrvs-core",
+        "pr": 14307,
+        "title": "chore(deps): update dependency nx>minimatch to v11 [security]",
+        "created": "2026-10-31T02:02:59Z"
+      },
+      {
+        "repo": "opendatahub-io/data-science-pipelines",
+        "pr": 488,
+        "title": "chore(deps): update dependency minimatch to v3.1.4 [security]",
+        "created": "2026-11-12T06:21:41Z"
+      },
+      {
+        "repo": "prowler-cloud/prowler",
+        "pr": 13312,
+        "title": "chore(ui): update dependency minimatch@>=9 <10 to v11 [security]",
+        "created": "2026-11-08T10:52:32Z"
+      },
+      {
+        "repo": "opencrvs/opencrvs-core",
+        "pr": 14304,
+        "title": "chore(deps): update dependency lerna>minimatch to v11 [security]",
+        "created": "2026-10-31T02:00:53Z"
+      },
+      {
+        "repo": "CodeDredd/pinia-orm",
+        "pr": 2077,
+        "title": "chore(deps): update overrides minimatch@3 to >=3.1.5 [security]",
+        "created": "2026-11-08T10:46:54Z"
+      },
+      {
+        "repo": "opencrvs/opencrvs-core",
+        "pr": 14302,
+        "title": "chore(deps): update dependency @nx/devkit>minimatch to v11 [security]",
+        "created": "2026-10-31T01:59:28Z"
+      },
+      {
+        "repo": "opencrvs/opencrvs-core",
+        "pr": 14301,
+        "title": "chore(deps): update dependency @lerna/create>minimatch to v11 [security]",
+        "created": "2026-10-31T01:58:47Z"
+      },
+      {
+        "repo": "kleros/kleros-v2",
+        "pr": 2581,
+        "title": "chore(deps): update dependency minimatch to v10 [security]",
+        "created": "2026-08-26T12:44:56Z"
+      },
+      {
+        "repo": "atlowChemi/vite-svg-2-webfont",
+        "pr": 696,
+        "title": "chore(deps): update dependency minimatch@<3.1.4 to v11 [security]",
+        "created": "2026-11-03T13:49:43Z"
+      }
+    ]
+  },
+  {
+    "query": "created:2026-08-24..2026-11-23 is:pr status:failure \"security\" \"webpack\" in:title",
+    "total": 726,
+    "url": "https://api.github.com/search/issues?q=created%3A2026-08-24..2026-11-23+is%3Apr+status%3Afailure+%22security%22+%22webpack%22+in%3Atitle&per_page=30",
+    "sha256": "811d6c47e27b259f0960927e47c839e67a9a275ca3176007d14a2a2a1cc2a1e1",
+    "rows": [
+      {
+        "repo": "hmcts/expressjs-template",
+        "pr": 1183,
+        "title": "Update dependency webpack-dev-middleware to v7 [SECURITY]",
+        "created": "2026-11-17T21:09:23Z"
+      },
+      {
+        "repo": "hmcts/expressjs-template",
+        "pr": 1180,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY]",
+        "created": "2026-11-17T21:08:42Z"
+      },
+      {
+        "repo": "AjayJagan/feast",
+        "pr": 43,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY]",
+        "created": "2026-11-12T05:11:17Z"
+      },
+      {
+        "repo": "AjayJagan/feast",
+        "pr": 63,
+        "title": "Update dependency webpack-dev-server to v5 [SECURITY]",
+        "created": "2026-11-12T05:20:02Z"
+      },
+      {
+        "repo": "jjkiely/kuadrant-console-plugin",
+        "pr": 48,
+        "title": "Update dependency webpack-dev-server to v5 [SECURITY]",
+        "created": "2026-11-10T16:12:14Z"
+      },
+      {
+        "repo": "jjkiely/kuadrant-console-plugin",
+        "pr": 47,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY]",
+        "created": "2026-11-10T16:11:55Z"
+      },
+      {
+        "repo": "Cognigy/WebchatWidget",
+        "pr": 531,
+        "title": "chore(deps): Update dependency webpack-dev-server [SECURITY]",
+        "created": "2026-11-06T14:22:52Z"
+      },
+      {
+        "repo": "grafana/vault",
+        "pr": 30,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY]",
+        "created": "2026-10-29T21:15:35Z"
+      },
+      {
+        "repo": "admdev8/refined-github",
+        "pr": 142,
+        "title": "\ud83d\udea8 [security] Update webpack 5.1.0 \u2192 5.113.0 (minor)",
+        "created": "2026-11-20T23:01:18Z"
+      },
+      {
+        "repo": "free-kits/rmake",
+        "pr": 490,
+        "title": "\ud83d\udea8 [security] Update webpack 5.21.1 \u2192 5.113.0 (minor)",
+        "created": "2026-11-20T22:56:16Z"
+      },
+      {
+        "repo": "htdangkhoa/react-ssr-starter",
+        "pr": 810,
+        "title": "\ud83d\udea8 [security] Update webpack 5.69.1 \u2192 5.113.0 (minor)",
+        "created": "2026-11-20T22:56:21Z"
+      },
+      {
+        "repo": "https-quantumblockchainai-atlassian-net/crystal-ai-nextjs-planetscale-starter",
+        "pr": 327,
+        "title": "\ud83d\udea8 [security] Update webpack 5.62.1 \u2192 5.113.0 (minor)",
+        "created": "2026-11-20T22:56:15Z"
+      },
+      {
+        "repo": "https-quantumblockchainai-atlassian-net/karma-webpack",
+        "pr": 126,
+        "title": "\ud83d\udea8 [security] Update webpack 5.10.0 \u2192 5.113.0 (minor)",
+        "created": "2026-11-20T23:01:23Z"
+      },
+      {
+        "repo": "RedHatInsights/insights-rbac-ui",
+        "pr": 2503,
+        "title": "chore(deps): update dependency webpack to v5.104.1 [security]",
+        "created": "2026-11-12T14:20:00Z"
+      },
+      {
+        "repo": "X-oss-byte/Hotel",
+        "pr": 37,
+        "title": "Update dependency webpack-dev-server to v5 [SECURITY]",
+        "created": "2026-10-04T19:50:47Z"
+      },
+      {
+        "repo": "X-oss-byte/Shopware-platform",
+        "pr": 103,
+        "title": "Update dependency webpack-dev-server to v5 [SECURITY]",
+        "created": "2026-10-03T23:45:44Z"
+      },
+      {
+        "repo": "X-oss-byte/Shopware-platform",
+        "pr": 102,
+        "title": "Update dependency webpack-dev-middleware to v5 [SECURITY]",
+        "created": "2026-10-03T23:45:25Z"
+      },
+      {
+        "repo": "Nikas-Project/Server",
+        "pr": 479,
+        "title": "\ud83d\udea8 [security] Update webpack 5.88.1 \u2192 5.113.0 (minor)",
+        "created": "2026-11-20T22:56:51Z"
+      },
+      {
+        "repo": "tessOu56/nx-playground",
+        "pr": 77,
+        "title": "chore(deps): update dependency webpack to v5.104.1 [security]",
+        "created": "2026-11-08T10:47:56Z"
+      },
+      {
+        "repo": "stolostron/prometheus-alertmanager",
+        "pr": 340,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY] (release-2.13)",
+        "created": "2026-11-12T02:31:44Z"
+      },
+      {
+        "repo": "stolostron/prometheus-alertmanager",
+        "pr": 338,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY] (release-2.12)",
+        "created": "2026-11-12T02:29:10Z"
+      },
+      {
+        "repo": "JovaniPink/chess-lab",
+        "pr": 61,
+        "title": "Update dependency react-server-dom-webpack to v19.2.9 [SECURITY]",
+        "created": "2026-11-11T00:38:22Z"
+      },
+      {
+        "repo": "stolostron/prometheus-alertmanager",
+        "pr": 347,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY] (release-2.16)",
+        "created": "2026-11-12T02:39:02Z"
+      },
+      {
+        "repo": "stolostron/prometheus-alertmanager",
+        "pr": 345,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY] (release-2.15)",
+        "created": "2026-11-12T02:36:52Z"
+      },
+      {
+        "repo": "stolostron/prometheus-alertmanager",
+        "pr": 343,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY] (release-2.14)",
+        "created": "2026-11-12T02:34:36Z"
+      },
+      {
+        "repo": "stolostron/prometheus-alertmanager",
+        "pr": 336,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY] (release-2.11)",
+        "created": "2026-11-12T02:23:57Z"
+      },
+      {
+        "repo": "https-quantumblockchainai-atlassian-net/backstage",
+        "pr": 12496,
+        "title": "Update dependency webpack to v5.104.1 [SECURITY]",
+        "created": "2026-10-03T23:18:35Z"
+      },
+      {
+        "repo": "mizdra/now-playing-for-google-play-music",
+        "pr": 263,
+        "title": "chore(deps): update dependency webpack-dev-server to v5 [security]",
+        "created": "2026-11-04T12:11:19Z"
+      },
+      {
+        "repo": "DevDogsUGA/DogDays",
+        "pr": 906,
+        "title": "Update dependency react-server-dom-webpack to v19.3.1 [SECURITY]",
+        "created": "2026-11-11T01:21:41Z"
+      },
+      {
+        "repo": "stolostron/prometheus-alertmanager",
+        "pr": 339,
+        "title": "Update dependency webpack-dev-server to v5 [SECURITY] (release-2.12)",
+        "created": "2026-11-12T02:29:23Z"
+      }
+    ]
+  }
+]

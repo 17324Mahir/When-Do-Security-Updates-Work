@@ -1,0 +1,9 @@
+2026-11-05T09:07:51.7369476Z 8c9eec000b20021f05e887949260f493533870b9
+2026-11-05T09:07:52.2614036Z 8c9eec000b20021f05e887949260f493533870b9
+2026-11-05T09:07:53.2848584Z ##[group]Run npm ci
+2026-11-05T09:09:29.3384142Z added 1694 packages, and audited 1743 packages in 2m
+2026-11-05T09:09:29.6558561Z ##[group]Run npm run build:es
+2026-11-05T09:10:01.3866381Z [7m[1m[32m Lerna (powered by Nx) [39m[22m[27m  [32mSuccessfully ran target [1mbuild:es[22m for 47 projects[39m
+2026-11-05T09:10:01.4445355Z ##[group]Run npm run build:wasm && npm run build:wasm:copy
+2026-11-05T09:10:01.9300268Z ##[group]Run npm run build
+2026-11-05T09:10:03.6557095Z [32m✓ built in 1.26s[39m

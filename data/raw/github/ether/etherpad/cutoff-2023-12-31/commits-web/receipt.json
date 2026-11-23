@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/ether/etherpad/commits/develop?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:03:18.150767Z",
+  "http_status": 200,
+  "sha256": "7db22371afde75d4fb887efff168cbc1c3a1f50b776018d8bf9ea12aff735b72",
+  "size_bytes": 80809,
+  "server_date": "Sun, 22 Nov 2026 16:03:17 GMT",
+  "etag": "W/\"7db22371afde75d4fb887efff168cbc1\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

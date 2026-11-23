@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "octokit/request-action",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "193d08b37860aa39d3419fb27546850eabe2387fc0b897732a33ada4abc332c9",
+  "retrieved_at": "2026-11-22T18:42:35.554610Z"
+}

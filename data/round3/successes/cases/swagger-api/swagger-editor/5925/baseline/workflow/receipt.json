@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/swagger-api/swagger-editor/7526c089b543f54996a35d7f92ac890208fdda22/.github/workflows/build.yml",
+  "collected_at": "2026-11-22T18:04:05.229414Z",
+  "http_status": 200,
+  "sha256": "0b55fd54605100975f92c3ce47fcc406fbcbdf1378240c3a0771ad5d4331e31d",
+  "size_bytes": 1420,
+  "server_date": "Sun, 22 Nov 2026 18:04:05 GMT",
+  "etag": "\"fbf19f0f77389fee129bf2029e6e7cfaf269d17eb3836554160d493ac4a54a89\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

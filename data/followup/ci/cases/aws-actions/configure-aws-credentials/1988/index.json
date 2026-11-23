@@ -1,0 +1,2862 @@
+{
+  "baseline": {
+    "revision": "488db2424be700cc4c08b63a5b4b11a130c24849",
+    "tree": "ed5006a770078477dcc44368d9969f14fa7fce62",
+    "run_heads": {
+      "488db2424be700cc4c08b63a5b4b11a130c24849": "exact",
+      "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7": "pr_head_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 37099088778,
+        "head_sha": "488db2424be700cc4c08b63a5b4b11a130c24849",
+        "name": "Release Please",
+        "event": "push",
+        "workflow_id": 140568856,
+        "path": ".github/workflows/release-please.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099088778"
+      },
+      {
+        "id": 37099088800,
+        "head_sha": "488db2424be700cc4c08b63a5b4b11a130c24849",
+        "name": "Update dist files on main branch",
+        "event": "push",
+        "workflow_id": 126415214,
+        "path": ".github/workflows/package-dist.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099088800"
+      },
+      {
+        "id": 37099037408,
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "name": ".github/workflows/automerge-approved-prs.yml",
+        "event": "pull_request_review",
+        "workflow_id": 126414591,
+        "path": ".github/workflows/automerge-approved-prs.yml",
+        "head_branch": "dependabot/npm_and_yarn/markdown-it-14.3.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099037408"
+      },
+      {
+        "id": 37099026479,
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/markdown-it-14.3.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026479"
+      },
+      {
+        "id": 37099026619,
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "name": "Run unit tests",
+        "event": "pull_request",
+        "workflow_id": 67144332,
+        "path": ".github/workflows/tests-unit.yml",
+        "head_branch": "dependabot/npm_and_yarn/markdown-it-14.3.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619"
+      },
+      {
+        "id": 37099025635,
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/markdown-it-14.3.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025635"
+      },
+      {
+        "id": 37099025656,
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "name": "Run pre-release integ tests",
+        "event": "pull_request_target",
+        "workflow_id": 185188771,
+        "path": ".github/workflows/tests-integ-release.yml",
+        "head_branch": "dependabot/npm_and_yarn/markdown-it-14.3.2",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656"
+      },
+      {
+        "id": 37099025616,
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "name": "Dependabot auto-approve",
+        "event": "pull_request_target",
+        "workflow_id": 126219488,
+        "path": ".github/workflows/dependabot-autoapprove.yml",
+        "head_branch": "dependabot/npm_and_yarn/markdown-it-14.3.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025616"
+      },
+      {
+        "id": 37099025902,
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/markdown-it-14.3.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025902"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 111134909174,
+        "name": "release-please",
+        "head_sha": "488db2424be700cc4c08b63a5b4b11a130c24849",
+        "workflow": "Release Please",
+        "workflow_id": 140568856,
+        "workflow_path": ".github/workflows/release-please.yml",
+        "run_id": 37099088778,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099088778/job/111134909174",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout Repository",
+            "success"
+          ],
+          [
+            "Configure AWS Credentials",
+            "success"
+          ],
+          [
+            "Get git credentials",
+            "success"
+          ],
+          [
+            "Run release-please",
+            "success"
+          ],
+          [
+            "Checkout Again",
+            "success"
+          ],
+          [
+            "Tag Major Version",
+            "skipped"
+          ],
+          [
+            "Update README version references",
+            "skipped"
+          ],
+          [
+            "Post Checkout Again",
+            "success"
+          ],
+          [
+            "Post Get git credentials",
+            "success"
+          ],
+          [
+            "Post Configure AWS Credentials",
+            "success"
+          ],
+          [
+            "Post Checkout Repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134909114,
+        "name": "Package dist files",
+        "head_sha": "488db2424be700cc4c08b63a5b4b11a130c24849",
+        "workflow": "Update dist files on main branch",
+        "workflow_id": 126415214,
+        "workflow_path": ".github/workflows/package-dist.yml",
+        "run_id": 37099088800,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099088800/job/111134909114",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Package",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Commit",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134760686,
+        "name": "Automerge approved PRs",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": ".github/workflows/automerge-approved-prs.yml",
+        "workflow_id": 126414591,
+        "workflow_path": ".github/workflows/automerge-approved-prs.yml",
+        "run_id": 37099037408,
+        "event": "pull_request_review",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099037408/job/111134760686",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Enable PR automerge",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134730356,
+        "name": "Validate PR title",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37099026479,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026479/job/111134730356",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134730056,
+        "name": "Ensure code standards",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37099026619,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730056",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repostiory",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Lint code",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repostiory",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134730149,
+        "name": "Run unit tests (macos-latest)",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37099026619,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730149",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134730196,
+        "name": "Run unit tests (ubuntu-latest)",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37099026619,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730196",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134730216,
+        "name": "Run unit tests (windows-latest)",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37099026619,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730216",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134727457,
+        "name": "Validate PR title",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37099025635,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025635/job/111134727457",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134728114,
+        "name": "OIDC profile writing test",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099025656,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134728114",
+        "steps": []
+      },
+      {
+        "id": 111134728508,
+        "name": "HTTP Proxy Test",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099025656,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134728508",
+        "steps": []
+      },
+      {
+        "id": 111134728740,
+        "name": "OIDC login test",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099025656,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134728740",
+        "steps": []
+      },
+      {
+        "id": 111134728772,
+        "name": "Inline Policy Test",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099025656,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134728772",
+        "steps": []
+      },
+      {
+        "id": 111134744469,
+        "name": "Static IAM creds test",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099025656,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134744469",
+        "steps": []
+      },
+      {
+        "id": 111134747049,
+        "name": "Existing Creds + Role Chaining test",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099025656,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134747049",
+        "steps": []
+      },
+      {
+        "id": 111134753439,
+        "name": "Token File Test",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099025656,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025656/job/111134753439",
+        "steps": []
+      },
+      {
+        "id": 111134727470,
+        "name": "dependabot",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "Dependabot auto-approve",
+        "workflow_id": 126219488,
+        "workflow_path": ".github/workflows/dependabot-autoapprove.yml",
+        "run_id": 37099025616,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025616/job/111134727470",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Get Metadata",
+            "success"
+          ],
+          [
+            "Clone repo",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Approve PR if not already approved",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Post Clone repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111134728597,
+        "name": "Validate PR title",
+        "head_sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37099025902,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099025902/job/111134728597",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "1cb306c0f2f81a5ee12622101bc5b0989c23bbf7",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/runs/111134722694"
+      }
+    ]
+  },
+  "candidate": {
+    "revision": "a72a10b022443b6090d58f08b79053c59dc452b6",
+    "tree": "480992616e183a07a42a5668fd75ceb802a1a7d1",
+    "run_heads": {
+      "a72a10b022443b6090d58f08b79053c59dc452b6": "exact",
+      "a1831f246e33da58263720d178cf1c2817a6321b": "landed_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 37099171738,
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "name": ".github/workflows/automerge-approved-prs.yml",
+        "event": "pull_request_review",
+        "workflow_id": 126414591,
+        "path": ".github/workflows/automerge-approved-prs.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-05c505ab13",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099171738"
+      },
+      {
+        "id": 37099160912,
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-05c505ab13",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099160912"
+      },
+      {
+        "id": 37099160194,
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-05c505ab13",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099160194"
+      },
+      {
+        "id": 37099159463,
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "name": "Run unit tests",
+        "event": "pull_request",
+        "workflow_id": 67144332,
+        "path": ".github/workflows/tests-unit.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-05c505ab13",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099159463"
+      },
+      {
+        "id": 37099158204,
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "name": "Run pre-release integ tests",
+        "event": "pull_request_target",
+        "workflow_id": 185188771,
+        "path": ".github/workflows/tests-integ-release.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-05c505ab13",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158204"
+      },
+      {
+        "id": 37099158174,
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-05c505ab13",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158174"
+      },
+      {
+        "id": 37099158192,
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "name": "Dependabot auto-approve",
+        "event": "pull_request_target",
+        "workflow_id": 126219488,
+        "path": ".github/workflows/dependabot-autoapprove.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-05c505ab13",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158192"
+      },
+      {
+        "id": 37412461852,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412461852"
+      },
+      {
+        "id": 37395478265,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37395478265"
+      },
+      {
+        "id": 37393988058,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37393988058"
+      },
+      {
+        "id": 37368739953,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37368739953"
+      },
+      {
+        "id": 37368020815,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37368020815"
+      },
+      {
+        "id": 37339719403,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37339719403"
+      },
+      {
+        "id": 37338725481,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37338725481"
+      },
+      {
+        "id": 37309381869,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37309381869"
+      },
+      {
+        "id": 37308202097,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37308202097"
+      },
+      {
+        "id": 37283983046,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37283983046"
+      },
+      {
+        "id": 37283045152,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37283045152"
+      },
+      {
+        "id": 37263295851,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37263295851"
+      },
+      {
+        "id": 37262737928,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37262737928"
+      },
+      {
+        "id": 37248864510,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37248864510"
+      },
+      {
+        "id": 37247626926,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37247626926"
+      },
+      {
+        "id": 37234055041,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37234055041"
+      },
+      {
+        "id": 37233191458,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37233191458"
+      },
+      {
+        "id": 37220709770,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37220709770"
+      },
+      {
+        "id": 37220544566,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37220544566"
+      },
+      {
+        "id": 37207623661,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37207623661"
+      },
+      {
+        "id": 37207372114,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37207372114"
+      },
+      {
+        "id": 37194524077,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37194524077"
+      },
+      {
+        "id": 37194386969,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37194386969"
+      },
+      {
+        "id": 37180310140,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37180310140"
+      },
+      {
+        "id": 37179971305,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37179971305"
+      },
+      {
+        "id": 37167582159,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37167582159"
+      },
+      {
+        "id": 37166929653,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37166929653"
+      },
+      {
+        "id": 37153726341,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37153726341"
+      },
+      {
+        "id": 37153518234,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37153518234"
+      },
+      {
+        "id": 37140283739,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37140283739"
+      },
+      {
+        "id": 37140180601,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37140180601"
+      },
+      {
+        "id": 37127337058,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37127337058"
+      },
+      {
+        "id": 37127091366,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37127091366"
+      },
+      {
+        "id": 37109304020,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "HandleStaleDiscussions",
+        "event": "schedule",
+        "workflow_id": 63213718,
+        "path": ".github/workflows/handle-stale-discussions.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37109304020"
+      },
+      {
+        "id": 37108854093,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Close Stale Issues",
+        "event": "schedule",
+        "workflow_id": 36277036,
+        "path": ".github/workflows/close-stale-issues.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37108854093"
+      },
+      {
+        "id": 37099206293,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Update dist files on main branch",
+        "event": "push",
+        "workflow_id": 126415214,
+        "path": ".github/workflows/package-dist.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099206293"
+      },
+      {
+        "id": 37099206273,
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "name": "Release Please",
+        "event": "push",
+        "workflow_id": 140568856,
+        "path": ".github/workflows/release-please.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099206273"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 111135145517,
+        "name": "Automerge approved PRs",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": ".github/workflows/automerge-approved-prs.yml",
+        "workflow_id": 126414591,
+        "workflow_path": ".github/workflows/automerge-approved-prs.yml",
+        "run_id": 37099171738,
+        "event": "pull_request_review",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099171738/job/111135145517",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Enable PR automerge",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135116231,
+        "name": "Validate PR title",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37099160912,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099160912/job/111135116231",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135114127,
+        "name": "Validate PR title",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37099160194,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099160194/job/111135114127",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135111724,
+        "name": "Ensure code standards",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37099159463,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099159463/job/111135111724",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repostiory",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Lint code",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repostiory",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135111837,
+        "name": "Run unit tests (ubuntu-latest)",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37099159463,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099159463/job/111135111837",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135111844,
+        "name": "Run unit tests (macos-latest)",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37099159463,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099159463/job/111135111844",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135111892,
+        "name": "Run unit tests (windows-latest)",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37099159463,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099159463/job/111135111892",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135109235,
+        "name": "Static IAM creds test",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099158204,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158204/job/111135109235",
+        "steps": []
+      },
+      {
+        "id": 111135109451,
+        "name": "HTTP Proxy Test",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099158204,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158204/job/111135109451",
+        "steps": []
+      },
+      {
+        "id": 111135109633,
+        "name": "Existing Creds + Role Chaining test",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099158204,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158204/job/111135109633",
+        "steps": []
+      },
+      {
+        "id": 111135126874,
+        "name": "OIDC profile writing test",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099158204,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158204/job/111135126874",
+        "steps": []
+      },
+      {
+        "id": 111135128642,
+        "name": "Token File Test",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099158204,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158204/job/111135128642",
+        "steps": []
+      },
+      {
+        "id": 111135131007,
+        "name": "Inline Policy Test",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099158204,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158204/job/111135131007",
+        "steps": []
+      },
+      {
+        "id": 111135135078,
+        "name": "OIDC login test",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37099158204,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158204/job/111135135078",
+        "steps": []
+      },
+      {
+        "id": 111135108504,
+        "name": "Validate PR title",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37099158174,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158174/job/111135108504",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135108240,
+        "name": "dependabot",
+        "head_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "workflow": "Dependabot auto-approve",
+        "workflow_id": 126219488,
+        "workflow_path": ".github/workflows/dependabot-autoapprove.yml",
+        "run_id": 37099158192,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099158192/job/111135108240",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Get Metadata",
+            "success"
+          ],
+          [
+            "Clone repo",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Approve PR if not already approved",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Post Clone repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112103713164,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37412461852,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412461852/job/112103713164",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112050304216,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37395478265,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37395478265/job/112050304216",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112045456481,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37393988058,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37393988058/job/112045456481",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111960220045,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37368739953,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37368739953/job/111960220045",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111957850791,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37368020815,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37368020815/job/111957850791",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111863391542,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37339719403,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37339719403/job/111863391542",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111860036335,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37338725481,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37338725481/job/111860036335",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111760768824,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37309381869,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37309381869/job/111760768824",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111756906374,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37308202097,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37308202097/job/111756906374",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111678405677,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37283983046,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37283983046/job/111678405677",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111675357301,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37283045152,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37283045152/job/111675357301",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111614792211,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37263295851,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37263295851/job/111614792211",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111613174897,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37262737928,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37262737928/job/111613174897",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111572165979,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37248864510,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37248864510/job/111572165979",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111568551338,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37247626926,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37247626926/job/111568551338",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111529547386,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37234055041,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37234055041/job/111529547386",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111527019379,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37233191458,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37233191458/job/111527019379",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111490299578,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37220709770,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37220709770/job/111490299578",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111489809654,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37220544566,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37220544566/job/111489809654",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111452038200,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37207623661,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37207623661/job/111452038200",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111451271134,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37207372114,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37207372114/job/111451271134",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111413505235,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37194524077,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37194524077/job/111413505235",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111413094735,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37194386969,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37194386969/job/111413094735",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111371378132,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37180310140,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37180310140/job/111371378132",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111370377971,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37179971305,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37179971305/job/111370377971",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111333668988,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37167582159,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37167582159/job/111333668988",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111331670932,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37166929653,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37166929653/job/111331670932",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111292689730,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37153726341,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37153726341/job/111292689730",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111292073961,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37153518234,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37153518234/job/111292073961",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111253122484,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37140283739,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37140283739/job/111253122484",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111252807595,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37140180601,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37140180601/job/111252807595",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111215212764,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37127337058,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37127337058/job/111215212764",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111214472712,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37127091366,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37127091366/job/111214472712",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111163953593,
+        "name": "Handle stale discussions",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "HandleStaleDiscussions",
+        "workflow_id": 63213718,
+        "workflow_path": ".github/workflows/handle-stale-discussions.yml",
+        "run_id": 37109304020,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37109304020/job/111163953593",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Stale discussions action",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111162652301,
+        "name": "Stale issue job",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Close Stale Issues",
+        "workflow_id": 36277036,
+        "workflow_path": ".github/workflows/close-stale-issues.yml",
+        "run_id": 37108854093,
+        "event": "schedule",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37108854093/job/111162652301",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run aws-actions/stale-issue-cleanup@v7",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135246159,
+        "name": "Package dist files",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Update dist files on main branch",
+        "workflow_id": 126415214,
+        "workflow_path": ".github/workflows/package-dist.yml",
+        "run_id": 37099206293,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099206293/job/111135246159",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Package",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Commit",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111135245718,
+        "name": "release-please",
+        "head_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+        "workflow": "Release Please",
+        "workflow_id": 140568856,
+        "workflow_path": ".github/workflows/release-please.yml",
+        "run_id": 37099206273,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099206273/job/111135245718",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout Repository",
+            "success"
+          ],
+          [
+            "Configure AWS Credentials",
+            "success"
+          ],
+          [
+            "Get git credentials",
+            "success"
+          ],
+          [
+            "Run release-please",
+            "success"
+          ],
+          [
+            "Checkout Again",
+            "success"
+          ],
+          [
+            "Tag Major Version",
+            "skipped"
+          ],
+          [
+            "Update README version references",
+            "skipped"
+          ],
+          [
+            "Post Checkout Again",
+            "success"
+          ],
+          [
+            "Post Get git credentials",
+            "success"
+          ],
+          [
+            "Post Configure AWS Credentials",
+            "success"
+          ],
+          [
+            "Post Checkout Repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/runs/111135103580"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": 74006025986,
+  "status": 410,
+  "url": "https://github.com/aws-actions/setup-sam/actions/runs/25237272685/job/74006025986",
+  "expected_tree": "0b0e4940cf1cd5888d2eadc9c32047792299c5f7",
+  "arm": "baseline",
+  "name": "npm test",
+  "job_conclusion": "success",
+  "workflow": "Tests",
+  "workflow_id": 6840373
+}

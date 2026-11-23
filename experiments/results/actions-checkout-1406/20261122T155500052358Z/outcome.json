@@ -1,0 +1,21 @@
+{
+  "replay_id": "replay-actions-checkout-1406-01",
+  "repo_id": "actions/checkout",
+  "pr_number": 1406,
+  "base_sha": "b32f140b0c872d58512e0a66172253c302617b90",
+  "head_sha": "4a541d6baf06cc4e134a156efc0290542513d870",
+  "selected": 1,
+  "attempted": 1,
+  "reproduced": "1",
+  "baseline_resolver": "1",
+  "baseline_build": "1",
+  "baseline_tests": "1",
+  "candidate_resolver": "1",
+  "candidate_build": "1",
+  "candidate_tests": "1",
+  "baseline_test_identities_preserved": "1",
+  "vulnerability_removed": "1",
+  "success_label": "1",
+  "evidence_path": "experiments/results/actions-checkout-1406/20261122T155500052358Z",
+  "notes": "Both commits passed verified replay criteria"
+}

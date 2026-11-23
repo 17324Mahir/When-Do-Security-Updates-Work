@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/axios/axios/1542719bc7300f885df202942eff986a3d826372/package.json",
+  "collected_at": "2026-11-22T15:45:50.943148Z",
+  "http_status": 200,
+  "sha256": "c5c1649073e109753f877bb251ac6e3ec4a7c7ebfbbf72a622ecb8f4f367f18d",
+  "size_bytes": 7631,
+  "server_date": "Sun, 22 Nov 2026 15:45:50 GMT",
+  "etag": "\"e666bb618f015b323f5a9ed3c1d2a179db9cfee395ecbebe7e538519d0fa83c2\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

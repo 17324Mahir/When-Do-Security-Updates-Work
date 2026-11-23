@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Aactions%2Fcheckout+repo%3Aactions%2Fsetup-node+repo%3Aeslint%2Feslint+repo%3Ajquery%2Fjquery+is%3Apr+is%3Aunmerged+is%3Aclosed+status%3Afailure+author%3Aapp%2Fdependabot+closed%3A2025-01-01..2026-11-22&per_page=100&sort=updated&order=desc",
+  "collected_at": "2026-11-22T16:06:57.214216Z",
+  "http_status": 200,
+  "sha256": "647e8cd1137c9ae6513cf684b96ebd126dfb216ad0ef82efead90d4b4fd36270",
+  "size_bytes": 766267,
+  "server_date": "Sun, 22 Nov 2026 16:06:56 GMT",
+  "etag": null,
+  "rate_limit_remaining": "6",
+  "rate_limit_reset": "1795363628",
+  "retry_after": null
+}

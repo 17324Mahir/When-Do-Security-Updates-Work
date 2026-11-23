@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/nodemailer/nodemailer/tree/4233f6f89e5d432ade6b6d3e5c578996ddeb831e/.github/workflows",
+  "collected_at": "2026-11-22T16:02:52.874777Z",
+  "http_status": 200,
+  "sha256": "97e8bd3092f17d301cef6d317b19759be201de95d6062608b321981e67b06b73",
+  "size_bytes": 860,
+  "server_date": "Sun, 22 Nov 2026 16:02:52 GMT",
+  "etag": "W/\"97e8bd3092f17d301cef6d317b19759b\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

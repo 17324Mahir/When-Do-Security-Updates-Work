@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "aws-actions/aws-elasticbeanstalk-deploy",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "ab4424f7dd0bd72dbcb083fed06d41e22c0e9e83def1626a507b17529bb7cad7",
+  "retrieved_at": "2026-11-22T18:41:34.120607Z"
+}

@@ -1,0 +1,14 @@
+{
+  "source_url": "https://api.github.com/repos/paragmraw/bifrost/pulls/26/commits?per_page=100",
+  "sha256": "2efe0053982b3ff00a2a85e2766cf4628041468030a1e172e416b5aadb923ab4",
+  "data": [
+    {
+      "sha": "8f3229a065d5c94d4a38e2361db07906779ca8c4",
+      "parents": [
+        "fd73436316831ea2e14f5e5852151099a127957b"
+      ],
+      "message": "chore(deps): refresh root and web npm surfaces to current versions\n\nRoot (Railway IaC toolchain, exact-pin style kept):\n- @railway/cli 5.49.0 -> 5.75.0\n- railway 3.11.0 -> 3.17.0\n- typescript 7.0.2 -> 7.0.2 (already latest)\n- override tar 7.5.18 -> 6.2.1: restores npm ci, broken on main since\n  faa1785 (railway-check red 2026-09-04). @railway/cli declares\n  tar ^6.1.11 and its postinstall does `import tar from \"tar\"`, which\n  fails against ESM-only tar 7.x (no default export). 6.2.1 is the\n  newest 6.x within the range the SDK itself declares.\n\nWeb (Next.js SPA, manifest range style kept):\n- next 16.4.5 -> 16.4.6 (same-major exact bump)\n- react 19.2.8 -> 19.3.1, react-dom 19.2.8 -> 19.3.1\n- eslint-config-next 16.3.4 -> 16.4.6 (tracks next)\n- eslint ^9 (9.39.5) -> ^10 (10.15.0)\n- @types/node ^20 (20.19.43, line-latest) -> ^26 (26.6.6)\n- @types/react ^19 -> 19.3.0, @types/react-dom ^19 -> 19.3.0 (in-range)\n- typescript 5.9.3 -> 5.9.3 (already line-latest under ^5)\n\nIn-range lock refreshes for all transitives on both surfaces.\nVerification: root npm ci + tsc --noEmit --strict .railway/railway.ts\n(mirrors railway-check.yml) green; web npm ci + audit (0 vulns) + lint\n+ next build green. npm audit on root reports the same 2 pre-existing\ntar advisories as main (no patched tar exists; GHSA-r292-9mhp-454m\ncovers <= 7.5.20, patch null) - see PR notes.",
+      "date": "2026-11-22T15:48:55Z"
+    }
+  ]
+}

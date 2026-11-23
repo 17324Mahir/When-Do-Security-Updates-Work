@@ -1,0 +1,22 @@
+{
+  "check-runs": {
+    "url": "https://api.github.com/repos/ZirekHQ/docs-ui-bundle/commits/bde98b539ec96251067eb4ec2aa2b78e9b808f02/check-runs",
+    "sha256": "ce195b6509c17dab1c64565bbf6db08c8becb80acc352d020492dd8b051c4404",
+    "checks": [
+      {
+        "id": 105521087963,
+        "name": "SonarCloud Code Analysis",
+        "context": null,
+        "conclusion": "success",
+        "state": null,
+        "details_url": "https://sonarcloud.io/dashboard?id=ZirekHQ_docs-ui-bundle&branch=main",
+        "target_url": null
+      }
+    ]
+  },
+  "status": {
+    "url": "https://api.github.com/repos/ZirekHQ/docs-ui-bundle/commits/bde98b539ec96251067eb4ec2aa2b78e9b808f02/status",
+    "sha256": "9a730ec28f694d465a87e1c39d9bb9b28c4cc7d663cede3bb88fd31f5398fdd9",
+    "checks": []
+  }
+}

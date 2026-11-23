@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/microsoft/vscode/pulls/339010",
+  "collected_at": "2026-11-22T17:17:43.768545Z",
+  "http_status": 200,
+  "sha256": "6a26ab08f7d9371d0fa9cb90da065fedc3ffe7f075b2a2cb7cc9b06ab40c6faa",
+  "size_bytes": 21382,
+  "server_date": "Sun, 22 Nov 2026 17:17:43 GMT",
+  "etag": "\"e9c6cf21953b61f322583d9c1c2f6a01996621b009e87929814c1413a4aab987\"",
+  "rate_limit_remaining": "40",
+  "rate_limit_reset": "1795371339",
+  "retry_after": null
+}

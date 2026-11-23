@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "started": true,
+    "docker_exit": 0,
+    "phases": {
+      "resolver": "0",
+      "lock_install_no_scripts": "1"
+    },
+    "installed_versions": null,
+    "tests": []
+  },
+  "candidate": {
+    "started": true,
+    "docker_exit": 0,
+    "phases": {
+      "resolver": "0",
+      "lock_install_no_scripts": "1"
+    },
+    "installed_versions": null,
+    "tests": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "source": "GitHub connector fetch_workflow_job_logs; complete decoded text received, original lines selected without editing",
+  "url": "https://api.github.com/repos/actions/dependency-review-action/actions/jobs/109257856570/logs",
+  "http_status": 200,
+  "collected_at": "2026-11-22T17:25:59.295081+00:00",
+  "size_bytes": 348,
+  "sha256": "57d228b15f237b949cf79f09312337b9a8b643e4671af0c094008b93de506bfb",
+  "job_id": 109257856570,
+  "full_decoded_utf8_sha256": "e7f48a6d4b58fe6af1253f216e3b364d43d23de7c6dd3f0c60b1d1c708086027",
+  "full_decoded_utf8_bytes": 45982,
+  "full_line_count": 292,
+  "excerpt_line_numbers": [
+    190,
+    232,
+    285
+  ]
+}

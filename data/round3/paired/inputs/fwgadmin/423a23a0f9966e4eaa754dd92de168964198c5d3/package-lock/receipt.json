@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/fwgadmin/mnemo/423a23a0f9966e4eaa754dd92de168964198c5d3/package-lock.json",
+  "collected_at": "2026-11-22T18:06:02.616284Z",
+  "http_status": 200,
+  "sha256": "d9fc8c6e641940938a7349f398a4cc34ea68c99e8253bdfcf8a8963154602c97",
+  "size_bytes": 726275,
+  "server_date": "Sun, 22 Nov 2026 18:06:02 GMT",
+  "etag": "\"0cf25f85e28b1b1b21c36edb74467674672aecd4c8a87fe6aef3161ee8e8343d\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

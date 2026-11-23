@@ -1,0 +1,30 @@
+{
+  "source_url": "https://api.github.com/repos/msx752/SharpTicker/pulls/243/commits?per_page=100",
+  "sha256": "cd4a6e91722870e2e7e705cc9fb1524b232e8cd131a9b877dab12983e994b2e6",
+  "data": [
+    {
+      "sha": "87154f158b66d3026897d032bf7fa2db0e68a435",
+      "parents": [
+        "2432de70c631a35a9812a2f5008970b265609c81"
+      ],
+      "message": "Build(deps): Bump the dashboard-npm-security group with 12 updates\n\nSame package.json and package-lock.json as Dependabot PR #242:\necharts 5.6.0 -> 6.1.0 (XSS advisory GHSA-fgmj-fm8m-jvvx, fixed only\nin 6.1.0), vue-echarts 7 -> 8.3.2 (peer echarts ^6), vue 3.5.46,\nvue-tsc 3.3.14 and vite-plugin-dts 5 (drop minimatch 9, advisory\nGHSA-g3hv-75wg-m249), postcss, @babel/core, nanoid, browserslist,\nflatted, lodash, shell-quote, ws, @humanfs/node, npm-run-all2 9.",
+      "date": "2026-11-21T15:42:01Z"
+    },
+    {
+      "sha": "274d39747bb768703bf3db39eebcef1b90be1966",
+      "parents": [
+        "87154f158b66d3026897d032bf7fa2db0e68a435"
+      ],
+      "message": "Build(deps): Bump vuetify from 3.7.6 to 3.8.12 for vue-tsc 3\n\nvue-tsc 3 reads the slots of Vuetify's generic components (VSelect,\nVCombobox, VAutocomplete) as {} with Vuetify 3.7.x and 3.8.0, so the\nretry interval comboboxes in the cron and time ticker dialogs fail the\ntype check (TS2339 on the selection/item slots, TS7006 on the\nitem-title/item-value callbacks). Typing the slot parameters does not\nhelp because the slot names themselves are missing. Vuetify 3.8.1 and\nlater type these slots correctly; 3.8.12 is the latest patch of the\nsmallest minor that works. No source change is needed.\n\nvue-tsc 3 stays because vue-tsc 2 keeps minimatch 9 in the tree\n(advisory GHSA-g3hv-75wg-m249 has no 9.x fix).",
+      "date": "2026-11-21T15:44:23Z"
+    },
+    {
+      "sha": "9c143412e686360a1b408e955b0b467453034beb",
+      "parents": [
+        "274d39747bb768703bf3db39eebcef1b90be1966"
+      ],
+      "message": "Build(deps): Apply npm audit fix to the dashboard lockfile\n\nLockfile-only update from `npm audit fix` (no --force, no package.json\nchange) for the remaining dev-tooling advisories: picomatch 2.3.2 and\n4.0.7, @eslint/plugin-kit 0.4.1 (eslint 9.18.0 -> 9.39.5 within ^9.14),\najv 6.15.0, nanoid 5.1.16 (vite-plugin-vue-devtools), yaml 2.9.1, plus\nrelated eslint helpers (minimatch 3.1.5, js-yaml). npm audit reports\n0 vulnerabilities afterwards.",
+      "date": "2026-11-21T15:58:48Z"
+    }
+  ]
+}

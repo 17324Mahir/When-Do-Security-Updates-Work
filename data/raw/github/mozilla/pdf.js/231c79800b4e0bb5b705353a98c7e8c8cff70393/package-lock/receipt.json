@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/mozilla/pdf.js/231c79800b4e0bb5b705353a98c7e8c8cff70393/package-lock.json",
+  "collected_at": "2026-11-22T16:02:40.321060Z",
+  "http_status": 200,
+  "sha256": "826686b19724fb33fe4feabb64e08c867319df28c5942155ae33c05a32a14004",
+  "size_bytes": 735794,
+  "server_date": "Sun, 22 Nov 2026 16:02:40 GMT",
+  "etag": "\"75cc2075d5778fc677d881b3f10e714fd57826fb7d943d80afaba17f9d182efe\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

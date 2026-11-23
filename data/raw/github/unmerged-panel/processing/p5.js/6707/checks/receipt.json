@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/processing/p5.js/pull/6707/checks",
+  "collected_at": "2026-11-22T16:08:52.064430Z",
+  "http_status": 200,
+  "sha256": "7a379b870e8ec8b87779e846e27029aeb12bd9dde53133bdd984b01f32c106eb",
+  "size_bytes": 186829,
+  "server_date": "Sun, 22 Nov 2026 16:08:51 GMT",
+  "etag": "W/\"1d4b1bfc40eb042369c30d0562181af5\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

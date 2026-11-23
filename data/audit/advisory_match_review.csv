@@ -1,0 +1,10 @@
+snapshot_id,ghsa_id,package_name,installed_version,installation_location,reason
+axios/axios@1542719bc7300f885df202942eff986a3d826372,GHSA-ww39-953v-wcq6,glob-parent,3.1.0,node_modules/glob-watcher/node_modules/glob-parent,archived and current advisory disagree on this installed version or its branch fix
+axios/axios@1542719bc7300f885df202942eff986a3d826372,GHSA-ww39-953v-wcq6,glob-parent,3.1.0,node_modules/glob-stream/node_modules/glob-parent,archived and current advisory disagree on this installed version or its branch fix
+axios/axios@1542719bc7300f885df202942eff986a3d826372,GHSA-ww39-953v-wcq6,glob-parent,3.1.0,node_modules/watchpack-chokidar2/node_modules/glob-parent,archived and current advisory disagree on this installed version or its branch fix
+mozilla/pdf.js@231c79800b4e0bb5b705353a98c7e8c8cff70393,GHSA-ww39-953v-wcq6,glob-parent,3.1.0,node_modules/glob-parent,archived and current advisory disagree on this installed version or its branch fix
+mozilla/pdf.js@231c79800b4e0bb5b705353a98c7e8c8cff70393,GHSA-c2qf-rxjj-qqgw,semver,5.7.1,node_modules/npm/node_modules/semver,installation has no verified registry identity in the root lockfile
+mozilla/pdf.js@231c79800b4e0bb5b705353a98c7e8c8cff70393,GHSA-xvch-5gv4-984h,minimist,1.2.6,node_modules/npm/node_modules/minimist,installation has no verified registry identity in the root lockfile
+mozilla/pdf.js@231c79800b4e0bb5b705353a98c7e8c8cff70393,GHSA-72xf-g2v4-qvf3,tough-cookie,2.5.0,node_modules/npm/node_modules/tough-cookie,installation has no verified registry identity in the root lockfile
+markedjs/marked@05cbf5f0f35cfd9668340a0b24f6d43371a46281,GHSA-c2qf-rxjj-qqgw,semver,7.5.4,node_modules/npm/node_modules/semver,installation has no verified registry identity in the root lockfile
+semantic-release/semantic-release@90513bbc0a51803825bf09a405068a1bee926ee8,GHSA-c2qf-rxjj-qqgw,semver,7.5.4,node_modules/npm/node_modules/semver,installation has no verified registry identity in the root lockfile

@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Aactions%2Fcheckout+is%3Apr+is%3Aunmerged+is%3Aclosed+closed%3A2024-01-01..2024-12-31&per_page=100&page=1&sort=created&order=asc",
+  "collected_at": "2026-11-22T16:06:18.007855Z",
+  "http_status": 200,
+  "sha256": "68c633d152866c1c0a62b054af1162c1e28c0bbfcc1f6f646770416087130a07",
+  "size_bytes": 1108568,
+  "server_date": "Sun, 22 Nov 2026 16:06:10 GMT",
+  "etag": null,
+  "rate_limit_remaining": "9",
+  "rate_limit_reset": "1795363628",
+  "retry_after": null
+}

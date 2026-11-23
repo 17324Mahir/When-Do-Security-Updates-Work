@@ -1,0 +1,351 @@
+pack	d6282f5b1dfd0f35fceb4e48eaaaf2f29cf15231
+PILOT_OS PRETTY_NAME="Debian GNU/Linux 12 (bookworm)" x86_64
+PILOT_VERSIONS v20.11.1 npm 10.2.4
+PILOT_GIT git version 2.39.2
+PILOT_BEGIN
+npm WARN deprecated source-map-url@0.4.1: See https://github.com/lydell/source-map-url#deprecated
+npm WARN deprecated urix@0.1.0: Please see https://github.com/lydell/urix#deprecated
+npm WARN deprecated har-validator@5.1.5: this library is no longer supported
+npm WARN deprecated resolve-url@0.2.1: https://github.com/lydell/resolve-url#deprecated
+npm WARN deprecated source-map-resolve@0.5.3: See https://github.com/lydell/source-map-resolve#deprecated
+npm WARN deprecated chokidar@2.1.8: Chokidar 2 does not receive security updates since 2019. Upgrade to chokidar 3 with 15x fewer dependencies
+npm WARN deprecated chokidar@2.1.8: Chokidar 2 does not receive security updates since 2019. Upgrade to chokidar 3 with 15x fewer dependencies
+npm WARN deprecated querystring@0.2.0: The querystring API is considered Legacy. new code should use the URLSearchParams API instead.
+npm WARN deprecated samsam@1.3.0: This package has been deprecated in favour of @sinonjs/samsam
+npm WARN deprecated uuid@3.4.0: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated tar@2.2.2: This version of tar is no longer supported, and will not receive security updates. Please upgrade asap.
+npm WARN deprecated core-js@2.6.12: core-js@<3.4 is no longer maintained and not recommended for usage due to the number of issues. Because of the V8 engine whims, feature detection in old core-js versions could cause a slowdown up to 100x even if nothing is polyfilled. Please, upgrade your dependencies to the actual version of core-js.
+
+> axios@1.6.7 prepare
+> husky install && npm run prepare:hooks
+
+husky - Git hooks installed
+
+> axios@1.6.7 prepare:hooks
+> npx husky set .husky/commit-msg "npx commitlint --edit $1"
+
+husky - created .husky/commit-msg
+
+added 2058 packages in 14s
+PILOT_PHASE resolver 0
+
+> axios@1.6.7 build
+> gulp clear && cross-env NODE_ENV=production rollup -c -m
+
+[GITHUB_TOKEN is not defined]
+[16:33:27] Using gulpfile ~/source/gulpfile.js
+[16:33:27] Starting 'clear'...
+[16:33:27] Finished 'clear' after 8.12 ms
+[36m
+[1m./index.js[22m → [1mdist/esm/axios.js[22m...[39m
+[32mcreated [1mdist/esm/axios.js[22m in [1m314ms[22m[39m
+[36m
+[1m./index.js[22m → [1mdist/esm/axios.min.js[22m...[39m
+Created bundle axios.min.js: 29.94 kB → 11.66 kB (gzip)
+[32mcreated [1mdist/esm/axios.min.js[22m in [1m2.1s[22m[39m
+[36m
+[1m./lib/axios.js[22m → [1mdist/axios.js[22m...[39m
+[32mcreated [1mdist/axios.js[22m in [1m1.9s[22m[39m
+[36m
+[1m./lib/axios.js[22m → [1mdist/axios.min.js[22m...[39m
+Created bundle axios.min.js: 40.96 kB → 14.75 kB (gzip)
+[32mcreated [1mdist/axios.min.js[22m in [1m3.1s[22m[39m
+[36m
+[1m./lib/axios.js[22m → [1mdist/browser/axios.cjs[22m...[39m
+[32mcreated [1mdist/browser/axios.cjs[22m in [1m377ms[22m[39m
+[36m
+[1m./lib/axios.js[22m → [1mdist/node/axios.cjs[22m...[39m
+[32mcreated [1mdist/node/axios.cjs[22m in [1m257ms[22m[39m
+PILOT_PHASE build 0
+
+> axios@1.6.7 test
+> npm run test:eslint && npm run test:mocha && npm run test:karma && npm run test:dtslint && npm run test:exports
+
+
+> axios@1.6.7 test:eslint
+> node bin/ssl_hotfix.js eslint lib/**/*.js
+
+Running eslint lib/adapters/adapters.js lib/adapters/http.js lib/adapters/xhr.js lib/cancel/CancelToken.js lib/cancel/CanceledError.js lib/cancel/isCancel.js lib/core/Axios.js lib/core/AxiosError.js lib/core/AxiosHeaders.js lib/core/InterceptorManager.js lib/core/buildFullPath.js lib/core/dispatchRequest.js lib/core/mergeConfig.js lib/core/settle.js lib/core/transformData.js lib/defaults/index.js lib/defaults/transitional.js lib/env/data.js lib/helpers/AxiosTransformStream.js lib/helpers/AxiosURLSearchParams.js lib/helpers/HttpStatusCode.js lib/helpers/ZlibHeaderTransformStream.js lib/helpers/bind.js lib/helpers/buildURL.js lib/helpers/callbackify.js lib/helpers/combineURLs.js lib/helpers/cookies.js lib/helpers/deprecatedMethod.js lib/helpers/formDataToJSON.js lib/helpers/formDataToStream.js lib/helpers/fromDataURI.js lib/helpers/isAbsoluteURL.js lib/helpers/isAxiosError.js lib/helpers/isURLSameOrigin.js lib/helpers/null.js lib/helpers/parseHeaders.js lib/helpers/parseProtocol.js lib/helpers/readBlob.js lib/helpers/speedometer.js lib/helpers/spread.js lib/helpers/throttle.js lib/helpers/toFormData.js lib/helpers/toURLEncodedForm.js lib/helpers/validator.js lib/platform/index.js on v20.11.1
+
+Setting --openssl-legacy-provider as ssl hotfix
+
+> axios@1.6.7 test:mocha
+> node bin/ssl_hotfix.js mocha test/unit/**/*.js --timeout 30000 --exit
+
+Running mocha test/unit/adapters/adapters.js test/unit/adapters/http.js test/unit/core/AxiosHeaders.js test/unit/defaults/transformReponse.js test/unit/helpers/fromDataURI.js test/unit/helpers/parseProtocol.js test/unit/regression/SNYK-JS-AXIOS-1038255.js test/unit/regression/bugs.js test/unit/utils/utils.js --timeout 30000 --exit on v20.11.1
+
+Setting --openssl-legacy-provider as ssl hotfix
+
+
+  adapters
+    ✔ should support loading by fn handle
+    ✔ should support loading by name
+    ✔ should detect adapter unavailable status
+    ✔ should detect adapter unsupported status
+    ✔ should pick suitable adapter from the list
+
+  supports http with nodejs
+    ✔ should throw an error if the timeout property is not parsable as a number (326ms)
+    ✔ should parse the timeout property (308ms)
+    ✔ should respect the timeout property (311ms)
+    ✔ should respect the timeoutErrorMessage property (310ms)
+    ✔ should allow passing JSON
+    ✔ should allow passing JSON with BOM
+    ✔ should redirect
+    ✔ should not redirect
+    ✔ should support max redirects
+    ✔ should support beforeRedirect
+    ✔ should support beforeRedirect and proxy with redirect
+    ✔ should wrap HTTP errors and keep stack
+    ✔ should wrap interceptor errors and keep stack
+    ✔ should preserve the HTTP verb on redirect
+    ✔ should support UTF8
+    ✔ should support basic auth
+    ✔ should support basic auth with a header
+    ✔ should provides a default User-Agent header
+    ✔ should allow the User-Agent header to be overridden
+    ✔ should allow the Content-Length header to be overridden
+    ✔ should support max content length
+    ✔ should support max content length for redirected (107ms)
+    ✔ should support max body length (109ms)
+    ✔ should properly support default max body length (follow-redirects as well) (643ms)
+    ✔ should display error while parsing params
+    ✔ should support sockets
+    ✔ should support buffers
+    ✔ should support HTTP proxies
+    ✔ should support HTTPS proxies (76ms)
+    ✔ should not pass through disabled proxy
+    ✔ should support proxy set via env var
+    ✔ should support HTTPS proxy set via env var
+    ✔ should re-evaluate proxy on redirect when proxy set via env var
+    ✔ should not use proxy for domains in no_proxy
+    ✔ should use proxy for domains not in no_proxy
+    ✔ should support HTTP proxy auth
+    ✔ should support proxy auth from env
+    ✔ should support proxy auth with header
+    ✔ should support cancel
+    ✔ should combine baseURL and url
+    ✔ should support HTTP protocol (1008ms)
+    1) should support HTTPS protocol
+    ✔ should return malformed URL (312ms)
+    ✔ should return unsupported protocol (309ms)
+    ✔ should supply a user-agent if one is not specified (43ms)
+    ✔ should omit a user-agent if one is explicitly disclaimed
+    ✔ should throw an error if http server that aborts a chunked request (210ms)
+    ✔ should able to cancel multiple requests with CancelToken
+    ✔ should respect formSerializer config
+    ✔ should properly handle synchronous errors inside the adapter
+    ✔ should support function as paramsSerializer value
+    compression
+      ✔ should support transparent gunzip
+      ✔ should support gunzip error handling
+      ✔ should support disabling automatic decompression of response data
+      algorithms
+        gzip decompression
+          ✔ should support decompression
+          ✔ should not fail if response content-length header is missing (gzip)
+          ✔ should not fail with chunked responses (without Content-Length header)
+          ✔ should not fail with an empty response without content-length header (Z_BUF_ERROR)
+          ✔ should not fail with an empty response with content-length header (Z_BUF_ERROR)
+        GZIP decompression
+          ✔ should support decompression
+          ✔ should not fail if response content-length header is missing (GZIP)
+          ✔ should not fail with chunked responses (without Content-Length header)
+          ✔ should not fail with an empty response without content-length header (Z_BUF_ERROR)
+          ✔ should not fail with an empty response with content-length header (Z_BUF_ERROR)
+        compress decompression
+          ✔ should support decompression
+          ✔ should not fail if response content-length header is missing (compress)
+          ✔ should not fail with chunked responses (without Content-Length header)
+          ✔ should not fail with an empty response without content-length header (Z_BUF_ERROR)
+          ✔ should not fail with an empty response with content-length header (Z_BUF_ERROR)
+        deflate decompression
+          ✔ should support decompression
+          ✔ should not fail if response content-length header is missing (deflate)
+          ✔ should not fail with chunked responses (without Content-Length header)
+          ✔ should not fail with an empty response without content-length header (Z_BUF_ERROR)
+          ✔ should not fail with an empty response with content-length header (Z_BUF_ERROR)
+        deflate-raw decompression
+          ✔ should support decompression
+          ✔ should not fail if response content-length header is missing (deflate)
+          ✔ should not fail with chunked responses (without Content-Length header)
+          ✔ should not fail with an empty response without content-length header (Z_BUF_ERROR)
+          ✔ should not fail with an empty response with content-length header (Z_BUF_ERROR)
+        br decompression
+          ✔ should support decompression
+          ✔ should not fail if response content-length header is missing (br)
+          ✔ should not fail with chunked responses (without Content-Length header)
+          ✔ should not fail with an empty response without content-length header (Z_BUF_ERROR)
+          ✔ should not fail with an empty response with content-length header (Z_BUF_ERROR)
+    streams
+      ✔ should support streams
+      ✔ should pass errors for a failed stream
+pipeline error: CanceledError: Request stream has been aborted
+      ✔ should destroy the response stream with an error on request stream destroying (1048ms)
+Server warning: Premature close
+    different options for direct proxy configuration (without env variables)
+      ✔ hostname and trailing colon in protocol
+      ✔ hostname and no trailing colon in protocol
+      ✔ both hostname and host -> hostname takes precedence
+      ✔ only host and https protocol
+    FormData
+      form-data instance (https://www.npmjs.com/package/form-data)
+        ✔ should allow passing FormData
+      SpecCompliant FormData
+        ✔ should allow passing FormData
+      toFormData helper
+        ✔ should properly serialize nested objects for parsing with multer.js (express.js)
+    Blob
+      ✔ should support Blob
+    URLEncoded Form
+      ✔ should post object data as url-encoded form if content-type is application/x-www-form-urlencoded
+    Data URL
+      ✔ should support requesting data URL as a Buffer
+      ✔ should support requesting data URL as a Blob (if supported by the environment)
+      ✔ should support requesting data URL as a String (text)
+      ✔ should support requesting data URL as a Stream
+    progress
+      upload
+        ✔ should support upload progress capturing (11084ms)
+      download
+        ✔ should support download progress capturing (11069ms)
+    Rate limit
+      ✔ should support upload rate limit (9656ms)
+      ✔ should support download rate limit (9620ms)
+    request aborting
+pipeline error: CanceledError: canceled
+      ✔ should be able to abort the response stream (634ms)
+Server warning: Premature close
+    DNS
+      ✔ should support a custom DNS lookup function
+      ✔ should support a custom DNS lookup function with address entry passing
+      ✔ should support a custom DNS lookup function (async)
+      ✔ should support a custom DNS lookup function with address entry (async)
+      ✔ should support a custom DNS lookup function that returns only IP address (async)
+      2) should handle errors
+
+  AxiosHeaders
+    ✔ should support headers argument
+    ✔ should support uppercase name mapping for names overlapped by class methods
+    ✔ should be caseless
+    set
+      ✔ should support adding a single header
+      ✔ should support adding multiple headers
+      ✔ should support adding multiple headers from raw headers string
+      ✔ should not rewrite header the header if the value is false
+      ✔ should not rewrite the header if its value is false, unless rewrite options is set to true
+    get
+      filter
+        ✔ should support RegExp
+        ✔ should support function
+    has
+      ✔ should return true if the header is defined, otherwise false
+      filter
+        ✔ should support RegExp
+        ✔ should support function
+        ✔ should support string pattern
+    delete
+      ✔ should delete the header
+      ✔ should return true if the header has been deleted, otherwise false
+      ✔ should support headers array
+      filter
+        ✔ should support RegExp
+        ✔ should support function
+        ✔ should support string pattern
+    clear
+      ✔ should clear all headers
+      ✔ should clear matching headers if a matcher was specified
+    toJSON
+      ✔ should return headers object with original headers case
+    accessors
+      ✔ should support get accessor
+      ✔ should support set accessor
+      ✔ should support has accessor
+    normalize()
+      ✔ should support auto-formatting
+      ✔ should support external defined values
+      ✔ should support array values
+    AxiosHeaders.concat
+      ✔ should concatenate plain headers into an AxiosHeader instance
+      ✔ should concatenate raw headers into an AxiosHeader instance
+      ✔ should concatenate Axios headers into a new AxiosHeader instance
+    toString
+      ✔ should serialize AxiosHeader instance to a raw headers string
+
+  transformResponse
+    200 request
+      ✔ parses json
+      ✔ ignores XML
+    204 request
+      ✔ does not parse the empty string
+      ✔ does not parse undefined
+
+  helpers::fromDataURI
+    ✔ should return buffer from data uri
+
+  helpers::parseProtocol
+    ✔ should parse protocol part if it exists
+
+  Server-Side Request Forgery (SSRF)
+    ✔ obeys proxy settings when following redirects
+
+  issues
+    4999
+      3) should not fail with query parsing
+    5028
+      ✔ should handle set-cookie headers as an array
+
+  utils
+    ✔ should validate Stream
+    ✔ should validate Buffer
+    utils::isFormData
+      ✔ should detect the FormData instance provided by the `form-data` package
+      ✔ should not call toString method on built-in objects instances
+      ✔ should not call toString method on built-in objects instances, even if append method exists
+      ✔ should detect custom FormData instances by toStringTag signature and append method presence
+    toJSON
+      ✔ should convert to a plain object without circular references
+      ✔ should use objects with defined toJSON method without rebuilding
+
+
+  163 passing (1m)
+  3 failing
+
+  1) supports http with nodejs
+       should support HTTPS protocol:
+     Error: Timeout of 30000ms exceeded. For async tests and hooks, ensure "done()" is called; if returning a Promise, ensure it resolves. (/work/source/test/unit/adapters/http.js)
+      at listOnTimeout (node:internal/timers:573:17)
+      at process.processTimers (node:internal/timers:514:7)
+
+  2) supports http with nodejs
+       DNS
+         should handle errors:
+     AssertionError [ERR_ASSERTION]: The input did not match the regular expression /ENOTFOUND/. Input:
+
+'Error: getaddrinfo EAI_AGAIN no-such-domain-987654.com'
+
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+  3) issues
+       4999
+         should not fail with query parsing:
+     Error: getaddrinfo EAI_AGAIN postman-echo.com
+      at AxiosError.from (file:///work/source/lib/core/AxiosError.js:89:14)
+      at RedirectableRequest.handleRequestError (file:///work/source/lib/adapters/http.js:610:25)
+      at RedirectableRequest.emit (node:events:518:28)
+      at eventHandlers.<computed> (node_modules/follow-redirects/index.js:37:24)
+      at ClientRequest.emit (node:events:518:28)
+      at TLSSocket.socketErrorListener (node:_http_client:495:9)
+      at TLSSocket.emit (node:events:518:28)
+      at emitErrorNT (node:internal/streams/destroy:169:8)
+      at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+      at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+      at Axios.request (file:///work/source/lib/core/Axios.js:45:41)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async Context.<anonymous> (file:///work/source/test/unit/regression/bugs.js:8:22)
+
+
+
+PILOT_PHASE tests 3
+PILOT_INSTALLED ["1.2.3"]

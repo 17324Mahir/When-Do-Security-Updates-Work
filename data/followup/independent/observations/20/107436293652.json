@@ -1,0 +1,33 @@
+{
+  "arm": "baseline",
+  "id": 107436293652,
+  "name": "Package distribution file",
+  "conclusion": "success",
+  "url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/35937044738/job/107436293652",
+  "http": 200,
+  "checkout": [
+    "de279779484636c58c85a79570c4133738f37c79"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 376 packages, and audited 377 packages in 6s",
+    "Test Suites: 1 passed, 1 total",
+    "Tests:       51 passed, 51 total"
+  ],
+  "commands": [
+    "##[group]Run gh pr checkout 886",
+    "##[group]Run npm ci",
+    "> aws-actions-amazon-ecs-deploy-task-definition@2.6.3 test",
+    "> ncc build index.js -o dist",
+    "##[group]Run git config --global user.name \"GitHub Actions\""
+  ],
+  "extra": [
+    "##[group]Run npm ci",
+    "npm ci",
+    "npm test",
+    "npm run package",
+    "Test Suites: 1 passed, 1 total",
+    "Tests:       51 passed, 51 total",
+    "> ncc build index.js -o dist"
+  ]
+}

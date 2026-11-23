@@ -1,0 +1,3308 @@
+{
+  "baseline": {
+    "revision": "8f82579c644a09d21a5c4d8233e0471de1795475",
+    "tree": "e179ede0c6e0a0ab7ac97249386f881140b79764",
+    "run_heads": {
+      "8f82579c644a09d21a5c4d8233e0471de1795475": "exact",
+      "6dfeeb4e36d19340ab5adb16ddec0a01561da955": "pr_head_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 37436642319,
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "name": "CI",
+        "event": "push",
+        "workflow_id": 1504476,
+        "path": ".github/workflows/ci.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319"
+      },
+      {
+        "id": 37204710205,
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "name": "CI",
+        "event": "pull_request",
+        "workflow_id": 1504476,
+        "path": ".github/workflows/ci.yml",
+        "head_branch": "ci/trusted-publishing-release",
+        "conclusion": "success",
+        "html_url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 112179959490,
+        "name": "Lint",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179959490",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node ",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Lint",
+            "success"
+          ],
+          [
+            "Post Setup Node ",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179959919,
+        "name": "Run tests for next 12 with node 20 on windows-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179959919",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179959965,
+        "name": "Run tests for next 12 with node 22 on macos-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179959965",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179959989,
+        "name": "Run tests for next 13 with node 20 on ubuntu-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179959989",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960000,
+        "name": "Run tests for next 13 with node 20 on macos-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960000",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960003,
+        "name": "Run tests for next 12 with node 24 on macos-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960003",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960004,
+        "name": "Run tests for next 13 with node 22 on macos-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960004",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960017,
+        "name": "Run tests for next 12 with node 20 on macos-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960017",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960032,
+        "name": "Run tests for next 12 with node 20 on ubuntu-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960032",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960059,
+        "name": "Run tests for next 12 with node 22 on ubuntu-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960059",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960066,
+        "name": "Run tests for next 12 with node 24 on ubuntu-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960066",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960069,
+        "name": "Run tests for next 12 with node 24 on windows-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960069",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960094,
+        "name": "Run tests for next 12 with node 22 on windows-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960094",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960097,
+        "name": "Run tests for next 13 with node 20 on windows-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960097",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960108,
+        "name": "Run tests for next 13 with node 24 on macos-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960108",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960136,
+        "name": "Run tests for next 13 with node 22 on ubuntu-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960136",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960137,
+        "name": "Run tests for next 13 with node 24 on ubuntu-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960137",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960164,
+        "name": "Run tests for next 13 with node 22 on windows-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960164",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179960178,
+        "name": "Run tests for next 13 with node 24 on windows-latest",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960178",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179961233,
+        "name": "Dependency Review",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179961233",
+        "steps": []
+      },
+      {
+        "id": 112180645400,
+        "name": "Automatically merge Dependabot pull requests",
+        "head_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37436642319,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112180645400",
+        "steps": []
+      },
+      {
+        "id": 112178811809,
+        "name": "Dependency Review",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178811809",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Dependency review",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812062,
+        "name": "Lint",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812062",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node ",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Lint",
+            "success"
+          ],
+          [
+            "Post Setup Node ",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812184,
+        "name": "Run tests for next 12 with node 20 on windows-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812184",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812187,
+        "name": "Run tests for next 12 with node 22 on macos-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812187",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812193,
+        "name": "Run tests for next 12 with node 20 on ubuntu-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812193",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812200,
+        "name": "Run tests for next 12 with node 24 on windows-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812200",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812208,
+        "name": "Run tests for next 13 with node 20 on macos-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812208",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812233,
+        "name": "Run tests for next 13 with node 22 on windows-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812233",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812247,
+        "name": "Run tests for next 12 with node 22 on ubuntu-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812247",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812252,
+        "name": "Run tests for next 12 with node 24 on ubuntu-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812252",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812260,
+        "name": "Run tests for next 13 with node 24 on windows-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812260",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812277,
+        "name": "Run tests for next 13 with node 20 on windows-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812277",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812278,
+        "name": "Run tests for next 12 with node 24 on macos-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812278",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812291,
+        "name": "Run tests for next 12 with node 20 on macos-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812291",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812318,
+        "name": "Run tests for next 12 with node 22 on windows-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812318",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812322,
+        "name": "Run tests for next 13 with node 24 on macos-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812322",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812336,
+        "name": "Run tests for next 13 with node 24 on ubuntu-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812336",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812347,
+        "name": "Run tests for next 13 with node 22 on ubuntu-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812347",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812356,
+        "name": "Run tests for next 13 with node 22 on macos-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812356",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112178812364,
+        "name": "Run tests for next 13 with node 20 on ubuntu-latest",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112178812364",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112179422367,
+        "name": "Automatically merge Dependabot pull requests",
+        "head_sha": "6dfeeb4e36d19340ab5adb16ddec0a01561da955",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37204710205,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37204710205/job/112179422367",
+        "steps": []
+      }
+    ],
+    "external": []
+  },
+  "candidate": {
+    "revision": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+    "tree": "aa29aebc91b36f955b301a0f335b17c8086be2af",
+    "run_heads": {
+      "d7941aa6ccba69f0221ec8a9a5923701a3b21626": "exact",
+      "7bffdf70caccf2585e8455c62d64661250c56444": "landed_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 37952564407,
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "name": "CI",
+        "event": "pull_request",
+        "workflow_id": 1504476,
+        "path": ".github/workflows/ci.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407"
+      },
+      {
+        "id": 37953570160,
+        "head_sha": "7bffdf70caccf2585e8455c62d64661250c56444",
+        "name": "Release the package",
+        "event": "workflow_dispatch",
+        "workflow_id": 376182706,
+        "path": ".github/workflows/release.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/fastify/fastify-nextjs/actions/runs/37953570160"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 113894821091,
+        "name": "Dependency Review",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821091",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Dependency review",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821323,
+        "name": "Lint",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821323",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node ",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Lint",
+            "success"
+          ],
+          [
+            "Post Setup Node ",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821386,
+        "name": "Run tests for next 12 with node 20 on ubuntu-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821386",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821403,
+        "name": "Run tests for next 12 with node 24 on macos-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821403",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821409,
+        "name": "Run tests for next 13 with node 24 on windows-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821409",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821431,
+        "name": "Run tests for next 12 with node 22 on macos-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821431",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821435,
+        "name": "Run tests for next 12 with node 24 on ubuntu-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821435",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821465,
+        "name": "Run tests for next 13 with node 20 on windows-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821465",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821467,
+        "name": "Run tests for next 13 with node 20 on ubuntu-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821467",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821490,
+        "name": "Run tests for next 12 with node 20 on macos-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821490",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821507,
+        "name": "Run tests for next 13 with node 22 on windows-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821507",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821537,
+        "name": "Run tests for next 12 with node 22 on windows-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821537",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821572,
+        "name": "Run tests for next 13 with node 22 on macos-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821572",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821573,
+        "name": "Run tests for next 13 with node 20 on macos-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821573",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821600,
+        "name": "Run tests for next 13 with node 22 on ubuntu-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821600",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821666,
+        "name": "Run tests for next 13 with node 24 on ubuntu-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821666",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821682,
+        "name": "Run tests for next 12 with node 20 on windows-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821682",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 20",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 20",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821686,
+        "name": "Run tests for next 13 with node 24 on macos-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821686",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "skipped"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821807,
+        "name": "Run tests for next 12 with node 24 on windows-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821807",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 24",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 24",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113894821925,
+        "name": "Run tests for next 12 with node 22 on ubuntu-latest",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821925",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node 22",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Install next 12 (if necessary)",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup Node 22",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113895988465,
+        "name": "Automatically merge Dependabot pull requests",
+        "head_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "workflow": "CI",
+        "workflow_id": 1504476,
+        "workflow_path": ".github/workflows/ci.yml",
+        "run_id": 37952564407,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113895988465",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run fastify/github-action-merge-dependabot@30c3f8f14a4f7b315ba38dbc1b793d27128fef82",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 113898289961,
+        "name": "release / Release",
+        "head_sha": "7bffdf70caccf2585e8455c62d64661250c56444",
+        "workflow": "Release the package",
+        "workflow_id": 376182706,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 37953570160,
+        "event": "workflow_dispatch",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37953570160/job/113898289961",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Validate the semver input",
+            "success"
+          ],
+          [
+            "Check out repo",
+            "success"
+          ],
+          [
+            "Setup Node lts/*",
+            "success"
+          ],
+          [
+            "Bump package version",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Build the release artifacts",
+            "success"
+          ],
+          [
+            "Push release commit",
+            "success"
+          ],
+          [
+            "Publish to npm",
+            "success"
+          ],
+          [
+            "Create GitHub release",
+            "success"
+          ],
+          [
+            "Post Setup Node lts/*",
+            "success"
+          ],
+          [
+            "Post Check out repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/fastify/fastify-nextjs/runs/113894794238"
+      }
+    ]
+  }
+}

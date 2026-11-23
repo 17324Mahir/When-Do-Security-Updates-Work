@@ -1,0 +1,344 @@
+{
+  "repo": "octokit/request.js",
+  "pr": 840,
+  "created_at": "2026-10-02T03:00:39Z",
+  "title": "build(deps-dev): bump undici from 7.29.0 to 7.29.1",
+  "base_sha": "723070ed2892a202f94d2e328ef81300c09ffb94",
+  "candidate_sha": "09922fcee91d443b0cb2ddd8d3505df059b7dab0",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "undici"
+      ],
+      "baseline_direct": {
+        "undici": "7.29.0"
+      }
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 36958152150,
+      "name": "npm_and_yarn in /. for undici - Update #1604281510",
+      "url": "https://github.com/octokit/request.js/actions/runs/36958152150/job/110685675934",
+      "definition": {
+        "created": [
+          "updater | 2026/10/02 03:00:32 INFO <job_1604281510> Submitting undici pull request for creation",
+          "| created | undici ( from 7.29.0 to 7.29.1 ) |"
+        ],
+        "dependencies": [
+          "undici"
+        ],
+        "full_sha256": "2f601bdfcb639daefadcbd4b9cc243894bc5b3d68ebeb4f095f13194c6786afa",
+        "job": 110685675934,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 7.11.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.28.1",
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.7.0 < 6.28.1",
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.15.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.1.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.24.1 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 8.10.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.25.0 < 6.28.1",
+              ">= 7.28.0 < 7.29.1",
+              ">= 8.1.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.28.0",
+              ">= 7.0.0 < 7.29.0",
+              ">= 8.0.0 < 8.9.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.29.0",
+              ">= 8.0.0 < 8.9.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.27.0",
+              ">= 7.0.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.23.0 < 7.28.0",
+              ">= 8.0.0 < 8.2.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.23.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.24.0",
+              ">= 7.0.0 < 7.24.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.17.0 < 7.24.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.0.0 < 6.24.0",
+              ">= 7.0.0 < 7.24.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.18.2",
+              "< 6.23.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.29.0",
+              ">= 6.0.0 < 6.21.2",
+              ">= 7.0.0 < 7.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.5.0 < 5.28.5",
+              ">= 6.0.0 < 6.21.1",
+              ">= 7.0.0 < 7.2.3"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.14.0 < 6.19.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.28.4",
+              ">= 6.0.0 < 6.11.1"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.28.2",
+              ">= 6.0.0 <= 6.6.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.0.0 <= 6.6.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.26.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.0.0 < 5.19.1"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.19.1"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.8.1"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.8.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.8.2 <= 5.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/request.js"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "undici"
+  ],
+  "intent": ""
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/bpmn-io/bpmn-js/05b50caa557589b44e8adfc1bfbe394870ba7111/package.json",
+  "collected_at": "2026-11-22T16:02:41.625000Z",
+  "http_status": 200,
+  "sha256": "89eaacbc5a5a023b5befd7b7f1ee930759c13b376c0a6a487a3021c94c8cbfe1",
+  "size_bytes": 3639,
+  "server_date": "Sun, 22 Nov 2026 16:02:41 GMT",
+  "etag": "\"d304a30e1f1b2699c2d08aecc1dba274589ced8b0897f1cc70e334ddb3ee0140\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://api.osv.dev/v1/vulns/GHSA-q3jh-wrc6-jgq8",
+  "collected_at": "2026-11-22T17:19:56.173509Z",
+  "http_status": 200,
+  "sha256": "db07ec76954313e8e515c78f53646993dbbe62fe0ef454e494f50ee3a86f37a1",
+  "size_bytes": 14578,
+  "server_date": "Sun, 22 Nov 2026 17:19:55 GMT",
+  "etag": null,
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

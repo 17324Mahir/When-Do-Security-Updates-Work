@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/setup-java/b24925bc49b74c38e5a106894c14cfd876ac1ab5/.github/workflows/basic-validation.yml",
+  "collected_at": "2026-11-22T17:18:21.641378Z",
+  "http_status": 200,
+  "sha256": "5c49facd1de4b3068ac42166ba3826d514f8f6a5014c3e4b7b2c2088e298f375",
+  "size_bytes": 374,
+  "server_date": "Sun, 22 Nov 2026 17:18:21 GMT",
+  "etag": "\"2b7671a43eb2741a23df32df5c5d57194e69c5fc3aa4d550038a497489a7d0f3\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

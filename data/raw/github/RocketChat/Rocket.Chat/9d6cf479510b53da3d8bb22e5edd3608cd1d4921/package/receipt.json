@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat/9d6cf479510b53da3d8bb22e5edd3608cd1d4921/package.json",
+  "collected_at": "2026-11-22T16:02:36.286257Z",
+  "http_status": 200,
+  "sha256": "b7f37d5f018fdc918e4ce8cc4225ca8299512625a112a9a73e12fec6e0f5c1fc",
+  "size_bytes": 2406,
+  "server_date": "Sun, 22 Nov 2026 16:02:36 GMT",
+  "etag": "\"5d38cf95bbb04cd6fdf28f5ae2056e93f7a9c030430fe9ab25565db3a4607d8e\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

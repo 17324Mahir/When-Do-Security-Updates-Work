@@ -1,0 +1,19 @@
+repo_id,pr_number,ci_api,selection_reason
+actions/cache,1205,0,Closed panel package title in the frozen cohort
+actions/checkout,1409,1,Closed panel package title in an affected project
+actions/checkout,1413,0,Closed panel package title and predecessor of verified PR 1643
+actions/checkout,1698,1,Unmerged npm group update adjacent to semver remediation 1703
+jquery/jquery,5418,1,Tests and infrastructure migration corresponding to a traced lock change
+jquery/jquery,5559,1,Security-motivated migration of promises-aplus-tests
+mochajs/mocha,5069,1,Removal explicitly named by a competing reversion
+mochajs/mocha,5095,1,Maintainer linked a dependency removal to a Netlify break
+mochajs/mocha,5175,0,Later remediation for the prior Netlify build break and multiple lock transitions
+mochajs/mocha,5071,1,Unmerged audit-motivated parent updates and force-fix linked to issue 5070
+mochajs/mocha,5215,0,Unmerged parent upgrade with a maintainer discussing compatibility
+processing/p5.js,6707,0,Unmerged PR reporting missing npm build dependency
+swagger-api/swagger-ui,9470,0,Parent upgrade with confirmed semver lock transition
+actions/checkout,1699,0,Component specifically linked to collective CI build failures in PR 1703
+actions/checkout,1700,0,Component specifically linked to collective CI build failures in PR 1703
+actions/checkout,1701,0,Component specifically linked to collective CI build failures in PR 1703
+actions/checkout,1702,0,Component specifically linked to collective CI build failures in PR 1703
+actions/checkout,1703,0,Combined fix with maintainer attribution and retained exact links to five components

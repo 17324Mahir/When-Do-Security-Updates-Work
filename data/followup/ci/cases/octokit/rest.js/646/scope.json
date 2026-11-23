@@ -1,0 +1,57 @@
+{
+  "changed_files": [
+    "docs/package-lock.json"
+  ],
+  "manifests": {
+    "baseline": {
+      "package.json": {
+        "oid": "f9b3335266b8b51fdf1e8a58a0a9e4eeea32d9ba",
+        "name": "@octokit/rest",
+        "scripts": {
+          "build": "node scripts/build.mjs && tsc -p tsconfig.json",
+          "lint": "prettier --check \"{src,test}/**/*.{js,json,ts}\" \"docs/*.js\" docs/package.json \"docs/src/**/*\" *.md package.json",
+          "lint:fix": "prettier --write \"{src,test}/**/*.{js,json,ts}\" \"docs/*.js\" docs/package.json \"docs/src/**/*\" *.md package.json",
+          "start-fixtures-server": "octokit-fixtures-server",
+          "pretest": "npm run -s lint",
+          "test": "vitest run --coverage",
+          "test:typescript": "npx tsc --noEmit --declaration --allowImportingTsExtensions --moduleResolution node16 --module node16 --noUnusedLocals --exactOptionalPropertyTypes --strict test/typescript-validate.ts"
+        }
+      },
+      "docs/package.json": {
+        "oid": "1b86a5d933624f95f85a2a7a0770c05934b83119",
+        "name": "octokit-rest.js-docs",
+        "scripts": {
+          "develop": "gatsby develop",
+          "start": "npm run develop",
+          "build": "gatsby build",
+          "serve": "gatsby serve"
+        }
+      }
+    },
+    "candidate": {
+      "package.json": {
+        "oid": "f9b3335266b8b51fdf1e8a58a0a9e4eeea32d9ba",
+        "name": "@octokit/rest",
+        "scripts": {
+          "build": "node scripts/build.mjs && tsc -p tsconfig.json",
+          "lint": "prettier --check \"{src,test}/**/*.{js,json,ts}\" \"docs/*.js\" docs/package.json \"docs/src/**/*\" *.md package.json",
+          "lint:fix": "prettier --write \"{src,test}/**/*.{js,json,ts}\" \"docs/*.js\" docs/package.json \"docs/src/**/*\" *.md package.json",
+          "start-fixtures-server": "octokit-fixtures-server",
+          "pretest": "npm run -s lint",
+          "test": "vitest run --coverage",
+          "test:typescript": "npx tsc --noEmit --declaration --allowImportingTsExtensions --moduleResolution node16 --module node16 --noUnusedLocals --exactOptionalPropertyTypes --strict test/typescript-validate.ts"
+        }
+      },
+      "docs/package.json": {
+        "oid": "1b86a5d933624f95f85a2a7a0770c05934b83119",
+        "name": "octokit-rest.js-docs",
+        "scripts": {
+          "develop": "gatsby develop",
+          "start": "npm run develop",
+          "build": "gatsby build",
+          "serve": "gatsby serve"
+        }
+      }
+    }
+  }
+}

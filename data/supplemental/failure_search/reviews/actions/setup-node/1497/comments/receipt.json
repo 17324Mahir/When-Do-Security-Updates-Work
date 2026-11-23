@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/actions/setup-node/issues/1497/comments?per_page=100",
+  "collected_at": "2026-11-22T16:07:54.828053Z",
+  "http_status": 200,
+  "sha256": "35a675951de062cdfb3b2832a068692f4e8564f63b3b1cd542e11e7f94d61ade",
+  "size_bytes": 5552,
+  "server_date": "Sun, 22 Nov 2026 16:07:54 GMT",
+  "etag": "W/\"274fff0a29be25fa6e62ed7cb6a3a8a23ef57cabadace725db1e61ce05ea80fd\"",
+  "rate_limit_remaining": "17",
+  "rate_limit_reset": "1795367111",
+  "retry_after": null
+}

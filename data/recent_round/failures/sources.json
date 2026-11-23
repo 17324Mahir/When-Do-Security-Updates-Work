@@ -1,0 +1,618 @@
+[
+  {
+    "path": "sources/GHSA-c83g-rgw3-j3cx.json.gz",
+    "url": "https://api.github.com/advisories/GHSA-c83g-rgw3-j3cx",
+    "representation": "selected JSON fields",
+    "response_sha256": "20993b09127c7729be5d32ac0ac1152acc38e7a451cfb9de585ecf5433224f5f",
+    "archived_sha256": "8124cd086e1cdaa90ad5c7b083a4d947d6f5cdfc24967621a933d55f4e1232f8",
+    "archived_bytes": 420
+  },
+  {
+    "path": "sources/GHSA-g3hv-75wg-m249.json.gz",
+    "url": "https://api.github.com/advisories/GHSA-g3hv-75wg-m249",
+    "representation": "selected JSON fields",
+    "response_sha256": "6094895aecaa97d0ddf8b1869a6486001aa64ea02a61b92d7eae9588f46f9e39",
+    "archived_sha256": "8223fc641bd57e6d187d948d3d6f90d55412afd221e343b8b80afc22daeebbc2",
+    "archived_bytes": 426
+  },
+  {
+    "path": "sources/GHSA-q2hr-2g5m-vwhr.json.gz",
+    "url": "https://api.github.com/advisories/GHSA-q2hr-2g5m-vwhr",
+    "representation": "selected JSON fields",
+    "response_sha256": "8f002e4f8c910abdb4a0205719fcd72525183d4275f98794fd39375aa3585f3a",
+    "archived_sha256": "deda03fe71a55bf13801270c52215d24ad63ed7895c1f1e9e58d1d1e660a41a5",
+    "archived_bytes": 1117
+  },
+  {
+    "path": "sources/flightdeck/bad-commit.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/commits/37c114b4fa4576b857c4d0a2305bc1acd6369968",
+    "representation": "selected JSON fields",
+    "response_sha256": "a04afed8957450562174d5777aa04a5fbc79e083151cfe8902425397d367a79b",
+    "archived_sha256": "6fbf08350ec09f1a7c2ac5885e2df93f7996bc2898ec1b89f415d3a4f680d040",
+    "archived_bytes": 1374
+  },
+  {
+    "path": "sources/flightdeck/bad-job.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/jobs/126901970659",
+    "representation": "selected JSON fields",
+    "response_sha256": "7980b0d78e71bef3c6d21916fca93e4b96e57e1a38a49dabaf6e5b657375d7d7",
+    "archived_sha256": "c339304c932263c64c023c0a1ab953173239b9c76476ac934a5a64ab7dc9f156",
+    "archived_bytes": 1072
+  },
+  {
+    "path": "sources/flightdeck/bad-lock.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/contents/web/package-lock.json?ref=37c114b4fa4576b857c4d0a2305bc1acd6369968",
+    "representation": "exact response",
+    "response_sha256": "0562f2014c60b868c67465b2ad4282b052057aac911fed5358c85f54de27f789",
+    "archived_sha256": "0562f2014c60b868c67465b2ad4282b052057aac911fed5358c85f54de27f789",
+    "archived_bytes": 96266
+  },
+  {
+    "path": "sources/flightdeck/bad-log.log.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/jobs/126901970659/logs",
+    "representation": "exact response",
+    "response_sha256": "4e051d43bf28d51c9c2d12f2a22ddab225c50e172dcf00f6495480253e0dd76a",
+    "archived_sha256": "4e051d43bf28d51c9c2d12f2a22ddab225c50e172dcf00f6495480253e0dd76a",
+    "archived_bytes": 16262
+  },
+  {
+    "path": "sources/flightdeck/bad-manifest.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/contents/web/package.json?ref=37c114b4fa4576b857c4d0a2305bc1acd6369968",
+    "representation": "exact response",
+    "response_sha256": "a78868588a14ab8dfc972bbc092f1bc17e91ce0c1e722bee6e2bb2a27e53a831",
+    "archived_sha256": "a78868588a14ab8dfc972bbc092f1bc17e91ce0c1e722bee6e2bb2a27e53a831",
+    "archived_bytes": 578
+  },
+  {
+    "path": "sources/flightdeck/bad-run.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/runs/41923560448",
+    "representation": "selected JSON fields",
+    "response_sha256": "21914c72f708114d8702290ecbe805a29b141c78fdff5371819d75dae15c5db1",
+    "archived_sha256": "3d6ff5a0d023a53f7fae72cf32ab251ca96b77eca10ee35aca3a59b1a4486592",
+    "archived_bytes": 313
+  },
+  {
+    "path": "sources/flightdeck/base-commit.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/commits/10d76b799f3d7651436d7207b213afc182ada3ff",
+    "representation": "selected JSON fields",
+    "response_sha256": "233cf640fadcc5b19a0523b16805c042cdd91fb0295a892d7d5808960c299e0f",
+    "archived_sha256": "c1c6baf5598143b1419496919be991a972adb9c2a669e6913e2376cca9ea9b16",
+    "archived_bytes": 1768
+  },
+  {
+    "path": "sources/flightdeck/base-job.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/jobs/121328074780",
+    "representation": "selected JSON fields",
+    "response_sha256": "22aed0aa4043c8f1422fb0323ddde1f8026e1792fb79027e622cf691ad5a2a45",
+    "archived_sha256": "f086b28c491988f0cbc812803c7eaf7d09294514cef6fc4feb999b3ff07676f2",
+    "archived_bytes": 1072
+  },
+  {
+    "path": "sources/flightdeck/base-lock.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/contents/web/package-lock.json?ref=10d76b799f3d7651436d7207b213afc182ada3ff",
+    "representation": "exact response",
+    "response_sha256": "8b8dff9aa2d12bc7173155846b00b279b445a4f193543fae3c1bcdd35c09975c",
+    "archived_sha256": "8b8dff9aa2d12bc7173155846b00b279b445a4f193543fae3c1bcdd35c09975c",
+    "archived_bytes": 110624
+  },
+  {
+    "path": "sources/flightdeck/base-log.log.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/jobs/121328074780/logs",
+    "representation": "exact response",
+    "response_sha256": "76ad6f9aa24a503b7a62ba1683b5f7afa11bfa5877f245e717d9674c79a885f4",
+    "archived_sha256": "76ad6f9aa24a503b7a62ba1683b5f7afa11bfa5877f245e717d9674c79a885f4",
+    "archived_bytes": 17031
+  },
+  {
+    "path": "sources/flightdeck/base-manifest.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/contents/web/package.json?ref=10d76b799f3d7651436d7207b213afc182ada3ff",
+    "representation": "exact response",
+    "response_sha256": "a78868588a14ab8dfc972bbc092f1bc17e91ce0c1e722bee6e2bb2a27e53a831",
+    "archived_sha256": "a78868588a14ab8dfc972bbc092f1bc17e91ce0c1e722bee6e2bb2a27e53a831",
+    "archived_bytes": 578
+  },
+  {
+    "path": "sources/flightdeck/base-run.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/runs/40246166131",
+    "representation": "selected JSON fields",
+    "response_sha256": "c0b0dffca437024daf3580cd2edb143ba176a1638dd110441a4e02637e08174f",
+    "archived_sha256": "b736d59781dd18336a59de98eb58570ffad82ba989eaca05c8519e697c91cdf8",
+    "archived_bytes": 313
+  },
+  {
+    "path": "sources/flightdeck/base-test-source.ts.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/contents/web/src/lib.test.ts?ref=10d76b799f3d7651436d7207b213afc182ada3ff",
+    "representation": "exact response",
+    "response_sha256": "c4a953ff1507fbeb7346dc63936121f207308ee4d87b0ffbd881d2b5722ef090",
+    "archived_sha256": "c4a953ff1507fbeb7346dc63936121f207308ee4d87b0ffbd881d2b5722ef090",
+    "archived_bytes": 3708
+  },
+  {
+    "path": "sources/flightdeck/pr.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/pulls/16",
+    "representation": "selected JSON fields",
+    "response_sha256": "3bd767ea2cc7fc0ff95223680cb5c8187660717471c4e019e3be2402ddbecc18",
+    "archived_sha256": "25f05c9a1662fd5b280607cbda517c48da25fbe0e930307cba3985a94ec63ff5",
+    "archived_bytes": 2642
+  },
+  {
+    "path": "sources/flightdeck/repair-commit.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/commits/84a087c3d7f4304750b744692a91a8ebc0e2452a",
+    "representation": "selected JSON fields",
+    "response_sha256": "5d09202ebcea008533cc0eb54595e6d5d4b88ccdc0d78f6db726a1cc8558e87b",
+    "archived_sha256": "22559a1dfd74029534a2ce7b52fd5ad99d54866a808486c7818120855c12ddf5",
+    "archived_bytes": 2062
+  },
+  {
+    "path": "sources/flightdeck/repair-job.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/jobs/126905317665",
+    "representation": "selected JSON fields",
+    "response_sha256": "82c5469390adb4f62c89a4149fcfe3eb52b3ca5007df2d2c62b701a768d5cde6",
+    "archived_sha256": "cc19737e1aa35df28cd5968b47f1c54090e8850f8c3f092a3218d5394aeb85b2",
+    "archived_bytes": 1072
+  },
+  {
+    "path": "sources/flightdeck/repair-lock.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/contents/web/package-lock.json?ref=84a087c3d7f4304750b744692a91a8ebc0e2452a",
+    "representation": "exact response",
+    "response_sha256": "62d6104048474726034d6b74965296a7cf2bfaadc093f1263e222bf15024b554",
+    "archived_sha256": "62d6104048474726034d6b74965296a7cf2bfaadc093f1263e222bf15024b554",
+    "archived_bytes": 110624
+  },
+  {
+    "path": "sources/flightdeck/repair-log.log.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/jobs/126905317665/logs",
+    "representation": "exact response",
+    "response_sha256": "5e203a93da10a05999c74cdc98ece298a390232747d07f9dc1720eafceefcc83",
+    "archived_sha256": "5e203a93da10a05999c74cdc98ece298a390232747d07f9dc1720eafceefcc83",
+    "archived_bytes": 16732
+  },
+  {
+    "path": "sources/flightdeck/repair-manifest.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/contents/web/package.json?ref=84a087c3d7f4304750b744692a91a8ebc0e2452a",
+    "representation": "exact response",
+    "response_sha256": "a78868588a14ab8dfc972bbc092f1bc17e91ce0c1e722bee6e2bb2a27e53a831",
+    "archived_sha256": "a78868588a14ab8dfc972bbc092f1bc17e91ce0c1e722bee6e2bb2a27e53a831",
+    "archived_bytes": 578
+  },
+  {
+    "path": "sources/flightdeck/repair-run.json.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/actions/runs/41924531221",
+    "representation": "selected JSON fields",
+    "response_sha256": "595c27152a1c77e41e5984b0cdd90a5e8b3e665ef6560b9751d91d5c9bbac6c5",
+    "archived_sha256": "123cec0ac5b3a4bfcb0fc8ebe29f7992894fc20fa258449a9e8bdfaee01adf3b",
+    "archived_bytes": 313
+  },
+  {
+    "path": "sources/flightdeck/repair-test-source.ts.gz",
+    "url": "https://api.github.com/repos/nathanblatter/flightdeck/contents/web/src/lib.test.ts?ref=84a087c3d7f4304750b744692a91a8ebc0e2452a",
+    "representation": "exact response",
+    "response_sha256": "c4a953ff1507fbeb7346dc63936121f207308ee4d87b0ffbd881d2b5722ef090",
+    "archived_sha256": "c4a953ff1507fbeb7346dc63936121f207308ee4d87b0ffbd881d2b5722ef090",
+    "archived_bytes": 3708
+  },
+  {
+    "path": "sources/graphty/cited-run.json.gz",
+    "url": "https://api.github.com/repos/graphty-org/graphty-monorepo/actions/runs/43542649627",
+    "representation": "selected JSON fields",
+    "response_sha256": "94fbe2eca7324374abeb5beebd56fc24c4fba6ddb45cc1b7f6cf96300501fe6e",
+    "archived_sha256": "acb9c75bdd95bf6a51246390b8ca8dbfc7f6aaf18a1ace87623edfb857e5b0aa",
+    "archived_bytes": 352
+  },
+  {
+    "path": "sources/julinemart/bad-commit.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/commits/a555e50c8f9c938025e8015574e1c1463015b477",
+    "representation": "selected JSON fields",
+    "response_sha256": "5bc24b4172a5e09491c76ccbab17ddd9fc3f3eebdeda87c59c2d2caed210f487",
+    "archived_sha256": "52e3a2c1572e69b23758b7c167b2bb32e11f0a88ce7f7ba547ef590263061f19",
+    "archived_bytes": 1113
+  },
+  {
+    "path": "sources/julinemart/bad-job.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/actions/jobs/123531950353",
+    "representation": "selected JSON fields",
+    "response_sha256": "ca55d0c91bde9eab07cc55e99e000d1b405406aeb44e16f9af8df2b277b2b019",
+    "archived_sha256": "a369b1113d01774378f1d844e278d1e954d1a616b6a955eba7fed22e3150fe60",
+    "archived_bytes": 2222
+  },
+  {
+    "path": "sources/julinemart/bad-lock.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/contents/package-lock.json?ref=a555e50c8f9c938025e8015574e1c1463015b477",
+    "representation": "exact response",
+    "response_sha256": "33a5a00e9b726afa472977b1590ae3d7592a2800a38e6c3cde27b4df17d76dc8",
+    "archived_sha256": "33a5a00e9b726afa472977b1590ae3d7592a2800a38e6c3cde27b4df17d76dc8",
+    "archived_bytes": 444988
+  },
+  {
+    "path": "sources/julinemart/bad-log.log.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/actions/jobs/123531950353/logs",
+    "representation": "exact response",
+    "response_sha256": "9985eefe72b164c420107482141b970ed994ad51a3c0a86ee9e6a67a1e8c0ee6",
+    "archived_sha256": "9985eefe72b164c420107482141b970ed994ad51a3c0a86ee9e6a67a1e8c0ee6",
+    "archived_bytes": 20997
+  },
+  {
+    "path": "sources/julinemart/bad-manifest.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/contents/package.json?ref=a555e50c8f9c938025e8015574e1c1463015b477",
+    "representation": "exact response",
+    "response_sha256": "3fd87392a544fc57c77723bf5aaae77a307c3cea2d177685618fcb4134970e8c",
+    "archived_sha256": "3fd87392a544fc57c77723bf5aaae77a307c3cea2d177685618fcb4134970e8c",
+    "archived_bytes": 2683
+  },
+  {
+    "path": "sources/julinemart/bad-run.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/actions/runs/40897911004",
+    "representation": "selected JSON fields",
+    "response_sha256": "fb17d7c1ae51fb7af3e5eb88f34f7c4e408a52d258559d42ae43cb90b5243464",
+    "archived_sha256": "96ca2062da908587e3870a00e23aa8943cafdf4f98d8df411ad6636798a266a9",
+    "archived_bytes": 380
+  },
+  {
+    "path": "sources/julinemart/base-commit.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/commits/55aa5b6438967c7437d908bce4edfee0b32f0835",
+    "representation": "selected JSON fields",
+    "response_sha256": "51cc4903df3d7ca43db92457147d743dab4dc497133d4641659dc7ba649803fe",
+    "archived_sha256": "7856c6ca8b6eb2c74f7cdb5156500078cb5ba1483fc073375616f96621412f03",
+    "archived_bytes": 484
+  },
+  {
+    "path": "sources/julinemart/base-lock.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/contents/package-lock.json?ref=55aa5b6438967c7437d908bce4edfee0b32f0835",
+    "representation": "exact response",
+    "response_sha256": "bfe108234dcfa3f2a5c90692dd58625dc8d39a5a90ede89fea7c44c9e3b8cf77",
+    "archived_sha256": "bfe108234dcfa3f2a5c90692dd58625dc8d39a5a90ede89fea7c44c9e3b8cf77",
+    "archived_bytes": 454353
+  },
+  {
+    "path": "sources/julinemart/base-manifest.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/contents/package.json?ref=55aa5b6438967c7437d908bce4edfee0b32f0835",
+    "representation": "exact response",
+    "response_sha256": "436eeb5219e8613f7fb82f2162fca03fa44b26b88c66e0064e73af27e5bcd203",
+    "archived_sha256": "436eeb5219e8613f7fb82f2162fca03fa44b26b88c66e0064e73af27e5bcd203",
+    "archived_bytes": 2649
+  },
+  {
+    "path": "sources/julinemart/pr.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/pulls/154",
+    "representation": "selected JSON fields",
+    "response_sha256": "b2aab0712af01b6004f84b3a3873ab514fc1fe6f47e58bad9942fb03308e1fb4",
+    "archived_sha256": "3201f8117b27b3d69bd7d08c9c949f5149c84fe6143631e1bc36c5ec87fdd475",
+    "archived_bytes": 2000
+  },
+  {
+    "path": "sources/julinemart/repair-commit.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/commits/e83bb7306f7f46cb5e802a9337f99140cba927f2",
+    "representation": "selected JSON fields",
+    "response_sha256": "cce834b2537b6b5178ce2ddd27b12ce485a5b383a2f9ddc8372cecbea10dfd5d",
+    "archived_sha256": "f9be73282001ec3e36f3252cb4cddbe8627c6b6d0e281b599956e0cf0f8cd626",
+    "archived_bytes": 707
+  },
+  {
+    "path": "sources/julinemart/repair-lock.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/contents/package-lock.json?ref=e83bb7306f7f46cb5e802a9337f99140cba927f2",
+    "representation": "exact response",
+    "response_sha256": "33a5a00e9b726afa472977b1590ae3d7592a2800a38e6c3cde27b4df17d76dc8",
+    "archived_sha256": "33a5a00e9b726afa472977b1590ae3d7592a2800a38e6c3cde27b4df17d76dc8",
+    "archived_bytes": 444988
+  },
+  {
+    "path": "sources/julinemart/repair-manifest.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/contents/package.json?ref=e83bb7306f7f46cb5e802a9337f99140cba927f2",
+    "representation": "exact response",
+    "response_sha256": "56e0c3f6bd009e80dedd2ba432e178ff6fc61767086755077dd55f0ab2297bbd",
+    "archived_sha256": "56e0c3f6bd009e80dedd2ba432e178ff6fc61767086755077dd55f0ab2297bbd",
+    "archived_bytes": 2584
+  },
+  {
+    "path": "sources/julinemart/repair-runs.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/actions/runs?head_sha=e83bb7306f7f46cb5e802a9337f99140cba927f2",
+    "representation": "selected JSON fields",
+    "response_sha256": "a2790a384d7d281e7395679000c35d27768d89dbd7052f725b8f4688beb59915",
+    "archived_sha256": "579696da7dc6155cbca62c75d03233c67d8d7ca42f2ff3019d39091affa3ee1f",
+    "archived_bytes": 37
+  },
+  {
+    "path": "sources/julinemart/upgrade-commit.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/commits/664eefee4ce7c8b234d9c9be69f80360d3c3c498",
+    "representation": "selected JSON fields",
+    "response_sha256": "512a3ba39ae4951e7d6881a1f5632843a11aac60ed852e26e6ec66b1e0bd3c9c",
+    "archived_sha256": "e379258c9499212bb588cd6f8b381b27162ce143c99b563a38a5aeabc704a895",
+    "archived_bytes": 1031
+  },
+  {
+    "path": "sources/julinemart/upgrade-lock.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/contents/package-lock.json?ref=664eefee4ce7c8b234d9c9be69f80360d3c3c498",
+    "representation": "exact response",
+    "response_sha256": "33a5a00e9b726afa472977b1590ae3d7592a2800a38e6c3cde27b4df17d76dc8",
+    "archived_sha256": "33a5a00e9b726afa472977b1590ae3d7592a2800a38e6c3cde27b4df17d76dc8",
+    "archived_bytes": 444988
+  },
+  {
+    "path": "sources/julinemart/upgrade-manifest.json.gz",
+    "url": "https://api.github.com/repos/bslyuk240/julinemart-pwa/contents/package.json?ref=664eefee4ce7c8b234d9c9be69f80360d3c3c498",
+    "representation": "exact response",
+    "response_sha256": "3fd87392a544fc57c77723bf5aaae77a307c3cea2d177685618fcb4134970e8c",
+    "archived_sha256": "3fd87392a544fc57c77723bf5aaae77a307c3cea2d177685618fcb4134970e8c",
+    "archived_bytes": 2683
+  },
+  {
+    "path": "sources/setup-dotnet/bad-commit.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/commits/2f644cb6b07314110bbf968b1acc98b66d810a06",
+    "representation": "selected JSON fields",
+    "response_sha256": "5ea3f2aefdfdda01c5730106384d4cc861a86f1d77cbe465de8b0dbcfac8264f",
+    "archived_sha256": "99ba9afd0484373af0cf3cc3899fd8b5a956a75d7b4545adab479212b32ba78b",
+    "archived_bytes": 2018
+  },
+  {
+    "path": "sources/setup-dotnet/bad-job.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/actions/jobs/126646458495",
+    "representation": "selected JSON fields",
+    "response_sha256": "8be60b8ed242c16207e99ace4667dc56b25f36d8052c3099541952743dfd2360",
+    "archived_sha256": "773a90af684a6451c225552cb05c0a747c1913441435276e229fa3345562ed24",
+    "archived_bytes": 1537
+  },
+  {
+    "path": "sources/setup-dotnet/bad-lock.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/contents/package-lock.json?ref=2f644cb6b07314110bbf968b1acc98b66d810a06",
+    "representation": "exact response",
+    "response_sha256": "88ee795658a11065cd2f2d77b9ce380c795544438381848b6aced9a7c2b6fa1f",
+    "archived_sha256": "88ee795658a11065cd2f2d77b9ce380c795544438381848b6aced9a7c2b6fa1f",
+    "archived_bytes": 231613
+  },
+  {
+    "path": "sources/setup-dotnet/bad-log.log.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/actions/jobs/126646458495/logs",
+    "representation": "exact response",
+    "response_sha256": "bacd61404e96ad18cc88f2065de7b433ea3d8cca3cb72c3effb3d41dbc8fea30",
+    "archived_sha256": "bacd61404e96ad18cc88f2065de7b433ea3d8cca3cb72c3effb3d41dbc8fea30",
+    "archived_bytes": 57192
+  },
+  {
+    "path": "sources/setup-dotnet/bad-manifest.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/contents/package.json?ref=2f644cb6b07314110bbf968b1acc98b66d810a06",
+    "representation": "exact response",
+    "response_sha256": "5c172f602b973ca7b8802444ca0a69b843025110ad59254393e4d2c70e45c73b",
+    "archived_sha256": "5c172f602b973ca7b8802444ca0a69b843025110ad59254393e4d2c70e45c73b",
+    "archived_bytes": 2620
+  },
+  {
+    "path": "sources/setup-dotnet/bad-run.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/actions/runs/41850862944",
+    "representation": "selected JSON fields",
+    "response_sha256": "6618d6f730f5f7662da5b050c193d5ff0a57bb6992e857e0c1ee4b2210bb63a8",
+    "archived_sha256": "b70143d7839296dbc8e34d89061f352482fcac77c54cbcd8db01956d2a2f6e86",
+    "archived_bytes": 359
+  },
+  {
+    "path": "sources/setup-dotnet/base-commit.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/commits/0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+    "representation": "selected JSON fields",
+    "response_sha256": "04a82acb6679dc7a688fb8349e3e60b40dbbdedf49834521e8d5ecc0d75dce6e",
+    "archived_sha256": "45f184d3a7a5f9990cb82cd4053d5e623f1ecb02b6f9cfac29296244e18f679e",
+    "archived_bytes": 1720
+  },
+  {
+    "path": "sources/setup-dotnet/base-lock.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/contents/package-lock.json?ref=0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+    "representation": "exact response",
+    "response_sha256": "282d9327d2b1009f9c343ec476b2fb94416bda41c2fca3f80981b321de2186a5",
+    "archived_sha256": "282d9327d2b1009f9c343ec476b2fb94416bda41c2fca3f80981b321de2186a5",
+    "archived_bytes": 247052
+  },
+  {
+    "path": "sources/setup-dotnet/base-manifest.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/contents/package.json?ref=0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+    "representation": "exact response",
+    "response_sha256": "f96675591ded19d602274a4a34d295327523a64089e24549ede4097df98ecf2c",
+    "archived_sha256": "f96675591ded19d602274a4a34d295327523a64089e24549ede4097df98ecf2c",
+    "archived_bytes": 2091
+  },
+  {
+    "path": "sources/setup-dotnet/pr.json.gz",
+    "url": "https://api.github.com/repos/actions/setup-dotnet/pulls/795",
+    "representation": "selected JSON fields",
+    "response_sha256": "994704f38e24e15bbacad70479e7cd1e57d62b33759568f463eef54468295631",
+    "archived_sha256": "efe36147e814415583deb56c26dfcaaec169a269fc8277cad9d066f36638320e",
+    "archived_bytes": 3291
+  },
+  {
+    "path": "sources/setup-dotnet/repair-commit.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/commits/7ee2bd57dcb0941ce594c60ea25e6cde566e6286",
+    "representation": "selected JSON fields",
+    "response_sha256": "42c2305654be8a71a5eae4755f69f972c1f147099ad3abd22d0607b45c532e8f",
+    "archived_sha256": "5881da09e5beeb532825331f202ae6db4a058c931cf2b38368132415fb490cc3",
+    "archived_bytes": 301
+  },
+  {
+    "path": "sources/setup-dotnet/repair-job.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/actions/jobs/126654567715",
+    "representation": "selected JSON fields",
+    "response_sha256": "49ce623560c47e6c3a113eaf85f72b63c2b256e1c70af36c92f291e5048edf20",
+    "archived_sha256": "4dcbd4a6102cdbe0a5eb8724bfd9d1664a965582eb514eada2a50314aa62883d",
+    "archived_bytes": 1537
+  },
+  {
+    "path": "sources/setup-dotnet/repair-lock.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/contents/package-lock.json?ref=7ee2bd57dcb0941ce594c60ea25e6cde566e6286",
+    "representation": "exact response",
+    "response_sha256": "97f7132ce9b959eacd44615dc1aba9be10beacddac8a459772efcf163d2aefb0",
+    "archived_sha256": "97f7132ce9b959eacd44615dc1aba9be10beacddac8a459772efcf163d2aefb0",
+    "archived_bytes": 228490
+  },
+  {
+    "path": "sources/setup-dotnet/repair-log.log.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/actions/jobs/126654567715/logs",
+    "representation": "exact response",
+    "response_sha256": "5c9f40761c2de68b43e0954a9b6ca58624e4ebf8f016110e39097835de85c535",
+    "archived_sha256": "5c9f40761c2de68b43e0954a9b6ca58624e4ebf8f016110e39097835de85c535",
+    "archived_bytes": 67326
+  },
+  {
+    "path": "sources/setup-dotnet/repair-manifest.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/contents/package.json?ref=7ee2bd57dcb0941ce594c60ea25e6cde566e6286",
+    "representation": "exact response",
+    "response_sha256": "49f6a8703f2931cfb318cf38a98985977ff1540ac47bca87a29bddd30f1f0512",
+    "archived_sha256": "49f6a8703f2931cfb318cf38a98985977ff1540ac47bca87a29bddd30f1f0512",
+    "archived_bytes": 2649
+  },
+  {
+    "path": "sources/setup-dotnet/repair-run.json.gz",
+    "url": "https://api.github.com/repos/KirilsTurkins/lsf-setup-dotnet/actions/runs/41853150839",
+    "representation": "selected JSON fields",
+    "response_sha256": "73287125f7bab469fd90f691d834e08b0a11c0fc3cfc2dca2161546f9bd24a77",
+    "archived_sha256": "c1895e2957dfca3467ed72df599e2d271770e67796aba26efc5770a40f0c4e16",
+    "archived_bytes": 359
+  },
+  {
+    "path": "sources/thinknimble/bad-commit.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/commits/7fab5ffbb24fec31517174967049c8cea217cbd8",
+    "representation": "selected JSON fields",
+    "response_sha256": "cc6139239e939f92ae477620449baf1561f9c3edbf7da91e4fa138c7a0435c5f",
+    "archived_sha256": "a1c6d08e3ffe447ce0b4f332bfa0964dedda69933696874d017277c14dfd3383",
+    "archived_bytes": 889
+  },
+  {
+    "path": "sources/thinknimble/bad-job.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/jobs/133405938099",
+    "representation": "selected JSON fields",
+    "response_sha256": "e4105748a0a1c2e856b2dd4ba53d03fbd0c639b113ac2dffb82d0d543d5bf7de",
+    "archived_sha256": "8d41e37897a3cef73b59de0aac5f7f9d3514649e5bea1f23d896f1cbb13040dc",
+    "archived_bytes": 1683
+  },
+  {
+    "path": "sources/thinknimble/bad-lock.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/contents/%7B%7Bcookiecutter.project_slug%7D%7D/clients/mobile/react-native/package-lock.json?ref=7fab5ffbb24fec31517174967049c8cea217cbd8",
+    "representation": "exact response",
+    "response_sha256": "ec47255e36c6b5ff05c47b558cffcba1ecfac9df923a67cc24a6793380a51bd9",
+    "archived_sha256": "ec47255e36c6b5ff05c47b558cffcba1ecfac9df923a67cc24a6793380a51bd9",
+    "archived_bytes": 473244
+  },
+  {
+    "path": "sources/thinknimble/bad-log.log.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/jobs/133405938099/logs",
+    "representation": "exact response",
+    "response_sha256": "9506d9705af9dd029c0c4e88fbfef77f4cdd910fc5e84bf4c780fa8a8d198068",
+    "archived_sha256": "9506d9705af9dd029c0c4e88fbfef77f4cdd910fc5e84bf4c780fa8a8d198068",
+    "archived_bytes": 41579
+  },
+  {
+    "path": "sources/thinknimble/bad-manifest.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/contents/%7B%7Bcookiecutter.project_slug%7D%7D/clients/mobile/react-native/package.json?ref=7fab5ffbb24fec31517174967049c8cea217cbd8",
+    "representation": "exact response",
+    "response_sha256": "625e3623ee7908680798752f13bd0836e4920869fbe9bc78330ebd85886d0b92",
+    "archived_sha256": "625e3623ee7908680798752f13bd0836e4920869fbe9bc78330ebd85886d0b92",
+    "archived_bytes": 6416
+  },
+  {
+    "path": "sources/thinknimble/bad-run.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/runs/43897784498",
+    "representation": "selected JSON fields",
+    "response_sha256": "fcb941f62ae32c2f3d279f5b3f05afca004334da3ef5501cc2fe4e6949df3d9a",
+    "archived_sha256": "33ceabea832bcf62ed14492b395c66f6a63a117370b2ab370846a6b5e0c70bb4",
+    "archived_bytes": 329
+  },
+  {
+    "path": "sources/thinknimble/base-commit.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/commits/0d3a9b68a6ceb5b4982dc36e70cba1d0cf619ce0",
+    "representation": "selected JSON fields",
+    "response_sha256": "f7378ad72ade44a6e34ffb0e58fc52c7f36ddfdd8a69b9378bcb14eae911c68b",
+    "archived_sha256": "2ab5370b5e3a320608a95cbe5be95f2b0d974a0290e609852a377c7ca49f2d31",
+    "archived_bytes": 3578
+  },
+  {
+    "path": "sources/thinknimble/base-job.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/jobs/126332841452",
+    "representation": "selected JSON fields",
+    "response_sha256": "443b337ff3368c207ae0591ecac606f68abdc448742aa59ec614c4adcf8a3582",
+    "archived_sha256": "33b5e4781dea87c92a86f9c1b805bac9702abc5ba35ab679ac5c9168f9018bc2",
+    "archived_bytes": 1683
+  },
+  {
+    "path": "sources/thinknimble/base-lock.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/contents/%7B%7Bcookiecutter.project_slug%7D%7D/clients/mobile/react-native/package-lock.json?ref=0d3a9b68a6ceb5b4982dc36e70cba1d0cf619ce0",
+    "representation": "exact response",
+    "response_sha256": "d213d1780d48994d1e2013101ef627fa9b115fa8f4d34b1d93a35c77b8cdd3a0",
+    "archived_sha256": "d213d1780d48994d1e2013101ef627fa9b115fa8f4d34b1d93a35c77b8cdd3a0",
+    "archived_bytes": 469246
+  },
+  {
+    "path": "sources/thinknimble/base-log.log.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/jobs/126332841452/logs",
+    "representation": "exact response",
+    "response_sha256": "fe39bcd87d85325951e767d38179dd92aa34019a1e2a49d3946bce07f6017e29",
+    "archived_sha256": "fe39bcd87d85325951e767d38179dd92aa34019a1e2a49d3946bce07f6017e29",
+    "archived_bytes": 40516
+  },
+  {
+    "path": "sources/thinknimble/base-manifest.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/contents/%7B%7Bcookiecutter.project_slug%7D%7D/clients/mobile/react-native/package.json?ref=0d3a9b68a6ceb5b4982dc36e70cba1d0cf619ce0",
+    "representation": "exact response",
+    "response_sha256": "238f1c71060d9179ce51297c0ada0fd55b8705fff35917017a6c9605992672df",
+    "archived_sha256": "238f1c71060d9179ce51297c0ada0fd55b8705fff35917017a6c9605992672df",
+    "archived_bytes": 6557
+  },
+  {
+    "path": "sources/thinknimble/base-run.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/runs/41756222284",
+    "representation": "selected JSON fields",
+    "response_sha256": "632688387a7fc19f9b9b17267828d7dc6989d9549b8ffdf7b72d5fd19487b7b2",
+    "archived_sha256": "861bc6e7fa5974b5231131b188bbdfba7f9c138de0f7abb59a89ffa61088482c",
+    "archived_bytes": 329
+  },
+  {
+    "path": "sources/thinknimble/pr.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/pulls/666",
+    "representation": "selected JSON fields",
+    "response_sha256": "f7d2976fb6212a8315f00ed4cc5423fd63518daa05f6d56a02cb03c0b6691399",
+    "archived_sha256": "6ee0786eb0835c07b01e80e7bf04a2ddb61aef630313662ae1627314fc7365fe",
+    "archived_bytes": 7384
+  },
+  {
+    "path": "sources/thinknimble/repair-commit.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/commits/8e5c2943a3c5a94d32fb1d973ad3dce3d787dc92",
+    "representation": "selected JSON fields",
+    "response_sha256": "ff54c7cc7d65c84576c515e6b99eb04b82fb6ba7ea7ef84992207fc2df5c8a6a",
+    "archived_sha256": "a99887791d276be404ffd5832aa1bacd94e33ad4a4c10419450680d891c59892",
+    "archived_bytes": 678
+  },
+  {
+    "path": "sources/thinknimble/repair-job.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/jobs/133415496887",
+    "representation": "selected JSON fields",
+    "response_sha256": "fad3fee0d41d77aa55022cfe9ed54f1a84fcab7bf1ed1c7b1df5b483bbca254c",
+    "archived_sha256": "9d7926a1570435205639be383a89e81abf41dcad26d71c74e8fc4506e2e1721d",
+    "archived_bytes": 1683
+  },
+  {
+    "path": "sources/thinknimble/repair-lock.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/contents/%7B%7Bcookiecutter.project_slug%7D%7D/clients/mobile/react-native/package-lock.json?ref=8e5c2943a3c5a94d32fb1d973ad3dce3d787dc92",
+    "representation": "exact response",
+    "response_sha256": "ec47255e36c6b5ff05c47b558cffcba1ecfac9df923a67cc24a6793380a51bd9",
+    "archived_sha256": "ec47255e36c6b5ff05c47b558cffcba1ecfac9df923a67cc24a6793380a51bd9",
+    "archived_bytes": 473244
+  },
+  {
+    "path": "sources/thinknimble/repair-log.log.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/jobs/133415496887/logs",
+    "representation": "exact response",
+    "response_sha256": "bfa992ba4218165da1cd2e5ec3db13280607d4397f68654c797c4be0f46d918c",
+    "archived_sha256": "bfa992ba4218165da1cd2e5ec3db13280607d4397f68654c797c4be0f46d918c",
+    "archived_bytes": 40488
+  },
+  {
+    "path": "sources/thinknimble/repair-manifest.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/contents/%7B%7Bcookiecutter.project_slug%7D%7D/clients/mobile/react-native/package.json?ref=8e5c2943a3c5a94d32fb1d973ad3dce3d787dc92",
+    "representation": "exact response",
+    "response_sha256": "0b4f5d6bd6d3d2e30c9a12222a6646f54483e9ea12832ec2ac6ea6d4691cb8c6",
+    "archived_sha256": "0b4f5d6bd6d3d2e30c9a12222a6646f54483e9ea12832ec2ac6ea6d4691cb8c6",
+    "archived_bytes": 6810
+  },
+  {
+    "path": "sources/thinknimble/repair-run.json.gz",
+    "url": "https://api.github.com/repos/thinknimble/tn-spa-bootstrapper/actions/runs/43900509491",
+    "representation": "selected JSON fields",
+    "response_sha256": "ffc91e44ea25b60cef68822334764b902b03dd3ed342c41a025eae1c0d081da0",
+    "archived_sha256": "01637d3c85d6db0adeeb5c65d2e04d3b3f92788c3c72077b030395c53d33dad8",
+    "archived_bytes": 329
+  }
+]

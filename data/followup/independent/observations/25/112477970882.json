@@ -1,0 +1,25 @@
+{
+  "arm": "candidate",
+  "id": 112477970882,
+  "name": "Publish Dry-Run",
+  "conclusion": "success",
+  "url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477970882",
+  "http": 200,
+  "checkout": [
+    "c749aeec00150a8af3f29cd0e662ef9b1a8a0c4b"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 855 packages, and changed 9 packages in 12s",
+    "added 855 packages, and changed 9 packages in 9s",
+    "added 812 packages in 8s",
+    "added 47 packages, and audited 1190 packages in 4s"
+  ],
+  "commands": [
+    "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+    "##[group]Run node scripts/git-dirty.js",
+    "##[group]Run node scripts/resetdeps.js",
+    "##[group]Run node ./scripts/publish.js --pack-destination=$RUNNER_TEMP --smoke-publish=true"
+  ],
+  "extra": []
+}

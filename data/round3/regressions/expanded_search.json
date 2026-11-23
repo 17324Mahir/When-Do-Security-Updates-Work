@@ -1,0 +1,1496 @@
+[
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"override\" \"security\" \"Webpack\" \"is not a function\" \"failed\"",
+    "cap": 24,
+    "results": [
+      {
+        "url": "https://github.com/CraigBarnard-Snyk/snyk-juice-shop/pull/109",
+        "title": "fix: resolve 1 security issue"
+      },
+      {
+        "url": "https://github.com/enoll8-bit/juice-shop/pull/123",
+        "title": "fix: resolve 10 security issues"
+      },
+      {
+        "url": "https://github.com/grafana/athena-datasource/pull/929",
+        "title": "fix(deps): pin dependencies"
+      },
+      {
+        "url": "https://github.com/RealDevFathom/devfathom-commercial/pull/683",
+        "title": "fix(security): Codex scan HIGH h1"
+      },
+      {
+        "url": "https://github.com/grafana/grafana-mysql-datasource/pull/170",
+        "title": "fix(deps): update frontend dependencies"
+      },
+      {
+        "url": "https://github.com/grafana/iot-sitewise-datasource/pull/874",
+        "title": "fix(deps): pin dependencies"
+      },
+      {
+        "url": "https://github.com/grafana/falconlogscale-datasource/pull/922",
+        "title": "fix(deps): pin dependencies"
+      },
+      {
+        "url": "https://github.com/Silvrbckw/turbo-space-dollop/pull/20",
+        "title": "Update dependency qs to ~6.16.0 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/iiuni/projektzapisy/pull/1881",
+        "title": "Update dependency @babel/core to v7.29.6 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/grafana/clickhouse-datasource/pull/2280",
+        "title": "fix(deps): update frontend dependencies"
+      },
+      {
+        "url": "https://github.com/itBigTec/react/pull/65",
+        "title": "Update dependency webpack to v5"
+      },
+      {
+        "url": "https://github.com/grafana/grafana-csv-datasource/pull/670",
+        "title": "fix(deps): update frontend dependencies"
+      },
+      {
+        "url": "https://github.com/layer5io/layer5/pull/8133",
+        "title": "[Community] Fix tablet responsive layout breakages and email-decode SVG console error"
+      },
+      {
+        "url": "https://github.com/grafana/grafana-parca-datasource/pull/88",
+        "title": "fix(deps): update frontend dependencies"
+      },
+      {
+        "url": "https://github.com/rdwz/insame-space/pull/30",
+        "title": "Update nextjs monorepo to v13.5.11"
+      },
+      {
+        "url": "https://github.com/generaltranslation/gt/pull/2618",
+        "title": "[4] GEN-1262 feat(compiler): embed translations at call sites as per-message modules"
+      },
+      {
+        "url": "https://github.com/grafana/yugabyte-datasource/pull/376",
+        "title": "fix(deps): update frontend dependencies"
+      },
+      {
+        "url": "https://github.com/rbren/m33-demo/pull/3",
+        "title": "Handle compressed responses in parseURL (fixes #280, #287)"
+      },
+      {
+        "url": "https://github.com/hongbo-miao/hongbomiao.com/pull/44219",
+        "title": "chore(hm-panel-plugin): update dependency webpack to v5.112.2"
+      },
+      {
+        "url": "https://github.com/opensearch-project/security-dashboards-plugin/pull/2521",
+        "title": "Migrate Cypress tests off the removed Cypress.env() accessor"
+      },
+      {
+        "url": "https://github.com/morijyobi-2026-devops/next-pyon-tomaki/pull/157",
+        "title": "chore(deps): update dependency @opennextjs/cloudflare to v1.20.17"
+      },
+      {
+        "url": "https://github.com/Giskard-AI/stereotales-human-study/pull/42",
+        "title": "Update dependency @opennextjs/cloudflare to v1.20.18"
+      },
+      {
+        "url": "https://github.com/EduIDE/EduIDE-Cloud/pull/158",
+        "title": "chore(deps): fix the remaining Theia and node security alerts"
+      },
+      {
+        "url": "https://github.com/seongilp/kiki.unflix.tv/pull/7",
+        "title": "fix(deps): update minor and patch dependencies"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"npm\" \"security update\" \"ERR_REQUIRE_ESM\" \"CI\"",
+    "cap": 24,
+    "results": [
+      {
+        "url": "https://github.com/collana-solutions/react-hook-form-components/pull/175",
+        "title": "Bump the npm-ecosystem-security group across 1 directory with 4 updates"
+      },
+      {
+        "url": "https://github.com/Wasel-Smart/Wasel-Ride-Package-Sharing/pull/220",
+        "title": "fix: update npm lockfile for non-breaking security patches"
+      },
+      {
+        "url": "https://github.com/github/platform-samples/pull/830",
+        "title": "Bump the npm_and_yarn group across 3 directories with 10 updates"
+      },
+      {
+        "url": "https://github.com/balena-io-modules/etcher-sdk/pull/381",
+        "title": "Update dependency minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/stevehenderson/capscan-demo/pull/3",
+        "title": "Bump node-fetch from 2.7.0 to 3.3.2 in /node-catalog"
+      },
+      {
+        "url": "https://github.com/DGEFP-1j1S/1j1s-main-cms/pull/461",
+        "title": "fix(deps): update dependency @strapi/plugin-users-permissions to v5 [security]"
+      },
+      {
+        "url": "https://github.com/cowprotocol/bridge-and-swap/pull/9",
+        "title": "deps(npm-dependencies): update npm dependencies"
+      },
+      {
+        "url": "https://github.com/lyxor-tesing-30-prs/keycloak__keycloak__lyxor__PR37634__20260825/pull/227",
+        "title": "Bump commander from 13.1.0 to 15.1.0 in /js"
+      },
+      {
+        "url": "https://github.com/verygoodsecurity/vgs-collect-js/pull/116",
+        "title": "Update uuid to v11 and remove @types/uuid"
+      },
+      {
+        "url": "https://github.com/lyxor-pr-testing-org/keycloak__keycloak__lyxor__PR40940__20260430/pull/444",
+        "title": "Bump commander from 14.0.0 to 15.1.0 in /js"
+      },
+      {
+        "url": "https://github.com/centrapay/axios-verror/pull/213",
+        "title": "Update npm non-major"
+      },
+      {
+        "url": "https://github.com/pisanuw/pastemd/pull/4",
+        "title": "fix(deps): security updates for xmldom, postcss, nanoid and source-map-js"
+      },
+      {
+        "url": "https://github.com/lyxor-tesing-30-prs/keycloak__keycloak-greptile__lyxor__PR1__20260825/pull/240",
+        "title": "Bump commander from 14.0.0 to 15.1.0 in /js"
+      },
+      {
+        "url": "https://github.com/AzureCosmosDB/cosmosweb/pull/243",
+        "title": "Unblock Dependabot\u2019s uuid security update"
+      },
+      {
+        "url": "https://github.com/immigrationlabsg/football-stories-101/pull/4",
+        "title": "chore(deps): bump the all-npm group across 1 directory with 8 updates"
+      },
+      {
+        "url": "https://github.com/vijaycinn/Document-Knowledge-Mining-Solution-Accelerator/pull/2",
+        "title": "Bump the npm_and_yarn group across 1 directory with 22 updates"
+      },
+      {
+        "url": "https://github.com/vijaycinn/Document-Knowledge-Mining-Solution-Accelerator/pull/1",
+        "title": "Bump the npm_and_yarn group across 1 directory with 24 updates"
+      },
+      {
+        "url": "https://github.com/dpalfery/hotshot-logistics-admin-portal/pull/45",
+        "title": "build(deps): bump the npm_and_yarn group across 2 directories with 13 updates"
+      },
+      {
+        "url": "https://github.com/SonarSource/sonar-scanner-azdo/pull/659",
+        "title": "SONARAZDO-669 Bump axios and sonarqube-scanner"
+      },
+      {
+        "url": "https://github.com/ihoward40/SintraPrime-Unified/pull/401",
+        "title": "fix(deps): preserve Node 20 PAC support with patched basic-ftp"
+      },
+      {
+        "url": "https://github.com/Evergreen-production/evergreen/pull/32",
+        "title": "chore(deps): bump the npm-production group across 1 directory with 9 updates"
+      },
+      {
+        "url": "https://github.com/Power-Maverick/DataverseDevTools-VSCode/pull/346",
+        "title": "Bump the npm_and_yarn group across 1 directory with 14 updates"
+      },
+      {
+        "url": "https://github.com/lusoris/hindsight/pull/15",
+        "title": "fix(deps): clear residual OSV advisories in npm lockfiles"
+      },
+      {
+        "url": "https://github.com/fthiess/pbe-address-book/pull/304",
+        "title": "Bump the npm-minor-patch group across 1 directory with 24 updates"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"override\" \"typedoc\" \"makeRe\"",
+    "cap": 24,
+    "results": [
+      {
+        "url": "https://github.com/rxova/journey/pull/181",
+        "title": "chore(deps): pin minimatch and fast-uri to the advisories' patched floors"
+      },
+      {
+        "url": "https://github.com/RocketChat/Rocket.Chat/pull/43853",
+        "title": "fix: remediate open dependency security alerts"
+      },
+      {
+        "url": "https://github.com/backblaze-labs/b2-mcp/pull/532",
+        "title": "fix(deps): patch @hono/node-server and time-box glob, minimatch"
+      },
+      {
+        "url": "https://github.com/graphty-org/graphty-monorepo/pull/7733",
+        "title": "revert: the minimatch 11 security floor (#7705), it breaks nx release version"
+      },
+      {
+        "url": "https://github.com/graphty-org/graphty-monorepo/pull/7726",
+        "title": "fix(tools): let nx run on minimatch 11 so nx release works again"
+      },
+      {
+        "url": "https://github.com/qruto/nuxt-backend/pull/251",
+        "title": "fix(deps): take node-forge 1.4.3 under listhen"
+      },
+      {
+        "url": "https://github.com/Rovinos-AI/rovinos-ai-harness/pull/790",
+        "title": "deps: override transitive uuid to 11.1.1 (Dependabot alert 49)"
+      },
+      {
+        "url": "https://github.com/visulima/packem/pull/457",
+        "title": "chore(renovate): hold rolldown at 1.2.14 and minimatch overrides below 11"
+      },
+      {
+        "url": "https://github.com/avifenesh/speedkey/pull/151",
+        "title": "fix(deps): node minimatch >=7 <11.0.1 -> 11.0.1, typedoc held back (GHSA-g3hv-75wg-m249, alert #46)"
+      },
+      {
+        "url": "https://github.com/felladrin/typed-event-dispatcher/pull/494",
+        "title": "Override minimatch to ^11.0.1 to resolve GHSA-g3hv-75wg-m249"
+      },
+      {
+        "url": "https://github.com/third-eye-cyborg/ascended-core/pull/54",
+        "title": "chore(deps): override minimatch@10 to >=11.0.1 (Dependabot alert 54)"
+      },
+      {
+        "url": "https://github.com/directus/directus/pull/28514",
+        "title": "Dependency updates"
+      },
+      {
+        "url": "https://github.com/SkipLabs/skip/pull/1647",
+        "title": "build(deps): fix open security alerts across all lockfiles (#1645)"
+      },
+      {
+        "url": "https://github.com/carbon-design-system/carbon-ai-chat/pull/2672",
+        "title": "fix(deps): move glob to v14 for the minimatch globparts fix"
+      },
+      {
+        "url": "https://github.com/rockcarver/frodo-cli/pull/1299",
+        "title": "fix(deps): use minimatch 11 and glob 14 in the development tooling"
+      },
+      {
+        "url": "https://github.com/sergienko4/israeli-bank-scrapers-to-actual-budget/pull/833",
+        "title": "fix(deps): raise override floors for GHSA-3g3m-2fjr-6pw4, GHSA-g3hv-75wg-m249"
+      },
+      {
+        "url": "https://github.com/graphty-org/graphty-monorepo/pull/6977",
+        "title": "fix(deps): let Dependabot's security job resolve node-forge, minimatch and fast-xml-parser"
+      },
+      {
+        "url": "https://github.com/szl-holdings/platform/pull/1037",
+        "title": "fix(deps): override glob to 14.0.3 for GHSA-3g3m-2fjr-6pw4"
+      },
+      {
+        "url": "https://github.com/cordum-io/cordum/pull/535",
+        "title": "build(deps): remediate dev-only minimatch GHSA-g3hv-75wg-m249 in dashboard and TypeScript SDK (alerts #388, #389)"
+      },
+      {
+        "url": "https://github.com/phun-ky/arclace/pull/44",
+        "title": "chore: \ud83e\udd16 refresh vulnerable devDependencies"
+      },
+      {
+        "url": "https://github.com/datum-cloud/datum.net-cms/pull/44",
+        "title": "chore: Force minimatch 11 for GHSA-g3hv-75wg-m249"
+      },
+      {
+        "url": "https://github.com/directus/directus/pull/28451",
+        "title": "Dependency updates"
+      },
+      {
+        "url": "https://github.com/rancher/dashboard/pull/19899",
+        "title": "Bump minimatch to 11.0.9 to fix GHSA-g3hv-75wg-m249"
+      },
+      {
+        "url": "https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1905",
+        "title": "chore(deps): Update mocha to 12, webpack-dev-server to 6, webpack-cli to 7 and other dev dependencies: no high npm audit warning left (25 -> 20), development needs Node 22.22.2+ or 24.15+"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"coverage\" \"makeRe\" \"CI\" \"minimatch\"",
+    "cap": 24,
+    "results": [
+      {
+        "url": "https://github.com/agorischek/badge-roll/pull/52",
+        "title": "Document blockers to a safe minimatch security update"
+      },
+      {
+        "url": "https://github.com/microsoft/lage/pull/1265",
+        "title": "Remediate development minimatch consumers"
+      },
+      {
+        "url": "https://github.com/mangeshraut712/MT-Immigration/pull/38",
+        "title": "fix(MT-Immigration): resolve CI, security, and verification issues"
+      },
+      {
+        "url": "https://github.com/microsoft/vscode-cosmosdb/pull/3479",
+        "title": "chore(deps): resolve remaining dependency vulnerabilities"
+      },
+      {
+        "url": "https://github.com/yegor256/judges/pull/1288",
+        "title": "fix(#1275): override minimatch to a patched major"
+      },
+      {
+        "url": "https://github.com/dferrandezsanchez/MyWorkoutBox/pull/83",
+        "title": "chore(deps-dev): clear dev-tooling audit advisories"
+      },
+      {
+        "url": "https://github.com/AFixt/apg-react/pull/289",
+        "title": "fix(security): override minimatch to 11.0.8 for GHSA-g3hv-75wg-m249"
+      },
+      {
+        "url": "https://github.com/opencrvs/opencrvs-core/pull/14307",
+        "title": "chore(deps): update dependency nx>minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/gregoryharper84-ship-it/WOW-Dashboard/pull/2507",
+        "title": "feat(trigger): isolated DEV-only read-only WOW V17 pilot (no production scheduler)"
+      },
+      {
+        "url": "https://github.com/RocketChat/Rocket.Chat/pull/43853",
+        "title": "fix: remediate open dependency security alerts"
+      },
+      {
+        "url": "https://github.com/learningeconomy/LearnCard/pull/2118",
+        "title": "chore: [LC-2358] Resolve open Dependabot alerts"
+      },
+      {
+        "url": "https://github.com/MarkSyncOrg/app-next/pull/57",
+        "title": "Security: override minimatch 10.x \u2192 ^11.0.5 (GHSA-g3hv-75wg-m249)"
+      },
+      {
+        "url": "https://github.com/Phoenixrr2113/agent/pull/167",
+        "title": "chore(deps)(deps): bump minimatch from 10.1.1 to 10.2.6"
+      },
+      {
+        "url": "https://github.com/woocommerce/google-listings-and-ads/pull/4115",
+        "title": "GOOWOO-1253: Resolve open Dependabot security alerts"
+      },
+      {
+        "url": "https://github.com/valxel-platform/agentic-sdlc/pull/171",
+        "title": "Bump minimatch, eslint, @vitest/coverage-v8 and typescript-eslint in /web"
+      },
+      {
+        "url": "https://github.com/lewis4x4/Redex-Education/pull/4",
+        "title": "chore(deps): bump minimatch, eslint, @vitest/coverage-v8 and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/backblaze-labs/b2-mcp/pull/532",
+        "title": "fix(deps): patch @hono/node-server and time-box glob, minimatch"
+      },
+      {
+        "url": "https://github.com/AmadeusITGroup/otter/pull/4572",
+        "title": "chore(deps): bump minimatch from 10.2.6 to 11.0.1"
+      },
+      {
+        "url": "https://github.com/itsshreyasbhardwaj-design/autodev-ci/pull/18",
+        "title": "build(deps): Bump minimatch from 10.2.5 to 11.0.1"
+      },
+      {
+        "url": "https://github.com/vc4u2c/acme-los/pull/138",
+        "title": "feat(azure): recover East US dev with stable DNS and IDX fixes"
+      },
+      {
+        "url": "https://github.com/sarvodaya-connect/sarvodaya-connect/pull/227",
+        "title": "chore(deps): bump minimatch and typescript-eslint in /apps/landing"
+      },
+      {
+        "url": "https://github.com/tsparticles/tsparticles/pull/5981",
+        "title": "build(deps): bump minimatch from 10.2.5 to 11.0.5"
+      },
+      {
+        "url": "https://github.com/gregoryharper84-ship-it/WOW-Dashboard/pull/2539",
+        "title": "docs(sirt): SHA-bound independent review of Trigger.dev pilot PR #2507 (09347d89 FAIL/STALE \u00b7 85c1f686 HOLD)"
+      },
+      {
+        "url": "https://github.com/opencrvs/opencrvs-core/pull/14302",
+        "title": "chore(deps): update dependency @nx/devkit>minimatch to v11 [security]"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"dependency typedoc>minimatch\" in:title",
+    "cap": 25,
+    "results": [
+      {
+        "url": "https://github.com/tsamaya/opencage-api-client/pull/772",
+        "title": "Update dependency typedoc>minimatch to v11 [SECURITY]"
+      },
+      {
+        "url": "https://github.com/tsamaya/opencage-api-client/pull/768",
+        "title": "chore(deps): update dependency typedoc>minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/yusufaf/sfn-diagram/pull/644",
+        "title": "chore(deps): update dependency typedoc>minimatch to v11 [security]"
+      },
+      {
+        "url": "https://github.com/tsamaya/opencage-api-client/pull/771",
+        "title": "Revert \"chore(deps): update dependency typedoc>minimatch to v11 [security]\""
+      },
+      {
+        "url": "https://github.com/specify/specify7/pull/8750",
+        "title": "Dependency: upgrade TypeDoc minimatch to address globparts DoS"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"mini.matchOne is not a function\"",
+    "cap": 25,
+    "results": [
+      {
+        "url": "https://github.com/TypeStrong/typedoc/pull/3151",
+        "title": "chore: upgrade minimatch to v11"
+      },
+      {
+        "url": "https://github.com/taskforcesh/bullmq/pull/5177",
+        "title": "fix(deps): resolve minimatch vulnerability"
+      },
+      {
+        "url": "https://github.com/brianmacy/sz-napi/pull/134",
+        "title": "Release v0.10.0: SzLogging, Senzing 4.5.0 minimum"
+      },
+      {
+        "url": "https://github.com/rxova/journey/pull/181",
+        "title": "chore(deps): pin minimatch and fast-uri to the advisories' patched floors"
+      },
+      {
+        "url": "https://github.com/BetterCorp/better-service-base/pull/191",
+        "title": "security(deps): apply compatible advisory updates"
+      },
+      {
+        "url": "https://github.com/SourceRegistry/sveltekit-enhance/pull/25",
+        "title": "fix(form): lossless reviver, revive:false option; ci: audit shipped deps"
+      },
+      {
+        "url": "https://github.com/solana-foundation/solana-web3.js/pull/4066",
+        "title": "ci: remove audit-fix workflow"
+      },
+      {
+        "url": "https://github.com/nyaomaru/divider/pull/582",
+        "title": "fix: keep TypeDoc working with minimatch 11"
+      },
+      {
+        "url": "https://github.com/authgear/authgear-sdk-js/pull/551",
+        "title": "Audit deps 2026-11-10"
+      },
+      {
+        "url": "https://github.com/vegaforge/tollway/pull/285",
+        "title": "chore(security): time-boxed osv exception for minimatch under TypeDoc"
+      },
+      {
+        "url": "https://github.com/livekit/agents-js/pull/2925",
+        "title": "chore(deps): update dependency minimatch@>=9.0.0 <9.0.7 to v11 [security]"
+      },
+      {
+        "url": "https://github.com/futamura/three-text-geometry/pull/264",
+        "title": "chore(deps): bump eslint and typescript-eslint onto minimatch 11"
+      },
+      {
+        "url": "https://github.com/HoneyBBQ/teamspeak-js/pull/172",
+        "title": "ci: ignore the dev-only minimatch advisory until typedoc supports minimatch 11"
+      },
+      {
+        "url": "https://github.com/NETIX-AI-OSS/envoy-ts-auth/pull/36",
+        "title": "fix: use plain copy and punctuation"
+      },
+      {
+        "url": "https://github.com/OilpriceAPI/oilpriceapi-node/pull/149",
+        "title": "Patch TypeDoc markdown-it high severity alert"
+      },
+      {
+        "url": "https://github.com/amvlab/WebATM/pull/234",
+        "title": "chore(deps): bump msgpack, certifi and minimatch for security advisories"
+      },
+      {
+        "url": "https://github.com/pixijs-userland/pixi-viewport/pull/537",
+        "title": "Override vulnerable nested dev dependencies"
+      },
+      {
+        "url": "https://github.com/seanhudson/evalkeeper/pull/129",
+        "title": "Fix the minimatch advisory where upstream allows"
+      },
+      {
+        "url": "https://github.com/jeloercc/pqc-sdk/pull/181",
+        "title": "fix(docs): remove vulnerable minimatch from TypeDoc"
+      },
+      {
+        "url": "https://github.com/netresearch/node-magento-eqp/pull/619",
+        "title": "fix(deps): update typescript-eslint to drop its vulnerable minimatch"
+      },
+      {
+        "url": "https://github.com/tangle-network/agent-runtime/pull/2523",
+        "title": "fix(deps): typedoc resolves its own minimatch 10; the 11.x override broke docs:api"
+      },
+      {
+        "url": "https://github.com/pezkuwichain/bizinikiwi-connect/pull/25",
+        "title": "build(deps): remove typedoc and the API docs scripts"
+      },
+      {
+        "url": "https://github.com/robertmeisner/atom-jobs/pull/59",
+        "title": "Override glob to 14.0.3 (Dependabot glob alerts)"
+      },
+      {
+        "url": "https://github.com/taskforcesh/bullmq/pull/5128",
+        "title": "ci(docs): patch typedoc to work with minimatch 11"
+      },
+      {
+        "url": "https://github.com/pezkuwichain/bizinikiwi-connect/pull/24",
+        "title": "build(deps): resolve glob to 14.0.2 and minimatch to 11.0.1 outside typedoc"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"build:docs\" \"minimatch\" \"failed\" \"security\"",
+    "cap": 25,
+    "results": [
+      {
+        "url": "https://github.com/EpicGames/PixelStreamingInfrastructure/pull/1202",
+        "title": "fix(deps): re-resolve glob and serialize-javascript lock entries"
+      },
+      {
+        "url": "https://github.com/notum-cz/strapi-next-monorepo-starter/pull/492",
+        "title": "fix(global): security overrides and safe updates from #490"
+      },
+      {
+        "url": "https://github.com/lucaam/k8s-iannamo/pull/344",
+        "title": "feat(ci): add ci jobs"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 \"npm\" \"security\" \"first CI run failed\" \"build\"",
+    "cap": 25,
+    "results": [
+      {
+        "url": "https://github.com/hansitsingh42-rgb/Hanshit/pull/58",
+        "title": "Sequential project fixes and Student Resource Hub security update"
+      },
+      {
+        "url": "https://github.com/bearavax/beehive/pull/12",
+        "title": "Security hardening from Roger's review"
+      },
+      {
+        "url": "https://github.com/baobab-platform/baobab-trade/pull/186",
+        "title": "build(DEV-10): Node 26/npm 11 and consolidated safe Dependabot updates"
+      },
+      {
+        "url": "https://github.com/AndyForest/SoupNet/pull/164",
+        "title": "chore(deps): lockfile group of the October security pass (55 of 85 alerts)"
+      },
+      {
+        "url": "https://github.com/Unstructured-IO/unstructured-api/pull/597",
+        "title": "INFRA-1882: add a partition API acceptance suite and test package"
+      },
+      {
+        "url": "https://github.com/Raghavsuthar/guarat-institue-of-mental-health/pull/1",
+        "title": "fix: build and verify the production Express server"
+      },
+      {
+        "url": "https://github.com/ahmedrwash/amazon-seller-ops/pull/13",
+        "title": "Secure dependencies and profile identity; correct Ops Hub data lineage"
+      },
+      {
+        "url": "https://github.com/Amanyadav207/CraveStream-/pull/1",
+        "title": "Add DevOps: containers, Kubernetes/Helm, CI security gates, GitOps CD, observability"
+      },
+      {
+        "url": "https://github.com/nawaid333/jobpilot-ai/pull/2",
+        "title": "Add end-to-end security regression suite"
+      },
+      {
+        "url": "https://github.com/thinknimble/tn-spa-bootstrapper/pull/666",
+        "title": "fix(security): update minimatch 9.x and 10.x to 11.0.8 to close 2 medium CVEs"
+      },
+      {
+        "url": "https://github.com/jakesdev1991/automation-wizard/pull/37",
+        "title": "ci: regenerate package-lock.json to fix npm ci sync error"
+      },
+      {
+        "url": "https://github.com/ixtaqq/agent-homebase/pull/3",
+        "title": "Remove Codex and make agent-homebase Claude-only"
+      },
+      {
+        "url": "https://github.com/Sayed01740/agfusion/pull/39",
+        "title": "security: disable unverified x402 payment authorization"
+      },
+      {
+        "url": "https://github.com/Mohit0409/StyleDash/pull/179",
+        "title": "Delivery request: dedicated guided page with preserved product selection"
+      },
+      {
+        "url": "https://github.com/MollinBrett/bronx-line-watch/pull/99",
+        "title": "CI: retry the npm signature check up to 3 times, with diagnostics"
+      },
+      {
+        "url": "https://github.com/Zheckan/life-calendar/pull/26",
+        "title": "security: bump hono to 4.13.17 (GHSA-46wx-v44x-9hh2) (+ 1 more)"
+      },
+      {
+        "url": "https://github.com/epam/ketcher/pull/12531",
+        "title": "#12527 - Incorrect appearance of heteroatom-like carbon"
+      },
+      {
+        "url": "https://github.com/HenriqueGuilhermeUx/modo/pull/165",
+        "title": "MODO: atualiza\u00e7\u00e3o isolada Zod 4.6.7 para testes"
+      },
+      {
+        "url": "https://github.com/sairakshith2004/hospitalos-App/pull/7",
+        "title": "Phase W1: Windows-first server readiness and browser app shell"
+      },
+      {
+        "url": "https://github.com/GOD13emad/OpenInternetGateway/pull/11",
+        "title": "security(electron): bind privileged dashboard IPC to local main frame"
+      },
+      {
+        "url": "https://github.com/ConorTttttt/Holochain-Solana-Bridge/pull/35",
+        "title": "[S0\u2192S1][SOL] #7 build verified; #12 adversarial localnet tests awaiting CI"
+      },
+      {
+        "url": "https://github.com/Jasmine-G-uo/tablequeue/pull/5",
+        "title": "Set up project spec, Claude Code rules, permissions, and CI (#1)"
+      },
+      {
+        "url": "https://github.com/prodxowner-png/PRODX-POS/pull/403",
+        "title": "fix(db): harden discount authorization audit RPCs"
+      },
+      {
+        "url": "https://github.com/razanaushad974-coder/HAPPY-BASE/pull/8",
+        "title": "[Draft] Add exact-binding one-time FILE approval grants"
+      },
+      {
+        "url": "https://github.com/martin-macak/aade/pull/67",
+        "title": "docs(docs): research the UI framework for the main application"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-07-01..2026-11-23 status:failure \"Bump brace-expansion\" in:title",
+    "cap": 40,
+    "results": [
+      {
+        "url": "https://github.com/tamipu/portfolio/pull/2",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Milamoo12340/Milamoos-PS99-Optimisation-Hub/pull/2",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/SkyyRoseLLC/documentation/pull/2",
+        "title": "chore: bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/ciphera-net/website/pull/194",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/FSDTeam-SAA/admin-dashbord_yoel2121/pull/11",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Apsar7004/Yasa-pro/pull/7",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/EpicVillage/Memes6529/pull/3",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/elliot09alderson/mern-academy-frontend/pull/3",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/LiquidSquidQuid/shiny-waddle/pull/2",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/mateomista/NASA-APIs-web/pull/5",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/434media/creative-agent/pull/5",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/ismailbentabett/ResumifyAI/pull/19",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/mistrysiddh/mistrysiddh/pull/12",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/wjdgkals23/white-noise/pull/2",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/TRenganathan/Shopping-Cart/pull/2",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Ackedze/apollo/pull/17",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/FreezeYou/Website/pull/34",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Joshuasco/JcoteckSolarSolution/pull/1",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/AntonioToni/idle-clicker/pull/85",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/SGAOperations/auth/pull/182",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/eternaleight/mysql-s3-frontend/pull/1",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/koach08/persian-learning/pull/3",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Oannes1/livingincabo-guide/pull/2",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Abhishekrai1043/GOtrip/pull/1",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/lucasmulato/website/pull/1",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Abhishekrai1043/E-Shop/pull/1",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/ismailbentabett/aqua-flow-hydration-marketing-focused-app/pull/16",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/tejas-git64/BingeTown/pull/52",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/L4ncelotz/wavelength-thai-client/pull/1",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/robroy154/sigmanu-alumni-hub/pull/65",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/L4ncelotz/Estz-frontend/pull/6",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/aidep-dev/aidep/pull/36",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/gibsorya/ryancgibson.com/pull/69",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Marko026/GitNote/pull/8",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/raydanielg/newfronedn/pull/11",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/M-Talha-Atif/Pantry-Tracker/pull/1",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Aisha-Aliyu/elan-royale/pull/8",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/Fabian-Martinez-Rincon/devocionales/pull/5",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/salieridali-bit/danger-react-app/pull/18",
+        "title": "Bump brace-expansion"
+      },
+      {
+        "url": "https://github.com/DeharengOlivier/crible-politique/pull/19",
+        "title": "Bump brace-expansion"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 status:failure \"Bump glob and\" in:title",
+    "cap": 40,
+    "results": [
+      {
+        "url": "https://github.com/ATG-Anubis/notes-pbv/pull/149",
+        "title": "Bump glob and rimraf"
+      },
+      {
+        "url": "https://github.com/benrobertsonio/marcoswift.com/pull/74",
+        "title": "Bump glob and @astrojs/netlify"
+      },
+      {
+        "url": "https://github.com/Opitien/aidera-landing-page/pull/4",
+        "title": "Bump glob and sucrase"
+      },
+      {
+        "url": "https://github.com/hackclub/Alchemize/pull/177",
+        "title": "Bump glob and @vercel/nft"
+      },
+      {
+        "url": "https://github.com/Milamoo12340/AhkScriptFinder/pull/2",
+        "title": "Bump glob and sucrase"
+      },
+      {
+        "url": "https://github.com/executiveusa/vallarta-voyage-explorer/pull/72",
+        "title": "chore(deps): Bump glob and sucrase"
+      },
+      {
+        "url": "https://github.com/lengvietcuong/matchfluence/pull/2",
+        "title": "build(deps): bump glob and sucrase"
+      },
+      {
+        "url": "https://github.com/Muthumanickam1521/apple-inspired-portfolio/pull/28",
+        "title": "Bump glob and @sentry/nextjs"
+      },
+      {
+        "url": "https://github.com/ganeshkumarmurugan01/etac-community/pull/1",
+        "title": "Bump glob and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/O-Mario88/edify-planning-tool/pull/318",
+        "title": "Bump glob and rimraf in /mobile"
+      },
+      {
+        "url": "https://github.com/PerfReviews/PerfReviews/pull/156",
+        "title": "build(deps): bump glob and sucrase"
+      },
+      {
+        "url": "https://github.com/machi-asia/mono/pull/17",
+        "title": "chore(deps): bump glob and rimraf"
+      },
+      {
+        "url": "https://github.com/Oki022/tursyabg/pull/11",
+        "title": "Bump glob and rimraf in /mobile"
+      },
+      {
+        "url": "https://github.com/hirokisakabe/hirokisakabe.com/pull/240",
+        "title": "chore(deps): Bump glob and @vercel/nft"
+      },
+      {
+        "url": "https://github.com/bcoffron/disney-wait-times/pull/149",
+        "title": "build(deps): bump glob and rimraf"
+      },
+      {
+        "url": "https://github.com/shrikrishna-lab/noska/pull/136",
+        "title": "chore(deps): bump glob and @sentry/vite-plugin"
+      },
+      {
+        "url": "https://github.com/desertcanvasart-dotcom/travel-ops-pro/pull/678",
+        "title": "chore(deps): bump glob and gaxios"
+      },
+      {
+        "url": "https://github.com/Rigi34/racontez-moi/pull/45",
+        "title": "chore(deps): bump glob and @sentry/nextjs"
+      },
+      {
+        "url": "https://github.com/MoKarade/FinanceAI/pull/70",
+        "title": "chore(deps): Bump glob and @sentry/node"
+      },
+      {
+        "url": "https://github.com/RithyBondeth/ApsaraTalent-Web/pull/215",
+        "title": "build(deps): bump glob and @sentry/nextjs"
+      },
+      {
+        "url": "https://github.com/jacques567/Variation-Tracker/pull/171",
+        "title": "chore(deps): bump glob and @sentry/nextjs"
+      },
+      {
+        "url": "https://github.com/Fatortak/Fatortak_Software/pull/36",
+        "title": "Bump glob and sucrase in /fatortak_frontend"
+      },
+      {
+        "url": "https://github.com/coreydd2002/Fludd/pull/30",
+        "title": "chore(deps): bump glob and @sentry/nextjs in /app"
+      },
+      {
+        "url": "https://github.com/Raufnarejo505/AgriMatch---A-Web-Based-Farmer-Buyer-Marketplace/pull/33",
+        "title": "chore(deps): bump glob and eslint-config-next in /frontend"
+      },
+      {
+        "url": "https://github.com/BeyondITL/contentine-create/pull/82",
+        "title": "chore(deps): bump glob and eslint-config-next in /frontend"
+      },
+      {
+        "url": "https://github.com/karinasandramartinez10/ferretera/pull/96",
+        "title": "chore(deps): bump glob and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/MBTQ-dev/pinksync_estimator/pull/24",
+        "title": "Bump minimatch, glob and sucrase"
+      },
+      {
+        "url": "https://github.com/keymanapp/keyman/pull/16959",
+        "title": "chore(deps): bump glob and node-gyp in /developer/src/server/src/win32/trayicon/addon-src"
+      },
+      {
+        "url": "https://github.com/d3ward/b2ntp/pull/80",
+        "title": "Bump minimatch and glob"
+      },
+      {
+        "url": "https://github.com/Semsemq/coinbase-wallet/pull/26",
+        "title": "Bump glob, sucrase and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/Cisco-01/weblens/pull/7",
+        "title": "Bump glob, sucrase and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/roblaryea/sundae-website/pull/210",
+        "title": "build(deps): bump glob, gaxios and @sentry/nextjs"
+      },
+      {
+        "url": "https://github.com/nicov90/admin-tepsi-front/pull/2",
+        "title": "Bump glob, sucrase and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/rotaractblreast/RBEwebsite/pull/52",
+        "title": "Bump glob, sanity and sanity-plugin-media"
+      },
+      {
+        "url": "https://github.com/Yugenjr/ParseFlow/pull/14",
+        "title": "Bump glob, rimraf and sucrase in /parseflow_main/frontend"
+      },
+      {
+        "url": "https://github.com/goldenomet/dynamic-product-cove-21/pull/11",
+        "title": "Bump glob and sucrase"
+      },
+      {
+        "url": "https://github.com/pappi02/Gents-Games-Entertainment/pull/1",
+        "title": "Bump glob and @sentry/nextjs"
+      },
+      {
+        "url": "https://github.com/CaCC-Lab/v0-mousegame/pull/80",
+        "title": "build(deps): bump glob, sucrase and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/dev-jb/onramp-demo-application-coinbase/pull/26",
+        "title": "chore(deps): bump glob, sucrase and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/MBTQ-dev/pinksync_estimator/pull/22",
+        "title": "Bump glob and sucrase"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 status:failure \"Bump minimatch and\" in:title language:TypeScript",
+    "cap": 40,
+    "results": [
+      {
+        "url": "https://github.com/beezelbutt94/Debate-UI-Gemini/pull/156",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/magnusfroste/siliconsoap/pull/6",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/stadionHQ/pubhub-contentful-user-guide/pull/8",
+        "title": "Bump minimatch and sucrase"
+      },
+      {
+        "url": "https://github.com/Opitien/aidera-landing-page/pull/2",
+        "title": "Bump minimatch and sucrase"
+      },
+      {
+        "url": "https://github.com/ddelacruzs/angular-02-bases/pull/2",
+        "title": "Bump minimatch and @angular/cli"
+      },
+      {
+        "url": "https://github.com/Eramirez06/dev-exercise-list-app/pull/5",
+        "title": "Bump minimatch and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/BeOmniscient/karcin-automotive/pull/6",
+        "title": "Bump minimatch and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/wecode-digital/siteCentric/pull/5",
+        "title": "Bump minimatch and @typescript-eslint/parser"
+      },
+      {
+        "url": "https://github.com/kayzen-lyon/sentinel-kayzen/pull/23",
+        "title": "chore(deps): Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/johnconstant99-dev/titlebridge-platform/pull/34",
+        "title": "build(deps): bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/Nyaenya-Devine/devine-nyaenya-portfolio/pull/47",
+        "title": "chore(deps): bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/siddak1234/snoopy/pull/89",
+        "title": "build(deps): bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/Oki022/tursyabg/pull/10",
+        "title": "Bump minimatch and rimraf in /mobile"
+      },
+      {
+        "url": "https://github.com/rfefelipe1/cecistudy/pull/75",
+        "title": "chore(deps): bump minimatch and rimraf"
+      },
+      {
+        "url": "https://github.com/shrikrishna-lab/noska/pull/137",
+        "title": "chore(deps): bump minimatch and @sentry/vite-plugin"
+      },
+      {
+        "url": "https://github.com/nottelabs/e2b-cookbook/pull/37",
+        "title": "chore(deps): bump minimatch and e2b"
+      },
+      {
+        "url": "https://github.com/supp3rdan/studio-manager/pull/5",
+        "title": "chore(deps): bump minimatch and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/YEL-59/actovara-new/pull/3",
+        "title": "Bump minimatch and eslint-config-next in /frontend"
+      },
+      {
+        "url": "https://github.com/za3franco/zahir-guest/pull/67",
+        "title": "Build(deps): Bump minimatch and eslint-config-next"
+      },
+      {
+        "url": "https://github.com/planazo-team/planazo-frontend/pull/45",
+        "title": "Bump minimatch and @vitest/coverage-v8 in /frontend"
+      },
+      {
+        "url": "https://github.com/Tayen15/RadioBOSS-Controller/pull/2",
+        "title": "build(deps): bump minimatch and typescript-eslint in /frontend"
+      },
+      {
+        "url": "https://github.com/intellum/create-or-update-comment/pull/4",
+        "title": "build(deps): bump minimatch and eslint-plugin-github"
+      },
+      {
+        "url": "https://github.com/diegopetrucci/pi-subagents/pull/150",
+        "title": "chore(deps): bump minimatch and @earendil-works/pi-coding-agent"
+      },
+      {
+        "url": "https://github.com/netlify/cli/pull/9672",
+        "title": "build(deps): bump minimatch and markdown-magic in /site"
+      },
+      {
+        "url": "https://github.com/jadiel054/plutao-os/pull/195",
+        "title": "build(deps): bump minimatch and @capacitor/cli in /apps/android"
+      },
+      {
+        "url": "https://github.com/microsoft/vscode/pull/345340",
+        "title": "build(deps): bump minimatch and rimraf in /test/integration/browser"
+      },
+      {
+        "url": "https://github.com/clevercanary/hca-atlas-tracker/pull/1590",
+        "title": "build(deps): bump minimatch and eslint-plugin-sonarjs"
+      },
+      {
+        "url": "https://github.com/MBTQ-dev/pinksync_estimator/pull/24",
+        "title": "Bump minimatch, glob and sucrase"
+      },
+      {
+        "url": "https://github.com/faber-codicis/babytime/pull/2",
+        "title": "Bump minimatch, eslint and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/jtb-data-int/streamlit-drawable-canvas/pull/8",
+        "title": "Bump minimatch and react-scripts in /streamlit_drawable_canvas/frontend"
+      },
+      {
+        "url": "https://github.com/executiveusa/vallarta-voyage-explorer/pull/75",
+        "title": "chore(deps): Bump minimatch, sucrase and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/likweitan/mcp-mhworld/pull/42",
+        "title": "Bump minimatch and rimraf"
+      },
+      {
+        "url": "https://github.com/mappi-pr/AiraPJ/pull/130",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/pappi02/executive-hideaway/pull/3",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/aniruddhaadak80/truthlens/pull/6",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/aprameyak/CSUtilities/pull/7",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/Sakar1601/resume-builder-app/pull/15",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/jaykeraliya0/Project-Byte-Bunch/pull/162",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/aniruddhaadak80/khata/pull/9",
+        "title": "Bump minimatch and typescript-eslint"
+      },
+      {
+        "url": "https://github.com/ManatoYamashita/dcchan-hpb2024/pull/6",
+        "title": "Bump minimatch and eslint-config-next"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 status:failure \"Bump esbuild and\" in:title",
+    "cap": 40,
+    "results": [
+      {
+        "url": "https://github.com/jason237855-del/inspection2.0/pull/10",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/igor1fontes-Panda/mundo-aberto-X/pull/20",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/rish106-hub/Portfolio/pull/10",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/maindufeu/panoptes-project/pull/4",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/eqbit-ai/realestate/pull/2",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/rakesh-mayekar/Regalia-Infra/pull/2",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/stephenm87/global-command-center-2026/pull/47",
+        "title": "chore(deps): bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/nebula-eng/assay/pull/9",
+        "title": "Bump esbuild and vite in /ui"
+      },
+      {
+        "url": "https://github.com/TarunyaProgrammer/GithubSpy/pull/7",
+        "title": "build(deps): bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/Ivo-BE/scouting/pull/1",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/jadiel054/afiliados-inteligentes/pull/12",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/srrahulchauhan/studytrackers/pull/4",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/AmitSingh-23/Ironside-Sih/pull/9",
+        "title": "Bump esbuild and vite in /frontend"
+      },
+      {
+        "url": "https://github.com/rish106-hub/chat-context-bridge/pull/2",
+        "title": "Bump esbuild and vite in /extension"
+      },
+      {
+        "url": "https://github.com/newagusloya-code/cmbifitness/pull/4",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/curityio/ui-kit/pull/367",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/alex-kistone/kistone/pull/9",
+        "title": "D\u00e9pendances: Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/Marrackech/Portfolio_AI_Engineer/pull/2",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/GrimexVort/big-blex-gadget/pull/2",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/GoogleCloudPlatform/recaptcha-edge/pull/171",
+        "title": "Bump esbuild and vite in /bindings/fastly"
+      },
+      {
+        "url": "https://github.com/joaoz333123/afinador/pull/1",
+        "title": "build(deps): bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/sateesh796/Nearby-dairy/pull/4",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/thomasmartin2b-blip/Portfolio/pull/2",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/0xdeadd/habitat-watch/pull/2",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/Gauthyyy/wknd-menu/pull/4",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/dountio2035/david-portfolio/pull/2",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/DebateLab-ai/AI-Debate-Tutor/pull/15",
+        "title": "Bump esbuild and vite in /frontend"
+      },
+      {
+        "url": "https://github.com/maulanaarifpratama-dotcom/-israamanahtravel.com/pull/4",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/NagasivaKumari/Smritaya/pull/4",
+        "title": "Bump esbuild and vite in /frontend"
+      },
+      {
+        "url": "https://github.com/madkoding/gerigoncio/pull/14",
+        "title": "chore(deps): bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/balajinrrbgm/Mind-the-Product-Premortem-BN0626/pull/5",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/DimensionWebSolutions/Esportsduniya/pull/12",
+        "title": "build(deps): Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/aalzriqat/smartswap-scheduler/pull/2",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/Obviouslyobvi/Orchestrator/pull/10",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/IncludeBrake/includebrake-site/pull/4",
+        "title": "Bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/cast-rodrigo/uc-providencia/pull/3",
+        "title": "Bump esbuild and astro"
+      },
+      {
+        "url": "https://github.com/nekoai-lab/pureprompt-v2/pull/6",
+        "title": "chore(deps): bump esbuild and vite"
+      },
+      {
+        "url": "https://github.com/ortstadtthomas91-coder/metaharness/pull/13",
+        "title": "chore(deps): bump esbuild and vitest"
+      },
+      {
+        "url": "https://github.com/Jawadashraf2000/weather-aware-truck-routing/pull/1",
+        "title": "Bump esbuild and vite in /frontend"
+      },
+      {
+        "url": "https://github.com/Asaduzzaman04/React-projects/pull/3",
+        "title": "Bump esbuild and vite in /WorldsFacts"
+      }
+    ]
+  },
+  {
+    "query": "is:pr created:2026-08-24..2026-11-23 status:failure \"Bump serialize-javascript and\" in:title",
+    "cap": 40,
+    "results": [
+      {
+        "url": "https://github.com/Adaptive-Web-Community/Adaptive-Web-Components/pull/359",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/GoogleChrome/webai-compute-benchmark/pull/275",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/intellum/mocha-headless-chrome/pull/1",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/paazmaya/grunt-yaml-validator/pull/51",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/Cognigy/Cognigy-CLI/pull/607",
+        "title": "fix(deps): bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/quark-bot-discord/gluon/pull/82",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/funkhaus/fuxt/pull/172",
+        "title": "Bump serialize-javascript and nitropack"
+      },
+      {
+        "url": "https://github.com/sanchezzzhak/node-device-detector/pull/254",
+        "title": "chore(deps): bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/browserstack/a11y-engine-axe-core/pull/315",
+        "title": "chore: bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/sputnyq/maler-meister/pull/593",
+        "title": "chore(deps): bump serialize-javascript and workbox-build"
+      },
+      {
+        "url": "https://github.com/G1TS23/Limber-Campaigns/pull/37",
+        "title": "Bump serialize-javascript and @angular-devkit/build-angular"
+      },
+      {
+        "url": "https://github.com/openshift-knative/serverless-operator/pull/4260",
+        "title": "Bump serialize-javascript and mocha in /test/ui"
+      },
+      {
+        "url": "https://github.com/Antoine-Chartier/VT/pull/15",
+        "title": "Bump serialize-javascript and terser-webpack-plugin"
+      },
+      {
+        "url": "https://github.com/markvision-ai/markvision/pull/27",
+        "title": "build(deps): bump serialize-javascript and workbox-build"
+      },
+      {
+        "url": "https://github.com/hmcts/cpp-ui-courtscheduler/pull/29",
+        "title": "Bump serialize-javascript and @angular-builders/jest"
+      },
+      {
+        "url": "https://github.com/ARGOeu/poem-2/pull/680",
+        "title": "Bump serialize-javascript and terser-webpack-plugin in /poem/Poem"
+      },
+      {
+        "url": "https://github.com/microsoft/vscode-black-formatter/pull/810",
+        "title": "chore(deps): bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/auth0/angular2-jwt/pull/854",
+        "title": "Bump serialize-javascript and @angular-devkit/build-angular"
+      },
+      {
+        "url": "https://github.com/holochain/docs-pages/pull/655",
+        "title": "Build(deps): Bump serialize-javascript and @rollup/plugin-terser"
+      },
+      {
+        "url": "https://github.com/Cryptonomist/commish.fun/pull/1",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/omarigg04/ml-dash/pull/102",
+        "title": "chore(deps): bump serialize-javascript and @angular-devkit/build-angular"
+      },
+      {
+        "url": "https://github.com/SAP/odata-library/pull/164",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/markocupic/contao-theme-sac-pilatus/pull/34",
+        "title": "Bump serialize-javascript and @symfony/webpack-encore"
+      },
+      {
+        "url": "https://github.com/aziontech/cells-site-template/pull/11",
+        "title": "Bump serialize-javascript and terser-webpack-plugin"
+      },
+      {
+        "url": "https://github.com/IntelliTect/try/pull/581",
+        "title": "build(deps): bump serialize-javascript and mocha in /src/microsoft-trydotnet-editor"
+      },
+      {
+        "url": "https://github.com/manooweb/projet7/pull/11",
+        "title": "build(deps): bump serialize-javascript and @angular-devkit/build-angular in /front"
+      },
+      {
+        "url": "https://github.com/dennislee928/CoinCap_api_vue/pull/32",
+        "title": "build(deps): bump serialize-javascript and @quasar/app-vite in /quasar-project"
+      },
+      {
+        "url": "https://github.com/timbru31/spigot-anti-piracy-backend/pull/1339",
+        "title": "build(deps): bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/mcknasty/include-js/pull/16",
+        "title": "chore(deps): bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/JetBrains/kotlin/pull/8848",
+        "title": "Bump serialize-javascript and mocha in /js/js.translator/testData"
+      },
+      {
+        "url": "https://github.com/rehmanra/spring-boot-angular/pull/825",
+        "title": "chore(deps): bump serialize-javascript and @angular-devkit/build-angular in /frontend"
+      },
+      {
+        "url": "https://github.com/kubeflow/katib/pull/2743",
+        "title": "chore(deps): bump serialize-javascript and @angular-devkit/build-angular in /pkg/ui/v1beta1/frontend"
+      },
+      {
+        "url": "https://github.com/tjarksaul/gliederungskarte/pull/31",
+        "title": "Bump serialize-javascript and webpack"
+      },
+      {
+        "url": "https://github.com/italia/design-comuni-pagine-statiche/pull/274",
+        "title": "chore(deps): bump serialize-javascript, webpack and copy-webpack-plugin"
+      },
+      {
+        "url": "https://github.com/freddiefujiwara/smtc/pull/34",
+        "title": "Bump serialize-javascript and webpack"
+      },
+      {
+        "url": "https://github.com/freddiefujiwara/dtdt/pull/31",
+        "title": "Bump serialize-javascript and webpack"
+      },
+      {
+        "url": "https://github.com/MohammadYounes/rtlcss/pull/358",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/emn178/js-md5/pull/58",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/Constructor-io/constructorio-client-javascript/pull/497",
+        "title": "Bump serialize-javascript and mocha"
+      },
+      {
+        "url": "https://github.com/jamesleesaunders/d3-x3d/pull/315",
+        "title": "Bump serialize-javascript and mocha"
+      }
+    ]
+  }
+]

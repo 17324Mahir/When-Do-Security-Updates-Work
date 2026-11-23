@@ -1,0 +1,342 @@
+[
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureAuth configures auth header",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureAuth configures auth header even when persist credentials false",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureAuth copies user known hosts",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureAuth registers basic credential as secret",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureGlobalAuth configures URL insteadOf when SSH key not set",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureGlobalAuth copies global git config",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureGlobalAuth creates new git config when global does not exist",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureSubmoduleAuth configures submodules when persist credentials false and SSH key not set",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureSubmoduleAuth configures submodules when persist credentials false and SSH key set",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureSubmoduleAuth configures submodules when persist credentials true and SSH key not set",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests configureSubmoduleAuth configures submodules when persist credentials true and SSH key set",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests inject https://github.com as github server url",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests inject https://my-ghes-server.com as github server url",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests removeAuth removes SSH command",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests removeAuth removes token",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests removeGlobalConfig removes override",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests sets SSH command env var when persist-credentials false",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests sets SSH command when persist-credentials true",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests writes SSH key and implicit known hosts",
+    "passed"
+  ],
+  [
+    "__test__/git-auth-helper.test.ts",
+    "git-auth-helper tests writes explicit known hosts",
+    "passed"
+  ],
+  [
+    "__test__/git-command-manager.test.ts",
+    "git-auth-helper tests ambiguous ref name output is captured",
+    "passed"
+  ],
+  [
+    "__test__/git-command-manager.test.ts",
+    "git-auth-helper tests branch list matches",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests checkout detach when not detached",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests cleans when clean true",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests cleans when submodule status is false",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests does not checkout detach when already detached",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests does not clean when clean false",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests does not clean when submodule status is true",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes ancestor remote branch",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes contents when clean fails",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes contents when different repository url",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes contents when no git directory",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes contents when reset fails",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes contents when undefined git command manager",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes descendant remote branch",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes local branches",
+    "passed"
+  ],
+  [
+    "__test__/git-directory-helper.test.ts",
+    "git-directory-helper tests removes lock files",
+    "passed"
+  ],
+  [
+    "__test__/git-version.test.ts",
+    "git-version tests basics",
+    "passed"
+  ],
+  [
+    "__test__/git-version.test.ts",
+    "git-version tests check minimum",
+    "passed"
+  ],
+  [
+    "__test__/input-helper.test.ts",
+    "input-helper tests qualifies ref",
+    "passed"
+  ],
+  [
+    "__test__/input-helper.test.ts",
+    "input-helper tests requires qualified repo",
+    "passed"
+  ],
+  [
+    "__test__/input-helper.test.ts",
+    "input-helper tests roots path",
+    "passed"
+  ],
+  [
+    "__test__/input-helper.test.ts",
+    "input-helper tests sets defaults",
+    "passed"
+  ],
+  [
+    "__test__/input-helper.test.ts",
+    "input-helper tests sets ref to empty when explicit sha",
+    "passed"
+  ],
+  [
+    "__test__/input-helper.test.ts",
+    "input-helper tests sets sha to empty when explicit ref",
+    "passed"
+  ],
+  [
+    "__test__/input-helper.test.ts",
+    "input-helper tests sets workflow organization ID",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo refs/heads/",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo refs/pull/",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo refs/tags/",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo requires git",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo requires ref or commit",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo sha only",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo unqualified branch only",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo unqualified ref only, not a branch or tag",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getCheckoutInfo unqualified tag only",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec refs/heads/ only",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec refs/pull/ only",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec refs/tags/ only",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec requires ref or commit",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec sha + refs/heads/",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec sha + refs/pull/",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec sha + refs/tags/",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec sha only",
+    "passed"
+  ],
+  [
+    "__test__/ref-helper.test.ts",
+    "ref-helper tests getRefSpec unqualified ref only",
+    "passed"
+  ],
+  [
+    "__test__/retry-helper.test.ts",
+    "retry-helper tests all attempts fail succeeds",
+    "passed"
+  ],
+  [
+    "__test__/retry-helper.test.ts",
+    "retry-helper tests first attempt succeeds",
+    "passed"
+  ],
+  [
+    "__test__/retry-helper.test.ts",
+    "retry-helper tests second attempt succeeds",
+    "passed"
+  ],
+  [
+    "__test__/retry-helper.test.ts",
+    "retry-helper tests third attempt succeeds",
+    "passed"
+  ]
+]

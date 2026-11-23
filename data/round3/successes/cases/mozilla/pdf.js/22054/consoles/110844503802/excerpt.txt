@@ -1,0 +1,14 @@
+2026-10-02T12:51:02.1025923Z 5baa62329e6168bb66bc8edf6881d7adf82c4db2
+2026-10-02T12:51:02.5434200Z 5baa62329e6168bb66bc8edf6881d7adf82c4db2
+2026-10-02T12:51:10.1795735Z ##[group]Run npm ci
+2026-10-02T12:51:22.1098095Z added 930 packages, and audited 931 packages in 12s
+2026-10-02T12:51:29.5741701Z ##[group]Run npx gulp unittestcli --coverage --coverage-output build/coverage/unitcli
+2026-10-02T12:51:32.0480644Z webpack 5.111.1 compiled successfully
+2026-10-02T12:51:54.5999161Z webpack 5.111.1 compiled successfully
+2026-10-02T12:51:56.6800755Z webpack 5.111.1 compiled successfully
+2026-10-02T12:51:56.8590301Z webpack 5.111.1 compiled successfully
+2026-10-02T12:51:57.3420101Z webpack 5.111.1 compiled successfully
+2026-10-02T12:51:57.4219653Z [12:51:57] Finished 'generic-legacy' after 27 s
+2026-10-02T12:51:58.2076856Z webpack 5.111.1 compiled successfully
+2026-10-02T12:52:01.9344986Z webpack 5.111.1 compiled successfully
+2026-10-02T12:53:20.1805434Z 1623 specs, 0 failures, 55 pending specs

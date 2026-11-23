@@ -1,0 +1,8 @@
+2026-09-30T20:07:16.4216151Z 46b39ef1362c4bce9470c6089422fae8144b0f53
+2026-09-30T20:07:16.5054640Z 46b39ef1362c4bce9470c6089422fae8144b0f53
+2026-09-30T20:07:17.3705021Z ##[group]Run npm ci --ignore-scripts
+2026-09-30T20:07:26.0588130Z added 777 packages, and audited 778 packages in 9s
+2026-09-30T20:07:26.0632510Z 3 vulnerabilities (1 low, 2 high)
+2026-09-30T20:07:26.1838559Z ##[group]Run npm test
+2026-09-30T20:07:38.5575257Z Test Suites: 12 passed, 12 total
+2026-09-30T20:07:38.5575627Z Tests:       198 passed, 198 total

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/Kyonax/org2html/bce507cdeb0dab61553a35364d748266d6cd498c/package-lock.json",
+  "collected_at": "2026-11-22T17:29:50.994272Z",
+  "http_status": 200,
+  "sha256": "55f76d537d363be4cf955d8db9f78c3a4e7b712eee2cfe66ab387ba9b4dfe15a",
+  "size_bytes": 233931,
+  "server_date": "Sun, 22 Nov 2026 17:29:51 GMT",
+  "etag": "\"df3d69cd505b94e2c9b3ee02e2d35b73cc5e74c91b380c84b3ad603ef8416ef8\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

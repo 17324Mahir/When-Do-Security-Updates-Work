@@ -1,0 +1,186 @@
+{
+  "repo": "aws-actions/aws-devicefarm-mobile-device-testing",
+  "pr": 65,
+  "created_at": "2026-10-01T07:35:37Z",
+  "title": "Bump brace-expansion from 5.0.9 to 5.0.12",
+  "base_sha": "923273f63d2f81149133d4ea06a31049154c3069",
+  "candidate_sha": "9edac673e7c3e9ef9856b64a8128836c70ba18ad",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "brace-expansion": {
+          "before": [
+            {
+              "version": "5.0.9",
+              "slot": "node_modules/brace-expansion",
+              "path": [
+                "aws-devicefarm-mobile-device-testing@1.0.0",
+                "eslint@10.1.0",
+                "minimatch@10.2.4",
+                "brace-expansion@5.0.9"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/brace-expansion": "5.0.12"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "brace-expansion"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 36831121639,
+      "name": "npm_and_yarn in /. for brace-expansion - Update #1602071371",
+      "url": "https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/actions/runs/36831121639/job/110267726567",
+      "definition": {
+        "created": [
+          "updater | 2026/10/01 07:35:33 INFO <job_1602071371> Submitting brace-expansion pull request for creation",
+          "| created | brace-expansion ( from 5.0.9 to 5.0.12 ) |"
+        ],
+        "dependencies": [
+          "brace-expansion"
+        ],
+        "full_sha256": "bb247b3af9b2468f4ab813a86d52764776a6182d508c7764b0faea5ceaebf742",
+        "job": 110267726567,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.12",
+              ">= 3.0.0 < 3.0.9",
+              ">= 2.0.0 < 2.1.7",
+              "< 1.1.21"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.11",
+              ">= 3.0.0 < 3.0.8",
+              ">= 2.0.0 < 2.1.6",
+              "< 1.1.20"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.10",
+              ">= 3.0.0 < 3.0.7",
+              ">= 2.0.0 < 2.1.5",
+              "< 1.1.19"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.1.18",
+              ">= 2.0.0 < 2.1.4",
+              ">= 3.0.0 < 3.0.6",
+              ">= 4.0.0 < 5.0.9"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.8",
+              ">= 3.0.0 < 3.0.3",
+              ">= 2.0.0 < 2.1.3",
+              "< 1.1.17"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 < 5.0.7",
+              "< 1.1.16",
+              ">= 2.0.0 < 2.1.2"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 < 5.0.6"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.5",
+              ">= 3.0.0 < 3.0.2",
+              ">= 2.0.0 < 2.0.3",
+              "< 1.1.13"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.0.0 <= 2.0.1",
+              ">= 1.0.0 <= 1.1.11",
+              "= 3.0.0",
+              "= 4.0.0"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.1.7"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/aws-devicefarm-mobile-device-testing"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "brace-expansion"
+  ],
+  "intent": ""
+}

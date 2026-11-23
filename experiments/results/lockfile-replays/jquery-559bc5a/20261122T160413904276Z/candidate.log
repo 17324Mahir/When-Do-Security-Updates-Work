@@ -1,0 +1,144 @@
+PILOT_OS PRETTY_NAME="Debian GNU/Linux 12 (bookworm)" x86_64
+PILOT_VERSIONS v20.11.1 npm 10.2.4
+PILOT_GIT git version 2.39.2
+PILOT_BEGIN
+npm WARN deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+npm WARN deprecated rimraf@2.5.4: Rimraf versions prior to v4 are no longer supported
+npm WARN deprecated @humanwhocodes/config-array@0.11.14: Use @eslint/config-array instead
+npm WARN deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+npm WARN deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+npm WARN deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
+npm WARN deprecated glob@8.1.0: Glob versions prior to v9 are no longer supported
+npm WARN deprecated sinon@9.2.4: 16.1.1
+
+> jquery@4.0.0-beta.2 prepare
+> husky
+
+.git can't be found
+added 843 packages in 12s
+PILOT_PHASE resolver 0
+
+> jquery@4.0.0-beta.2 build
+> node ./build/command.js
+
+node:internal/errors:932
+  const err = new Error(message);
+              ^
+
+Error: Command failed: git rev-parse --short HEAD
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+    at ChildProcess.exithandler (node:child_process:422:12)
+    at ChildProcess.emit (node:events:518:28)
+    at maybeClose (node:internal/child_process:1105:16)
+    at Socket.<anonymous> (node:internal/child_process:457:11)
+    at Socket.emit (node:events:518:28)
+    at Pipe.<anonymous> (node:net:337:12) {
+  code: 128,
+  killed: false,
+  signal: null,
+  cmd: 'git rev-parse --short HEAD',
+  stdout: '',
+  stderr: 'fatal: not a git repository (or any parent up to mount point /)\n' +
+    'Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n'
+}
+
+Node.js v20.11.1
+PILOT_PHASE build 1
+
+> jquery@4.0.0-beta.2 pretest
+> npm run qunit-fixture && npm run babel:tests && npm run npmcopy
+
+
+> jquery@4.0.0-beta.2 qunit-fixture
+> node build/tasks/qunit-fixture.js
+
+Updated ./test/data/qunit-fixture.js
+
+> jquery@4.0.0-beta.2 babel:tests
+> babel test/data/core/jquery-iterability-transpiled-es6.js --out-file test/data/core/jquery-iterability-transpiled.js
+
+
+> jquery@4.0.0-beta.2 npmcopy
+> node build/tasks/npmcopy.js
+
+bootstrap/dist/css/bootstrap.css → bootstrap/bootstrap.css
+bootstrap/dist/css/bootstrap.min.css → bootstrap/bootstrap.min.css
+bootstrap/dist/css/bootstrap.min.css.map → bootstrap/bootstrap.min.css.map
+core-js-bundle/minified.js → core-js-bundle/core-js-bundle.js
+core-js-bundle/LICENSE → core-js-bundle/LICENSE
+native-promise-only/lib/npo.src.js → npo/npo.js
+qunit/qunit/qunit.js → qunit/qunit.js
+qunit/qunit/qunit.css → qunit/qunit.css
+qunit/LICENSE.txt → qunit/LICENSE.txt
+requirejs/require.js → requirejs/require.js
+sinon/pkg/sinon.js → sinon/sinon.js
+sinon/LICENSE → sinon/LICENSE.txt
+
+> jquery@4.0.0-beta.2 test
+> npm run build:all && npm run lint && npm run test:browserless && npm run test:browser && npm run test:esm && npm run test:slim && npm run test:no-deprecated && npm run test:selector-native
+
+
+> jquery@4.0.0-beta.2 build:all
+> node --input-type=module -e "import { buildDefaultFiles } from './build/tasks/build.js'; buildDefaultFiles()"
+
+node:internal/errors:932
+  const err = new Error(message);
+              ^
+
+Error: Command failed: git rev-parse --short HEAD
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+    at ChildProcess.exithandler (node:child_process:422:12)
+    at ChildProcess.emit (node:events:518:28)
+    at maybeClose (node:internal/child_process:1105:16)
+    at Socket.<anonymous> (node:internal/child_process:457:11)
+    at Socket.emit (node:events:518:28)
+    at Pipe.<anonymous> (node:net:337:12) {
+  code: 128,
+  killed: false,
+  signal: null,
+  cmd: 'git rev-parse --short HEAD',
+  stdout: '',
+  stderr: 'fatal: not a git repository (or any parent up to mount point /)\n' +
+    'Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n'
+}
+
+Node.js v20.11.1
+PILOT_PHASE tests 1
+
+> jquery@4.0.0-beta.2 test:promises_aplus
+> npm run build:main && node build/tasks/promises_aplus_tests.js
+
+
+> jquery@4.0.0-beta.2 build:main
+> node --input-type=module -e "import { build } from './build/tasks/build.js'; build()"
+
+node:internal/errors:932
+  const err = new Error(message);
+              ^
+
+Error: Command failed: git rev-parse --short HEAD
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+    at ChildProcess.exithandler (node:child_process:422:12)
+    at ChildProcess.emit (node:events:518:28)
+    at maybeClose (node:internal/child_process:1105:16)
+    at Socket.<anonymous> (node:internal/child_process:457:11)
+    at Socket.emit (node:events:518:28)
+    at Pipe.<anonymous> (node:net:337:12) {
+  code: 128,
+  killed: false,
+  signal: null,
+  cmd: 'git rev-parse --short HEAD',
+  stdout: '',
+  stderr: 'fatal: not a git repository (or any parent up to mount point /)\n' +
+    'Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n'
+}
+
+Node.js v20.11.1
+PILOT_PHASE promises_contract 1
+PILOT_INSTALLED ["1.2.8"]

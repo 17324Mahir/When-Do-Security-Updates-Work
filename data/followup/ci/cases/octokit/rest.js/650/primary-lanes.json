@@ -1,0 +1,375 @@
+{
+  "test_matrix (20)": {
+    "baseline": {
+      "id": 111502867976,
+      "status": 200,
+      "url": "https://github.com/octokit/rest.js/actions/runs/37225047506/job/111502867976",
+      "expected_tree": "163fc51ebf95f37cda45975a63df6dfeaec7dde1",
+      "checkout": [
+        "351ee1dc7d6fe1f65ddf2c1f82b79fb9df9cd7c5"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm run start-fixtures-server &",
+        "##[group]Run sleep 3",
+        "##[group]Run npm run test --ignore-scripts",
+        "> @octokit/rest@0.0.0-development test",
+        "> vitest run --coverage"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 237 packages, and audited 238 packages in 3s",
+        "Test Files  35 passed | 3 skipped (38)",
+        "Tests  73 passed | 4 skipped (77)",
+        "Duration  4.84s (transform 600ms, setup 0ms, import 3.44s, tests 2.78s, environment 5ms)"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "351ee1dc7d6fe1f65ddf2c1f82b79fb9df9cd7c5": "163fc51ebf95f37cda45975a63df6dfeaec7dde1"
+      },
+      "tree_match": true,
+      "raw_sha256": "901a8f7e93525f53b2dd58f06257a05aeffd36d913ef7ddfd831cb8fe7ff0548",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Test with Node.js 20",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm run start-fixtures-server &",
+          "success"
+        ],
+        [
+          "Run sleep 3",
+          "success"
+        ],
+        [
+          "Run npm run test --ignore-scripts",
+          "success"
+        ],
+        [
+          "Post Test with Node.js 20",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 111503125563,
+      "status": 200,
+      "url": "https://github.com/octokit/rest.js/actions/runs/37225135846/job/111503125563",
+      "expected_tree": "8951dcfb13f0c57a55fe0c6b3370f9f37d7790d4",
+      "checkout": [
+        "bbbe60ee9288c1eb181961bf971ad58961a7f653"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm run start-fixtures-server &",
+        "##[group]Run sleep 3",
+        "##[group]Run npm run test --ignore-scripts",
+        "> @octokit/rest@0.0.0-development test",
+        "> vitest run --coverage"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 237 packages, and audited 238 packages in 2s",
+        "Test Files  35 passed | 3 skipped (38)",
+        "Tests  73 passed | 4 skipped (77)",
+        "Duration  5.24s (transform 504ms, setup 0ms, import 3.60s, tests 3.03s, environment 6ms)"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "bbbe60ee9288c1eb181961bf971ad58961a7f653": "8951dcfb13f0c57a55fe0c6b3370f9f37d7790d4"
+      },
+      "tree_match": true,
+      "raw_sha256": "c184fab55246ad9aa7d9d791a6eb6e8bda12797cb1da57eb97682171e08803f0",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Test with Node.js 20",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm run start-fixtures-server &",
+          "success"
+        ],
+        [
+          "Run sleep 3",
+          "success"
+        ],
+        [
+          "Run npm run test --ignore-scripts",
+          "success"
+        ],
+        [
+          "Post Test with Node.js 20",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  },
+  "test": {
+    "baseline": {
+      "id": 111502959212,
+      "status": 200,
+      "url": "https://github.com/octokit/rest.js/actions/runs/37225047506/job/111502959212",
+      "expected_tree": "163fc51ebf95f37cda45975a63df6dfeaec7dde1",
+      "checkout": [
+        "351ee1dc7d6fe1f65ddf2c1f82b79fb9df9cd7c5"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm run lint",
+        "##[group]Run npm run test:typescript",
+        "> @octokit/rest@0.0.0-development test:typescript",
+        "> npx tsc --noEmit --declaration --allowImportingTsExtensions --moduleResolution node16 --module node16 --noUnusedLocals --exactOptionalPropertyTypes --strict test/typescript-validate.ts"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04"
+      ],
+      "outcomes": [
+        "added 237 packages, and audited 238 packages in 2s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "351ee1dc7d6fe1f65ddf2c1f82b79fb9df9cd7c5": "163fc51ebf95f37cda45975a63df6dfeaec7dde1"
+      },
+      "tree_match": true,
+      "raw_sha256": "95c3b7bf958970b36c3af49f37724fe3d43435b0524820f434efa36f73ccab74",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run exit 1",
+          "skipped"
+        ],
+        [
+          "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm run lint",
+          "success"
+        ],
+        [
+          "Run npm run test:typescript",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 111503209645,
+      "status": 200,
+      "url": "https://github.com/octokit/rest.js/actions/runs/37225135846/job/111503209645",
+      "expected_tree": "8951dcfb13f0c57a55fe0c6b3370f9f37d7790d4",
+      "checkout": [
+        "bbbe60ee9288c1eb181961bf971ad58961a7f653"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm run lint",
+        "##[group]Run npm run test:typescript",
+        "> @octokit/rest@0.0.0-development test:typescript",
+        "> npx tsc --noEmit --declaration --allowImportingTsExtensions --moduleResolution node16 --module node16 --noUnusedLocals --exactOptionalPropertyTypes --strict test/typescript-validate.ts"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04"
+      ],
+      "outcomes": [
+        "added 237 packages, and audited 238 packages in 2s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "bbbe60ee9288c1eb181961bf971ad58961a7f653": "8951dcfb13f0c57a55fe0c6b3370f9f37d7790d4"
+      },
+      "tree_match": true,
+      "raw_sha256": "13e3bd332ae473227ca9328c9a61ee2aeebff590e247eb4ac8f28c426eb2152e",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run exit 1",
+          "skipped"
+        ],
+        [
+          "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm run lint",
+          "success"
+        ],
+        [
+          "Run npm run test:typescript",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  },
+  "update_docs": {
+    "baseline": {
+      "id": 111502868264,
+      "status": 200,
+      "url": "https://github.com/octokit/rest.js/actions/runs/37225047522/job/111502868264",
+      "expected_tree": "163fc51ebf95f37cda45975a63df6dfeaec7dde1",
+      "checkout": [
+        "351ee1dc7d6fe1f65ddf2c1f82b79fb9df9cd7c5"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm --prefix ./docs ci ./docs",
+        "##[group]Run npm run build --prefix ./docs -- --prefix-paths",
+        "> gatsby build --prefix-paths",
+        "##[group]Run maxheld83/ghpages@master"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 22",
+        "node: v22.23.3",
+        "npm: 10.9.9",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 237 packages, and audited 238 packages in 3s",
+        "added 1527 packages, and audited 1528 packages in 2m"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "351ee1dc7d6fe1f65ddf2c1f82b79fb9df9cd7c5": "163fc51ebf95f37cda45975a63df6dfeaec7dde1"
+      },
+      "tree_match": true,
+      "raw_sha256": "7b689696ed1847c519e2350be45e68ac9850fba6f67f6aa71afc1f263e011c07",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Build maxheld83/ghpages@master",
+          "success"
+        ],
+        [
+          "Run actions/create-github-app-token@v2",
+          "success"
+        ],
+        [
+          "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Run actions/setup-node@v7",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm --prefix ./docs ci ./docs",
+          "success"
+        ],
+        [
+          "Run npm run build --prefix ./docs -- --prefix-paths",
+          "success"
+        ],
+        [
+          "Run maxheld83/ghpages@master",
+          "failure"
+        ],
+        [
+          "Post Run actions/setup-node@v7",
+          "skipped"
+        ],
+        [
+          "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "success"
+        ],
+        [
+          "Post Run actions/create-github-app-token@v2",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  }
+}

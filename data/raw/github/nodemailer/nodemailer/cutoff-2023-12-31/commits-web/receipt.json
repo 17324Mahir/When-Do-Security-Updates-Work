@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/nodemailer/nodemailer/commits/master?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:51.585335Z",
+  "http_status": 200,
+  "sha256": "884afa39df48835576019dc356300df007ab9c07fb614c2ecbe13ce29ffd963c",
+  "size_bytes": 48017,
+  "server_date": "Sun, 22 Nov 2026 16:02:51 GMT",
+  "etag": "W/\"884afa39df48835576019dc356300df0\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

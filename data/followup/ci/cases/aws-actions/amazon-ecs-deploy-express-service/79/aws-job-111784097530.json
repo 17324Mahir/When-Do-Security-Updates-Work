@@ -1,0 +1,34 @@
+{
+  "id": 111784097530,
+  "status": 200,
+  "url": "https://github.com/aws-actions/amazon-ecs-deploy-express-service/actions/runs/37316393675/job/111784097530",
+  "expected_tree": "5e26d71b02cae7320fc1815ae9386392e58268bf",
+  "checkout": [
+    "ac4406421f79029b50f62e473b6f7ee8c6130e21"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "> amazon-ecs-deploy-express-service@1.2.2 test",
+    "> ncc build index.js -o dist",
+    "##[group]Run git config --global user.name \"GitHub Actions\""
+  ],
+  "environment": [
+    "Image: ubuntu-24.04"
+  ],
+  "outcomes": [
+    "added 364 packages, and audited 365 packages in 5s",
+    "Test Suites: 1 passed, 1 total",
+    "Tests:       45 passed, 45 total"
+  ],
+  "diagnostics": [],
+  "checkout_trees": {
+    "ac4406421f79029b50f62e473b6f7ee8c6130e21": "5e26d71b02cae7320fc1815ae9386392e58268bf"
+  },
+  "tree_match": true,
+  "raw_sha256": "af7578b2a47e823980a057627c46cceceffaf951f5c7827a4f2ce37e586b96b1",
+  "arm": "candidate",
+  "name": "Package distribution file",
+  "job_conclusion": "success",
+  "workflow": "Package",
+  "workflow_id": 210671071
+}

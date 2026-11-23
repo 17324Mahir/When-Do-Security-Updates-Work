@@ -1,0 +1,121 @@
+{
+  "repo": "octokit/types.ts",
+  "pr": 725,
+  "created_at": "2026-10-03T07:32:03Z",
+  "title": "build(deps-dev): bump markdown-it from 14.3.0 to 14.3.2",
+  "base_sha": "c4b93f2fed6515aa00e8dccf290d4ade41c3b4af",
+  "candidate_sha": "46f484459086f7f3db8225e63abaf12ae2035a16",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "markdown-it": {
+          "before": [
+            {
+              "version": "14.3.0",
+              "slot": "node_modules/markdown-it",
+              "path": [
+                "@octokit/types@0.0.0-development",
+                "typedoc@0.28.3",
+                "markdown-it@14.3.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-253c-mchw-3w2r"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/markdown-it": "14.3.2"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "markdown-it"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37106599776,
+      "name": "npm_and_yarn in /. for markdown-it - Update #1606420432",
+      "url": "https://github.com/octokit/types.ts/actions/runs/37106599776/job/111156241980",
+      "definition": {
+        "created": [
+          "updater | 2026/10/03 07:31:54 INFO <job_1606420432> Submitting markdown-it pull request for creation",
+          "| created | markdown-it ( from 14.3.0 to 14.3.2 ) |"
+        ],
+        "dependencies": [
+          "markdown-it"
+        ],
+        "full_sha256": "77cc82f1a645d89ec9cd3dce7a5bb4fc2a9c5f8879d1709132c06e59d22f65f8",
+        "job": 111156241980,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "= 15.0.0",
+              "< 14.3.1"
+            ],
+            "dependency-name": "markdown-it",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 14.1.1"
+            ],
+            "dependency-name": "markdown-it",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.0.0 < 14.1.1"
+            ],
+            "dependency-name": "markdown-it",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.0.0"
+            ],
+            "dependency-name": "markdown-it",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 12.3.2"
+            ],
+            "dependency-name": "markdown-it",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/types.ts"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "markdown-it"
+  ],
+  "intent": ""
+}

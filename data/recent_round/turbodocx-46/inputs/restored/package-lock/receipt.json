@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/TurboDocx/n8n-nodes-turbodocx/51de73bc0ec21291ffd314fb85b6ca0367ea128f/package-lock.json",
+  "collected_at": "2026-11-22T17:25:47.654716Z",
+  "http_status": 200,
+  "sha256": "86f80e74e0b13924470bc29f40bf86dbd7ef7843f762d77cb668ff0fff26c6e6",
+  "size_bytes": 446085,
+  "server_date": "Sun, 22 Nov 2026 17:25:47 GMT",
+  "etag": "\"6275155c4e9a315533cb7046ce305b8e9b096d304179210247d9fbb8547b7bc5\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

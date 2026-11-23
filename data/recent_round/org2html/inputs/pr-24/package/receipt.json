@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/Kyonax/org2html/bce507cdeb0dab61553a35364d748266d6cd498c/package.json",
+  "collected_at": "2026-11-22T17:29:50.598535Z",
+  "http_status": 200,
+  "sha256": "786de27df497fa9c87adebcc715c06fa5a1fca9282c3e0e0da08aa6590e51695",
+  "size_bytes": 3062,
+  "server_date": "Sun, 22 Nov 2026 17:29:50 GMT",
+  "etag": "\"fb3aa26cdfa1a304457415b52aff3cd74250b136b7f7a94882bb93bed4122fe3\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

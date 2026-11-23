@@ -1,0 +1,69 @@
+{
+  "data": {
+    "repo": "actions/checkout",
+    "pr": 2607,
+    "pr_url": "https://github.com/actions/checkout/pull/2607",
+    "title": "fix(security): patch dependencies and rebuild action bundles",
+    "head_sha": "c3024dfac542bb46ebccc7829ddf1f95e0be8da9",
+    "merged": false,
+    "merge_sha": "f571b6d1eb0662fbed73cff6cc8b6b1dcb372bad",
+    "state": "open",
+    "files": [
+      "dist/index.js",
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 3,
+    "runs": [
+      {
+        "id": 40396578359,
+        "name": "Build and Test",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/checkout/actions/runs/40396578359",
+        "head_sha": "c3024dfac542bb46ebccc7829ddf1f95e0be8da9"
+      },
+      {
+        "id": 40396561418,
+        "name": "CodeQL",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/checkout/actions/runs/40396561418",
+        "head_sha": "c3024dfac542bb46ebccc7829ddf1f95e0be8da9"
+      },
+      {
+        "id": 40396561591,
+        "name": "Check dist",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/checkout/actions/runs/40396561591",
+        "head_sha": "c3024dfac542bb46ebccc7829ddf1f95e0be8da9"
+      },
+      {
+        "id": 40396561355,
+        "name": "Licensed",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/checkout/actions/runs/40396561355",
+        "head_sha": "c3024dfac542bb46ebccc7829ddf1f95e0be8da9"
+      }
+    ],
+    "run_count": 4
+  },
+  "projection_sha256": "cb540650ad7eba38b4b5a103bd1691b701fc09b1c4b78712ec8f21ba0c2d92f5",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/actions/checkout/pulls/2607",
+      "sha256": "093c1ce70b40c64d2de929b3cf985eb7d6e5738193287c64f828892cdb3e3f75"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/checkout/pulls/2607/files?per_page=100",
+      "sha256": "7edc28e089d8244c3968f327b115480125dc1f45928ba74d90ef12f5790766d6"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/checkout/actions/runs?head_sha=c3024dfac542bb46ebccc7829ddf1f95e0be8da9&per_page=100",
+      "sha256": "5fd26418505d5d75a475a33077cdf2f7e996f4ae0d532962ebc9400fd1c2404a"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:01.638898Z"
+}

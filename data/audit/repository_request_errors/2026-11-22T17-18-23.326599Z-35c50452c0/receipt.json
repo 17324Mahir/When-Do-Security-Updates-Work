@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/mozilla/pdf.js/actions/runs/41711684206/jobs?per_page=100",
+  "collected_at": "2026-11-22T17:18:23.326599Z",
+  "http_status": 403,
+  "sha256": "32a5ea7a53da1288fda00e83b8281280f7f513f0e8e3c8f0fd012fd6d6b8430b",
+  "size_bytes": 279,
+  "server_date": "Sun, 22 Nov 2026 17:18:23 GMT",
+  "etag": null,
+  "rate_limit_remaining": "0",
+  "rate_limit_reset": "1795371339",
+  "retry_after": null
+}

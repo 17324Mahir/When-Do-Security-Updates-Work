@@ -1,0 +1,66 @@
+{
+  "repo": "npm/cli",
+  "pr": 10177,
+  "created_at": "2026-10-27T22:23:04Z",
+  "title": "deps: update bin-links, promise-spawn, and pacote for v10",
+  "base_sha": "519e0847b0e923bb7446c9537305e64d14276cb8",
+  "candidate_sha": "86f65716355838255389452470385740624fc301",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "pacote": {
+          "before": [
+            {
+              "version": "20.0.1",
+              "slot": "node_modules/@npmcli/metavuln-calculator/node_modules/pacote",
+              "path": [
+                "npm@10.9.9",
+                "@npmcli/arborist@8.0.5",
+                "@npmcli/metavuln-calculator@8.0.1",
+                "pacote@20.0.1"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-w4pp-8pjf-rmxw"
+              ]
+            },
+            {
+              "version": "21.5.0",
+              "slot": "node_modules/@npmcli/template-oss/node_modules/pacote",
+              "path": [
+                "npm@10.9.9",
+                "@npmcli/template-oss@4.29.0",
+                "@npmcli/arborist@9.4.1",
+                "pacote@21.5.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-w4pp-8pjf-rmxw"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@npmcli/metavuln-calculator/node_modules/pacote": "20.0.1",
+            "node_modules/@npmcli/template-oss/node_modules/pacote": "21.5.0",
+            "node_modules/pacote": "19.0.3"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "@npmcli/promise-spawn",
+        "bin-links",
+        "pacote"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

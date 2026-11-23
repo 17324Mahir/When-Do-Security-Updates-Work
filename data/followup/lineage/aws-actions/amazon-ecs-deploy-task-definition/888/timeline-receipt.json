@@ -1,0 +1,8 @@
+{
+  "sha256": "e6f2bcceed61922d3b7edb62f9f67f268182f8ad287f462bada6753e85a23970",
+  "url": "https://api.github.com/graphql",
+  "repository": "aws-actions/amazon-ecs-deploy-task-definition",
+  "number": "888",
+  "query_sha256": "f5bd83f10b713e1294db96b93f971c2f88eba279ddd2c96af086946c495df793",
+  "retrieved_at": "2026-11-22T18:53:38.215580Z"
+}

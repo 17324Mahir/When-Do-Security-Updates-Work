@@ -1,0 +1,142 @@
+{
+  "CI Checks": {
+    "baseline": {
+      "id": 97958924038,
+      "status": 200,
+      "url": "https://github.com/octokit/webhooks/actions/runs/32896063556/job/97958924038",
+      "expected_tree": "cc0d370cf5d4031016a839784036c79b881ac897",
+      "checkout": [
+        "7dd7fa56498a827a08b71919fae89428f5e8e283"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm test",
+        "> npm run -s lint",
+        "> @octokit/webhooks-definitions@0.0.0-development test",
+        "> npm run build && npm run build:schema && npm run validate -- --continue-on-error && tsx test.mts",
+        "> @octokit/webhooks-definitions@0.0.0-development build",
+        "> @octokit/webhooks-definitions@0.0.0-development build:schema",
+        "> npm run -s validate:payloads && npm run -s validate:schema --continue-on-error"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 24",
+        "node: v24.19.0",
+        "npm: 11.17.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 120 packages, and audited 121 packages in 3s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "7dd7fa56498a827a08b71919fae89428f5e8e283": "cc0d370cf5d4031016a839784036c79b881ac897"
+      },
+      "tree_match": true,
+      "raw_sha256": "1e20ac498c84c4d90fc6356cbc5f46b596006b8e743489797c149f8c49c137e7",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+          "success"
+        ],
+        [
+          "Run actions/setup-node@v6",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm test",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-node@v6",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 111257799318,
+      "status": 200,
+      "url": "https://github.com/octokit/webhooks/actions/runs/37141863159/job/111257799318",
+      "expected_tree": "d9d625ff9f6c65c2356bbe9018538302e96f491b",
+      "checkout": [
+        "b243206d8e99d97ee283bc7c0d9a8fe558276224"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm test",
+        "> npm run -s lint",
+        "> @octokit/webhooks-definitions@0.0.0-development test",
+        "> npm run build && npm run build:schema && npm run validate -- --continue-on-error && tsx test.mts",
+        "> @octokit/webhooks-definitions@0.0.0-development build",
+        "> @octokit/webhooks-definitions@0.0.0-development build:schema",
+        "> npm run -s validate:payloads && npm run -s validate:schema --continue-on-error"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 24",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 120 packages, and audited 121 packages in 4s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "b243206d8e99d97ee283bc7c0d9a8fe558276224": "d9d625ff9f6c65c2356bbe9018538302e96f491b"
+      },
+      "tree_match": true,
+      "raw_sha256": "f0ef9c80e062c8bf41c1eee3e7c038856870eb7ff4fc2426670b0c0d48366f67",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+          "success"
+        ],
+        [
+          "Run actions/setup-node@v6",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm test",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-node@v6",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  }
+}

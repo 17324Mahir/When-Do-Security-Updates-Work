@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Aactions%2Fcache+repo%3Aactions%2Fcheckout+repo%3Aactions%2Fsetup-node+repo%3Aactions%2Fsetup-python+is%3Apr+is%3Amerged+merged%3A2026-08-24..2026-11-22+%22follow-redirects%22+in%3Atitle&per_page=75",
+  "retrieved_at": "2026-11-22T18:01:41.235572Z",
+  "bytes": 79,
+  "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0"
+}

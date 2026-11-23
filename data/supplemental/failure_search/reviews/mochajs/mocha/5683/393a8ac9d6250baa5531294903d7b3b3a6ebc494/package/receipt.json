@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/mochajs/mocha/393a8ac9d6250baa5531294903d7b3b3a6ebc494/package.json",
+  "collected_at": "2026-11-22T16:08:45.714499Z",
+  "http_status": 200,
+  "sha256": "3a1936582eeb66e5d8fb10fdb3216c237c6f4eab53c0ca1b58bf9e0113e2c585",
+  "size_bytes": 7590,
+  "server_date": "Sun, 22 Nov 2026 16:08:45 GMT",
+  "etag": "\"65b0a79eb98cb6a92837918829eee6511cbce9b16ce8f64d87bfbbf00876091d\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

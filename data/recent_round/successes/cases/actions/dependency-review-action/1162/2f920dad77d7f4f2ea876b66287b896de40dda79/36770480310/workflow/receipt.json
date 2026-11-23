@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/dependency-review-action/2f920dad77d7f4f2ea876b66287b896de40dda79/.github/workflows/ci.yml",
+  "collected_at": "2026-11-22T17:18:22.023778Z",
+  "http_status": 200,
+  "sha256": "d2283d00bbd61567fc6fe03713ba16f18d529f09db9665170e351f0982e8feb5",
+  "size_bytes": 854,
+  "server_date": "Sun, 22 Nov 2026 17:18:22 GMT",
+  "etag": "\"24114aaf337ec0c8b55aa67c4de467c2011d5ae66dc9ce3e99ce4e3db07126b1\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

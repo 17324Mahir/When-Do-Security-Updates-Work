@@ -1,0 +1,24 @@
+{
+  "package_names": [
+    "brace-expansion", "cross-spawn", "form-data", "glob", "tar", "minimatch",
+    "rollup", "esbuild", "postcss", "path-to-regexp", "follow-redirects",
+    "undici", "lodash", "ws", "cookie", "micromatch", "vite"
+  ],
+  "ecosystem": "npm",
+  "source_directory": "advisories/github-reviewed",
+  "inclusion": "All reviewed, published, nonwithdrawn advisories that name any selected package in the pinned edition. Selection uses the package list independently of upgrade outcomes.",
+  "editions": {
+    "historical": {
+      "cutoff": "2023-09-30T23:59:59Z",
+      "commit": "019001ef70a4bd8ef61468f54abfe23c1d42c84a",
+      "committed": "2023-09-30T21:33:01Z",
+      "reviewed_tree": "b5f575e4dce8ca69dda6144eb30f0b2db98475f9"
+    },
+    "recent": {
+      "cutoff": "2026-11-22T00:00:00Z",
+      "commit": "bda173c35a5294b231d0dfbb2f0b40176ee465a2",
+      "committed": "2026-11-21T21:35:20Z",
+      "reviewed_tree": "b59ece13dc89b38009fc093180a2bceeddc6958a"
+    }
+  }
+}

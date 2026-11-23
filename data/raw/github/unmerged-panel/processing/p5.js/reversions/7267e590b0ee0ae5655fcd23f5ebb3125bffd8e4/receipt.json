@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/processing/p5.js/commit/7267e590b0ee0ae5655fcd23f5ebb3125bffd8e4.patch",
+  "collected_at": "2026-11-22T16:13:39.807541Z",
+  "http_status": 200,
+  "sha256": "2587774765afa85f36774a7daed583bfe58b2f5a95afed9c020f88136ba5cc4a",
+  "size_bytes": 592,
+  "server_date": "Sun, 22 Nov 2026 16:13:39 GMT",
+  "etag": "W/\"2587774765afa85f36774a7daed583bf\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

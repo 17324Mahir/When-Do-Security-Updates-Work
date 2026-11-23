@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/octokit/webhooks/contents/package.json?ref=5cb0f89b6d27d4eaa8b5898d3c7750da5ea0b838",
+  "captured_at": "2026-11-22T18:48:58.315996Z",
+  "http_status": 200,
+  "sha256": "56e8d3a285b0a42fb6b8bd0490accb5c39c383b696828fd7af595efeb4c77bb7",
+  "bytes": 5119
+}

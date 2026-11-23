@@ -1,0 +1,12 @@
+{
+  "url": "https://coveralls.io/builds/64789983",
+  "collected_at": "2026-11-22T16:16:24.334479Z",
+  "http_status": 403,
+  "sha256": "3e34fcd3821a1c41e44bc47c7e7ee6e3a7ed239115c22198c3559d3c4a0ad5ff",
+  "size_bytes": 5501,
+  "server_date": "Sun, 22 Nov 2026 16:16:24 GMT",
+  "etag": null,
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

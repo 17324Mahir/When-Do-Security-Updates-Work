@@ -1,0 +1,67 @@
+{
+  "rank": 12,
+  "repo": "octokit/core.js",
+  "pr": 805,
+  "base_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+  "candidate_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+  "package": "brace-expansion",
+  "advisory": "GHSA-6j4f-fj2g-mc7p",
+  "clearance_review": "data/followup/eligibility/reviews/octokit--core.js/805.json",
+  "changed_file": "package-lock.json",
+  "outcome": "UNKNOWN",
+  "gate": "build_not_observed",
+  "reason": "All 63 Vitest tests passed in the exact-tree comparison. CI also ran a no-emit type check. The candidate has an applicable separate package build, and its upstream jobs did not demonstrate that build.",
+  "verified_lanes": [],
+  "partial_evidence": {
+    "baseline": {
+      "job": 111501461886,
+      "url": "https://github.com/octokit/core.js/actions/runs/37224572859/job/111501461886",
+      "name": "test_matrix (20)",
+      "workflow_id": 21355,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "checkout": "758e6faaac0cd800221010797cd3594f9e0f83df",
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "observed": [
+        "##[group]Run npm ci",
+        "Tests  63 passed (63)"
+      ],
+      "schema_examples_checked": 0
+    },
+    "candidate": {
+      "job": 111501676961,
+      "url": "https://github.com/octokit/core.js/actions/runs/37224644248/job/111501676961",
+      "name": "test_matrix (20)",
+      "workflow_id": 21355,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "checkout": "c33a48473fbd337ab59b8a52a96a90b6a7db6426",
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "observed": [
+        "##[group]Run npm ci",
+        "Tests  63 passed (63)"
+      ],
+      "schema_examples_checked": 0
+    }
+  },
+  "baseline_ci": [
+    "https://github.com/octokit/core.js/actions/runs/37224572859/job/111501461886"
+  ],
+  "candidate_ci": [
+    "https://github.com/octokit/core.js/actions/runs/37224644248/job/111501676961"
+  ]
+}

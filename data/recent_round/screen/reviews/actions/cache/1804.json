@@ -1,0 +1,80 @@
+{
+  "data": {
+    "repo": "actions/cache",
+    "pr": 1804,
+    "pr_url": "https://github.com/actions/cache/pull/1804",
+    "title": "fix(security): patch dependencies and rebuild action bundles",
+    "head_sha": "2ff27e45011b8bcf31ef566ae84c1c923c8aea69",
+    "merged": false,
+    "merge_sha": "c0f0ff3284ab28977eacaff40ef9112e52341c4f",
+    "state": "open",
+    "files": [
+      "dist/restore-only/index.js",
+      "dist/restore/index.js",
+      "dist/save-only/index.js",
+      "dist/save/index.js",
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 6,
+    "runs": [
+      {
+        "id": 40396530954,
+        "name": "Code scanning",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/cache/actions/runs/40396530954",
+        "head_sha": "2ff27e45011b8bcf31ef566ae84c1c923c8aea69"
+      },
+      {
+        "id": 40396531648,
+        "name": "Check dist content",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/cache/actions/runs/40396531648",
+        "head_sha": "2ff27e45011b8bcf31ef566ae84c1c923c8aea69"
+      },
+      {
+        "id": 40396530967,
+        "name": "License check",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/cache/actions/runs/40396530967",
+        "head_sha": "2ff27e45011b8bcf31ef566ae84c1c923c8aea69"
+      },
+      {
+        "id": 40396531127,
+        "name": "Tests",
+        "event": "pull_request",
+        "conclusion": "action_required",
+        "html_url": "https://github.com/actions/cache/actions/runs/40396531127",
+        "head_sha": "2ff27e45011b8bcf31ef566ae84c1c923c8aea69"
+      },
+      {
+        "id": 40396529860,
+        "name": "Assign pull request reviewer",
+        "event": "pull_request_target",
+        "conclusion": "success",
+        "html_url": "https://github.com/actions/cache/actions/runs/40396529860",
+        "head_sha": "2ff27e45011b8bcf31ef566ae84c1c923c8aea69"
+      }
+    ],
+    "run_count": 5
+  },
+  "projection_sha256": "a5b5ac84adc5b8d80c454fd643a9104ba21a22c05e517d35f7221ad6b32a0779",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/actions/cache/pulls/1804",
+      "sha256": "e77ef4b423ab343fe682cf0121709d6dea3aae81cfb1a30c2f6d6ab94112c02a"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/cache/pulls/1804/files?per_page=100",
+      "sha256": "3747eb89c6a0f08245c23a2c44384e8251b7275685526b770bcc3e3a82b1bcb6"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/cache/actions/runs?head_sha=2ff27e45011b8bcf31ef566ae84c1c923c8aea69&per_page=100",
+      "sha256": "686cd5d249d4d521f6d1d968e45d0f9b8b5af192169b933a1fc2b0e77857e3a5"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:02.734805Z"
+}

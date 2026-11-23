@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/setup-python",
+  "collected_at": "2026-11-22T16:02:29.590659Z",
+  "http_status": 200,
+  "sha256": "7a11cdcc72d2f512861b80b80410cd06a6b6ee8731cfc7023ad746c12f025141",
+  "size_bytes": 30899,
+  "server_date": "Sun, 22 Nov 2026 16:02:29 GMT",
+  "etag": "W/\"7a11cdcc72d2f512861b80b80410cd06\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

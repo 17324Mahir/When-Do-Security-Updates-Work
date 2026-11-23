@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/Leaflet/Leaflet/bbd264704b05036a281bd44513cf1760d8336b9d/package.json",
+  "collected_at": "2026-11-22T16:02:39.029529Z",
+  "http_status": 200,
+  "sha256": "f8b7c52199bb46268d109a2326e2c2c64e682c8340a5f2781aebde5974f5906f",
+  "size_bytes": 2418,
+  "server_date": "Sun, 22 Nov 2026 16:02:39 GMT",
+  "etag": "\"63b4f0af6fe82a8be1294571a315bfebc4b71a7bd0839d984d2f9b12fb03e45e\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

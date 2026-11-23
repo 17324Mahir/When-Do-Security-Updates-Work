@@ -1,0 +1,89 @@
+{
+  "repo": "octokit/core.js",
+  "pr": 808,
+  "created_at": "2026-10-12T11:12:20Z",
+  "title": "chore(deps-dev): bump source-map-js from 1.2.1 to 1.2.2",
+  "base_sha": "6432a6fa68e89c296e927cbbb6c02f16a1040ba1",
+  "candidate_sha": "d225e921981b581578edcd81d2e0322557e848f6",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "source-map-js": {
+          "before": [
+            {
+              "version": "1.2.1",
+              "slot": "node_modules/source-map-js",
+              "path": [
+                "@octokit/core@0.0.0-development",
+                "@vitest/coverage-v8@4.1.11",
+                "magicast@0.5.4",
+                "source-map-js@1.2.1"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-68fv-2mgg-jv7q"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/source-map-js": "1.2.2"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "source-map-js"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 38241041780,
+      "name": "npm_and_yarn in /. for source-map-js - Update #1622679717",
+      "url": "https://github.com/octokit/core.js/actions/runs/38241041780/job/114783431987",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:12:11 INFO <job_1622679717> Submitting source-map-js pull request for creation",
+          "| created | source-map-js ( from 1.2.1 to 1.2.2 ) |"
+        ],
+        "dependencies": [
+          "source-map-js"
+        ],
+        "full_sha256": "9746336a04cc21483ae38597810fa9a0f1c17f67e09d0bf7836c5808d8819294",
+        "job": 114783431987,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 1.2.2"
+            ],
+            "dependency-name": "source-map-js",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/core.js"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "source-map-js"
+  ],
+  "intent": ""
+}

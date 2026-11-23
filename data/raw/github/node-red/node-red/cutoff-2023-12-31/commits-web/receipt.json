@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/node-red/node-red/commits/main?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:30.368445Z",
+  "http_status": 200,
+  "sha256": "535f30970fe322139e588a5f79ca045bfc553dd8086aa877cda564b084381d0d",
+  "size_bytes": 45038,
+  "server_date": "Sun, 22 Nov 2026 16:02:30 GMT",
+  "etag": "W/\"535f30970fe322139e588a5f79ca045b\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

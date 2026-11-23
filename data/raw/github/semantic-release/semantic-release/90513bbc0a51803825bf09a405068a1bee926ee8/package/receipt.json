@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/semantic-release/semantic-release/90513bbc0a51803825bf09a405068a1bee926ee8/package.json",
+  "collected_at": "2026-11-22T16:02:46.153602Z",
+  "http_status": 200,
+  "sha256": "26f12a096d6be210f7f30e9d7cca7d7d8203f786b81b7a263b1f365f2a328351",
+  "size_bytes": 4228,
+  "server_date": "Sun, 22 Nov 2026 16:02:46 GMT",
+  "etag": "\"470d7f851c9ae04c3668ef9a0e95fbaf32f55ce28bfe3c11370c847583424855\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

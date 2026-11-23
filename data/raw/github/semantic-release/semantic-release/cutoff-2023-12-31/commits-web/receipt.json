@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/semantic-release/semantic-release/commits/master?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:45.786389Z",
+  "http_status": 200,
+  "sha256": "ddb1f890f94e596e5185edcaded33a78c6811a7000d178d510fe86986f6ff0e4",
+  "size_bytes": 69736,
+  "server_date": "Sun, 22 Nov 2026 16:02:45 GMT",
+  "etag": "W/\"ddb1f890f94e596e5185edcaded33a78\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

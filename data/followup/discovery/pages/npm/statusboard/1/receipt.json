@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/statusboard",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "40c3992e950901e69c579f829f5325213b6bf059a377ee02db07d98706696e56",
+  "retrieved_at": "2026-11-22T18:42:27.444883Z"
+}

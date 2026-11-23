@@ -1,0 +1,53 @@
+{
+  "repo": "aws-actions/amazon-ecs-render-task-definition",
+  "pr": 508,
+  "created_at": "2026-10-07T00:14:02Z",
+  "title": "chore: Bump @aws-sdk/client-ecs from 3.1141.0 to 3.1146.0",
+  "base_sha": "8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7",
+  "candidate_sha": "4f8dcb9be20067cda6503352586636e50cb93502",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "@aws-sdk/client-ecs"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37535679253,
+      "name": "npm_and_yarn in /. - Update #1613914600",
+      "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37535679253/job/112515856089",
+      "definition": {
+        "created": [
+          "updater | 2026/10/07 00:13:45 INFO <job_1613914600> Submitting @aws-sdk/client-ecs pull request for creation",
+          "updater | 2026/10/07 00:14:04 INFO <job_1613914600> Submitting eslint pull request for creation",
+          "| created | @aws-sdk/client-ecs ( from 3.1141.0 to 3.1146.0 ) |",
+          "| created | eslint ( from 9.38.0 to 10.12.0 )                 |"
+        ],
+        "dependencies": null,
+        "full_sha256": "df3a3a3361c4cd1b03c77256cc7aa40c4e2cba15c6dddab80c8c918169ebcb56",
+        "job": 112515856089,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/amazon-ecs-render-task-definition"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

@@ -1,0 +1,1 @@
+{"url": "https://api.github.com/repos/actions/setup-java/actions/runs/36965371911", "http_status": 200, "sha256": "562aa1c59f6459e97f8a49b958a3b8a616c51f3c872400484016ad1c9b92c1f6", "size_bytes": 14366, "collected_at": "2026-11-22T17:25:16.403439+00:00", "source": "gh api GET"}

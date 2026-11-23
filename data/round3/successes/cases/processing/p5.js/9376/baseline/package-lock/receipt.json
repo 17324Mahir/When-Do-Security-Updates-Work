@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/processing/p5.js/0ff360e44a404a143a6108b350d2b60d4f8ba8c9/package-lock.json",
+  "collected_at": "2026-11-22T18:04:04.424590Z",
+  "http_status": 200,
+  "sha256": "99073f5972ed120b504b139c5627ad66cafe5cc97c64d093f8e833672da5e8d6",
+  "size_bytes": 291399,
+  "server_date": "Sun, 22 Nov 2026 18:04:04 GMT",
+  "etag": "\"bd2a5a67da00be89f363399b004be0dc623191c36e01ffbb89dd4a98fd658dda\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

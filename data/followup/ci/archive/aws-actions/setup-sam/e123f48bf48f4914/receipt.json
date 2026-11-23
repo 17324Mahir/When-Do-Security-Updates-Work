@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/setup-sam/branches?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:55:09.966459Z",
+  "http_status": 200,
+  "sha256": "325ce664833a20a91ff9894514a5a2fc96b9bf54f5fddb2df4fc3878374924ac",
+  "bytes": 3460
+}

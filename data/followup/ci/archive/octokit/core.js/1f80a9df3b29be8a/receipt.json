@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/octokit/core.js/actions/jobs/111501676961/logs",
+  "captured_at": "2026-11-22T18:50:07.630562Z",
+  "http_status": 200,
+  "sha256": "799614bd47d6961ad8fcf11b968846508bf5f6caed133fbb52a8b35c2bec0bd3",
+  "bytes": 17103
+}

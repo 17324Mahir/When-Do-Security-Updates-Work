@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/pacote",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "491200892e693e116b976f6e9f150ffa381c24e7f48a62781d253bcd0451581c",
+  "retrieved_at": "2026-11-22T18:42:17.550656Z"
+}

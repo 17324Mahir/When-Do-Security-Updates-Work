@@ -1,0 +1,8 @@
+2026-11-05T09:07:52.0020535Z 8c9eec000b20021f05e887949260f493533870b9
+2026-11-05T09:07:52.5320538Z 8c9eec000b20021f05e887949260f493533870b9
+2026-11-05T09:07:53.6095093Z ##[group]Run npm ci
+2026-11-05T09:09:39.8476582Z added 1694 packages, and audited 1743 packages in 2m
+2026-11-05T09:09:40.1754857Z ##[group]Run npm run test
+2026-11-05T09:19:00.4835432Z [92m [0m[32m 1382 passing[0m[90m (10s)[0m
+2026-11-05T09:19:38.4040201Z [92m [0m[32m 755 passing[0m[90m (59s)[0m
+2026-11-05T09:19:38.4041524Z [7m[1m[32m Lerna (powered by Nx) [39m[22m[27m  [32mSuccessfully ran target [1mtest[22m for 48 projects and [1m94[22m tasks they depend on[39m

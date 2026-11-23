@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/typicode/json-server/702377c13a52079f418fe8e889c57a6034f7cdd5/package.json",
+  "collected_at": "2026-11-22T16:02:37.043193Z",
+  "http_status": 200,
+  "sha256": "db4a533c15355cc9d5b18b5712713561e581b280b72ca7fc4a6a95f83aaf1940",
+  "size_bytes": 2638,
+  "server_date": "Sun, 22 Nov 2026 16:02:37 GMT",
+  "etag": "\"30a28fa43c8744608bf60bcd36b996bf3c7831e921d02842f37d32cf3f2502e6\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

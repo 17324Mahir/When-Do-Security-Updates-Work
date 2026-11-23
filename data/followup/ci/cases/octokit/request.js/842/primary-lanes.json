@@ -1,0 +1,288 @@
+{
+  "test_matrix (20)": {
+    "baseline": {
+      "id": 111500830644,
+      "status": 200,
+      "url": "https://github.com/octokit/request.js/actions/runs/37224359161/job/111500830644",
+      "expected_tree": "e27be55312ef44940b736764d26d0b530487a2e1",
+      "checkout": [
+        "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm test --ignore-scripts",
+        "> @octokit/request@0.0.0-development test",
+        "> vitest run --coverage"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 167 packages, and audited 168 packages in 2s",
+        "Test Files  6 passed (6)",
+        "Tests  100 passed | 2 skipped (102)",
+        "Duration  5.75s (transform 217ms, setup 0ms, import 485ms, tests 10.89s, environment 0ms)"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a": "e27be55312ef44940b736764d26d0b530487a2e1"
+      },
+      "tree_match": true,
+      "raw_sha256": "d881d6922ce9325ffa79900afd30478a359319e3f80b277302782fb13e793278",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v7",
+          "success"
+        ],
+        [
+          "Use Node.js 20",
+          "success"
+        ],
+        [
+          "Install",
+          "success"
+        ],
+        [
+          "Test",
+          "success"
+        ],
+        [
+          "Post Use Node.js 20",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v7",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 111501057050,
+      "status": 200,
+      "url": "https://github.com/octokit/request.js/actions/runs/37224437714/job/111501057050",
+      "expected_tree": "bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9",
+      "checkout": [
+        "853151d00cabee4fca45bc3bf586b788c3ffe956"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm test --ignore-scripts",
+        "> @octokit/request@0.0.0-development test",
+        "> vitest run --coverage"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20",
+        "node: v20.20.2",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 167 packages, and audited 168 packages in 4s",
+        "Test Files  6 passed (6)",
+        "Tests  100 passed | 2 skipped (102)",
+        "Duration  2.12s (transform 359ms, setup 0ms, import 793ms, tests 2.74s, environment 1ms)"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "853151d00cabee4fca45bc3bf586b788c3ffe956": "bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9"
+      },
+      "tree_match": true,
+      "raw_sha256": "1939fb41f8b2b2deefaf7e400d9c0c1bba7b287cca589f8c230b610778051446",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v7",
+          "success"
+        ],
+        [
+          "Use Node.js 20",
+          "success"
+        ],
+        [
+          "Install",
+          "success"
+        ],
+        [
+          "Test",
+          "success"
+        ],
+        [
+          "Post Use Node.js 20",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v7",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  },
+  "test": {
+    "baseline": {
+      "id": 111500891869,
+      "status": 200,
+      "url": "https://github.com/octokit/request.js/actions/runs/37224359161/job/111500891869",
+      "expected_tree": "e27be55312ef44940b736764d26d0b530487a2e1",
+      "checkout": [
+        "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm run lint",
+        "##[group]Run npm run build",
+        "> @octokit/request@0.0.0-development build"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: lts/*",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 167 packages, and audited 168 packages in 1s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a": "e27be55312ef44940b736764d26d0b530487a2e1"
+      },
+      "tree_match": true,
+      "raw_sha256": "055f266a417c02bed203aea2616a002f96447bb7b6fe114c5b2abf01c6435a88",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run exit 1",
+          "skipped"
+        ],
+        [
+          "Run actions/checkout@v7",
+          "success"
+        ],
+        [
+          "Run actions/setup-node@v7",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm run lint",
+          "success"
+        ],
+        [
+          "Run npm run build",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-node@v7",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v7",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    },
+    "candidate": {
+      "id": 111501113472,
+      "status": 200,
+      "url": "https://github.com/octokit/request.js/actions/runs/37224437714/job/111501113472",
+      "expected_tree": "bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9",
+      "checkout": [
+        "853151d00cabee4fca45bc3bf586b788c3ffe956"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "##[group]Run npm run lint",
+        "##[group]Run npm run build",
+        "> @octokit/request@0.0.0-development build"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: lts/*",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 167 packages, and audited 168 packages in 2s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "853151d00cabee4fca45bc3bf586b788c3ffe956": "bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9"
+      },
+      "tree_match": true,
+      "raw_sha256": "559d80aecde5a2c152fc980c47f47cdea4cf3f967486a270c534b9dba51fb1c5",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run exit 1",
+          "skipped"
+        ],
+        [
+          "Run actions/checkout@v7",
+          "success"
+        ],
+        [
+          "Run actions/setup-node@v7",
+          "success"
+        ],
+        [
+          "Run npm ci",
+          "success"
+        ],
+        [
+          "Run npm run lint",
+          "success"
+        ],
+        [
+          "Run npm run build",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-node@v7",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v7",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ]
+    }
+  }
+}

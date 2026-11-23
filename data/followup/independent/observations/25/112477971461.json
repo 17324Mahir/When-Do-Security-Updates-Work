@@ -1,0 +1,38 @@
+{
+  "arm": "candidate",
+  "id": 112477971461,
+  "name": "Test - Linux - 22.x",
+  "conclusion": "success",
+  "url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477971461",
+  "http": 200,
+  "checkout": [
+    "c749aeec00150a8af3f29cd0e662ef9b1a8a0c4b"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 855 packages, and changed 9 packages in 8s"
+  ],
+  "commands": [
+    "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+    "##[group]Run node scripts/git-dirty.js",
+    "##[group]Run node scripts/resetdeps.js",
+    "##[group]Run echo \"::add-matcher::.github/matchers/tap.json\"",
+    "##[group]Run node . test --ignore-scripts"
+  ],
+  "extra": [
+    "TAP version 13",
+    "    # Subtest: skips buildIdealTree when arb.idealTree already exists (npm ci path)",
+    "    ok 8 - skips buildIdealTree when arb.idealTree already exists (npm ci path) # time=0.536ms",
+    "    # Subtest: preinstall runs before reify for npm ci",
+    "    ok 9 - preinstall runs before reify for npm ci # time=88.099ms",
+    "    # Subtest: --ignore-scripts skips preinstall entirely for npm ci",
+    "    ok 10 - --ignore-scripts skips preinstall entirely for npm ci # time=91.995ms",
+    "    # Subtest: a failing preinstall prevents reify for npm ci",
+    "    ok 11 - a failing preinstall prevents reify for npm ci # time=68.546ms",
+    "    # Subtest: issue-8726: npm ci with optional peerDep causing lockfile version mismatch",
+    "    ok 19 - issue-8726: npm ci with optional peerDep causing lockfile version mismatch # time=105.471ms",
+    "    # Subtest: npm ci rejects patch path drift from the lockfile",
+    "        ok 1 - npm ci refuses when the patch path diverges from the lockfile",
+    "    ok 7 - npm ci rejects patch path drift from the lockfile # time=215.727ms"
+  ]
+}

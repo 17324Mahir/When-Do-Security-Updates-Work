@@ -1,0 +1,16 @@
+{
+  "frame_repositories": 75,
+  "openings": 968,
+  "screened": 194,
+  "eligible": 30,
+  "repositories": 15,
+  "successes": 16,
+  "failures": 0,
+  "unknowns": 14,
+  "verified": 16,
+  "failure_repos": [],
+  "failure_owners": [],
+  "overlap_with_targeted": 0,
+  "sampled_double_reviews": 6,
+  "initial_agreements": 6
+}

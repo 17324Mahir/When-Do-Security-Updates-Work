@@ -1,0 +1,41 @@
+{
+  "id": 111134730196,
+  "status": 200,
+  "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099026619/job/111134730196",
+  "expected_tree": "ed5006a770078477dcc44368d9969f14fa7fce62",
+  "checkout": [
+    "a5b6e36bc68d42355a74f4ff9130221c6732ce07"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "##[group]Run npm run test --if-present",
+    "> configure-aws-credentials@6.3.0 test",
+    "> npm run lint && vitest run && npm run build",
+    "> configure-aws-credentials@6.3.0 build",
+    "> tsc"
+  ],
+  "environment": [
+    "Image: ubuntu-24.04",
+    "node-version: 24",
+    "node: v24.21.0",
+    "npm: 11.19.0",
+    "yarn: 1.22.22"
+  ],
+  "outcomes": [
+    "added 541 packages, and audited 542 packages in 8s",
+    "Test Files  8 passed (8)",
+    "Tests  212 passed (212)",
+    "Duration  1.58s (import 57%, transform 21%, tests 16%, worker 6%)"
+  ],
+  "diagnostics": [],
+  "checkout_trees": {
+    "a5b6e36bc68d42355a74f4ff9130221c6732ce07": "ed5006a770078477dcc44368d9969f14fa7fce62"
+  },
+  "tree_match": true,
+  "raw_sha256": "a85e113de7d2e36847610465a995082795ae2de30bcd892541c9ea85e7714ef4",
+  "arm": "candidate",
+  "name": "Run unit tests (ubuntu-latest)",
+  "job_conclusion": "success",
+  "workflow": "Run unit tests",
+  "workflow_id": 67144332
+}

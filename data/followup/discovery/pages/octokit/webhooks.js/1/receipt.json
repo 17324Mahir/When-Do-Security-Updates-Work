@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "octokit/webhooks.js",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "51f62ad01c1dd70ffb8c1dc1631dc998af1862721aa975b29906b208b76e9221",
+  "retrieved_at": "2026-11-22T18:42:40.471035Z"
+}

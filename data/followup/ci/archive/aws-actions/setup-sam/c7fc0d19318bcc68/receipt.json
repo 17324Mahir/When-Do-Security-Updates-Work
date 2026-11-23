@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/setup-sam/actions/runs?head_sha=ca81bd90d6d0c85cd900dccdc4f130559a047676&per_page=100&page=1",
+  "captured_at": "2026-11-22T18:49:33.283617Z",
+  "http_status": 200,
+  "sha256": "d879beab9c6e462ecfa199d666e3746bd84da943d6e88c91790e238d41924c01",
+  "bytes": 25035
+}

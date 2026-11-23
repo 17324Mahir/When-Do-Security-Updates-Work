@@ -1,0 +1,37 @@
+{
+  "arm": "candidate",
+  "id": 111134909114,
+  "name": "Package dist files",
+  "conclusion": "success",
+  "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099088800/job/111134909114",
+  "http": 200,
+  "checkout": [
+    "488db2424be700cc4c08b63a5b4b11a130c24849"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 541 packages, and audited 542 packages in 9s",
+    "Test Files  8 passed (8)",
+    "Tests  212 passed (212)",
+    "Duration  1.86s (import 62%, transform 19%, tests 14%, worker 5%)"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "> configure-aws-credentials@6.3.0 test",
+    "> npm run lint && vitest run && npm run build",
+    "> configure-aws-credentials@6.3.0 build",
+    "> tsc",
+    "##[group]Run aws-actions/configure-aws-credentials@v6",
+    "##[group]Run aws-actions/aws-secretsmanager-get-secrets@v2",
+    "##[group]Run echo \"::add-mask::***\""
+  ],
+  "extra": [
+    "##[group]Run npm ci",
+    "npm ci",
+    "npm test",
+    "npm run package",
+    "> npm run lint && vitest run && npm run build",
+    " Test Files  8 passed (8)",
+    "      Tests  212 passed (212)"
+  ]
+}

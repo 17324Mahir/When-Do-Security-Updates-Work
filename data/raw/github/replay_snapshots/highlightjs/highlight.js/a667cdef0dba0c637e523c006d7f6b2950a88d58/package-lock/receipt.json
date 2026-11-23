@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/highlightjs/highlight.js/a667cdef0dba0c637e523c006d7f6b2950a88d58/package-lock.json",
+  "collected_at": "2026-11-22T16:07:56.644090Z",
+  "http_status": 200,
+  "sha256": "f7155838931838be90d9625410a1abaa6d70b11df94cbdbecb3bfe9e926c753c",
+  "size_bytes": 362397,
+  "server_date": "Sun, 22 Nov 2026 16:07:56 GMT",
+  "etag": "\"7403cf4607f70e210f3e89aba6b4918bdaac68e9b4ab9ad227213aba01304d5c\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

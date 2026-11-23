@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/typicode/json-server/702377c13a52079f418fe8e889c57a6034f7cdd5/package-lock.json",
+  "collected_at": "2026-11-22T16:02:37.500796Z",
+  "http_status": 200,
+  "sha256": "83f32735813035afdb470925c38a4b31d3d67f2dd5f0e18cd4b023eed0b556ed",
+  "size_bytes": 895272,
+  "server_date": "Sun, 22 Nov 2026 16:02:37 GMT",
+  "etag": "\"d822f411ceb6e38e3c2b227fdae738e8ec9165b0ceaf2ed1dccefba213135594\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

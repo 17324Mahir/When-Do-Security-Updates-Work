@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/amazon-ecs-deploy-express-service/actions/jobs/111784099923/logs",
+  "captured_at": "2026-11-22T18:49:38.227764Z",
+  "http_status": 200,
+  "sha256": "4cc9f6c2df5a59af4ec4463dee9aa0ebb92849302eb9315a642d5b2324c44b51",
+  "bytes": 18982
+}

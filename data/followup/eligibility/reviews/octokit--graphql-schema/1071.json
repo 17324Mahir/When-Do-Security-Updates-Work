@@ -1,0 +1,845 @@
+{
+  "repo": "octokit/graphql-schema",
+  "pr": 1071,
+  "created_at": "2026-10-12T11:04:52Z",
+  "title": "build(deps-dev): bump handlebars from 4.7.9 to 4.7.10",
+  "base_sha": "82ff2d4780080e6929ebb95608cefa22dfa05ac7",
+  "candidate_sha": "e2428267478cac34ef64de36b446776b7c53943f",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "@graphql-tools/utils": {
+          "before": [
+            {
+              "version": "10.11.0",
+              "slot": "node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/utils@10.11.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/apollo-engine-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/apollo-engine-loader@8.0.28",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/code-file-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/code-file-loader@8.1.28",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/git-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/git-loader@8.0.32",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/graphql-file-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/graphql-file-loader@8.1.12",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/json-file-loader/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/json-file-loader@8.0.26",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/load/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/load@8.1.8",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/graphql-config/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "graphql-config@5.1.6",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/schema/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-codegen/core@4.0.2",
+                "@graphql-tools/schema@10.0.31",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/graphql-tag-pluck/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/code-file-loader@8.1.28",
+                "@graphql-tools/graphql-tag-pluck@8.3.27",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/import/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/graphql-file-loader@8.1.12",
+                "@graphql-tools/import@7.1.12",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/executor-legacy-ws/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/url-loader@8.0.33",
+                "@graphql-tools/executor-legacy-ws@1.1.25",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/merge/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "graphql-config@5.1.6",
+                "@graphql-tools/merge@9.1.7",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/relay-operation-optimizer/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/typescript@4.1.6",
+                "@graphql-codegen/visitor-plugin-common@5.8.0",
+                "@graphql-tools/relay-operation-optimizer@7.1.1",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            },
+            {
+              "version": "11.0.0",
+              "slot": "node_modules/@graphql-tools/executor/node_modules/@graphql-tools/utils",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/url-loader@8.0.33",
+                "@graphql-tools/wrap@10.1.4",
+                "@graphql-tools/delegate@10.2.23",
+                "@graphql-tools/executor@1.5.1",
+                "@graphql-tools/utils@11.0.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-7mx3-vvmw-hjmv"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@graphql-tools/apollo-engine-loader/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/code-file-loader/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/executor-legacy-ws/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/executor/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/git-loader/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/graphql-file-loader/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/graphql-tag-pluck/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/import/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/json-file-loader/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/load/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/merge/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/relay-operation-optimizer/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/schema/node_modules/@graphql-tools/utils": "11.0.0",
+            "node_modules/@graphql-tools/utils": "10.11.0",
+            "node_modules/graphql-config/node_modules/@graphql-tools/utils": "11.0.0"
+          }
+        },
+        "shell-quote": {
+          "before": [
+            {
+              "version": "1.8.4",
+              "slot": "node_modules/shell-quote",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "shell-quote@1.8.4"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-395f-4hp3-45gv",
+                "GHSA-pqg4-j6r4-53mv"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/shell-quote": "1.8.4"
+          }
+        },
+        "@graphql-tools/executor-legacy-ws": {
+          "before": [
+            {
+              "version": "1.1.25",
+              "slot": "node_modules/@graphql-tools/executor-legacy-ws",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@graphql-tools/url-loader@8.0.33",
+                "@graphql-tools/executor-legacy-ws@1.1.25"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6fw5-9hq8-w87g"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@graphql-tools/executor-legacy-ws": "1.1.25"
+          }
+        },
+        "@fastify/busboy": {
+          "before": [
+            {
+              "version": "3.2.0",
+              "slot": "node_modules/@fastify/busboy",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "@graphql-codegen/cli@5.0.7",
+                "@whatwg-node/fetch@0.10.13",
+                "@whatwg-node/node-fetch@0.8.5",
+                "@fastify/busboy@3.2.0"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-gxm5-99cw-xjw9",
+                "GHSA-x8mw-p69m-v3mx",
+                "GHSA-xjh9-v7x6-24jw"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@fastify/busboy": "3.2.0"
+          }
+        },
+        "handlebars": {
+          "before": [
+            {
+              "version": "4.7.9",
+              "slot": "node_modules/handlebars",
+              "path": [
+                "@octokit/graphql-schema@0.0.0-development",
+                "semantic-release@25.0.8",
+                "@semantic-release/commit-analyzer@13.0.1",
+                "conventional-changelog-writer@8.4.0",
+                "handlebars@4.7.9"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-8r5x-fm3f-whwj",
+                "GHSA-p8wg-vrv2-v86f",
+                "GHSA-xw65-4hp5-5hc7"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/handlebars": "4.7.10"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "handlebars"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 38240244103,
+      "name": "npm_and_yarn in /. for @graphql-tools/executor-legacy-ws - Update #1622666222",
+      "url": "https://github.com/octokit/graphql-schema/actions/runs/38240244103/job/114780771215",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:04:48 INFO <job_1622666222> Submitting @graphql-tools/executor-legacy-ws pull request for creation",
+          "| created | @graphql-tools/executor-legacy-ws ( from 1.1.25 to 1.1.37 ) |"
+        ],
+        "dependencies": [
+          "@graphql-tools/executor-legacy-ws"
+        ],
+        "full_sha256": "30fa00d6dd3258286757b674e7be5dead895fe950127e38d88bdd48eee7f12ce",
+        "job": 114780771215,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "<= 1.1.34"
+            ],
+            "dependency-name": "@graphql-tools/executor-legacy-ws",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/graphql-schema"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 38240240855,
+      "name": "npm_and_yarn in /. for shell-quote - Update #1622666326",
+      "url": "https://github.com/octokit/graphql-schema/actions/runs/38240240855/job/114780761633",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:04:41 INFO <job_1622666326> Submitting shell-quote pull request for creation",
+          "| created | shell-quote ( from 1.8.4 to 1.12.0 ) |"
+        ],
+        "dependencies": [
+          "shell-quote"
+        ],
+        "full_sha256": "410f5f13bd591fe695d09b6ee027782eff2692420f2db137211af3315fdb5000",
+        "job": 114780761633,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 1.8.4 < 1.11.0"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 1.8.4"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.1.0 <= 1.8.3"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.6.3 <= 1.7.2"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.6.1"
+            ],
+            "dependency-name": "shell-quote",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/graphql-schema"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 38240236282,
+      "name": "npm_and_yarn in /. for postcss-selector-parser - Update #1622666232",
+      "url": "https://github.com/octokit/graphql-schema/actions/runs/38240236282/job/114780748503",
+      "definition": {
+        "created": [],
+        "dependencies": [
+          "postcss-selector-parser"
+        ],
+        "full_sha256": "748aa2b36d141c1fd1d89628d082a37aceb30fc9137969c51293bff89fb31274",
+        "job": 114780748503,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "< 7.1.6"
+            ],
+            "dependency-name": "postcss-selector-parser",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.1.0 < 6.1.3",
+              ">= 7.1.0 < 7.1.3"
+            ],
+            "dependency-name": "postcss-selector-parser",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/graphql-schema"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 38240236466,
+      "name": "npm_and_yarn in /. for ip-address - Update #1622666243",
+      "url": "https://github.com/octokit/graphql-schema/actions/runs/38240236466/job/114780748340",
+      "definition": {
+        "created": [],
+        "dependencies": [
+          "ip-address"
+        ],
+        "full_sha256": "9a92ec06cad1d1484688dfa97d0293b334529ac705e088b0307912f56ff3d932",
+        "job": 114780748340,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "<= 10.7.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.5.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.2.0 <= 10.5.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.3.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.1.1 <= 10.2.1"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.1.1 <= 10.2.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 10.1.0"
+            ],
+            "dependency-name": "ip-address",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/graphql-schema"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 38240236303,
+      "name": "npm_and_yarn in /. for handlebars - Update #1622666228",
+      "url": "https://github.com/octokit/graphql-schema/actions/runs/38240236303/job/114780746169",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:04:43 INFO <job_1622666228> Submitting handlebars pull request for creation",
+          "| created | handlebars ( from 4.7.9 to 4.7.10 ) |"
+        ],
+        "dependencies": [
+          "handlebars"
+        ],
+        "full_sha256": "011a99f7d95b1ff87ec393527236562532e19d25fa426466db99a9d049229b59",
+        "job": 114780746169,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.6.0 <= 4.7.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.7.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.7.7"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.4.5"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.0.8",
+              ">= 4.0.0 < 4.5.3"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.0.8",
+              ">= 4.0.0 < 4.5.2"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.0",
+              "< 3.0.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.1.0"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.1.0 < 4.1.2",
+              ">= 4.0.0 < 4.0.14",
+              "< 3.0.7"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.0.0"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/graphql-schema"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 38240236945,
+      "name": "npm_and_yarn in /. for @fastify/busboy - Update #1622666244",
+      "url": "https://github.com/octokit/graphql-schema/actions/runs/38240236945/job/114780749974",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:04:55 INFO <job_1622666244> Submitting @fastify/busboy pull request for creation",
+          "| created | @fastify/busboy ( from 3.2.0 to 3.2.3 ) |"
+        ],
+        "dependencies": [
+          "@fastify/busboy"
+        ],
+        "full_sha256": "278f9222669c262ff047bdf8205d8679fd39a5a83eafdf71cf377d77d4d995e3",
+        "job": 114780749974,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "< 3.2.2"
+            ],
+            "dependency-name": "@fastify/busboy",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 1.0.0 < 3.2.1"
+            ],
+            "dependency-name": "@fastify/busboy",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.1.0 < 3.2.1"
+            ],
+            "dependency-name": "@fastify/busboy",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/graphql-schema"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 38240237031,
+      "name": "npm_and_yarn in /. for @graphql-tools/utils - Update #1622666248",
+      "url": "https://github.com/octokit/graphql-schema/actions/runs/38240237031/job/114780749772",
+      "definition": {
+        "created": [
+          "updater | 2026/10/12 11:07:40 INFO <job_1622666248> Submitting @graphql-tools/utils, @graphql-codegen/cli, @graphql-codegen/typescript pull request for creation",
+          "| created | @graphql-tools/utils ( from 11.0.0 to 12.0.3 ), @graphql-codegen/cli ( from 5.0.7 to 7.4.6 ), @graphql-codegen/typesc... |"
+        ],
+        "dependencies": [
+          "@graphql-tools/utils"
+        ],
+        "full_sha256": "bd6649b13d41527105a753c5b6df183266f7142010dfd4e7edd14aa0f11faffb",
+        "job": 114780749772,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "<= 12.0.0"
+            ],
+            "dependency-name": "@graphql-tools/utils",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/graphql-schema"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "@fastify/busboy",
+    "@graphql-tools/executor-legacy-ws",
+    "@graphql-tools/utils",
+    "handlebars",
+    "shell-quote"
+  ],
+  "intent": ""
+}

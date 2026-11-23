@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/create-github-app-token/d6ebfe3883ae9ebb719ed86c99c1d83daa3a8b9a/.github/workflows/test.yml",
+  "collected_at": "2026-11-22T18:03:02.695414Z",
+  "http_status": 200,
+  "sha256": "6adac4d3a2018b222cc5a1f6f91d66f270726f6ecab09201d77e243c6969f3d7",
+  "size_bytes": 2367,
+  "server_date": "Sun, 22 Nov 2026 18:03:02 GMT",
+  "etag": "\"690bb32f9443d58062e2213aae4e58ebb2126d2b5e2af95986fd7e9d2f1ae466\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

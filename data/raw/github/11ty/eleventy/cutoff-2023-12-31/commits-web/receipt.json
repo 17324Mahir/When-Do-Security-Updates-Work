@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/11ty/eleventy/commits/main?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:48.288353Z",
+  "http_status": 200,
+  "sha256": "a1db54ef109686d15bc169b5b37841b912a817d6b4a391b9b14f2dab5f84e67a",
+  "size_bytes": 42598,
+  "server_date": "Sun, 22 Nov 2026 16:02:48 GMT",
+  "etag": "W/\"a1db54ef109686d15bc169b5b37841b9\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

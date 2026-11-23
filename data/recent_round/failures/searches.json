@@ -1,0 +1,475 @@
+{
+  "provider": "GitHub pull request search",
+  "queries": [
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"transitive\" \"ERR_REQUIRE_ESM\"",
+      "limit": 22,
+      "results": [
+        {
+          "url": "https://github.com/sanjayravit/DevSphere/pull/9",
+          "title": "fix(auth): resolve Firebase Admin serverless startup crash"
+        },
+        {
+          "url": "https://github.com/collana-solutions/react-hook-form-components/pull/175",
+          "title": "Bump the npm-ecosystem-security group across 1 directory with 4 updates"
+        },
+        {
+          "url": "https://github.com/faros-ai/faros-test-results-reporter/pull/23",
+          "title": "Bump the npm_and_yarn group across 1 directory with 12 updates"
+        },
+        {
+          "url": "https://github.com/oss-slu/oss-slu.github.io/pull/348",
+          "title": "Pin uuid to ^14.0.3, clearing the last fixable advisory"
+        },
+        {
+          "url": "https://github.com/darkmastermindz/hanselwei.dev/pull/221",
+          "title": "Bump daisyui from 3.9.4 to 5.7.50"
+        },
+        {
+          "url": "https://github.com/facebookresearch/projectaria_tools/pull/402",
+          "title": "Upgrade vulnerable packages in arvr/projects/ariane/aria_research_kit/projectaria_tools/website (#402)"
+        },
+        {
+          "url": "https://github.com/Lionel-hub1/React-Task-Manager/pull/1",
+          "title": "Security: Fix Dependabot vulnerability warnings"
+        },
+        {
+          "url": "https://github.com/firebase/firebase-admin-node/pull/3311",
+          "title": "fix(utils): replace jwks-rsa with Web Crypto JWKS parsing"
+        },
+        {
+          "url": "https://github.com/cyber-anshuman/bayora-secure-ai-safety/pull/5",
+          "title": "Fix Node 18 CI failure in PoC/Adversarial workflow by pinning coverage tooling"
+        },
+        {
+          "url": "https://github.com/CloudamizeHoldings/rad-setup-precommit-deps/pull/5",
+          "title": "build(deps): Bump uuid from 3.4.0 to removed in the npm_and_yarn group across 1 directory"
+        },
+        {
+          "url": "https://github.com/UT-BT/launcher/pull/232",
+          "title": "Lock electron-builder to non breaking version"
+        },
+        {
+          "url": "https://github.com/blackoutsecure/bos-securitytxt-generator/pull/15",
+          "title": "chore(deps): bump @actions/artifact from 2.3.2 to 6.3.1"
+        },
+        {
+          "url": "https://github.com/themegrill/cenote/pull/59",
+          "title": "Bump svgo and gulp-imagemin"
+        },
+        {
+          "url": "https://github.com/iTwin/connector-framework/pull/161",
+          "title": "fix: pin @openid/appauth to ~1.3.2 to keep connectors on CommonJS"
+        },
+        {
+          "url": "https://github.com/real-a11y/real-a11y-dev/pull/621",
+          "title": "chore(deps)(deps): bump preact from 10.29.8 to 11.2.0"
+        },
+        {
+          "url": "https://github.com/jpmorgan-payments/unicorn-finance/pull/99",
+          "title": "Bump https-proxy-agent from 7.0.6 to 9.1.0 in /app/server"
+        },
+        {
+          "url": "https://github.com/snyk/vscode-extension/pull/815",
+          "title": "fix(deps): upgrade open to 11.0.0"
+        },
+        {
+          "url": "https://github.com/sanity-io/image-url/pull/113",
+          "title": "chore(deps): update dependency @changesets/changelog-github to v1"
+        },
+        {
+          "url": "https://github.com/luxtelos/litellm-ollama-stack/pull/2",
+          "title": "Add architecture diagram, call-site flow and a quick start"
+        },
+        {
+          "url": "https://github.com/c-ehrlich/micropolis/pull/59",
+          "title": "Upgrade Classicy from 0.6.31 to 3.4.0"
+        },
+        {
+          "url": "https://github.com/JasonYangCIS/builder-nextjs-app-router-gen-2/pull/33",
+          "title": "fix: pin isomorphic-dompurify to 2.26.0 (ESM-only jsdom deps crash on Vercel)"
+        },
+        {
+          "url": "https://github.com/DataDog/dd-trace-js/pull/11134",
+          "title": "test(plugins): pin compatible Azure HTTP dependencies"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"minimatch\" \"is not a function\"",
+      "limit": 22,
+      "results": [
+        {
+          "url": "https://github.com/TypeStrong/typedoc/pull/3151",
+          "title": "chore: upgrade minimatch to v11"
+        },
+        {
+          "url": "https://github.com/taskforcesh/bullmq/pull/5177",
+          "title": "fix(deps): resolve minimatch vulnerability"
+        },
+        {
+          "url": "https://github.com/googleapis/release-please/pull/2957",
+          "title": "build(deps): keep mocha on the minimatch and brace-expansion it supports"
+        },
+        {
+          "url": "https://github.com/remix-run/react-router/pull/15722",
+          "title": "fix(fs-routes): support minimatch 11 without makeRe"
+        },
+        {
+          "url": "https://github.com/gwanfonseka/gwan-design-system/pull/136",
+          "title": "report: minimatch GHSA-g3hv-75wg-m249 has no safe pin"
+        },
+        {
+          "url": "https://github.com/gabrielchv/portfolio/pull/2",
+          "title": "chore(deps): Next 16.4.6, React 19.3.1 and toolchain refresh"
+        },
+        {
+          "url": "https://github.com/jsx-eslint/eslint-plugin-react/pull/4080",
+          "title": "[Fix] `no-danger`, `forbid-component-props`, `jsx-props-no-spreading`: handle nested member and namespaced element names"
+        },
+        {
+          "url": "https://github.com/sbaerlocher/vue.aareguru/pull/621",
+          "title": "chore(deps): Update all non-major dependencies"
+        },
+        {
+          "url": "https://github.com/HelpUSA/nexosai-frontend/pull/23",
+          "title": "audit(G3C): B1 minimatch remediation probe + B2/B3/B4 preflight"
+        },
+        {
+          "url": "https://github.com/DEFRA/fws-app/pull/131",
+          "title": "feature/NI-205-upgrade-to-neostandard"
+        },
+        {
+          "url": "https://github.com/rxova/journey/pull/181",
+          "title": "chore(deps): pin minimatch and fast-uri to the advisories' patched floors"
+        },
+        {
+          "url": "https://github.com/openwisp/netjsongraph.js/pull/619",
+          "title": "[deps] Bump jest from 30.4.2 to 30.5.2"
+        },
+        {
+          "url": "https://github.com/SimonAdrell/Dicy/pull/158",
+          "title": "Fix npm security advisories, remove unused packages, apply safe updates"
+        },
+        {
+          "url": "https://github.com/terraware/terraware-web/pull/7082",
+          "title": "Update dependency brace-expansion to v5"
+        },
+        {
+          "url": "https://github.com/RageAgainstThePixel/unity-xcode-builder/pull/39",
+          "title": "unity-xcode-builder@v2.0.0"
+        },
+        {
+          "url": "https://github.com/RageAgainstThePixel/unity-test-summary/pull/18",
+          "title": "unity-test-summary@v2.0.0"
+        },
+        {
+          "url": "https://github.com/opencrvs/opencrvs-core/pull/14477",
+          "title": "feat: prescreen Renovate security PRs with Claude"
+        },
+        {
+          "url": "https://github.com/opencrvs/opencrvs-core/pull/14307",
+          "title": "chore(deps): update dependency nx>minimatch to v11 [security]"
+        },
+        {
+          "url": "https://github.com/thinknimble/tn-spa-bootstrapper/pull/666",
+          "title": "fix(security): update minimatch 9.x and 10.x to 11.0.8 to close 2 medium CVEs"
+        },
+        {
+          "url": "https://github.com/livekit/agents-js/pull/2925",
+          "title": "chore(deps): update dependency minimatch@>=9.0.0 <9.0.7 to v11 [security]"
+        },
+        {
+          "url": "https://github.com/nextcloud/issuetemplate/pull/715",
+          "title": "build(deps): Bump minimatch and @nextcloud/eslint-config"
+        },
+        {
+          "url": "https://github.com/azyu/gbfr-djeetamod/pull/1",
+          "title": "chore: move supported Node.js baseline to 26"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"brace-expansion\" \"is not a function\"",
+      "limit": 22,
+      "results": [
+        {
+          "url": "https://github.com/terraware/terraware-web/pull/7082",
+          "title": "Update dependency brace-expansion to v5"
+        },
+        {
+          "url": "https://github.com/googleapis/release-please/pull/2957",
+          "title": "build(deps): keep mocha on the minimatch and brace-expansion it supports"
+        },
+        {
+          "url": "https://github.com/gabrielchv/portfolio/pull/2",
+          "title": "chore(deps): Next 16.4.6, React 19.3.1 and toolchain refresh"
+        },
+        {
+          "url": "https://github.com/SimonAdrell/Dicy/pull/158",
+          "title": "Fix npm security advisories, remove unused packages, apply safe updates"
+        },
+        {
+          "url": "https://github.com/thinknimble/tn-spa-bootstrapper/pull/666",
+          "title": "fix(security): update minimatch 9.x and 10.x to 11.0.8 to close 2 medium CVEs"
+        },
+        {
+          "url": "https://github.com/ethena-labs/ethena_sats_adapters/pull/181",
+          "title": "fix(deps): override browserslist / toml and raise stale axios, brace-expansion, js-yaml pins"
+        },
+        {
+          "url": "https://github.com/danprime/btscale/pull/62",
+          "title": "Bump the npm_and_yarn group across 1 directory with 5 updates"
+        },
+        {
+          "url": "https://github.com/finspot/eslint-config-pretto/pull/8",
+          "title": "fix(deps): bump vulnerable dependencies"
+        },
+        {
+          "url": "https://github.com/Sh0ckWaveZero/nktc-app/pull/80",
+          "title": "feat: add academic year management, calendar, and attendance summaries"
+        },
+        {
+          "url": "https://github.com/professorkilo/matano/pull/3",
+          "title": "build(deps): bump the npm_and_yarn group across 3 directories with 9 updates"
+        },
+        {
+          "url": "https://github.com/ElazAzel/academic/pull/114",
+          "title": "Починить CI на main: зависимости, Actions, a11y, гонка CSRF при входе"
+        },
+        {
+          "url": "https://github.com/ansible/ansible-backstage-plugins/pull/757",
+          "title": "chore(deps): update dependency brace-expansion to v5.0.12 [security] (main)"
+        },
+        {
+          "url": "https://github.com/rokucommunity/logger/pull/44",
+          "title": "chore: Replace nyc with c8 for coverage"
+        },
+        {
+          "url": "https://github.com/kter/aws-cert-leaders/pull/2",
+          "title": "Bump the npm_and_yarn group across 2 directories with 14 updates"
+        },
+        {
+          "url": "https://github.com/Domimueller85/metamask-sdk/pull/3",
+          "title": "chore(deps): bump the npm_and_yarn group across 13 directories with 5 updates"
+        },
+        {
+          "url": "https://github.com/goSprinto/stethoscope-app/pull/81",
+          "title": "chore(deps): upgrade electron-builder 24 → 26, clearing both criticals"
+        },
+        {
+          "url": "https://github.com/bsteele4real-cloud/Web-Dev-For-Beginners/pull/1",
+          "title": "chore(deps): bump the npm_and_yarn group across 5 directories with 14 updates"
+        },
+        {
+          "url": "https://github.com/ericbfriday/amplify-next-template-throwaway/pull/2",
+          "title": "Bump the npm_and_yarn group across 1 directory with 16 updates"
+        },
+        {
+          "url": "https://github.com/ericbfriday/amplify-next-template-throwaway/pull/1",
+          "title": "Bump the npm_and_yarn group across 1 directory with 16 updates"
+        },
+        {
+          "url": "https://github.com/FlolabsInnovationsGroup/robocollective.ai/pull/13",
+          "title": "Bump the npm-security-updates group across 2 directories with 9 updates"
+        },
+        {
+          "url": "https://github.com/tabrezahmed51/RapidRAW/pull/1",
+          "title": "Bump the npm_and_yarn group across 1 directory with 4 updates"
+        },
+        {
+          "url": "https://github.com/jgeofil/huefeed-grok/pull/1",
+          "title": "Bump the npm_and_yarn group across 1 directory with 3 updates"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"transitive\" \"EOVERRIDE\"",
+      "limit": 22,
+      "results": [
+        {
+          "url": "https://github.com/tonk-solutions/tonk-landing/pull/30",
+          "title": "fix(deps): refresh vulnerable transitive dependencies (#28)"
+        },
+        {
+          "url": "https://github.com/hedera-dev/agentic-hedgefund/pull/7",
+          "title": "chore: update dependencies and Node.js for security fixes"
+        },
+        {
+          "url": "https://github.com/CleanExpo/CARSI/pull/1185",
+          "title": "fix(GP-720, GP-738): let Dependabot bump react; speed up and right-size the TSX syntax guard"
+        },
+        {
+          "url": "https://github.com/appwrite/templates-for-sites/pull/85",
+          "title": "fix(deps): update all non-major dependencies"
+        },
+        {
+          "url": "https://github.com/0xPabloLI/inside-china-ai/pull/1158",
+          "title": "fix(deps): update minor and patch updates"
+        },
+        {
+          "url": "https://github.com/RocketChat/Rocket.Chat/pull/43582",
+          "title": "docs: note that packages published with a Yarn patch dependency cannot be installed with npm"
+        },
+        {
+          "url": "https://github.com/sderickson/saflib/pull/447",
+          "title": "Update Vite and Vitest"
+        },
+        {
+          "url": "https://github.com/immerle/immerle/pull/374",
+          "title": "fix(deps): Update all non-major dependencies"
+        },
+        {
+          "url": "https://github.com/robertncl/nextjs/pull/37",
+          "title": "chore(deps): update 2 dependencies"
+        },
+        {
+          "url": "https://github.com/Phazzie/WhatItDo/pull/12",
+          "title": "Clear production dependency advisories and scope the audit gate"
+        },
+        {
+          "url": "https://github.com/wave-av/api-spec/pull/106",
+          "title": "fix-deps-js-yaml-432"
+        },
+        {
+          "url": "https://github.com/SecPal/secpal.app/pull/450",
+          "title": "Keep the yaml override aligned with its direct dependency"
+        },
+        {
+          "url": "https://github.com/oven-sh/bun/pull/46431",
+          "title": "install: document that a version selector does not match a range that links a workspace package"
+        },
+        {
+          "url": "https://github.com/RbBtSn0w/wechat-markdown/pull/84",
+          "title": "chore(deps): reference direct ip-address spec in override"
+        },
+        {
+          "url": "https://github.com/modelcontextprotocol/servers/pull/5529",
+          "title": "fix(scripts): scope a hoisted npm copy by the ranges it satisfies"
+        },
+        {
+          "url": "https://github.com/aprov-hgesm/Controles-de-Empenhos---Aprov/pull/420",
+          "title": "fix(security): EMPROVEX Security Patch R1 — dependency and CI hardening"
+        },
+        {
+          "url": "https://github.com/sky2194/devsecops-skill/pull/10",
+          "title": "Restructure SBOM skills and fix Gradle/DepAnalyzer bugs"
+        },
+        {
+          "url": "https://github.com/NYGsatoshi/Coglatas/pull/1718",
+          "title": "fix(deps): unblock Renovate npm artifact updates from Main"
+        },
+        {
+          "url": "https://github.com/mcollovati/quarkus-hilla/pull/2403",
+          "title": "fix(codestart): reference direct dependencies in npm overrides"
+        },
+        {
+          "url": "https://github.com/mangeshraut712/VoteDine/pull/41",
+          "title": "fix(deps): remove backend EOVERRIDE and bump frontend follow-redirects to 1.16.2"
+        },
+        {
+          "url": "https://github.com/mposition/Tomverse/pull/3952",
+          "title": "fix(deps): write the pdfjs-dist override as a $-reference"
+        },
+        {
+          "url": "https://github.com/heavymoons/ampless/pull/381",
+          "title": "fix(deps): bump next to ^16.4.6 (critical RCE) and manage next on update-ampless"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"security\" \"glob\" \"minimatch is not a function\"",
+      "limit": 22,
+      "results": [
+        {
+          "url": "https://github.com/Devsaround/Technical-Test/pull/8",
+          "title": "fix(security): upgrade Next.js to 15.5.28 (RCE criticals), clear transitive highs, scope overrides"
+        },
+        {
+          "url": "https://github.com/opencrvs/opencrvs-core/pull/14307",
+          "title": "chore(deps): update dependency nx>minimatch to v11 [security]"
+        },
+        {
+          "url": "https://github.com/remix-run/react-router/pull/15722",
+          "title": "fix(fs-routes): support minimatch 11 without makeRe"
+        },
+        {
+          "url": "https://github.com/SimonAdrell/Dicy/pull/158",
+          "title": "Fix npm security advisories, remove unused packages, apply safe updates"
+        },
+        {
+          "url": "https://github.com/elieauvray/docs-fork-261103/pull/3",
+          "title": "Fix CVEs from the dependency scan (joserfc, minimatch, glob)"
+        },
+        {
+          "url": "https://github.com/dennislee928/-next-mdx-DEMO/pull/36",
+          "title": "fix(security): upgrade 18 vulnerable dependencies"
+        },
+        {
+          "url": "https://github.com/graphty-org/graphty-monorepo/pull/7733",
+          "title": "revert: the minimatch 11 security floor (#7705), it breaks nx release version"
+        },
+        {
+          "url": "https://github.com/thinknimble/tn-spa-bootstrapper/pull/666",
+          "title": "fix(security): update minimatch 9.x and 10.x to 11.0.8 to close 2 medium CVEs"
+        },
+        {
+          "url": "https://github.com/glpi-project/glpi/pull/26265",
+          "title": "Upgrade dependencies to get latest security fixes"
+        },
+        {
+          "url": "https://github.com/livekit/agents-js/pull/2925",
+          "title": "chore(deps): update dependency minimatch@>=9.0.0 <9.0.7 to v11 [security]"
+        },
+        {
+          "url": "https://github.com/zagers/NameThatYankee/pull/180",
+          "title": "fix(deps): resolve Dependabot alerts #209 (body-parser) and #210 (glob)"
+        },
+        {
+          "url": "https://github.com/jlapenna/agent-lcars/pull/3255",
+          "title": "fix(deps): override vulnerable minimatch and glob ranges"
+        },
+        {
+          "url": "https://github.com/Mi3-14159/GitGazer/pull/1943",
+          "title": "fix: drop minimatch override that breaks nx project globs"
+        },
+        {
+          "url": "https://github.com/brantgurga/simply-fizzed/pull/272",
+          "title": "Update dependencies and security overrides"
+        },
+        {
+          "url": "https://github.com/Zheckan/prep/pull/25",
+          "title": "security: bump minimatch to 11.0.1 (GHSA-g3hv-75wg-m249)"
+        },
+        {
+          "url": "https://github.com/Sensinum/strapi-plugin-open-mercato/pull/7",
+          "title": "fix(deps): consolidate Dependabot security fixes"
+        },
+        {
+          "url": "https://github.com/terraware/terraware-web/pull/7082",
+          "title": "Update dependency brace-expansion to v5"
+        },
+        {
+          "url": "https://github.com/Bonajo/pitest-report-action/pull/34",
+          "title": "build(deps): update dependencies to fix security alerts"
+        },
+        {
+          "url": "https://github.com/arnavsri993/kestrel-agent/pull/824",
+          "title": "Patch released runtime, schema, website, and tooling security fixes"
+        },
+        {
+          "url": "https://github.com/getsentry/spotlight/pull/1382",
+          "title": "fix(deps): Force patched glob and minimatch majors for build tools"
+        },
+        {
+          "url": "https://github.com/ForestAdmin/agent-nodejs/pull/2078",
+          "title": "fix(security): patch 30 Dependabot alerts"
+        },
+        {
+          "url": "https://github.com/HiromiShikata/npm-cli-github-issue-tower-defence-management/pull/3666",
+          "title": "fix(deps): resolve findings from the daily security scan"
+        }
+      ]
+    }
+  ]
+}

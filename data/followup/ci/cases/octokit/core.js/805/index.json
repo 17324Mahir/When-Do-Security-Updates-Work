@@ -1,0 +1,921 @@
+{
+  "baseline": {
+    "revision": "758e6faaac0cd800221010797cd3594f9e0f83df",
+    "tree": "b4b17ac2389ed350d8f5b65cf2b839fc111374d4",
+    "run_heads": {
+      "758e6faaac0cd800221010797cd3594f9e0f83df": "exact",
+      "83439d3955add02256c1fa425020f2bcb19e950a": "pr_head_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 37224572881,
+        "head_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+        "name": "Release",
+        "event": "push",
+        "workflow_id": 70926,
+        "path": ".github/workflows/release.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/37224572881"
+      },
+      {
+        "id": 37224572859,
+        "head_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+        "name": "Test",
+        "event": "push",
+        "workflow_id": 21355,
+        "path": ".github/workflows/test.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/37224572859"
+      },
+      {
+        "id": 37224572955,
+        "head_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+        "name": "CodeQL",
+        "event": "push",
+        "workflow_id": 1460338,
+        "path": ".github/workflows/codeql.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/37224572955"
+      },
+      {
+        "id": 36774950634,
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "name": "Add PRs and issues to Octokit org project",
+        "event": "pull_request_target",
+        "workflow_id": 42427174,
+        "path": ".github/workflows/add_to_octokit_project.yml",
+        "head_branch": "dependabot/npm_and_yarn/undici-7.29.1",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/36774950634"
+      },
+      {
+        "id": 36774950695,
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "name": "Issue/PR response",
+        "event": "pull_request_target",
+        "workflow_id": 64478059,
+        "path": ".github/workflows/immediate-response.yml",
+        "head_branch": "dependabot/npm_and_yarn/undici-7.29.1",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/36774950695"
+      },
+      {
+        "id": 36774951595,
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "name": "Test",
+        "event": "pull_request",
+        "workflow_id": 21355,
+        "path": ".github/workflows/test.yml",
+        "head_branch": "dependabot/npm_and_yarn/undici-7.29.1",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/36774951595"
+      },
+      {
+        "id": 36774951620,
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "name": "CodeQL",
+        "event": "pull_request",
+        "workflow_id": 1460338,
+        "path": ".github/workflows/codeql.yml",
+        "head_branch": "dependabot/npm_and_yarn/undici-7.29.1",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/36774951620"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 111501462020,
+        "name": "release",
+        "head_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+        "workflow": "Release",
+        "workflow_id": 70926,
+        "workflow_path": ".github/workflows/release.yml",
+        "run_id": 37224572881,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224572881/job/111501462020",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Run actions/setup-node@v7",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm run build",
+            "success"
+          ],
+          [
+            "Run npx semantic-release",
+            "success"
+          ],
+          [
+            "Post Run actions/setup-node@v7",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111501461886,
+        "name": "test_matrix (20)",
+        "head_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 37224572859,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224572859/job/111501461886",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 20",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 20",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111501462085,
+        "name": "test_matrix (24)",
+        "head_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 37224572859,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224572859/job/111501462085",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 24",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 24",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111501462101,
+        "name": "test_matrix (22)",
+        "head_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 37224572859,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224572859/job/111501462101",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 22",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 22",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111501516037,
+        "name": "test",
+        "head_sha": "758e6faaac0cd800221010797cd3594f9e0f83df",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 37224572859,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224572859/job/111501516037",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run exit 1",
+            "skipped"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm run lint",
+            "success"
+          ],
+          [
+            "Run npm run test:typescript",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110090404018,
+        "name": "Add issue to project",
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "workflow": "Add PRs and issues to Octokit org project",
+        "workflow_id": 42427174,
+        "workflow_path": ".github/workflows/add_to_octokit_project.yml",
+        "run_id": 36774950634,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/36774950634/job/110090404018",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/create-github-app-token@v3",
+            "success"
+          ],
+          [
+            "Run actions/add-to-project@v1.0.2",
+            "success"
+          ],
+          [
+            "Post Run actions/create-github-app-token@v3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110090406500,
+        "name": "respond-to-issue",
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "workflow": "Issue/PR response",
+        "workflow_id": 64478059,
+        "workflow_path": ".github/workflows/immediate-response.yml",
+        "run_id": 36774950695,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/octokit/core.js/actions/runs/36774950695/job/110090406500",
+        "steps": []
+      },
+      {
+        "id": 110090405521,
+        "name": "test_matrix (24)",
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 36774951595,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/36774951595/job/110090405521",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 24",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 24",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110090405793,
+        "name": "test_matrix (22)",
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 36774951595,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/36774951595/job/110090405793",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 22",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 22",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110090405815,
+        "name": "test_matrix (20)",
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 36774951595,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/36774951595/job/110090405815",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 20",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 20",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 110090520554,
+        "name": "test",
+        "head_sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 36774951595,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/36774951595/job/110090520554",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run exit 1",
+            "skipped"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm run lint",
+            "success"
+          ],
+          [
+            "Run npm run test:typescript",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/octokit/core.js/runs/110090695307"
+      },
+      {
+        "sha": "83439d3955add02256c1fa425020f2bcb19e950a",
+        "provider": "wip",
+        "name": "WIP",
+        "url": "https://github.com/marketplace/wip"
+      }
+    ]
+  },
+  "candidate": {
+    "revision": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+    "tree": "bfcfe69e28e61ac1af850a655279c8085d81057a",
+    "run_heads": {
+      "1777517b2e3d7f241cc9a6aba26d526dcea53925": "exact"
+    },
+    "runs": [
+      {
+        "id": 37224644372,
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "name": "CodeQL",
+        "event": "pull_request",
+        "workflow_id": 1460338,
+        "path": ".github/workflows/codeql.yml",
+        "head_branch": "dependabot/npm_and_yarn/brace-expansion-2.1.7",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/37224644372"
+      },
+      {
+        "id": 37224643417,
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "name": "Issue/PR response",
+        "event": "pull_request_target",
+        "workflow_id": 64478059,
+        "path": ".github/workflows/immediate-response.yml",
+        "head_branch": "dependabot/npm_and_yarn/brace-expansion-2.1.7",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/37224643417"
+      },
+      {
+        "id": 37224643390,
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "name": "Add PRs and issues to Octokit org project",
+        "event": "pull_request_target",
+        "workflow_id": 42427174,
+        "path": ".github/workflows/add_to_octokit_project.yml",
+        "head_branch": "dependabot/npm_and_yarn/brace-expansion-2.1.7",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/37224643390"
+      },
+      {
+        "id": 37224644248,
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "name": "Test",
+        "event": "pull_request",
+        "workflow_id": 21355,
+        "path": ".github/workflows/test.yml",
+        "head_branch": "dependabot/npm_and_yarn/brace-expansion-2.1.7",
+        "conclusion": "success",
+        "html_url": "https://github.com/octokit/core.js/actions/runs/37224644248"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 111501676594,
+        "name": "respond-to-issue",
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "workflow": "Issue/PR response",
+        "workflow_id": 64478059,
+        "workflow_path": ".github/workflows/immediate-response.yml",
+        "run_id": 37224643417,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224643417/job/111501676594",
+        "steps": []
+      },
+      {
+        "id": 111501675603,
+        "name": "Add issue to project",
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "workflow": "Add PRs and issues to Octokit org project",
+        "workflow_id": 42427174,
+        "workflow_path": ".github/workflows/add_to_octokit_project.yml",
+        "run_id": 37224643390,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224643390/job/111501675603",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/create-github-app-token@v3",
+            "success"
+          ],
+          [
+            "Run actions/add-to-project@v1.0.2",
+            "success"
+          ],
+          [
+            "Post Run actions/create-github-app-token@v3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111501676799,
+        "name": "test_matrix (24)",
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 37224644248,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224644248/job/111501676799",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 24",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 24",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111501676953,
+        "name": "test_matrix (22)",
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 37224644248,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224644248/job/111501676953",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 22",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 22",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111501676961,
+        "name": "test_matrix (20)",
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 37224644248,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224644248/job/111501676961",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Use Node.js 20",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm test --ignore-scripts",
+            "success"
+          ],
+          [
+            "Post Use Node.js 20",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111501735953,
+        "name": "test",
+        "head_sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "workflow": "Test",
+        "workflow_id": 21355,
+        "workflow_path": ".github/workflows/test.yml",
+        "run_id": 37224644248,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/octokit/core.js/actions/runs/37224644248/job/111501735953",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run exit 1",
+            "skipped"
+          ],
+          [
+            "Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm run lint",
+            "success"
+          ],
+          [
+            "Run npm run test:typescript",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@v5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/octokit/core.js/runs/111501843230"
+      },
+      {
+        "sha": "1777517b2e3d7f241cc9a6aba26d526dcea53925",
+        "provider": "wip",
+        "name": "WIP",
+        "url": "https://github.com/marketplace/wip"
+      }
+    ]
+  }
+}

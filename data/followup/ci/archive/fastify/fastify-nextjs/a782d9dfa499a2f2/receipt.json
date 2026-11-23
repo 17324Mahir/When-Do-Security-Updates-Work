@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/fastify/fastify-nextjs/actions/runs/37436642319/jobs?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:49:28.252064Z",
+  "http_status": 200,
+  "sha256": "54b8941a6e70e5bff726bb2597752716d1f1c76b6ce3efec0601ad0b1a93ed56",
+  "bytes": 46158
+}

@@ -1,0 +1,5 @@
+v22.23.4
+10.9.9
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/brace-expansion failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: /work/.npm/_logs/2026-11-22T17_25_55_172Z-debug-0.log

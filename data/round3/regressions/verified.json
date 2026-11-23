@@ -1,0 +1,95 @@
+[
+  {
+    "repo": "tjarksaul/gliederungskarte",
+    "versions": {
+      "base": {
+        "html-webpack-plugin": [
+          "3.2.0"
+        ],
+        "serialize-javascript": [
+          "4.0.0"
+        ],
+        "webpack": [
+          "4.42.0"
+        ]
+      },
+      "head": {
+        "html-webpack-plugin": [
+          "3.2.0"
+        ],
+        "serialize-javascript": [],
+        "webpack": [
+          "5.113.0"
+        ]
+      }
+    },
+    "reachable_target_paths": {
+      "base": [
+        {
+          "slot": "node_modules/serialize-javascript",
+          "version": "4.0.0",
+          "path": [
+            "bezirkskarte@1.0.0",
+            "webpack@4.42.0",
+            "terser-webpack-plugin@1.4.5",
+            "serialize-javascript@4.0.0"
+          ]
+        }
+      ],
+      "head": []
+    },
+    "observed": "Cannot find module 'webpack/lib/LoaderTargetPlugin'",
+    "failed_steps": [
+      "Run npm test"
+    ]
+  },
+  {
+    "repo": "MohammadYounes/rtlcss",
+    "versions": {
+      "base": {
+        "serialize-javascript": [
+          "6.0.2"
+        ],
+        "mocha": [
+          "11.0.1"
+        ]
+      },
+      "head": {
+        "serialize-javascript": [
+          "7.1.4"
+        ],
+        "mocha": [
+          "12.0.3"
+        ]
+      }
+    },
+    "reachable_target_paths": {
+      "base": [
+        {
+          "slot": "node_modules/serialize-javascript",
+          "version": "6.0.2",
+          "path": [
+            "rtlcss@4.3.0",
+            "mocha@11.0.1",
+            "serialize-javascript@6.0.2"
+          ]
+        }
+      ],
+      "head": [
+        {
+          "slot": "node_modules/serialize-javascript",
+          "version": "7.1.4",
+          "path": [
+            "rtlcss@4.3.0",
+            "mocha@12.0.3",
+            "serialize-javascript@7.1.4"
+          ]
+        }
+      ]
+    },
+    "observed": "SyntaxError: Unexpected token 'with'",
+    "failed_steps": [
+      "Test"
+    ]
+  }
+]

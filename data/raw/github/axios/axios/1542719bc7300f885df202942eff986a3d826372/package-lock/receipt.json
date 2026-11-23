@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/axios/axios/1542719bc7300f885df202942eff986a3d826372/package-lock.json",
+  "collected_at": "2026-11-22T15:45:51.528226Z",
+  "http_status": 200,
+  "sha256": "829b4417fd0f1c068f51604f2831c0e4593da03e475ca6b23d500a4ad755f4a3",
+  "size_bytes": 1628918,
+  "server_date": "Sun, 22 Nov 2026 15:45:51 GMT",
+  "etag": "\"6f1191be532b9fb03c3b7c8ef21a806a9c3e1acc80a0ef9420f554118a613618\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

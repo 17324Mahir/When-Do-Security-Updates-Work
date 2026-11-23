@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/RocketChat/Rocket.Chat/tree/9d6cf479510b53da3d8bb22e5edd3608cd1d4921/.github/workflows",
+  "collected_at": "2026-11-22T16:02:37.136958Z",
+  "http_status": 200,
+  "sha256": "629ed3e0107f8fba5a43a3e844dc931e1b1dd4e9dc1cb6821dbcdcb807aa8090",
+  "size_bytes": 1576,
+  "server_date": "Sun, 22 Nov 2026 16:02:37 GMT",
+  "etag": "W/\"629ed3e0107f8fba5a43a3e844dc931e\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

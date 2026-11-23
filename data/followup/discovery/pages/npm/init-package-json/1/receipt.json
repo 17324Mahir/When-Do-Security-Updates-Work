@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/init-package-json",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "6bfe57469e030d2f85ea2676297268ab35879ffb1515fd78ecfbfee7ea93e4dc",
+  "retrieved_at": "2026-11-22T18:42:19.712730Z"
+}

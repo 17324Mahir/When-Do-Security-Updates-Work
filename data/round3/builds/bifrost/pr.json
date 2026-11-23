@@ -1,0 +1,17 @@
+{
+  "source_url": "https://api.github.com/repos/paragmraw/bifrost/pulls/26",
+  "sha256": "34f34402b541aab0670f8615c33c5e20ce0677805cc78aa9ce86f28a7bfb0a9c",
+  "data": {
+    "html_url": "https://github.com/paragmraw/bifrost/pull/26",
+    "title": "Update dependencies: root Railway SDK + tar override repair, web next 16.4.6 / react 19.3.1 / eslint 10 / types-node 26",
+    "state": "closed",
+    "merged": true,
+    "base": "fd73436316831ea2e14f5e5852151099a127957b",
+    "head": "8f3229a065d5c94d4a38e2361db07906779ca8c4",
+    "merge_commit_sha": "0f303862d8447f22e65ca31de59dc5402590595a",
+    "advisory_ids": [
+      "GHSA-23hp-3jrh-7fpw",
+      "GHSA-r292-9mhp-454m"
+    ]
+  }
+}

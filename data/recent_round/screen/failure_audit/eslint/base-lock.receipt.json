@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/eslint/eslint/contents/package-lock.json?ref=19211b32713d2b0d0fdb0b8c894d4e776597bf51",
+  "github_cli_exit": 1,
+  "received_sha256": "e45906ce02e79f16fb87a838d86bb4e497e37a9591f97608fa013bbcd8b9cbc2",
+  "http_status": "404",
+  "archived_sha256": "c67e8fd138bbd5c653becb86c8a7db67613da321a5d3f5b4cc06d2180f681300"
+}

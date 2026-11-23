@@ -1,0 +1,128 @@
+From ea21f1a25e28e558327898498d06c770deb49cf0 Mon Sep 17 00:00:00 2001
+From: "copilot-swe-agent[bot]" <198982749+Copilot@users.noreply.github.com>
+Date: Sat, 7 Feb 2026 20:08:14 +0000
+Subject: [PATCH] fix: resolve TypeScript and webpack CI failures
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+This commit fixes two CI failures that occurred after running npm audit fix:
+
+1. TypeScript compilation error:
+   - Added @types/glob@^9.0.0 to package.json overrides
+   - This resolves the incompatibility between @types/glob@8.1.0 (from
+     karma-sauce-launcher) and minimatch@9.0.5
+   - TypeScript now compiles without errors
+
+2. Webpack test failure:
+   - Added explicit chunkFormat: 'array-push' to webpack.config.js
+   - This resolves the webpack error about no default chunk format being
+     available for the browserslist target
+
+3. Minor lint fix:
+   - Removed unused eslint-disable directive from mocha.mjs
+
+All tests now pass:
+- npm run tsc ✅
+- npm run lint ✅
+- npm run test-smoke ✅
+- npm run test-browser:webpack-compat ✅
+- Still 27 vulnerabilities (no regression) ✅
+
+Environment: Node 22.22.0, npm 10.9.4
+
+Co-authored-by: mark-wiemer <7833360+mark-wiemer@users.noreply.github.com>
+---
+ mocha.mjs                                     |  1 -
+ package-lock.json                             | 23 +++++++------------
+ package.json                                  |  1 +
+ .../fixtures/webpack/webpack.config.js        |  3 ++-
+ 4 files changed, 11 insertions(+), 17 deletions(-)
+
+diff --git a/mocha.mjs b/mocha.mjs
+index 4f11fca3a0..39692b1f28 100644
+--- a/mocha.mjs
++++ b/mocha.mjs
+@@ -1,5 +1,4 @@
+ // this built file is not committed to the repo
+-/* eslint-disable-next-line n/no-missing-import */
+ import "./mocha.js";
+ 
+ const { mocha, Mocha } = globalThis;
+diff --git a/package-lock.json b/package-lock.json
+index 94c38c9bcb..fa22d0090e 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -2173,14 +2173,14 @@
+       "license": "MIT"
+     },
+     "node_modules/@types/glob": {
+-      "version": "8.1.0",
+-      "resolved": "https://registry.npmjs.org/@types/glob/-/glob-8.1.0.tgz",
+-      "integrity": "sha512-IO+MJPVhoqz+28h1qLAcBEH2+xHMK6MTyHJc7MTnnYb6wsoLR29POVGJ7LycmVXIqyy/4/2ShP5sUwTXuOwb/w==",
++      "version": "9.0.0",
++      "resolved": "https://registry.npmjs.org/@types/glob/-/glob-9.0.0.tgz",
++      "integrity": "sha512-00UxlRaIUvYm4R4W9WYkN8/J+kV8fmOQ7okeH6YFtGWFMt3odD45tpG5yA5wnL7HE6lLgjaTW5n14ju2hl2NNA==",
++      "deprecated": "This is a stub types definition. glob provides its own type definitions, so you do not need this installed.",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "@types/minimatch": "^5.1.2",
+-        "@types/node": "*"
++        "glob": "*"
+       }
+     },
+     "node_modules/@types/http-cache-semantics": {
+@@ -2217,13 +2217,6 @@
+         "@types/unist": "*"
+       }
+     },
+-    "node_modules/@types/minimatch": {
+-      "version": "5.1.2",
+-      "resolved": "https://registry.npmjs.org/@types/minimatch/-/minimatch-5.1.2.tgz",
+-      "integrity": "sha512-K0VQKziLUWkVKiRVrx4a40iPaxTUefQmjtkQofBkYRcoaaL/8rhwDWww9qWbrgicNOgnpIsMxyNIUM4+n6dUIA==",
+-      "dev": true,
+-      "license": "MIT"
+-    },
+     "node_modules/@types/ms": {
+       "version": "2.1.0",
+       "resolved": "https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz",
+@@ -8932,9 +8925,9 @@
+       }
+     },
+     "node_modules/knip": {
+-      "version": "5.83.0",
+-      "resolved": "https://registry.npmjs.org/knip/-/knip-5.83.0.tgz",
+-      "integrity": "sha512-FfmaHMntpZB13B1oJQMSs1hTOZxd0TOn+FYB3oWEI02XlxTW3RH4H7d8z5Us3g0ziHCYyl7z0B1xi8ENP3QEKA==",
++      "version": "5.83.1",
++      "resolved": "https://registry.npmjs.org/knip/-/knip-5.83.1.tgz",
++      "integrity": "sha512-av3ZG/Nui6S/BNL8Tmj12yGxYfTnwWnslouW97m40him7o8MwiMjZBY9TPvlEWUci45aVId0/HbgTwSKIDGpMw==",
+       "dev": true,
+       "funding": [
+         {
+diff --git a/package.json b/package.json
+index 1c3e701289..e0c2aedea7 100644
+--- a/package.json
++++ b/package.json
+@@ -187,6 +187,7 @@
+   "overrides": {
+     "@types/eslint": "^9.6.1",
+     "@types/estree": "^1.0.7",
++    "@types/glob": "^9.0.0",
+     "webdriverio": "^7.33.0"
+   }
+ }
+diff --git a/test/browser-specific/fixtures/webpack/webpack.config.js b/test/browser-specific/fixtures/webpack/webpack.config.js
+index 2ea596fd8b..d9cc52f60f 100644
+--- a/test/browser-specific/fixtures/webpack/webpack.config.js
++++ b/test/browser-specific/fixtures/webpack/webpack.config.js
+@@ -12,7 +12,8 @@ module.exports = {
+   entry: require.resolve('./webpack.fixture.mjs'),
+   target: 'browserslist:last 2 Chrome versions',
+   output: {
+-    path: outputPath
++    path: outputPath,
++    chunkFormat: 'array-push'
+   },
+   plugins: [
+     new FailOnErrorsPlugin({

@@ -1,0 +1,19 @@
+{
+  "case_id": "highlight-221b049",
+  "scope": "primary",
+  "repo_id": "highlightjs/highlight.js",
+  "pr_number": "",
+  "base_sha": "e2e11f72cb7229211cda7da1284b96835be35d95",
+  "head_sha": "221b049e0b9bdec67cbc59a8e13aaaa3505bdf0",
+  "ghsa_id": "GHSA-72xf-g2v4-qvf3",
+  "package_name": "tough-cookie",
+  "test_profile": "mocha",
+  "selection_reason": "Dependency maintenance update crossing the advisory boundary. Security intent unconfirmed.",
+  "attempted": "0",
+  "reproduced": "UNKNOWN",
+  "success_label": "UNKNOWN",
+  "vulnerability_removed": "UNKNOWN",
+  "assertions_preserved": "UNKNOWN",
+  "evidence_path": "experiments/results/lockfile-replays/highlight-221b049/20261122T160556588313Z",
+  "notes": "Replay incomplete: ValueError: A complete commit SHA is required"
+}

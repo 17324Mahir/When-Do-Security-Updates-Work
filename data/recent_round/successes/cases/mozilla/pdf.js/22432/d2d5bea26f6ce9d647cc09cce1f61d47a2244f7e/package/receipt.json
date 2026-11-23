@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/mozilla/pdf.js/d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e/package.json",
+  "collected_at": "2026-11-22T17:17:47.217063Z",
+  "http_status": 200,
+  "sha256": "8ecfff47c38b74ee4c9a1b529cd680c1673f90ed2ca7254136318d2964f9cf21",
+  "size_bytes": 1965,
+  "server_date": "Sun, 22 Nov 2026 17:17:47 GMT",
+  "etag": "\"fd0363525b07b2695bad484514e41597b4f62189b7b01063164556119375dd1a\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

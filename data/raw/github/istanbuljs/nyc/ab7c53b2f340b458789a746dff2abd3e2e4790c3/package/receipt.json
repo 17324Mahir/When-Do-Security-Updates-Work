@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/istanbuljs/nyc/ab7c53b2f340b458789a746dff2abd3e2e4790c3/package.json",
+  "collected_at": "2026-11-22T16:02:51.937005Z",
+  "http_status": 200,
+  "sha256": "b136664a93b866ad25a13871ff3b07d64bb25f7634100ea6de8dd163a24a436c",
+  "size_bytes": 2729,
+  "server_date": "Sun, 22 Nov 2026 16:02:51 GMT",
+  "etag": "\"cb3acd9ff022e9c2aa2e3e34f3c7ef256a6d0d4c5569de063d52cb015d1d25fc\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

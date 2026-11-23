@@ -1,0 +1,39 @@
+tree 920689e9aa649601bf1a2e31e1c00191deea64c3
+parent 3cad5c435aa2333c39baa55a8bceb2b6bf1e2721
+author dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1727219022 +0200
+committer GitHub <noreply@github.com> 1727219022 +0200
+gpgsig -----BEGIN PGP SIGNATURE-----
+ 
+ wsFcBAABCAAQBQJm80VOCRC1aQ7uu5UhlAAAAfwQABlwBHMtpOguzFSzhtjSXN8d
+ PbmAn9t92lYvFT4Rw94J3UtCoeAB1LBA2M5RkAhxL8qaZ5WKPlcHeo4c1Tm/q02g
+ p9T9pWqcAHB17VvFcKjOzJhYHr+llKTLPjIL5LQfoSgORc3A+dvqdzFOv4nsBqem
+ 06ATV5OYZkVUurwcjWq5jv3/CyCHDEJ/VYlPpNrRk05efkI+LYQ5f2ZTfpftfovc
+ M3gedj73tM+w94+BO60nW7mKy9Ic67RSsvZaWZ4Pwg/Yh2kp4Z1te/kZgQLGGDsH
+ jJeO9uxC12Ulj+mBtNU1XxFkMDhBA4DKh8xzYeMAJZ1Pq/c5JXC+BndbHA8R3i6c
+ KVgmbmaGTdLHP8rc1xM9semK7DmFn0+qWmnRP3XYly9gpDpG7Nkw3fNO55KmzILZ
+ iPHN3DOwopIqT36LPhq3MdbYKvEYAhLWb4NVgdsLw54YITBcsUyob5jKzMeIH7Wf
+ PAGIVpoUj5AcOKazK5bWzFQE/WidgbRbfx+lhgYdSExjyo2wnTRKPRGUW84vC6ak
+ gFYoOu6fu6QkPrsJgVsHYwMyFWnYRHxfwwyxTiJ9z87Sqc/C/aJP/K5/URi5zSlV
+ KQrxyyIBISjD8oC6LDJFt+59QvgJ5T7NMGSNCE4kvfkLGHqbbrfbpJoXo4wYMmvQ
+ HMCTrM0VZ3tlEGd0UITv
+ =W5Vs
+ -----END PGP SIGNATURE-----
+ 
+
+Build: Bump rollup from 4.19.0 to 4.22.4
+
+Bumps [rollup](https://github.com/rollup/rollup) from 4.19.0 to 4.22.4.
+- [Release notes](https://github.com/rollup/rollup/releases)
+- [Changelog](https://github.com/rollup/rollup/blob/master/CHANGELOG.md)
+- [Commits](https://github.com/rollup/rollup/compare/v4.19.0...v4.22.4)
+
+Closes gh-5558
+
+---
+updated-dependencies:
+- dependency-name: rollup
+  dependency-type: direct:development
+...
+
+Signed-off-by: dependabot[bot] <support@github.com>
+Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>

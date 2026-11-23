@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mochajs/mocha/tree/645469e1920e2e86458ff068e74eef2e2915083e/.github/workflows",
+  "collected_at": "2026-11-22T16:02:49.863986Z",
+  "http_status": 200,
+  "sha256": "30018339a12f0f7d8e9d48a4d8545271c9da596d9eceebffbd75aa4f0fa2ba9c",
+  "size_bytes": 976,
+  "server_date": "Sun, 22 Nov 2026 16:02:49 GMT",
+  "etag": "W/\"30018339a12f0f7d8e9d48a4d8545271\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

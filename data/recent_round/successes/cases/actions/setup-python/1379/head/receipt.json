@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/setup-python/commit/01346022aaa72b3d74313e9483952ac51962ba00.json",
+  "collected_at": "2026-11-22T17:17:45.574155Z",
+  "http_status": 200,
+  "sha256": "5b595c65b951d4193a9f5e6e3fc0edc6b5b62febba684cadadfcea590ac749c5",
+  "size_bytes": 3488,
+  "server_date": "Sun, 22 Nov 2026 17:17:45 GMT",
+  "etag": "W/\"5b595c65b951d4193a9f5e6e3fc0edc6\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

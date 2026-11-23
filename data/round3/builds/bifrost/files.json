@@ -1,0 +1,10 @@
+{
+  "source_url": "https://api.github.com/repos/paragmraw/bifrost/pulls/26/files?per_page=100",
+  "sha256": "8c9d70157ac6c0300dd1740110cde39501e71d56bd820fd2f115f6b593881932",
+  "data": [
+    "package-lock.json",
+    "package.json",
+    "web/package-lock.json",
+    "web/package.json"
+  ]
+}

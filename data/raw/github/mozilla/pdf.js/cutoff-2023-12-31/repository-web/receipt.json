@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mozilla/pdf.js",
+  "collected_at": "2026-11-22T16:02:38.528476Z",
+  "http_status": 200,
+  "sha256": "ad76de43f842bf7e763ce81b32dd4751c982e0ff0616a4bd8cf09e365c07ab0f",
+  "size_bytes": 45463,
+  "server_date": "Sun, 22 Nov 2026 16:02:38 GMT",
+  "etag": "W/\"ad76de43f842bf7e763ce81b32dd4751\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/videojs/video.js/af0fca3623d231e0bccd40d8f10e4306f071d332/package.json",
+  "collected_at": "2026-11-22T16:02:40.023020Z",
+  "http_status": 200,
+  "sha256": "a9ae9fb3cdec390a8f629152e76cfde9030aae584d8cc25f0cf07fce054dde10",
+  "size_bytes": 7570,
+  "server_date": "Sun, 22 Nov 2026 16:02:40 GMT",
+  "etag": "\"d093292ee0609aaa0309e5816760ecd001fc142e563137ad133f3b025ddc4000\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

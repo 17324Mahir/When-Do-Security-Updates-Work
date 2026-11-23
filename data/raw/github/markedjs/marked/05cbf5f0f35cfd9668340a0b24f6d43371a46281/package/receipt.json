@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/markedjs/marked/05cbf5f0f35cfd9668340a0b24f6d43371a46281/package.json",
+  "collected_at": "2026-11-22T16:02:43.110819Z",
+  "http_status": 200,
+  "sha256": "db57ad69c015703836707244eb401d232a2f27b728fc67190ad8c10e836804e7",
+  "size_bytes": 3556,
+  "server_date": "Sun, 22 Nov 2026 16:02:43 GMT",
+  "etag": "\"c2d2e5bc316cf551f63b41c0b51429e4f5e13a1164fb4a621f06735a347e7d71\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

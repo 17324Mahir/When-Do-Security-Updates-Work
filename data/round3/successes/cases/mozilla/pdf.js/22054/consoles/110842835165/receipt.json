@@ -1,0 +1,25 @@
+{
+  "url": "https://api.github.com/repos/mozilla/pdf.js/actions/jobs/110842835165/logs",
+  "collected_at": "2026-11-22T18:04:46.778124+00:00",
+  "job": 110842835165,
+  "full_sha256": "a53a36c98828763720667dbc52f1182fe701c44ff667f0930a6e345eb76029b2",
+  "full_bytes": 89642,
+  "line_numbers": [
+    225,
+    237,
+    283,
+    292,
+    344,
+    365,
+    372,
+    375,
+    378,
+    381,
+    383,
+    393,
+    398,
+    635
+  ],
+  "excerpt_sha256": "fe1f9a4e1a5bd177136b762d9d2e552bbc07214cd4f7c98d2eeeb2791e09b303",
+  "excerpt_bytes": 1000
+}

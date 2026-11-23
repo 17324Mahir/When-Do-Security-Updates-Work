@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "octokit/types.ts",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "a92534eb63bfd985e6c9d589e65b54156b1e0974e8f977b866a4e33b4878c815",
+  "retrieved_at": "2026-11-22T18:42:47.033030Z"
+}

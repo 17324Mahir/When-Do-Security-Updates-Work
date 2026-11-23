@@ -1,0 +1,32 @@
+{
+  "arm": "baseline",
+  "id": 102182428481,
+  "name": "Test - Linux - 22.x",
+  "conclusion": "success",
+  "url": "https://github.com/npm/cli/actions/runs/34262127759/job/102182428481",
+  "http": 200,
+  "checkout": [
+    "b4a0888e6cb7ac011dffb96960fee3193208d757"
+  ],
+  "tree_match": false,
+  "counts": [
+    "added 855 packages, and changed 9 packages in 11s"
+  ],
+  "commands": [
+    "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+    "##[group]Run node scripts/git-dirty.js",
+    "##[group]Run node scripts/resetdeps.js",
+    "##[group]Run echo \"::add-matcher::.github/matchers/tap.json\"",
+    "##[group]Run npm test --ignore-scripts --workspace @npmcli/arborist",
+    "> @npmcli/arborist@10.0.2 test",
+    "> tap"
+  ],
+  "extra": [
+    "##[group]Run npm test --ignore-scripts --workspace @npmcli/arborist",
+    "npm test --ignore-scripts --workspace @npmcli/arborist",
+    "TAP version 13",
+    "    # Subtest: provenance round-trips through the lockfile (npm ci style)",
+    "    ok 8 - provenance round-trips through the lockfile (npm ci style) # time=112.976ms",
+    "        ok 2 - lockfile is in sync with package.json, so npm ci would succeed"
+  ]
+}

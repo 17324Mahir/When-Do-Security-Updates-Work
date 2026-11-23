@@ -1,0 +1,6 @@
+scope,paths,prs,repositories,successes,failures,unknown
+all_reviewed_paths,15,13,12,7,4,4
+upstream_ci,14,12,11,7,3,4
+upstream_ci_in_new_panel,12,11,10,6,2,4
+upstream_ci_outside_panel,2,1,1,1,1,0
+contributor_fork_ci,1,1,1,0,1,0

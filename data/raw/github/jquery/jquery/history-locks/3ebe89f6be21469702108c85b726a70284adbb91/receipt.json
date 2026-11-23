@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/jquery/jquery/3ebe89f6be21469702108c85b726a70284adbb91/package-lock.json",
+  "collected_at": "2026-11-22T15:49:57.553530Z",
+  "http_status": 200,
+  "sha256": "1bc9eeff3e108085c273a7bf47f7126d98f80af074e80e03cd9a3508d07b5bda",
+  "size_bytes": 387277,
+  "server_date": "Sun, 22 Nov 2026 15:49:57 GMT",
+  "etag": "\"2d80a76231863a55ae3270854ebcaba201271f177e7320daff0439c817cf2a8e\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

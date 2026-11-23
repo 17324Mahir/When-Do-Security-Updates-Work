@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "aws-actions/aws-cloudformation-github-deploy",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "d688df193f8abd6ebe5634b1477673f8e99bd68198b0b7323970cfab012130de",
+  "retrieved_at": "2026-11-22T18:41:23.031565Z"
+}

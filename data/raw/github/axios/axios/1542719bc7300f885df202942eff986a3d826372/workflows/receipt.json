@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/axios/axios/contents/.github/workflows?ref=1542719bc7300f885df202942eff986a3d826372",
+  "collected_at": "2026-11-22T15:45:51.972504Z",
+  "http_status": 200,
+  "sha256": "39bfb72e7b66b489072e9267e32683caf00692cf96ad322ffd657fc4f383d135",
+  "size_bytes": 6915,
+  "server_date": "Sun, 22 Nov 2026 15:45:51 GMT",
+  "etag": "\"97857993034d18841e9d80946c3cbe810448f1f7\"",
+  "rate_limit_remaining": "12",
+  "rate_limit_reset": "1795363208",
+  "retry_after": null
+}

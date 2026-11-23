@@ -1,0 +1,208 @@
+{
+  "date": "2026-11-22",
+  "provider": "GitHub search_prs",
+  "scope": "Three discovery queries that led to audited cases. Relevance-ranked public PR search outside the cohort; not a census of investigative queries or eligible PRs.",
+  "queries": [
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"npm ci\" \"lock file\" \"minimatch\" \"security\" in:body",
+      "topn": 18,
+      "reviewed": "TurboDocx/n8n-nodes-turbodocx#46",
+      "hits": [
+        {
+          "url": "https://github.com/ahmaddroobi99/ai-perception-lab/pull/3",
+          "title": "Nightly maintenance: 2026-10-19 / 2026-11-08"
+        },
+        {
+          "url": "https://github.com/ahmaddroobi99/meridian/pull/3",
+          "title": "Nightly maintenance: 2026-10-19 / 2026-11-08"
+        },
+        {
+          "url": "https://github.com/ahmaddroobi99/lattice/pull/3",
+          "title": "Nightly maintenance: 2026-10-19 / 2026-11-08"
+        },
+        {
+          "url": "https://github.com/ahmaddroobi99/axis-vision-pan-tilt/pull/3",
+          "title": "Nightly maintenance: 2026-10-19 / 2026-11-08"
+        },
+        {
+          "url": "https://github.com/openclaw/crabpot/pull/727",
+          "title": "fix(deps): patch mutable fixture qs overrides to 6.16.1"
+        },
+        {
+          "url": "https://github.com/TurboDocx/n8n-nodes-turbodocx/pull/46",
+          "title": "chore(deps): clear all 23 Dependabot alerts (Oct patch sweep)"
+        },
+        {
+          "url": "https://github.com/dimagi/commcare-connect/pull/1734",
+          "title": "chore: upgrade vulnerable npm and Python dependencies"
+        },
+        {
+          "url": "https://github.com/openbq-org/OpenBB/pull/7838",
+          "title": "fix(deps): resolve Dependabot security alerts"
+        },
+        {
+          "url": "https://github.com/Arete0920/Crown-CSMS/pull/665",
+          "title": "chore(deps-dev): bump @playwright/test from 1.64.1 to 1.65.0 in /frontend/dashboards in the frontend-testing-minor-patch group"
+        },
+        {
+          "url": "https://github.com/Arete0920/Crown-CSMS/pull/664",
+          "title": "chore(deps-dev): bump the frontend-tooling-minor-patch group in /frontend/dashboards with 2 updates"
+        },
+        {
+          "url": "https://github.com/titanfit102-bit/My-phone/pull/33",
+          "title": "fix(A05): isolate verified Expo SDK57 lockfile only (no experimental workflows)"
+        },
+        {
+          "url": "https://github.com/Kyonax/org2html/pull/24",
+          "title": "chore(package): Roll up the open Dependabot security bumps"
+        },
+        {
+          "url": "https://github.com/conz20/Brightdesk-suite/pull/43",
+          "title": "Fix Focus Mode and restore product repository generation"
+        },
+        {
+          "url": "https://github.com/clear-er/PrayerRope/pull/4",
+          "title": "Patch vulnerable dependencies and enforce supported Node releases"
+        },
+        {
+          "url": "https://github.com/sathwikpareedula/hey-canvas/pull/19",
+          "title": "security: remove vulnerable Happy DOM test runtime"
+        },
+        {
+          "url": "https://github.com/titanfit102-bit/My-phone/pull/32",
+          "title": "fix(A05): Expo SDK57 verified lockfile removes Zod3; node-forge 1.4.3 (Draft)"
+        },
+        {
+          "url": "https://github.com/paycashless/qpi.js/pull/8",
+          "title": "fix(deps): upgrade vulnerable js-yaml, browserslist, brace-expansion, minimatch and zod"
+        },
+        {
+          "url": "https://github.com/meroxis/qasa-erp/pull/54",
+          "title": "Build tools: patched minimatch"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"npm ci\" \"from lock file\" \"security bump\" \"fix\" in:body",
+      "topn": 12,
+      "reviewed": "nathanblatter/flightdeck#16",
+      "hits": [
+        {
+          "url": "https://github.com/danileau/prettypleaseprint/pull/132",
+          "title": "Declare @swc/helpers so npm 10 and npm 12 write the same lockfile"
+        },
+        {
+          "url": "https://github.com/ahmaddroobi99/ai-perception-lab/pull/3",
+          "title": "Nightly maintenance: 2026-10-19 / 2026-11-08"
+        },
+        {
+          "url": "https://github.com/ahmaddroobi99/meridian/pull/3",
+          "title": "Nightly maintenance: 2026-10-19 / 2026-11-08"
+        },
+        {
+          "url": "https://github.com/ahmaddroobi99/lattice/pull/3",
+          "title": "Nightly maintenance: 2026-10-19 / 2026-11-08"
+        },
+        {
+          "url": "https://github.com/Kyonax/flatchat/pull/3",
+          "title": "build(repo): Bump electron to 44.9.1 and fast-uri to 3.1.9 and 4.2.3"
+        },
+        {
+          "url": "https://github.com/ahmaddroobi99/axis-vision-pan-tilt/pull/3",
+          "title": "Nightly maintenance: 2026-10-19 / 2026-11-08"
+        },
+        {
+          "url": "https://github.com/dwest1507/baby-names-app/pull/91",
+          "title": "chore(deps): consolidate Dependabot updates and fix CodeQL alert #21"
+        },
+        {
+          "url": "https://github.com/nathanblatter/flightdeck/pull/16",
+          "title": "deps(web): npm audit fix (non-breaking security bumps)"
+        },
+        {
+          "url": "https://github.com/sidlabs-platform/supabase/pull/1",
+          "title": "Bump next to 13.5.9 in examples/todo-list/nextjs-todo-list (CVE-2025-29927)"
+        },
+        {
+          "url": "https://github.com/szl-holdings/lyte-lattice/pull/94",
+          "title": "build(deps): adopt npm group bump with minimatch override carried to typescript-estree 8.72.2 (supersedes #93)"
+        },
+        {
+          "url": "https://github.com/isaced/appstore-connect-sdk/pull/51",
+          "title": "fix(deps): resync lock file for npm ci and force patched js-yaml"
+        },
+        {
+          "url": "https://github.com/ccxt/ccxt/pull/30693",
+          "title": "chore(deps): bump sharp from 0.35.0 to 0.35.4 in docs/playground"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"security update\" \"Missing:\" \"from lock file\" \"Dependabot\" in:body",
+      "topn": 15,
+      "reviewed": "Kyonax/org2html#24 (links to #21)",
+      "hits": [
+        {
+          "url": "https://github.com/danileau/prettypleaseprint/pull/132",
+          "title": "Declare @swc/helpers so npm 10 and npm 12 write the same lockfile"
+        },
+        {
+          "url": "https://github.com/mozilla-ai/mcpd-sdk-javascript/pull/80",
+          "title": "fix(deps): close all open dependency advisories"
+        },
+        {
+          "url": "https://github.com/Kyonax/org2html/pull/24",
+          "title": "chore(package): Roll up the open Dependabot security bumps"
+        },
+        {
+          "url": "https://github.com/aristanetworks/avd/pull/7762",
+          "title": "CI(requirements): Update Python tooling dependencies"
+        },
+        {
+          "url": "https://github.com/mctlhq/mctl-coolify-mcp/pull/59",
+          "title": "chore(evals): bump qs from 6.16.0 to 6.17.1"
+        },
+        {
+          "url": "https://github.com/relaticle/ink/pull/69",
+          "title": "chore(deps): update docs dependencies and regenerate the lockfile"
+        },
+        {
+          "url": "https://github.com/justinhelmer/justin-software/pull/7",
+          "title": "Fix justin-software builds production from floating dependency ranges with no lockfile and no dependency vulnerability alerting"
+        },
+        {
+          "url": "https://github.com/regengine/RegEngine/pull/3847",
+          "title": "fix(deps): unblock Dependabot pip runs"
+        },
+        {
+          "url": "https://github.com/aws-samples/sample-multi-agent-orchestration-chat-on-agentcore/pull/162",
+          "title": "chore(deps): bundle dependabot updates (#108, #141, #148, #155)"
+        },
+        {
+          "url": "https://github.com/espnet/espnet/pull/6961",
+          "title": "Bump undici to 7.30.1 in doc/vuepress"
+        },
+        {
+          "url": "https://github.com/m46d45/neo-cyclone/pull/14",
+          "title": "ci: group Dependabot minor/patch updates and ignore majors"
+        },
+        {
+          "url": "https://github.com/NishikawaButterfly/electrical-asset-validator/pull/45",
+          "title": "Pin and audit what the backend images install"
+        },
+        {
+          "url": "https://github.com/courtneyr-dev/outpost/pull/196",
+          "title": "👌 IMPROVE: run CI on Node 24 so npm matches Dependabot's lockfiles"
+        },
+        {
+          "url": "https://github.com/NishikawaButterfly/electrical-asset-validator/pull/46",
+          "title": "Pin and audit what the backend images install"
+        },
+        {
+          "url": "https://github.com/victortodoran/hr/pull/231",
+          "title": "Keep the vite alias in one place"
+        }
+      ]
+    }
+  ]
+}

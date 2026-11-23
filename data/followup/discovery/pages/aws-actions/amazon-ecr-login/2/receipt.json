@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "aws-actions/amazon-ecr-login",
+  "after": "Y3Vyc29yOnYyOpK0MjAyNi0xMC0yOFQwMDo0Mzo1N1rPAAAAASybFjo=",
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "43396f5b50e8694845dfea99388cc11a239edfaaeaaa658756fe77cc79321be1",
+  "retrieved_at": "2026-11-22T18:41:23.049864Z"
+}

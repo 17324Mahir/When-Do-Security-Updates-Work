@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/typicode/json-server/commits/main?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:36.674242Z",
+  "http_status": 200,
+  "sha256": "9a9011d7a9ef022fb883783254a46fd0d037a41077ab16050076bc0a48673c6c",
+  "size_bytes": 50012,
+  "server_date": "Sun, 22 Nov 2026 16:02:36 GMT",
+  "etag": "W/\"9a9011d7a9ef022fb883783254a46fd0\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

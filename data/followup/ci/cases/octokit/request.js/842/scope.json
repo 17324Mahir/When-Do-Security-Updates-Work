@@ -1,0 +1,35 @@
+{
+  "changed_files": [
+    "package-lock.json"
+  ],
+  "manifests": {
+    "baseline": {
+      "package.json": {
+        "oid": "f24a6344320794f81f768c93cb825a16e32bcb2f",
+        "name": "@octokit/request",
+        "scripts": {
+          "build": "node scripts/build.mjs && tsc -p tsconfig.json",
+          "lint": "prettier --check '{src,test}/**/*' README.md package.json",
+          "lint:fix": "prettier --write '{src,test}/**/*' README.md package.json vite.config.js",
+          "pretest": "npm run -s lint",
+          "test": "vitest run --coverage",
+          "test:watch": "vitest --coverage"
+        }
+      }
+    },
+    "candidate": {
+      "package.json": {
+        "oid": "f24a6344320794f81f768c93cb825a16e32bcb2f",
+        "name": "@octokit/request",
+        "scripts": {
+          "build": "node scripts/build.mjs && tsc -p tsconfig.json",
+          "lint": "prettier --check '{src,test}/**/*' README.md package.json",
+          "lint:fix": "prettier --write '{src,test}/**/*' README.md package.json vite.config.js",
+          "pretest": "npm run -s lint",
+          "test": "vitest run --coverage",
+          "test:watch": "vitest --coverage"
+        }
+      }
+    }
+  }
+}

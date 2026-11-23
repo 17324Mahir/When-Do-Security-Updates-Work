@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/add-to-project/9f7fb3217f8872b0a02a43d56ed20b2dafaa3177/.github/workflows/test.yml",
+  "collected_at": "2026-11-22T18:02:57.500157Z",
+  "http_status": 200,
+  "sha256": "a5bb8b9272a5341204ed08d7c786d59b33aa512683e81b7b8800f17822294b22",
+  "size_bytes": 452,
+  "server_date": "Sun, 22 Nov 2026 18:02:57 GMT",
+  "etag": "\"28c7bc0644d86e537cc019ab0407dc080af4ce5a4b65f1529cb13cb5f7fcfaa9\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

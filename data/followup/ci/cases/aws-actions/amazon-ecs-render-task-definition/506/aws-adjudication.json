@@ -1,0 +1,73 @@
+{
+  "rank": 18,
+  "repo": "aws-actions/amazon-ecs-render-task-definition",
+  "pr": "506",
+  "decision": "SUCCESS",
+  "reason": "Both verified trees passed npm ci, ncc distribution compilation and the unchanged 32-test suite; named advisory cleared.",
+  "details": {
+    "arms": [
+      {
+        "job": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/36523029257/job/111776867750",
+        "result": "success",
+        "tree": "d3f2f4c567b40ec2718135c14ed7d1035303323a",
+        "source_revision": "96e1958b8c56fedefdddacce299bdb714de41271",
+        "checkout": [
+          "020a9cb9c78058a38f0505f03485da96aee5e91a"
+        ],
+        "subsequent_checkout": {
+          "job": 111776867750,
+          "branch_pr": 504,
+          "checkout_time": "2026-10-05T13:06:25.7229346Z",
+          "branch_tip_at_checkout": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+          "expected_tree": "d3f2f4c567b40ec2718135c14ed7d1035303323a",
+          "ancestry": [
+            {
+              "commit": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+              "date": "2026-09-29T04:45:13Z",
+              "tree": "d3f2f4c567b40ec2718135c14ed7d1035303323a"
+            }
+          ],
+          "timeline": "data/followup/lineage/aws-actions/amazon-ecs-render-task-definition/504"
+        },
+        "full_log_sha256": "3ca4fe6f6beed0734f2b5e99a7e735f25c32e425eb62bdb2b6bc1c166b3cd759",
+        "tests_passed": 32,
+        "build": "ncc distribution"
+      },
+      {
+        "job": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660352/job/111778251588",
+        "result": "success",
+        "tree": "22b8bf883d19d591cc90efb764b071966bff5f7c",
+        "source_revision": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "checkout": [
+          "ff63e9951f551b3faa85b2835e9c6d1a35415bec"
+        ],
+        "subsequent_checkout": {
+          "job": 111778251588,
+          "branch_pr": 506,
+          "checkout_time": "2026-10-05T13:09:40.1997590Z",
+          "branch_tip_at_checkout": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+          "expected_tree": "22b8bf883d19d591cc90efb764b071966bff5f7c",
+          "ancestry": [
+            {
+              "commit": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+              "date": "2026-10-05T13:09:27Z",
+              "tree": "22b8bf883d19d591cc90efb764b071966bff5f7c"
+            }
+          ],
+          "timeline": "data/followup/lineage/aws-actions/amazon-ecs-render-task-definition/506"
+        },
+        "full_log_sha256": "0493b7749c65472dd2a1d928b57e4f62203c1c6c9863c6cd4629d727936af7d1",
+        "tests_passed": 32,
+        "build": "ncc distribution"
+      }
+    ],
+    "files": [
+      "package-lock.json"
+    ],
+    "package_scripts": {
+      "lint": "eslint **.js",
+      "package": "ncc build index.js -o dist",
+      "test": "eslint **.js && jest --coverage"
+    }
+  }
+}

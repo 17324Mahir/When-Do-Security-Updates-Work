@@ -1,0 +1,31 @@
+repo_id,stage,domain
+actions/checkout,starter,CI tooling
+actions/setup-node,starter,CI tooling
+eslint/eslint,starter,Code analysis
+jquery/jquery,starter,Browser library
+axios/axios,starter,HTTP client
+actions/cache,expansion,CI tooling
+actions/setup-python,expansion,CI tooling
+node-red/node-red,expansion,Workflow application
+louislam/uptime-kuma,expansion,Monitoring application
+homebridge/homebridge-config-ui-x,expansion,Home automation administration
+hakimel/reveal.js,expansion,Presentation framework
+RocketChat/Rocket.Chat,expansion,Messaging application
+ether/etherpad,expansion,Collaborative editing
+typicode/json-server,expansion,API prototyping
+processing/p5.js,expansion,Graphics library
+Leaflet/Leaflet,expansion,Mapping library
+mozilla/pdf.js,expansion,Document rendering
+videojs/video.js,expansion,Video library
+bpmn-io/bpmn-js,expansion,Process diagrams
+highlightjs/highlight.js,expansion,Syntax highlighting
+markedjs/marked,expansion,Markdown processing
+swagger-api/swagger-ui,expansion,API documentation
+semantic-release/semantic-release,expansion,Release automation
+gruntjs/grunt,expansion,Build tooling
+11ty/eleventy,expansion,Static site generation
+mochajs/mocha,expansion,Test framework
+jasmine/jasmine,expansion,Test framework
+istanbuljs/nyc,expansion,Coverage tooling
+nodemailer/nodemailer,expansion,Mail library
+Automattic/mongoose,expansion,Database library

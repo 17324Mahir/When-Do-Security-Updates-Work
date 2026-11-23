@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/highlightjs/highlight.js/a667cdef0dba0c637e523c006d7f6b2950a88d58/package.json",
+  "collected_at": "2026-11-22T16:07:56.177553Z",
+  "http_status": 200,
+  "sha256": "6ae7d65c46a1d2232c203085ec071b0bd84fa360e5867f964932fe1fb3d97b86",
+  "size_bytes": 2995,
+  "server_date": "Sun, 22 Nov 2026 16:07:56 GMT",
+  "etag": "\"7ee47963c70090dd65e0d864f8474451da8e0f4a20dd9109d03f974b612f9204\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

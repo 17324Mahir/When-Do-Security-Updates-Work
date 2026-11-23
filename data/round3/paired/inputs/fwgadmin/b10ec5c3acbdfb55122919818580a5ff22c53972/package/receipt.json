@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/fwgadmin/mnemo/b10ec5c3acbdfb55122919818580a5ff22c53972/package.json",
+  "collected_at": "2026-11-22T18:06:01.373757Z",
+  "http_status": 200,
+  "sha256": "d848c3cf85ca19a67c473eeadd43853b1e941cf69615ba970c348f1fd395de21",
+  "size_bytes": 6390,
+  "server_date": "Sun, 22 Nov 2026 18:06:01 GMT",
+  "etag": "\"76a039502cef00cca364bfa42733ce2bd4a067c0b946b928e059b63e43703464\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

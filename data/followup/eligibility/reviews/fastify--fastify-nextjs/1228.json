@@ -1,0 +1,53 @@
+{
+  "repo": "fastify/fastify-nextjs",
+  "pr": 1228,
+  "created_at": "2026-10-06T01:33:37Z",
+  "title": "chore: Bump undici from 7.29.1 to 8.11.2",
+  "base_sha": "9f5d77ce943ab8c4885bab12a5fe97258e9f079a",
+  "candidate_sha": "3ec502d38cf4ee1517940517d6e97372dd0c731b",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "undici"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37399620060,
+      "name": "npm_and_yarn in /. - Update #1611816622",
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37399620060/job/112063649649",
+      "definition": {
+        "created": [
+          "updater | 2026/10/06 01:33:31 INFO <job_1611816622> Submitting undici pull request for creation",
+          "updater | 2026/10/06 01:36:12 INFO <job_1611816622> Submitting next pull request for creation",
+          "| created | undici ( from 7.29.1 to 8.11.2 ) |",
+          "| created | next ( from 13.4.3 to 16.3.6 )   |"
+        ],
+        "dependencies": null,
+        "full_sha256": "73a926ebea08d0400a605e1b8ea4d35a83e7743e42bb652c894440523f98a1b8",
+        "job": 112063649649,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "fastify/fastify-nextjs"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

@@ -1,0 +1,18 @@
+{
+  "arm": "baseline",
+  "id": 112110089445,
+  "name": "Package dist files",
+  "conclusion": "success",
+  "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37414527409/job/112110089445",
+  "http": 200,
+  "checkout": [
+    "0abf1f82f0412ad4b6e7afed9156d7b8ce79f830"
+  ],
+  "tree_match": true,
+  "counts": [],
+  "commands": [
+    "##[group]Run ./",
+    "##[group]Run aws sts get-caller-identity"
+  ],
+  "extra": []
+}

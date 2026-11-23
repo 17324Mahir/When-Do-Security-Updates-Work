@@ -1,0 +1,25 @@
+{
+  "rank": 1,
+  "repo": "aws-actions/aws-devicefarm-browser-testing",
+  "pr": "54",
+  "decision": "UNKNOWN",
+  "reason": "Only CodeQL was reported. No project install, bundle or tests were retained on either revision.",
+  "details": {
+    "external_baseline": [
+      {
+        "sha": "f0f3d49956d96482658ab4df2b80d1662a353d0c",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/aws-devicefarm-browser-testing/runs/110267010719"
+      }
+    ],
+    "external_candidate": [
+      {
+        "sha": "f03e865b99600f3edcc6b37cc467a2391748fbf7",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/aws-devicefarm-browser-testing/runs/110267887732"
+      }
+    ]
+  }
+}

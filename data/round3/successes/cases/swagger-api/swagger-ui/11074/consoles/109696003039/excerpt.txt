@@ -1,0 +1,2 @@
+2026-09-30T01:20:35.1721572Z updater | 2026/09/30 01:20:35 INFO <job_1599044736> Starting security update job for swagger-api/swagger-ui
+2026-09-30T01:20:50.1310366Z | created | brace-expansion ( from 5.0.9 to 5.0.12 ), brace-expansion ( from 1.1.18 to 1.1.21 ), brace-expansion ( from 2.1.4 to ... |

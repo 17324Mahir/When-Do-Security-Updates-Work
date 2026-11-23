@@ -1,0 +1,17 @@
+{
+  "source": "GitHub connector fetch_workflow_job_logs; complete decoded text received, original lines selected without editing",
+  "url": "https://api.github.com/repos/actions/setup-java/actions/jobs/109267426286/logs",
+  "http_status": 200,
+  "collected_at": "2026-11-22T17:25:59.278122+00:00",
+  "size_bytes": 334,
+  "sha256": "a49cf329027eb218c92e540d605b238a157aee7d18a9862b22c17630b5bc3637",
+  "job_id": 109267426286,
+  "full_decoded_utf8_sha256": "f5331f26975de5a68ee93d407edd3a2459da1ce625d220c5a853b22907cc56bf",
+  "full_decoded_utf8_bytes": 53292,
+  "full_line_count": 297,
+  "excerpt_line_numbers": [
+    197,
+    237,
+    290
+  ]
+}

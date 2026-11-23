@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=repo%3Aaxios%2Faxios+is%3Apr+is%3Aunmerged+is%3Aclosed+closed%3A2024-01-01..2024-12-31&per_page=100&page=1&sort=created&order=asc",
+  "collected_at": "2026-11-22T16:06:43.441650Z",
+  "http_status": 200,
+  "sha256": "8026169ac91bd8225c0397d5b02650bde7984c3256133781c8271715d82af031",
+  "size_bytes": 661907,
+  "server_date": "Sun, 22 Nov 2026 16:06:40 GMT",
+  "etag": null,
+  "rate_limit_remaining": "7",
+  "rate_limit_reset": "1795363628",
+  "retry_after": null
+}

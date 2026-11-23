@@ -1,0 +1,1593 @@
+{
+  "baseline": {
+    "revision": "14754b97ddcd7a1da7d5f7cdb7170d90c58a1105",
+    "tree": "a90337d9faf08439213657d31879040433dee56d",
+    "run_heads": {
+      "14754b97ddcd7a1da7d5f7cdb7170d90c58a1105": "exact",
+      "1fa7f6cbc310aa093778147dce2d767544a9c31d": "pr_head_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 37412551951,
+        "head_sha": "14754b97ddcd7a1da7d5f7cdb7170d90c58a1105",
+        "name": "Update dist files on main branch",
+        "event": "push",
+        "workflow_id": 126415214,
+        "path": ".github/workflows/package-dist.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412551951"
+      },
+      {
+        "id": 37412552007,
+        "head_sha": "14754b97ddcd7a1da7d5f7cdb7170d90c58a1105",
+        "name": "Release Please",
+        "event": "push",
+        "workflow_id": 140568856,
+        "path": ".github/workflows/release-please.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412552007"
+      },
+      {
+        "id": 37410655682,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": ".github/workflows/automerge-approved-prs.yml",
+        "event": "pull_request_review",
+        "workflow_id": 126414591,
+        "path": ".github/workflows/automerge-approved-prs.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410655682"
+      },
+      {
+        "id": 37410573718,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": "Run unit tests",
+        "event": "pull_request",
+        "workflow_id": 67144332,
+        "path": ".github/workflows/tests-unit.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573718"
+      },
+      {
+        "id": 37410571946,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571946"
+      },
+      {
+        "id": 37410573131,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573131"
+      },
+      {
+        "id": 37410573045,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573045"
+      },
+      {
+        "id": 37410571563,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": "Run pre-release integ tests",
+        "event": "pull_request_target",
+        "workflow_id": 185188771,
+        "path": ".github/workflows/tests-integ-release.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571563"
+      },
+      {
+        "id": 37410571474,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571474"
+      },
+      {
+        "id": 37410571622,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571622"
+      },
+      {
+        "id": 37410571580,
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "name": "Dependabot auto-approve",
+        "event": "pull_request_target",
+        "workflow_id": 126219488,
+        "path": ".github/workflows/dependabot-autoapprove.yml",
+        "head_branch": "dependabot/npm_and_yarn/main/biomejs/biome-2.5.15",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571580"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 112103995905,
+        "name": "Package dist files",
+        "head_sha": "14754b97ddcd7a1da7d5f7cdb7170d90c58a1105",
+        "workflow": "Update dist files on main branch",
+        "workflow_id": 126415214,
+        "workflow_path": ".github/workflows/package-dist.yml",
+        "run_id": 37412551951,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412551951/job/112103995905",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Package",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Commit",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112103996197,
+        "name": "release-please",
+        "head_sha": "14754b97ddcd7a1da7d5f7cdb7170d90c58a1105",
+        "workflow": "Release Please",
+        "workflow_id": 140568856,
+        "workflow_path": ".github/workflows/release-please.yml",
+        "run_id": 37412552007,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412552007/job/112103996197",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout Repository",
+            "success"
+          ],
+          [
+            "Configure AWS Credentials",
+            "success"
+          ],
+          [
+            "Get git credentials",
+            "success"
+          ],
+          [
+            "Run release-please",
+            "success"
+          ],
+          [
+            "Checkout Again",
+            "success"
+          ],
+          [
+            "Tag Major Version",
+            "skipped"
+          ],
+          [
+            "Update README version references",
+            "skipped"
+          ],
+          [
+            "Post Checkout Again",
+            "success"
+          ],
+          [
+            "Post Get git credentials",
+            "success"
+          ],
+          [
+            "Post Configure AWS Credentials",
+            "success"
+          ],
+          [
+            "Post Checkout Repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112098117726,
+        "name": "Automerge approved PRs",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": ".github/workflows/automerge-approved-prs.yml",
+        "workflow_id": 126414591,
+        "workflow_path": ".github/workflows/automerge-approved-prs.yml",
+        "run_id": 37410655682,
+        "event": "pull_request_review",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410655682/job/112098117726",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Enable PR automerge",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097857409,
+        "name": "Ensure code standards",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37410573718,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573718/job/112097857409",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repostiory",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Lint code",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repostiory",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097857560,
+        "name": "Run unit tests (windows-latest)",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37410573718,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573718/job/112097857560",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097857577,
+        "name": "Run unit tests (ubuntu-latest)",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37410573718,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573718/job/112097857577",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097857603,
+        "name": "Run unit tests (macos-latest)",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37410573718,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573718/job/112097857603",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097852817,
+        "name": "Validate PR title",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37410571946,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571946/job/112097852817",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097856761,
+        "name": "Validate PR title",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37410573131,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573131/job/112097856761",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097856703,
+        "name": "Validate PR title",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37410573045,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410573045/job/112097856703",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097852459,
+        "name": "Static IAM creds test",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37410571563,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571563/job/112097852459",
+        "steps": []
+      },
+      {
+        "id": 112097852903,
+        "name": "Token File Test",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37410571563,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571563/job/112097852903",
+        "steps": []
+      },
+      {
+        "id": 112097853049,
+        "name": "HTTP Proxy Test",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37410571563,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571563/job/112097853049",
+        "steps": []
+      },
+      {
+        "id": 112097853154,
+        "name": "OIDC profile writing test",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37410571563,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571563/job/112097853154",
+        "steps": []
+      },
+      {
+        "id": 112097874331,
+        "name": "Existing Creds + Role Chaining test",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37410571563,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571563/job/112097874331",
+        "steps": []
+      },
+      {
+        "id": 112097886103,
+        "name": "Inline Policy Test",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37410571563,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571563/job/112097886103",
+        "steps": []
+      },
+      {
+        "id": 112097890276,
+        "name": "OIDC login test",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37410571563,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571563/job/112097890276",
+        "steps": []
+      },
+      {
+        "id": 112097851023,
+        "name": "Validate PR title",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37410571474,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571474/job/112097851023",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097851636,
+        "name": "Validate PR title",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37410571622,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571622/job/112097851636",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112097851324,
+        "name": "dependabot",
+        "head_sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "workflow": "Dependabot auto-approve",
+        "workflow_id": 126219488,
+        "workflow_path": ".github/workflows/dependabot-autoapprove.yml",
+        "run_id": 37410571580,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410571580/job/112097851324",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Get Metadata",
+            "success"
+          ],
+          [
+            "Clone repo",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Approve PR if not already approved",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Post Clone repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "1fa7f6cbc310aa093778147dce2d767544a9c31d",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/runs/112097839510"
+      }
+    ]
+  },
+  "candidate": {
+    "revision": "172823cc380d82c113d4853dcd244a1272e2b612",
+    "tree": "d9a3e6e8067873aaa154d68f13e48ac7dec18d6a",
+    "run_heads": {
+      "172823cc380d82c113d4853dcd244a1272e2b612": "exact"
+    },
+    "runs": [
+      {
+        "id": 37412972583,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412972583"
+      },
+      {
+        "id": 37412967163,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412967163"
+      },
+      {
+        "id": 37412869052,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412869052"
+      },
+      {
+        "id": 37412698443,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": ".github/workflows/automerge-approved-prs.yml",
+        "event": "pull_request_review",
+        "workflow_id": 126414591,
+        "path": ".github/workflows/automerge-approved-prs.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412698443"
+      },
+      {
+        "id": 37412662796,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "Run unit tests",
+        "event": "pull_request",
+        "workflow_id": 67144332,
+        "path": ".github/workflows/tests-unit.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412662796"
+      },
+      {
+        "id": 37412661518,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "Run pre-release integ tests",
+        "event": "pull_request_target",
+        "workflow_id": 185188771,
+        "path": ".github/workflows/tests-integ-release.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661518"
+      },
+      {
+        "id": 37412661258,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661258"
+      },
+      {
+        "id": 37412662228,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412662228"
+      },
+      {
+        "id": 37412661926,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661926"
+      },
+      {
+        "id": 37412661571,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661571"
+      },
+      {
+        "id": 37412661513,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "Dependabot auto-approve",
+        "event": "pull_request_target",
+        "workflow_id": 126219488,
+        "path": ".github/workflows/dependabot-autoapprove.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661513"
+      },
+      {
+        "id": 37412660980,
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "name": "pull-request-lint",
+        "event": "pull_request_target",
+        "workflow_id": 61760443,
+        "path": ".github/workflows/pull-request-lint.yml",
+        "head_branch": "dependabot/npm_and_yarn/source-map-js-1.2.2",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412660980"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 112105298064,
+        "name": "Validate PR title",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37412972583,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412972583/job/112105298064",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112105280859,
+        "name": "Validate PR title",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37412967163,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412967163/job/112105280859",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104972574,
+        "name": "Validate PR title",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37412869052,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412869052/job/112104972574",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104449438,
+        "name": "Automerge approved PRs",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": ".github/workflows/automerge-approved-prs.yml",
+        "workflow_id": 126414591,
+        "workflow_path": ".github/workflows/automerge-approved-prs.yml",
+        "run_id": 37412698443,
+        "event": "pull_request_review",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412698443/job/112104449438",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Enable PR automerge",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104337207,
+        "name": "Ensure code standards",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37412662796,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412662796/job/112104337207",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repostiory",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Lint code",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repostiory",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104337441,
+        "name": "Run unit tests (macos-latest)",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37412662796,
+        "event": "pull_request",
+        "labels": [
+          "macos-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412662796/job/112104337441",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104337461,
+        "name": "Run unit tests (ubuntu-latest)",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37412662796,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412662796/job/112104337461",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104337532,
+        "name": "Run unit tests (windows-latest)",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run unit tests",
+        "workflow_id": 67144332,
+        "workflow_path": ".github/workflows/tests-unit.yml",
+        "run_id": 37412662796,
+        "event": "pull_request",
+        "labels": [
+          "windows-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412662796/job/112104337532",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout repository",
+            "success"
+          ],
+          [
+            "Setup node",
+            "success"
+          ],
+          [
+            "Install dependencies",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Setup node",
+            "success"
+          ],
+          [
+            "Post Checkout repository",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104335493,
+        "name": "HTTP Proxy Test",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37412661518,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661518/job/112104335493",
+        "steps": []
+      },
+      {
+        "id": 112104335703,
+        "name": "Token File Test",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37412661518,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661518/job/112104335703",
+        "steps": []
+      },
+      {
+        "id": 112104336086,
+        "name": "Inline Policy Test",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37412661518,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661518/job/112104336086",
+        "steps": []
+      },
+      {
+        "id": 112104336256,
+        "name": "OIDC profile writing test",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37412661518,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661518/job/112104336256",
+        "steps": []
+      },
+      {
+        "id": 112104336301,
+        "name": "Static IAM creds test",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37412661518,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661518/job/112104336301",
+        "steps": []
+      },
+      {
+        "id": 112104364664,
+        "name": "Existing Creds + Role Chaining test",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37412661518,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661518/job/112104364664",
+        "steps": []
+      },
+      {
+        "id": 112104375675,
+        "name": "OIDC login test",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Run pre-release integ tests",
+        "workflow_id": 185188771,
+        "workflow_path": ".github/workflows/tests-integ-release.yml",
+        "run_id": 37412661518,
+        "event": "pull_request_target",
+        "labels": [],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661518/job/112104375675",
+        "steps": []
+      },
+      {
+        "id": 112104333459,
+        "name": "Validate PR title",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37412661258,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661258/job/112104333459",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104336701,
+        "name": "Validate PR title",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37412662228,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412662228/job/112104336701",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104335533,
+        "name": "Validate PR title",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37412661926,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661926/job/112104335533",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104334540,
+        "name": "Validate PR title",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37412661571,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661571/job/112104334540",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104334507,
+        "name": "dependabot",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "Dependabot auto-approve",
+        "workflow_id": 126219488,
+        "workflow_path": ".github/workflows/dependabot-autoapprove.yml",
+        "run_id": 37412661513,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412661513/job/112104334507",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Get Metadata",
+            "success"
+          ],
+          [
+            "Clone repo",
+            "success"
+          ],
+          [
+            "Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Get bot user token",
+            "success"
+          ],
+          [
+            "Approve PR if not already approved",
+            "success"
+          ],
+          [
+            "Post Get bot user token",
+            "success"
+          ],
+          [
+            "Post Configure AWS credentials",
+            "success"
+          ],
+          [
+            "Post Clone repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112104332780,
+        "name": "Validate PR title",
+        "head_sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "workflow": "pull-request-lint",
+        "workflow_id": 61760443,
+        "workflow_path": ".github/workflows/pull-request-lint.yml",
+        "run_id": 37412660980,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37412660980/job/112104332780",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run amannn/action-semantic-pull-request@v5.5.3",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "172823cc380d82c113d4853dcd244a1272e2b612",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/configure-aws-credentials/runs/112104323798"
+      }
+    ]
+  }
+}

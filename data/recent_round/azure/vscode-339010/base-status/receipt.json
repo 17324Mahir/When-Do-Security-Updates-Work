@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/microsoft/vscode/commits/5aadd35c02c383c714053a4e91698f9be3baacc5/status",
+  "collected_at": "2026-11-22T17:17:47.161608Z",
+  "http_status": 200,
+  "sha256": "ae2ef5decdd9402b6be7cd8040dff9f46b4f49c78a4e89c9038acc238581acf8",
+  "size_bytes": 4406,
+  "server_date": "Sun, 22 Nov 2026 17:17:47 GMT",
+  "etag": "W/\"509f0449816c8f1d8e5f9648eb10d03b38016dfc81570e3b2faa8751964da8e5\"",
+  "rate_limit_remaining": "32",
+  "rate_limit_reset": "1795371339",
+  "retry_after": null
+}

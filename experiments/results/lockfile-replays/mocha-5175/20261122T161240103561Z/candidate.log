@@ -1,0 +1,2156 @@
+PILOT_OS PRETTY_NAME="Debian GNU/Linux 12 (bookworm)" x86_64
+PILOT_VERSIONS v20.11.1 npm 10.2.4
+PILOT_GIT git version 2.39.2
+PILOT_BEGIN
+npm WARN deprecated stable@0.1.8: Modern JS already guarantees Array#sort() is a stable sort, so this library is deprecated. See the compatibility table on MDN: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort#browser_compatibility
+npm WARN deprecated gulp-header@1.8.12: Removed event-stream from gulp-header
+npm WARN deprecated har-validator@5.1.5: this library is no longer supported
+npm WARN deprecated sourcemap-codec@1.4.8: Please use @jridgewell/sourcemap-codec instead
+npm WARN deprecated querystring@0.2.0: The querystring API is considered Legacy. new code should use the URLSearchParams API instead.
+npm WARN deprecated uuid@3.4.0: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated coffee-script@1.12.7: CoffeeScript on NPM has moved to "coffeescript" (no hyphen)
+npm WARN deprecated svgo@1.3.2: This SVGO version is no longer supported. Upgrade to v2.x.x.
+npm WARN deprecated core-js@2.6.12: core-js@<3.23.3 is no longer maintained and not recommended for usage due to the number of issues. Because of the V8 engine whims, feature detection in old core-js versions could cause a slowdown up to 100x even if nothing is polyfilled. Some versions have web compatibility issues. Please, upgrade your dependencies to the actual version of core-js.
+
+added 1583 packages in 55s
+PILOT_PHASE resolver 0
+PILOT_BUILD_NOT_APPLICABLE
+
+> mocha@10.7.0 test
+> nps test
+
+nps is executing `test` : nps lint test.node test.browser
+nps is executing `lint` : nps lint.code lint.markdown
+nps is executing `lint.code` : eslint . "bin/*"
+nps is executing `lint.markdown` : markdownlint "*.md" "docs/**/*.md" ".github/*.md" "lib/**/*.md" "test/**/*.md" "example/**/*.md"
+nps is executing `test.node` : rimraf .nyc_output && nps build test.node.bdd test.node.tdd test.node.qunit test.node.exports test.node.unit test.node.integration test.node.jsapi test.node.requires test.node.reporters test.node.only
+nps is executing `build` : rollup -c ./rollup.config.js
+[36m
+[1m./browser-entry.js[22m → [1m./mocha.js[22m...[39m
+[32mcreated [1m./mocha.js[22m in [1m10.3s[22m[39m
+nps is executing `test.node.bdd` : node bin/mocha --ui bdd test/interfaces/bdd.spec --forbid-only --color
+
+[0m[0m
+[0m  integer primitives[0m
+[0m    arithmetic[0m
+    [32m  [32m✔[39m[0m[90m should add[0m
+    [32m  [32m✔[39m[0m[90m should subtract[0m
+
+[0m  integer primitives[0m
+[0m    arithmetic is not[0m
+    [32m  [32m✔[39m[0m[90m should add[0m
+
+[0m  test suite[0m
+  [32m  [32m✔[39m[0m[90m share a property[0m
+
+[0m  pending suite[0m
+[0m    this is pending suite[0m
+    [36m  - should not run[0m
+
+[0m  pending tests[0m
+  [36m  - should not run[0m
+
+[0m  setting timeout by appending it to test[0m
+  [32m  [32m✔[39m[0m[90m enables users to call timeout on active tests[0m
+  [36m  - enables users to call timeout on pending tests[0m
+  [32m  [32m✔[39m[0m[90m sets timeout on pending tests[0m
+  [32m  [32m✔[39m[0m[90m sets timeout on running tests[0m
+
+
+[92m [0m[32m 7 passing[0m[90m (45ms)[0m
+[36m [0m[36m 3 pending[0m
+
+nps is executing `test.node.tdd` : node bin/mocha --ui tdd test/interfaces/tdd.spec --forbid-only --color
+
+[0m[0m
+[0m  integer primitives[0m
+[0m    arithmetic[0m
+    [32m  [32m✔[39m[0m[90m should add[0m
+    [32m  [32m✔[39m[0m[90m should subtract[0m
+    [36m  - should skip this test[0m
+[0m      should skip this suite[0m
+      [36m  - should skip this test[0m
+
+
+[92m [0m[32m 2 passing[0m[90m (26ms)[0m
+[36m [0m[36m 2 pending[0m
+
+nps is executing `test.node.qunit` : node bin/mocha --ui qunit test/interfaces/qunit.spec --forbid-only --color
+
+[0m[0m
+[0m  integer primitives[0m
+  [32m  [32m✔[39m[0m[90m should add[0m
+  [32m  [32m✔[39m[0m[90m should decrement[0m
+
+[0m  String[0m
+  [32m  [32m✔[39m[0m[90m #length[0m
+
+
+[92m [0m[32m 3 passing[0m[90m (24ms)[0m
+
+nps is executing `test.node.exports` : node bin/mocha --ui exports test/interfaces/exports.spec --forbid-only --color
+
+[0m[0m
+[0m  Array[0m
+[0m    #indexOf()[0m
+    [32m  [32m✔[39m[0m[90m should return -1 when the value is not present[0m[31m (112ms)[0m
+    [32m  [32m✔[39m[0m[90m should return the correct index when the value is present[0m
+
+
+[92m [0m[32m 2 passing[0m[90m (190ms)[0m
+
+nps is executing `test.node.unit` : node bin/mocha "test/unit/*.spec.js" "test/node-unit/**/*.spec.js" --forbid-only --color
+
+[0m[0m
+[0m  Context[0m
+[0m    nested[0m
+    [32m  [32m✔[39m[0m[90m should work[0m
+
+[0m  Context Siblings[0m
+[0m    sequestered sibling[0m
+    [32m  [32m✔[39m[0m[90m should work[0m
+[0m    sibling verifiction[0m
+    [32m  [32m✔[39m[0m[90m should not have value set within a sibling describe[0m
+    [32m  [32m✔[39m[0m[90m should allow test siblings to modify shared context[0m
+    [32m  [32m✔[39m[0m[90m should have reset this.calls before describe[0m
+
+[0m  methods[0m
+[0m    timeout()[0m
+    [32m  [32m✔[39m[0m[90m should return the timeout[0m
+[0m    slow()[0m
+    [32m  [32m✔[39m[0m[90m should return the slow[0m
+[0m    retries[0m
+    [32m  [32m✔[39m[0m[90m should return the number of retries[0m
+
+[0m  durations[0m
+[0m    when slow[0m
+    [32m  [32m✔[39m[0m[90m should highlight in red[0m[31m (103ms)[0m
+[0m    when reasonable[0m
+    [32m  [32m✔[39m[0m[90m should highlight in yellow[0m[33m (53ms)[0m
+[0m    when fast[0m
+    [32m  [32m✔[39m[0m[90m should not highlight[0m
+
+[0m  Errors[0m
+[0m    createInvalidReporterError()[0m
+    [32m  [32m✔[39m[0m[90m should include expected code in thrown reporter errors[0m
+[0m    createInvalidInterfaceError()[0m
+    [32m  [32m✔[39m[0m[90m should include expected code in thrown interface errors[0m
+[0m    createForbiddenExclusivityError()[0m
+[0m      when Mocha instance is running in a worker process[0m
+      [32m  [32m✔[39m[0m[90m should output a message regarding incompatibility[0m
+[0m      when Mocha instance is not running in a worker process[0m
+      [32m  [32m✔[39m[0m[90m should output a message regarding --forbid-only[0m
+[0m    createUnparsableFileError()[0m
+    [32m  [32m✔[39m[0m[90m should include expected code in thrown unparsable file errors[0m
+[0m    deprecate()[0m
+    [32m  [32m✔[39m[0m[90m should coerce its parameter to a string[0m
+    [32m  [32m✔[39m[0m[90m should cache the message[0m
+    [32m  [32m✔[39m[0m[90m should ignore falsy messages[0m
+[0m    warn()[0m
+    [32m  [32m✔[39m[0m[90m should call process.emitWarning[0m
+    [32m  [32m✔[39m[0m[90m should not cache messages[0m
+    [32m  [32m✔[39m[0m[90m should ignore falsy messages[0m
+[0m    isMochaError()[0m
+[0m      when provided an Error object having a known Mocha error code[0m
+      [32m  [32m✔[39m[0m[90m should return true[0m
+[0m      when provided an Error object with a non-Mocha error code[0m
+      [32m  [32m✔[39m[0m[90m should return false[0m
+[0m      when provided a non-error[0m
+      [32m  [32m✔[39m[0m[90m should return false[0m
+
+[0m  global leaks[0m
+  [32m  [32m✔[39m[0m[90m should cause tests to fail[0m
+  [32m  [32m✔[39m[0m[90m should pass when accepted[0m
+  [32m  [32m✔[39m[0m[90m should pass with wildcard[0m
+  [32m  [32m✔[39m[0m[90m should pass when prefixed "mocha-"[0m
+
+[0m  Mocha[0m
+[0m    "grep" option[0m
+    [32m  [32m✔[39m[0m[90m should add a RegExp to the mocha.options object[0m
+    [32m  [32m✔[39m[0m[90m should convert string to a RegExp[0m
+[0m    "fgrep" option[0m
+    [32m  [32m✔[39m[0m[90m should escape and convert string to a RegExp[0m
+[0m    .grep()[0m
+    [32m  [32m✔[39m[0m[90m should add a RegExp to the mocha.options object[0m
+    [32m  [32m✔[39m[0m[90m should convert grep string to a RegExp[0m
+    [32m  [32m✔[39m[0m[90m should covert grep regex-like string to a RegExp[0m
+    [32m  [32m✔[39m[0m[90m should return its parent Mocha object for chainability[0m
+[0m    "invert" option[0m
+    [32m  [32m✔[39m[0m[90m should add a Boolean to the mocha.options object[0m
+
+[0m  async[0m
+[0m    hooks[0m
+    [32m  [32m✔[39m[0m[90m one[0m
+    [32m  [32m✔[39m[0m[90m two[0m
+    [32m  [32m✔[39m[0m[90m three[0m
+
+[0m  serial[0m
+[0m    nested[0m
+    [32m  [32m✔[39m[0m[90m foo[0m
+    [32m  [32m✔[39m[0m[90m bar[0m
+[0m      hooks[0m
+      [32m  [32m✔[39m[0m[90m one[0m
+      [32m  [32m✔[39m[0m[90m two[0m
+
+[0m  serial[0m
+[0m    hooks[0m
+    [32m  [32m✔[39m[0m[90m one[0m
+    [32m  [32m✔[39m[0m[90m two[0m
+    [32m  [32m✔[39m[0m[90m three[0m
+
+[0m  hook timeout[0m
+  [32m  [32m✔[39m[0m[90m should work[0m
+
+[0m  Hook[0m
+[0m    error[0m
+    [32m  [32m✔[39m[0m[90m should set the hook._error[0m
+    [32m  [32m✔[39m[0m[90m should get the hook._error when called without arguments[0m
+[0m    reset[0m
+    [32m  [32m✔[39m[0m[90m should call Runnable.reset[0m
+    [32m  [32m✔[39m[0m[90m should reset the error state[0m
+
+[0m  Mocha[0m
+[0m    constructor[0m
+    [32m  [32m✔[39m[0m[90m should set _cleanReferencesAfterRun to true[0m
+[0m      when `timeout` option is `undefined`[0m
+      [32m  [32m✔[39m[0m[90m should not attempt to set timeout[0m
+[0m      when `timeout` option is `false`[0m
+      [32m  [32m✔[39m[0m[90m should attempt to set timeout[0m
+[0m      when `global` option is an `Array`[0m
+      [32m  [32m✔[39m[0m[90m should attempt to set globals[0m
+[0m      when `retries` option is present[0m
+      [32m  [32m✔[39m[0m[90m should attempt to set retries`[0m
+[0m      when `retries` option is not present[0m
+      [32m  [32m✔[39m[0m[90m should not attempt to set retries[0m
+[0m      when `rootHooks` option is truthy[0m
+      [32m  [32m✔[39m[0m[90m shouid attempt to set root hooks[0m
+[0m      when `parallel` option is true[0m
+[0m        and `jobs` option > 1[0m
+        [32m  [32m✔[39m[0m[90m should enable parallel mode[0m
+[0m        and `jobs` option <= 1[0m
+        [32m  [32m✔[39m[0m[90m should not enable parallel mode[0m
+[0m        when `globalSetup` option is present[0m
+        [32m  [32m✔[39m[0m[90m should configure global setup fixtures[0m
+[0m        when `globalTeardown` option is present[0m
+        [32m  [32m✔[39m[0m[90m should configure global teardown fixtures[0m
+[0m        when `enableGlobalSetup` option is present[0m
+        [32m  [32m✔[39m[0m[90m should toggle global setup fixtures[0m
+[0m        when `enableGlobalTeardown` option is present[0m
+        [32m  [32m✔[39m[0m[90m should configure global teardown fixtures[0m
+[0m    instance method[0m
+[0m      allowUncaught()[0m
+      [32m  [32m✔[39m[0m[90m should set the allowUncaught option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the allowUncaught option to false[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      asyncOnly()[0m
+      [32m  [32m✔[39m[0m[90m should set the asyncOnly option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the asyncOnly option to false[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      bail()[0m
+      [32m  [32m✔[39m[0m[90m should set the "bail" flag on the root suite[0m
+      [32m  [32m✔[39m[0m[90m should unset the "bail" flag on the root suite[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      checkLeaks()[0m
+      [32m  [32m✔[39m[0m[90m should set the checkLeaks option to true[0m
+[0m      cleanReferencesAfterRun()[0m
+      [32m  [32m✔[39m[0m[90m should set the _cleanReferencesAfterRun attribute[0m
+      [32m  [32m✔[39m[0m[90m should set the _cleanReferencesAfterRun attribute to false[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      color()[0m
+      [32m  [32m✔[39m[0m[90m should set the color option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the color option to false[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      delay()[0m
+      [32m  [32m✔[39m[0m[90m should set the delay option to true[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      diff()[0m
+      [32m  [32m✔[39m[0m[90m should set the diff option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the diff option to false[0m
+[0m      dispose()[0m
+      [32m  [32m✔[39m[0m[90m should dispose the root suite[0m
+      [32m  [32m✔[39m[0m[90m should dispose previous test runner[0m
+      [32m  [32m✔[39m[0m[90m should unload the files[0m
+[0m      dryRun()[0m
+      [32m  [32m✔[39m[0m[90m should set the dryRun option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the dryRun option to false[0m
+[0m      passOnFailingTestSuite()[0m
+      [32m  [32m✔[39m[0m[90m should set the passOnFailingTestSuite option to false[0m
+      [32m  [32m✔[39m[0m[90m should set the passOnFailingTestSuite option to true[0m
+[0m      failZero()[0m
+      [32m  [32m✔[39m[0m[90m should set the failZero option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the failZero option to false[0m
+[0m      forbidOnly()[0m
+      [32m  [32m✔[39m[0m[90m should set the forbidOnly option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the forbidOnly option to false[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      forbidPending()[0m
+      [32m  [32m✔[39m[0m[90m should set the forbidPending option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the forbidPending option to false[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      fullTrace()[0m
+      [32m  [32m✔[39m[0m[90m should set the fullTrace option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the fullTrace option to false[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      global()[0m
+      [32m  [32m✔[39m[0m[90m should be an empty array initially[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m        when argument is invalid[0m
+        [32m  [32m✔[39m[0m[90m should not modify the whitelist when given empty string[0m
+        [32m  [32m✔[39m[0m[90m should not modify the whitelist when given empty array[0m
+[0m        when argument is valid[0m
+        [32m  [32m✔[39m[0m[90m should add string to the whitelist[0m
+        [32m  [32m✔[39m[0m[90m should add contents of string array to the whitelist[0m
+        [32m  [32m✔[39m[0m[90m should not have duplicates[0m
+[0m      inlineDiffs()[0m
+      [32m  [32m✔[39m[0m[90m should set the inlineDiffs option to true[0m
+      [32m  [32m✔[39m[0m[90m should set the inlineDiffs option to false[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      invert()[0m
+      [32m  [32m✔[39m[0m[90m should set the invert option to true[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      noHighlighting()[0m
+      [32m  [32m✔[39m[0m[90m should set the noHighlighting option to true[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      reporter()[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+      [32m  [32m✔[39m[0m[90m should keep reporterOption on options[0m
+      [32m  [32m✔[39m[0m[90m should support legacy reporterOptions[0m
+[0m      run()[0m
+      [32m  [32m✔[39m[0m[90m should instantiate a reporter[0m
+      [36m  - should initialize the stats collector[0m
+      [32m  [32m✔[39m[0m[90m should execute the callback when complete[0m
+[0m        when files have been added to the Mocha instance[0m
+[0m          when Mocha is set to eagerly load files[0m
+          [32m  [32m✔[39m[0m[90m should eagerly load files[0m
+[0m          when Mocha is set to lazily load files[0m
+          [32m  [32m✔[39m[0m[90m should not eagerly load files[0m
+[0m        Runner initialization[0m
+        [32m  [32m✔[39m[0m[90m should instantiate a Runner[0m
+[0m          when "grep" option is present[0m
+          [32m  [32m✔[39m[0m[90m should configure "grep"[0m
+[0m          when "global" option is present[0m
+          [32m  [32m✔[39m[0m[90m should configure global vars[0m
+[0m        Base reporter initialization[0m
+        [32m  [32m✔[39m[0m[90m should configure the Base reporter[0m
+[0m          when "color" options is set[0m
+          [32m  [32m✔[39m[0m[90m should configure the Base reporter[0m
+[0m        when a reporter instance has a "done" method[0m
+        [32m  [32m✔[39m[0m[90m should call the reporter "done" method[0m
+[0m        when a run is in progress[0m
+        [32m  [32m✔[39m[0m[90m should throw[0m
+        [32m  [32m✔[39m[0m[90m should not call `Runner#runAsync`[0m
+[0m        when the `Mocha` instance is already disposed[0m
+        [32m  [32m✔[39m[0m[90m should throw[0m
+        [32m  [32m✔[39m[0m[90m should not call `Runner#runAsync`[0m
+[0m        when a run has finished and is called again[0m
+        [32m  [32m✔[39m[0m[90m should throw[0m
+        [32m  [32m✔[39m[0m[90m should not call `Runner#runAsync()`[0m
+[0m        when Mocha configured for multiple runs and multiple runs are attempted[0m
+        [32m  [32m✔[39m[0m[90m should not throw[0m
+        [32m  [32m✔[39m[0m[90m should call `Runner#runAsync` for each call[0m
+        [32m  [32m✔[39m[0m[90m should reset the root Suite between runs[0m
+        [32m  [32m✔[39m[0m[90m should dispose the previous runner[0m
+[0m        when global setup fixtures enabled[0m
+[0m          when global setup fixtures not present[0m
+          [32m  [32m✔[39m[0m[90m should not run global setup fixtures[0m
+[0m          when global setup fixtures are present[0m
+          [32m  [32m✔[39m[0m[90m should run global setup fixtures[0m
+[0m        when global setup fixtures disabled[0m
+[0m          when global setup fixtures not present[0m
+          [32m  [32m✔[39m[0m[90m should not run global setup fixtures[0m
+[0m          when global setup fixtures are present[0m
+          [32m  [32m✔[39m[0m[90m should not run global setup fixtures[0m
+[0m        when global teardown fixtures enabled[0m
+[0m          when global teardown fixtures not present[0m
+          [32m  [32m✔[39m[0m[90m should not run global teardown fixtures[0m
+[0m          when global teardown fixtures are present[0m
+          [32m  [32m✔[39m[0m[90m should run global teardown fixtures[0m
+[0m            when global setup fixtures are present and enabled[0m
+            [32m  [32m✔[39m[0m[90m should use the same context as returned by `runGlobalSetup`[0m
+[0m        when global teardown fixtures disabled[0m
+[0m          when global teardown fixtures not present[0m
+          [32m  [32m✔[39m[0m[90m should not run global teardown fixtures[0m
+[0m          when global teardown fixtures are present[0m
+          [32m  [32m✔[39m[0m[90m should not run global teardown fixtures[0m
+[0m      parallelMode()[0m
+[0m        when `Mocha` is running in a browser[0m
+        [32m  [32m✔[39m[0m[90m should throw[0m
+[0m      unloadFile()[0m
+[0m        when run in a browser[0m
+        [32m  [32m✔[39m[0m[90m should throw[0m
+[0m      _runGlobalFixtures()[0m
+      [32m  [32m✔[39m[0m[90m should execute multiple fixtures in order[0m
+[0m      runGlobalSetup()[0m
+[0m        when fixture(s) are present[0m
+        [32m  [32m✔[39m[0m[90m should attempt run the fixtures[0m
+[0m        when a fixture is not present[0m
+        [32m  [32m✔[39m[0m[90m should not attempt to run fixtures[0m
+[0m      runGlobalTeardown()[0m
+[0m        when fixture(s) are present[0m
+        [32m  [32m✔[39m[0m[90m should attempt to run the fixtures[0m
+[0m        when a fixture is not present[0m
+        [32m  [32m✔[39m[0m[90m not attempt to run the fixtures[0m
+[0m      hasGlobalSetupFixtures()[0m
+[0m        when one or more global setup fixtures are present[0m
+        [32m  [32m✔[39m[0m[90m should return `true`[0m
+[0m        when no global setup fixtures are present[0m
+        [32m  [32m✔[39m[0m[90m should return `false`[0m
+[0m      hasGlobalTeardownFixtures()[0m
+[0m        when one or more global teardown fixtures are present[0m
+        [32m  [32m✔[39m[0m[90m should return `true`[0m
+[0m        when no global teardown fixtures are present[0m
+        [32m  [32m✔[39m[0m[90m should return `false`[0m
+[0m      rootHooks()[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m        when provided a single "before all" hook[0m
+        [32m  [32m✔[39m[0m[90m should attach it to the root suite[0m
+[0m        when provided a single "before each" hook[0m
+        [32m  [32m✔[39m[0m[90m should attach it to the root suite[0m
+[0m        when provided a single "after all" hook[0m
+        [32m  [32m✔[39m[0m[90m should attach it to the root suite[0m
+[0m        when provided a single "after each" hook[0m
+        [32m  [32m✔[39m[0m[90m should attach it to the root suite[0m
+[0m        when provided multiple "before all" hooks[0m
+        [32m  [32m✔[39m[0m[90m should attach each to the root suite[0m
+[0m        when provided multiple "before each" hooks[0m
+        [32m  [32m✔[39m[0m[90m should attach each to the root suite[0m
+[0m        when provided multiple "after all" hooks[0m
+        [32m  [32m✔[39m[0m[90m should attach each to the root suite[0m
+[0m        when provided multiple "after each" hooks[0m
+        [32m  [32m✔[39m[0m[90m should attach each to the root suite[0m
+
+[0m  overspecified asynchronous resolution method[0m
+  [32m  [32m✔[39m[0m[90m should fail when multiple methods are used[0m
+
+[0m  parseQuery()[0m
+  [32m  [32m✔[39m[0m[90m should get queryString and return key-value object[0m
+  [32m  [32m✔[39m[0m[90m should parse "+" as a space[0m
+
+[0m  plugin module[0m
+[0m    class PluginLoader[0m
+[0m      constructor[0m
+[0m        when passed no options[0m
+        [32m  [32m✔[39m[0m[90m should populate a registry of built-in plugins[0m
+[0m        when passed custom plugins[0m
+        [32m  [32m✔[39m[0m[90m should register the custom plugins[0m
+[0m        when passed ignored plugins[0m
+        [32m  [32m✔[39m[0m[90m should retain a list of ignored plugins[0m
+[0m      static method[0m
+[0m        create()[0m
+        [32m  [32m✔[39m[0m[90m should return a PluginLoader instance[0m
+[0m      instance method[0m
+[0m        register()[0m
+[0m          when the plugin export name is not in use[0m
+          [32m  [32m✔[39m[0m[90m should not throw[0m
+[0m          when the plugin export name is already in use[0m
+          [32m  [32m✔[39m[0m[90m should throw[0m
+[0m          when the plugin export name is ignored[0m
+          [32m  [32m✔[39m[0m[90m should not throw[0m
+          [32m  [32m✔[39m[0m[90m should not register the plugin[0m
+[0m          when passed a falsy parameter[0m
+          [32m  [32m✔[39m[0m[90m should throw[0m
+[0m          when passed a non-object parameter[0m
+          [32m  [32m✔[39m[0m[90m should throw[0m
+[0m          when passed a definition w/o an exportName[0m
+          [32m  [32m✔[39m[0m[90m should throw[0m
+[0m        load()[0m
+[0m          when called with a falsy value[0m
+          [32m  [32m✔[39m[0m[90m should return false[0m
+[0m          when called with an object containing no recognized plugin[0m
+          [32m  [32m✔[39m[0m[90m should return false[0m
+[0m          when called with an object containing a recognized plugin[0m
+          [32m  [32m✔[39m[0m[90m should return true[0m
+          [32m  [32m✔[39m[0m[90m should retain the value of any matching property in its mapping[0m
+          [32m  [32m✔[39m[0m[90m should call the associated validator, if present[0m
+[0m        load()[0m
+[0m          when passed a falsy or non-object value[0m
+          [32m  [32m✔[39m[0m[90m should return false[0m
+          [32m  [32m✔[39m[0m[90m should not call a validator[0m
+[0m          when passed an object value[0m
+[0m            when no keys match any known named exports[0m
+            [32m  [32m✔[39m[0m[90m should return false[0m
+[0m            when a key matches a known named export[0m
+            [32m  [32m✔[39m[0m[90m should call the associated validator[0m
+            [32m  [32m✔[39m[0m[90m should not call validators whose keys were not found[0m
+[0m              when the value passes the associated validator[0m
+              [32m  [32m✔[39m[0m[90m should return true[0m
+              [32m  [32m✔[39m[0m[90m should add the implementation to the internal mapping[0m
+              [32m  [32m✔[39m[0m[90m should not add an implementation of plugins not present[0m
+[0m              when the value does not pass the associated validator[0m
+              [32m  [32m✔[39m[0m[90m should throw[0m
+[0m        finalize()[0m
+[0m          when no plugins have been loaded[0m
+          [32m  [32m✔[39m[0m[90m should return an empty map[0m
+[0m          when a plugin has one or more implementations[0m
+          [32m  [32m✔[39m[0m[90m should return an object map using `optionName` key for each registered plugin[0m
+          [32m  [32m✔[39m[0m[90m should omit unused plugins[0m
+[0m          when a plugin has no "finalize" function[0m
+          [32m  [32m✔[39m[0m[90m should return an array of raw implementations[0m
+[0m    root hooks plugin 🎣[0m
+[0m      when impl is an array[0m
+      [32m  [32m✔[39m[0m[90m should fail validation[0m
+[0m      when impl is a primitive[0m
+      [32m  [32m✔[39m[0m[90m should fail validation[0m
+[0m      when impl is a function[0m
+      [32m  [32m✔[39m[0m[90m should pass validation[0m
+[0m      when impl is an object of functions[0m
+      [36m  - should pass validation[0m
+[0m      when a loaded impl is finalized[0m
+      [32m  [32m✔[39m[0m[90m should flatten the implementations[0m
+[0m    global fixtures plugin[0m
+[0m      global setup[0m
+[0m        when an implementation is a primitive[0m
+        [32m  [32m✔[39m[0m[90m should fail validation[0m
+[0m        when an implementation is an array of primitives[0m
+        [32m  [32m✔[39m[0m[90m should fail validation[0m
+[0m        when an implementation is a function[0m
+        [32m  [32m✔[39m[0m[90m should pass validation[0m
+[0m        when an implementation is an array of functions[0m
+        [32m  [32m✔[39m[0m[90m should pass validation[0m
+[0m      global teardown[0m
+[0m        when an implementation is a primitive[0m
+        [32m  [32m✔[39m[0m[90m should fail validation[0m
+[0m        when an implementation is an array of primitives[0m
+        [32m  [32m✔[39m[0m[90m should fail validation[0m
+[0m        when an implementation is a function[0m
+        [32m  [32m✔[39m[0m[90m should pass validation[0m
+[0m        when an implementation is an array of functions[0m
+        [32m  [32m✔[39m[0m[90m should pass validation[0m
+
+[0m  using imported "describe"[0m
+  [32m  [32m✔[39m[0m[90m using imported "it"[0m
+
+[0m  root[0m
+  [32m  [32m✔[39m[0m[90m should be a valid suite[0m
+
+[0m  Runnable(title, fn)[0m
+[0m    #timeout(ms)[0m
+[0m      when value is less than lower bound[0m
+      [32m  [32m✔[39m[0m[90m should clamp to lower bound given numeric[0m
+      [32m  [32m✔[39m[0m[90m should clamp to lower bound given timestamp[0m
+[0m      when value is equal to lower bound[0m
+[0m        given numeric value[0m
+        [32m  [32m✔[39m[0m[90m should set the timeout value to disabled[0m
+[0m        given string timestamp[0m
+        [32m  [32m✔[39m[0m[90m should set the timeout value to disabled[0m
+[0m      when value is within `setTimeout` bounds[0m
+[0m        given numeric value[0m
+        [32m  [32m✔[39m[0m[90m should set the timeout value[0m
+[0m        given string timestamp[0m
+        [32m  [32m✔[39m[0m[90m should set the timeout value[0m
+[0m      when value is equal to upper bound[0m
+[0m        given numeric value[0m
+        [32m  [32m✔[39m[0m[90m should set the disabled timeout value[0m
+[0m      when value is out-of-bounds[0m
+[0m        given numeric value[0m
+        [32m  [32m✔[39m[0m[90m should set the disabled timeout value[0m
+[0m    #slow(ms)[0m
+    [32m  [32m✔[39m[0m[90m should set the slow threshold[0m
+    [32m  [32m✔[39m[0m[90m should not set the slow threshold if the parameter is not passed[0m
+    [32m  [32m✔[39m[0m[90m should not set the slow threshold if the parameter is undefined[0m
+[0m      when passed a time-formatted string[0m
+      [32m  [32m✔[39m[0m[90m should convert to ms[0m
+[0m    #reset[0m
+    [32m  [32m✔[39m[0m[90m should reset current run state[0m
+[0m    .title[0m
+    [32m  [32m✔[39m[0m[90m should be present[0m
+[0m    .titlePath()[0m
+    [32m  [32m✔[39m[0m[90m returns the concatenation of the parent's title path and runnable's title[0m
+[0m    when arity >= 1[0m
+    [32m  [32m✔[39m[0m[90m should be .async[0m
+    [32m  [32m✔[39m[0m[90m should not be .sync[0m
+[0m    when arity == 0[0m
+    [32m  [32m✔[39m[0m[90m should not be .async[0m
+    [32m  [32m✔[39m[0m[90m should be .sync[0m
+[0m    #globals[0m
+    [32m  [32m✔[39m[0m[90m should allow for whitelisting globals[0m
+[0m    #retries(n)[0m
+    [32m  [32m✔[39m[0m[90m should set the number of retries[0m
+[0m    .run(fn)[0m
+[0m      when .pending[0m
+      [32m  [32m✔[39m[0m[90m should not invoke the callback[0m
+[0m      when sync[0m
+[0m        without error[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m        when an exception is thrown[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback with error[0m
+[0m        when an exception is thrown and is allowed to remain uncaught[0m
+        [32m  [32m✔[39m[0m[90m throws an error when it is allowed[0m
+[0m      when timeouts are disabled[0m
+      [32m  [32m✔[39m[0m[90m should not error with timeout[0m
+[0m      when async[0m
+      [32m  [32m✔[39m[0m[90m should allow updating the timeout[0m[33m (55ms)[0m
+      [32m  [32m✔[39m[0m[90m should allow a timeout of 0[0m
+[0m        without error[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m        when the callback is invoked several times[0m
+[0m          without an error[0m
+          [32m  [32m✔[39m[0m[90m should emit a single "error" event[0m
+[0m          with an error[0m
+          [32m  [32m✔[39m[0m[90m should emit a single "error" event[0m
+[0m        when an exception is thrown[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+        [32m  [32m✔[39m[0m[90m should not throw its own exception if passed a non-object[0m
+[0m        when an exception is thrown and is allowed to remain uncaught[0m
+        [32m  [32m✔[39m[0m[90m throws an error when it is allowed[0m
+[0m        when an error is passed[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m        when done() is invoked with a non-Error object[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m        when done() is invoked with a string[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m      when fn returns a promise[0m
+[0m        when the promise is fulfilled with no value[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m        when the promise is fulfilled with a value[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m        when the promise is rejected[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m        when the promise is rejected without a reason[0m
+        [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m        when the promise takes too long to settle[0m
+        [32m  [32m✔[39m[0m[90m should throw the timeout error[0m
+[0m      when fn returns a non-promise[0m
+      [32m  [32m✔[39m[0m[90m should invoke the callback[0m
+[0m      if timed-out[0m
+      [32m  [32m✔[39m[0m[90m should ignore call to `done` and not execute callback again[0m
+[0m      if async[0m
+      [32m  [32m✔[39m[0m[90m this.skip() should set runnable to pending[0m
+      [32m  [32m✔[39m[0m[90m this.skip() should halt synchronous execution[0m
+[0m      when fn is not a function[0m
+      [32m  [32m✔[39m[0m[90m should throw an error[0m
+[0m    #isFailed()[0m
+    [32m  [32m✔[39m[0m[90m should return `true` if test has not failed[0m
+    [32m  [32m✔[39m[0m[90m should return `true` if test has failed[0m
+    [32m  [32m✔[39m[0m[90m should return `false` if test is pending[0m
+[0m    #resetTimeout()[0m
+    [32m  [32m✔[39m[0m[90m should not time out if timeouts disabled after reset[0m
+[0m    static method[0m
+[0m      toValueOrError[0m
+      [32m  [32m✔[39m[0m[90m should return identity if parameter is truthy[0m
+      [32m  [32m✔[39m[0m[90m should return an Error if parameter is falsy[0m
+[0m    interesting property[0m
+[0m      id[0m
+      [32m  [32m✔[39m[0m[90m should have a unique identifier[0m
+      [32m  [32m✔[39m[0m[90m should have a permanent identifier[0m
+
+[0m  Runner[0m
+[0m    instance method[0m
+[0m      grep()[0m
+      [32m  [32m✔[39m[0m[90m should update the runner.total with number of matched tests[0m
+      [32m  [32m✔[39m[0m[90m should update the runner.total with number of matched tests when inverted[0m
+[0m      grepTotal()[0m
+      [32m  [32m✔[39m[0m[90m should return the total number of matched tests[0m
+      [32m  [32m✔[39m[0m[90m should return the total number of matched tests when inverted[0m
+[0m      globalProps()[0m
+      [32m  [32m✔[39m[0m[90m should include common non enumerable globals[0m
+[0m      globals()[0m
+      [32m  [32m✔[39m[0m[90m should default to the known globals[0m
+      [32m  [32m✔[39m[0m[90m should white-list globals[0m
+[0m      checkGlobals(test)[0m
+      [32m  [32m✔[39m[0m[90m should allow variables that match a wildcard[0m
+      [32m  [32m✔[39m[0m[90m should emit "fail" when a new global is introduced[0m
+      [32m  [32m✔[39m[0m[90m should emit "fail" when a single new disallowed global is introduced after a single extra global is allowed[0m
+      [32m  [32m✔[39m[0m[90m should not fail when a new common global is introduced[0m
+      [32m  [32m✔[39m[0m[90m should pluralize the error message when several are introduced[0m
+      [32m  [32m✔[39m[0m[90m should respect per test whitelisted globals[0m
+      [32m  [32m✔[39m[0m[90m should respect per test whitelisted globals but still detect other leaks[0m
+      [32m  [32m✔[39m[0m[90m should emit "fail" when a global beginning with "d" is introduced[0m
+[0m      hook()[0m
+      [32m  [32m✔[39m[0m[90m should execute hooks after failed test if suite bail is true[0m
+      [32m  [32m✔[39m[0m[90m should augment hook title with current test title[0m
+[0m      fail()[0m
+      [32m  [32m✔[39m[0m[90m should increment `Runner#failures`[0m
+      [32m  [32m✔[39m[0m[90m should set `Test#state` to "failed"[0m
+      [32m  [32m✔[39m[0m[90m should emit "fail"[0m
+      [32m  [32m✔[39m[0m[90m should emit a helpful message when failed with a string[0m
+      [32m  [32m✔[39m[0m[90m should emit a the error when failed with an Error instance[0m
+      [32m  [32m✔[39m[0m[90m should emit the error when failed with an Error-like object[0m
+      [32m  [32m✔[39m[0m[90m should emit a helpful message when failed with an Object[0m
+      [32m  [32m✔[39m[0m[90m should emit a helpful message when failed with an Array[0m
+      [32m  [32m✔[39m[0m[90m should recover if the error stack is not writable[0m
+      [32m  [32m✔[39m[0m[90m should return and not increment failures when test is pending[0m
+      [32m  [32m✔[39m[0m[90m should increment .failures[0m
+      [32m  [32m✔[39m[0m[90m should emit "fail"[0m
+      [32m  [32m✔[39m[0m[90m should not emit "end" if suite bail is not true[0m
+[0m        when Runner has stopped[0m
+[0m          when test is not pending[0m
+[0m            when error is the "multiple done" variety[0m
+            [32m  [32m✔[39m[0m[90m should throw the "multiple done" error[0m
+[0m            when error is not of the "multiple done" variety[0m
+            [32m  [32m✔[39m[0m[90m should throw a "fatal" error[0m
+[0m      run()[0m
+      [32m  [32m✔[39m[0m[90m should emit "retry" when a retryable test fails[0m
+      [32m  [32m✔[39m[0m[90m should not throw an exception if something emits EVENT_TEST_END with a non-Test object[0m
+      [32m  [32m✔[39m[0m[90m should clean references after a run[0m
+      [32m  [32m✔[39m[0m[90m should not clean references after a run when `cleanReferencesAfterRun` is `false`[0m
+      [32m  [32m✔[39m[0m[90m should not leak `Process.uncaughtException` listeners[0m
+[0m        stack traces[0m
+[0m          short[0m
+          [32m  [32m✔[39m[0m[90m should prettify the stack-trace[0m
+          [32m  [32m✔[39m[0m[90m should prettify stack-traces in error cause trail[0m
+[0m          long[0m
+          [32m  [32m✔[39m[0m[90m should display the full stack-trace[0m
+          [32m  [32m✔[39m[0m[90m should display full stack-traces in error cause trail[0m
+[0m          ginormous[0m
+          [32m  [32m✔[39m[0m[90m should not hang if overlong error message is single line[0m
+          [32m  [32m✔[39m[0m[90m should not hang if overlong error message is multiple lines[0m
+[0m      runAsync()[0m
+      [32m  [32m✔[39m[0m[90m should return a Promise with a failure count[0m
+      [32m  [32m✔[39m[0m[90m should pass through options to Runner#run[0m
+[0m      dispose()[0m
+      [32m  [32m✔[39m[0m[90m should remove all listeners from itself[0m
+      [32m  [32m✔[39m[0m[90m should remove "error" listeners from a test[0m
+      [32m  [32m✔[39m[0m[90m should remove "uncaughtException" listeners from the process[0m
+[0m      runTest()[0m
+      [32m  [32m✔[39m[0m[90m should return when no tests to run[0m
+[0m      allowUncaught()[0m
+      [32m  [32m✔[39m[0m[90m should allow unhandled errors to propagate through[0m
+      [32m  [32m✔[39m[0m[90m should not allow unhandled errors in sync hooks to propagate through[0m
+      [32m  [32m✔[39m[0m[90m should allow unhandled errors in sync hooks to propagate through[0m
+      [32m  [32m✔[39m[0m[90m async - should allow unhandled errors in hooks to propagate through[0m
+[0m      abort()[0m
+      [32m  [32m✔[39m[0m[90m should set _abort property to true[0m
+      [32m  [32m✔[39m[0m[90m should return the Runner[0m
+[0m      _uncaught()[0m
+[0m        when called with a non-Runner context[0m
+        [32m  [32m✔[39m[0m[90m should throw[0m
+[0m      uncaught()[0m
+[0m        when allow-uncaught is set to true[0m
+        [32m  [32m✔[39m[0m[90m should propagate error and throw[0m
+[0m        when provided an object argument[0m
+[0m          when argument is not an Error[0m
+          [32m  [32m✔[39m[0m[90m should fail with a transient Runnable and a new Error coerced from the object[0m
+[0m          when argument is a Pending[0m
+          [32m  [32m✔[39m[0m[90m should ignore argument and return[0m
+[0m          when argument is an Error[0m
+          [32m  [32m✔[39m[0m[90m should add the "uncaught" property to the Error[0m
+[0m            when no Runnables are running[0m
+            [32m  [32m✔[39m[0m[90m should fail with a transient Runnable and the error[0m
+[0m              when Runner is RUNNING[0m
+              [32m  [32m✔[39m[0m[90m should not emit start/end events[0m
+[0m              when Runner is IDLE[0m
+              [32m  [32m✔[39m[0m[90m should emit start/end events for the benefit of reporters[0m
+[0m              when Runner is STOPPED[0m
+              [32m  [32m✔[39m[0m[90m should not emit start/end events, since this presumably would have already happened[0m
+              [32m  [32m✔[39m[0m[90m should throw[0m
+[0m            when a Runnable is running or has run[0m
+            [32m  [32m✔[39m[0m[90m should clear any pending timeouts[0m
+[0m              when current Runnable has already failed[0m
+              [32m  [32m✔[39m[0m[90m should not attempt to fail again[0m
+[0m              when current Runnable has been marked pending[0m
+              [32m  [32m✔[39m[0m[90m should attempt to fail[0m
+[0m              when the current Runnable has already passed[0m
+              [32m  [32m✔[39m[0m[90m should fail with the current Runnable and the error[0m
+              [32m  [32m✔[39m[0m[90m should abort the runner without emitting end event[0m
+[0m              when the current Runnable is still running[0m
+[0m                when the current Runnable is a Test[0m
+                [32m  [32m✔[39m[0m[90m should run callback(err) to handle failing and hooks[0m
+                [32m  [32m✔[39m[0m[90m should not notify test has ended[0m
+                [32m  [32m✔[39m[0m[90m should not notify run has ended[0m
+[0m                when the current Runnable is a Hook[0m
+                [32m  [32m✔[39m[0m[90m should run callback(err) to handle failing hook pattern[0m
+                [32m  [32m✔[39m[0m[90m should not notify test has ended[0m
+                [32m  [32m✔[39m[0m[90m should not notify run has ended[0m
+[0m      linkPartialObjects()[0m
+      [32m  [32m✔[39m[0m[90m should return the Runner[0m
+[0m      isParallelMode()[0m
+      [32m  [32m✔[39m[0m[90m should return false[0m
+[0m      workerReporter()[0m
+      [32m  [32m✔[39m[0m[90m should throw[0m
+
+[0m  Suite[0m
+[0m    instance method[0m
+[0m      clone()[0m
+      [32m  [32m✔[39m[0m[90m should clone the Suite, omitting children[0m
+[0m      reset()[0m
+      [32m  [32m✔[39m[0m[90m should reset the `delayed` state[0m
+      [32m  [32m✔[39m[0m[90m should forward reset to suites and tests[0m
+      [32m  [32m✔[39m[0m[90m should forward reset to all hooks[0m
+[0m      timeout()[0m
+[0m        when no argument is passed[0m
+        [32m  [32m✔[39m[0m[90m should return the timeout value[0m
+[0m        when argument is passed[0m
+        [32m  [32m✔[39m[0m[90m should return the Suite object[0m
+[0m      slow()[0m
+[0m        when given a string[0m
+        [32m  [32m✔[39m[0m[90m should parse it[0m
+[0m        when no argument is passed[0m
+        [32m  [32m✔[39m[0m[90m should return the slow value[0m
+[0m        when argument is passed[0m
+        [32m  [32m✔[39m[0m[90m should return the Suite object[0m
+[0m      bail()[0m
+[0m        when no argument is passed[0m
+        [32m  [32m✔[39m[0m[90m should return the bail value[0m
+[0m        when argument is passed[0m
+        [32m  [32m✔[39m[0m[90m should return the Suite object[0m
+[0m      beforeAll()[0m
+[0m        wraps the passed in function in a Hook[0m
+        [32m  [32m✔[39m[0m[90m adds it to _beforeAll[0m
+        [32m  [32m✔[39m[0m[90m appends title to hook[0m
+        [32m  [32m✔[39m[0m[90m uses function name if available[0m
+[0m      afterAll()[0m
+[0m        wraps the passed in function in a Hook[0m
+        [32m  [32m✔[39m[0m[90m adds it to _afterAll[0m
+        [32m  [32m✔[39m[0m[90m appends title to hook[0m
+        [32m  [32m✔[39m[0m[90m uses function name if available[0m
+[0m      beforeEach()[0m
+[0m        wraps the passed in function in a Hook[0m
+        [32m  [32m✔[39m[0m[90m adds it to _beforeEach[0m
+        [32m  [32m✔[39m[0m[90m appends title to hook[0m
+        [32m  [32m✔[39m[0m[90m uses function name if available[0m
+[0m        when the suite is pending[0m
+        [32m  [32m✔[39m[0m[90m should not create a hook[0m
+[0m      afterEach()[0m
+[0m        wraps the passed in function in a Hook[0m
+        [32m  [32m✔[39m[0m[90m adds it to _afterEach[0m
+        [32m  [32m✔[39m[0m[90m appends title to hook[0m
+        [32m  [32m✔[39m[0m[90m uses function name if available[0m
+[0m      create()[0m
+      [32m  [32m✔[39m[0m[90m does not create a second root suite[0m
+      [32m  [32m✔[39m[0m[90m does not denote the root suite by being titleless[0m
+[0m      addSuite()[0m
+      [32m  [32m✔[39m[0m[90m sets the parent on the added Suite[0m
+      [32m  [32m✔[39m[0m[90m copies the timeout value[0m
+      [32m  [32m✔[39m[0m[90m copies the slow value[0m
+      [32m  [32m✔[39m[0m[90m adds the suite to the suites collection[0m
+      [32m  [32m✔[39m[0m[90m treats suite as pending if its parent is pending[0m
+[0m      addTest()[0m
+      [32m  [32m✔[39m[0m[90m sets the parent on the added test[0m
+      [32m  [32m✔[39m[0m[90m copies the timeout value[0m
+      [32m  [32m✔[39m[0m[90m adds the test to the tests collection[0m
+[0m      fullTitle()[0m
+[0m        when there is no parent[0m
+        [32m  [32m✔[39m[0m[90m returns the suite title[0m
+[0m        when there is a parent[0m
+        [32m  [32m✔[39m[0m[90m returns the combination of parent's and suite's title[0m
+[0m      titlePath()[0m
+[0m        when there is no parent[0m
+        [32m  [32m✔[39m[0m[90m returns the suite title[0m
+[0m        when there is a parent[0m
+[0m          the parent is the root suite[0m
+          [32m  [32m✔[39m[0m[90m returns the suite title[0m
+[0m          the parent is not the root suite[0m
+          [32m  [32m✔[39m[0m[90m returns the concatenation of parent's and suite's title[0m
+[0m      total()[0m
+[0m        when there are no nested suites or tests[0m
+        [32m  [32m✔[39m[0m[90m should return 0[0m
+[0m        when there are several tests in the suite[0m
+        [32m  [32m✔[39m[0m[90m should return the number[0m
+[0m      eachTest(fn)[0m
+[0m        when there are no nested suites or tests[0m
+        [32m  [32m✔[39m[0m[90m should return 0[0m
+[0m        when there are several tests in the suite[0m
+        [32m  [32m✔[39m[0m[90m should return the number[0m
+[0m        when there are several levels of nested suites[0m
+        [32m  [32m✔[39m[0m[90m should return the number[0m
+[0m      constructor[0m
+      [32m  [32m✔[39m[0m[90m should throw an error if the title isn't a string[0m
+      [32m  [32m✔[39m[0m[90m should not throw if the title is a string[0m
+[0m      timeout()[0m
+      [32m  [32m✔[39m[0m[90m should convert a string to milliseconds[0m
+[0m      hasOnly()[0m
+      [32m  [32m✔[39m[0m[90m should return true if a test has `only`[0m
+      [32m  [32m✔[39m[0m[90m should return true if a suite has `only`[0m
+      [32m  [32m✔[39m[0m[90m should return true if nested suite has `only`[0m
+      [32m  [32m✔[39m[0m[90m should return false if no suite or test is marked `only`[0m
+[0m      filterOnly()[0m
+      [32m  [32m✔[39m[0m[90m should filter out all other tests and suites if a test has `only`[0m
+      [32m  [32m✔[39m[0m[90m should filter out all other tests and suites if a suite has `only`[0m
+[0m      markOnly()[0m
+      [32m  [32m✔[39m[0m[90m should call appendOnlySuite on parent[0m
+
+[0m  Test[0m
+[0m    initialization[0m
+    [32m  [32m✔[39m[0m[90m should throw an error if the title isn't a string[0m
+    [32m  [32m✔[39m[0m[90m should not throw if the title is a string[0m
+
+[0m  Test[0m
+[0m    .clone()[0m
+    [32m  [32m✔[39m[0m[90m should copy the title[0m
+    [32m  [32m✔[39m[0m[90m should copy the timeout value[0m
+    [32m  [32m✔[39m[0m[90m should copy the slow value[0m
+    [32m  [32m✔[39m[0m[90m should copy the retries value[0m
+    [32m  [32m✔[39m[0m[90m should copy the currentRetry value[0m
+    [32m  [32m✔[39m[0m[90m should add/keep the retriedTest value[0m
+    [32m  [32m✔[39m[0m[90m should copy the globals value[0m
+    [32m  [32m✔[39m[0m[90m should copy the parent value[0m
+    [32m  [32m✔[39m[0m[90m should copy the file value[0m
+[0m    .reset()[0m
+    [32m  [32m✔[39m[0m[90m should reset the run state[0m
+    [32m  [32m✔[39m[0m[90m should call Runnable.reset[0m
+[0m    .isPending()[0m
+    [32m  [32m✔[39m[0m[90m should not be pending by default[0m
+    [32m  [32m✔[39m[0m[90m should be pending when marked as such[0m
+    [32m  [32m✔[39m[0m[90m should be pending when its parent is pending[0m
+[0m    .markOnly()[0m
+    [32m  [32m✔[39m[0m[90m should call appendOnlyTest on parent[0m
+
+[0m  a test that throws[0m
+[0m    non-extensible[0m
+    [32m  [32m✔[39m[0m[90m should not pass if throwing sync and test is sync[0m
+    [32m  [32m✔[39m[0m[90m should not pass if throwing sync and test is async[0m
+    [32m  [32m✔[39m[0m[90m should not pass if throwing async and test is async[0m
+[0m    undefined[0m
+    [32m  [32m✔[39m[0m[90m should not pass if throwing sync and test is sync[0m
+    [32m  [32m✔[39m[0m[90m should not pass if throwing sync and test is async[0m
+(node:175) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 unhandledRejection listeners added to [process]. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+    [32m  [32m✔[39m[0m[90m should not pass if throwing async and test is async[0m
+[0m    null[0m
+    [32m  [32m✔[39m[0m[90m should not pass if throwing sync and test is sync[0m
+    [32m  [32m✔[39m[0m[90m should not pass if throwing sync and test is async[0m
+    [32m  [32m✔[39m[0m[90m should not pass if throwing async and test is async[0m
+[0m    stack[0m
+    [32m  [32m✔[39m[0m[90m should include the stack when throwing async[0m
+
+[0m  timeouts[0m
+  [32m  [32m✔[39m[0m[90m should error on timeout[0m
+  [32m  [32m✔[39m[0m[90m should allow overriding per-test[0m[33m (51ms)[0m
+[0m    disabling[0m
+    [32m  [32m✔[39m[0m[90m should work with timeout(0)[0m
+[0m      using beforeEach[0m
+      [32m  [32m✔[39m[0m[90m should work with timeout(0)[0m
+[0m      using before[0m
+      [32m  [32m✔[39m[0m[90m should work with timeout(0)[0m
+[0m      using timeout(0)[0m
+      [32m  [32m✔[39m[0m[90m should suppress timeout(4)[0m[33m (51ms)[0m
+[0m      suite-level[0m
+      [32m  [32m✔[39m[0m[90m should work with timeout(0)[0m
+[0m        nested suite[0m
+        [32m  [32m✔[39m[0m[90m should work with timeout(0)[0m
+
+[0m  lib/utils[0m
+[0m    clean()[0m
+    [32m  [32m✔[39m[0m[90m should remove the wrapping function declaration[0m
+    [32m  [32m✔[39m[0m[90m should handle newlines in the function declaration[0m
+    [32m  [32m✔[39m[0m[90m should remove space character indentation from the function body[0m
+    [32m  [32m✔[39m[0m[90m should remove tab character indentation from the function body[0m
+    [32m  [32m✔[39m[0m[90m should handle functions with tabs in their declarations[0m
+    [32m  [32m✔[39m[0m[90m should handle named functions without space after name[0m
+    [32m  [32m✔[39m[0m[90m should handle named functions with space after name[0m
+    [32m  [32m✔[39m[0m[90m should handle functions with no space between the end and the closing brace[0m
+    [32m  [32m✔[39m[0m[90m should handle functions with parentheses in the same line[0m
+    [32m  [32m✔[39m[0m[90m should handle empty functions[0m
+    [32m  [32m✔[39m[0m[90m should format a single line test function[0m
+    [32m  [32m✔[39m[0m[90m should format a multi line test indented with spaces[0m
+    [32m  [32m✔[39m[0m[90m should format a multi line test indented with tabs[0m
+    [32m  [32m✔[39m[0m[90m should format functions saved in windows style - spaces[0m
+    [32m  [32m✔[39m[0m[90m should format functions saved in windows style - tabs[0m
+    [32m  [32m✔[39m[0m[90m should format es6 arrow functions[0m
+    [32m  [32m✔[39m[0m[90m should format es6 arrow functions with implicit return[0m
+[0m    stringify()[0m
+    [32m  [32m✔[39m[0m[90m should return an object representation of a string created with a String constructor[0m
+    [32m  [32m✔[39m[0m[90m should return Buffer with .toJSON representation[0m
+    [32m  [32m✔[39m[0m[90m should return Date object with .toISOString() + string prefix[0m
+    [32m  [32m✔[39m[0m[90m should return invalid Date object with .toString() + string prefix[0m
+    [32m  [32m✔[39m[0m[90m should canonicalize the object[0m
+    [32m  [32m✔[39m[0m[90m should handle circular structures in objects[0m
+    [32m  [32m✔[39m[0m[90m should handle circular structures in arrays[0m
+    [32m  [32m✔[39m[0m[90m should handle circular structures in functions[0m
+    [32m  [32m✔[39m[0m[90m should handle various non-undefined, non-null, non-object, non-array, non-date, and non-function values[0m
+    [32m  [32m✔[39m[0m[90m should handle arrays[0m
+    [32m  [32m✔[39m[0m[90m should handle functions[0m
+    [32m  [32m✔[39m[0m[90m should handle empty objects[0m
+    [32m  [32m✔[39m[0m[90m should handle empty arrays[0m
+    [32m  [32m✔[39m[0m[90m should handle non-empty arrays[0m
+    [32m  [32m✔[39m[0m[90m should handle empty functions (with no properties)[0m
+    [32m  [32m✔[39m[0m[90m should handle functions w/ properties[0m
+    [32m  [32m✔[39m[0m[90m should handle undefined values[0m
+    [32m  [32m✔[39m[0m[90m should recurse[0m
+    [32m  [32m✔[39m[0m[90m might get confusing[0m
+    [32m  [32m✔[39m[0m[90m should not freak out if it sees a primitive twice[0m
+    [32m  [32m✔[39m[0m[90m should stringify dates[0m
+    [32m  [32m✔[39m[0m[90m should handle object without an Object prototype[0m
+    [32m  [32m✔[39m[0m[90m should handle Symbol[0m
+    [32m  [32m✔[39m[0m[90m should handle length properties that cannot be coerced to a number[0m
+[0m      #Number[0m
+      [32m  [32m✔[39m[0m[90m should show the handle -0 situations[0m
+      [32m  [32m✔[39m[0m[90m should work well with `NaN` and `Infinity`[0m
+      [32m  [32m✔[39m[0m[90m floats and ints[0m
+      [32m  [32m✔[39m[0m[90m should work with bigints when possible[0m
+[0m      canonicalize example[0m
+      [32m  [32m✔[39m[0m[90m should represent the actual full result[0m
+[0m        should represent null prototypes[0m
+        [32m  [32m✔[39m[0m[90m With explicit names[0m
+        [32m  [32m✔[39m[0m[90m Without names[0m
+[0m    type()[0m
+    [32m  [32m✔[39m[0m[90m should recognize various types[0m
+[0m      when toString on null or undefined stringifies window[0m
+      [32m  [32m✔[39m[0m[90m should recognize null and undefined[0m
+[0m    canonicalType()[0m
+    [32m  [32m✔[39m[0m[90m should recognize various types[0m
+[0m      when toString on null or undefined stringifies window[0m
+      [32m  [32m✔[39m[0m[90m should recognize null and undefined[0m
+[0m    isPromise()[0m
+    [32m  [32m✔[39m[0m[90m should return true if the value is Promise-ish[0m
+    [32m  [32m✔[39m[0m[90m should return false if the value is not an object[0m
+    [32m  [32m✔[39m[0m[90m should return false if the value is an object w/o a "then" function[0m
+    [32m  [32m✔[39m[0m[90m should return false if the object is null[0m
+[0m    escape()[0m
+    [32m  [32m✔[39m[0m[90m replaces the usual xml suspects[0m
+    [32m  [32m✔[39m[0m[90m replaces invalid xml characters[0m
+[0m    createMap()[0m
+    [32m  [32m✔[39m[0m[90m should return an object with a null prototype[0m
+    [32m  [32m✔[39m[0m[90m should add props to the object[0m
+    [32m  [32m✔[39m[0m[90m should add props from all object parameters to the object[0m
+[0m    slug()[0m
+    [32m  [32m✔[39m[0m[90m should convert the string to lowercase[0m
+    [32m  [32m✔[39m[0m[90m should convert whitespace to dashes[0m
+    [32m  [32m✔[39m[0m[90m should strip non-alphanumeric and non-dash characters[0m
+    [32m  [32m✔[39m[0m[90m should disallow consecutive dashes[0m
+[0m    castArray()[0m
+[0m      when provided an array value[0m
+      [32m  [32m✔[39m[0m[90m should return a copy of the array[0m
+[0m      when provided an "arguments" value[0m
+      [32m  [32m✔[39m[0m[90m should return an array containing the arguments[0m
+[0m      when provided an object[0m
+      [32m  [32m✔[39m[0m[90m should return an array containing the object only[0m
+[0m      when provided no parameters[0m
+      [32m  [32m✔[39m[0m[90m should return an empty array[0m
+[0m      when provided a primitive value[0m
+      [32m  [32m✔[39m[0m[90m should return an array containing the primitive value only[0m
+[0m      when provided null[0m
+      [32m  [32m✔[39m[0m[90m should return an array containing a null value only[0m
+[0m    uniqueID()[0m
+    [32m  [32m✔[39m[0m[90m should return a non-empty string[0m
+    [32m  [32m✔[39m[0m[90m should have length of 21[0m
+
+[0m  class BufferedWorkerPool[0m
+[0m    static method[0m
+[0m      create()[0m
+      [32m  [32m✔[39m[0m[90m should return a BufferedWorkerPool instance[0m
+[0m        when passed no arguments[0m
+        [32m  [32m✔[39m[0m[90m should not throw[0m
+[0m      serializeOptions()[0m
+      [32m  [32m✔[39m[0m[90m should return a serialized string[0m
+[0m        when passed no arguments[0m
+        [32m  [32m✔[39m[0m[90m should not throw[0m
+[0m        when called multiple times with the same object[0m
+        [32m  [32m✔[39m[0m[90m should not perform serialization twice[0m
+        [32m  [32m✔[39m[0m[90m should return the same value[0m
+[0m    constructor[0m
+    [32m  [32m✔[39m[0m[90m should apply defaults[0m
+[0m    instance method[0m
+[0m      stats()[0m
+      [32m  [32m✔[39m[0m[90m should return the object returned by `workerpool.Pool#stats`[0m
+[0m      run()[0m
+      [32m  [32m✔[39m[0m[90m should serialize the options object[0m
+      [32m  [32m✔[39m[0m[90m should deserialize the result[0m
+[0m        when passed no arguments[0m
+        [32m  [32m✔[39m[0m[90m should reject[0m
+[0m        when passed a non-string filepath[0m
+        [32m  [32m✔[39m[0m[90m should reject[0m
+[0m      terminate()[0m
+[0m        when called with `force`[0m
+        [32m  [32m✔[39m[0m[90m should delegate to the underlying pool w/ "force" behavior[0m
+[0m        when called without `force`[0m
+        [32m  [32m✔[39m[0m[90m should delegate to the underlying pool w/o "force" behavior[0m
+
+[0m  cli/config[0m
+[0m    loadConfig()[0m
+[0m      when parsing succeeds[0m
+[0m        when supplied a filepath with ".yaml" extension[0m
+        [32m  [32m✔[39m[0m[90m should use the YAML parser[0m
+[0m        when supplied a filepath with ".yml" extension[0m
+        [32m  [32m✔[39m[0m[90m should use the YAML parser[0m
+[0m        when supplied a filepath with ".js" extension[0m
+        [32m  [32m✔[39m[0m[90m should use the JS parser[0m
+[0m        when supplied a filepath with ".cjs" extension[0m
+        [32m  [32m✔[39m[0m[90m should use the JS parser[0m
+[0m        when supplied a filepath with ".jsonc" extension[0m
+        [32m  [32m✔[39m[0m[90m should use the JSON parser[0m
+[0m        when supplied a filepath with ".json" extension[0m
+        [32m  [32m✔[39m[0m[90m should use the JSON parser[0m
+[0m      when supplied a filepath with unsupported extension[0m
+      [32m  [32m✔[39m[0m[90m should use the JSON parser[0m
+[0m      when config file parsing fails[0m
+      [32m  [32m✔[39m[0m[90m should throw[0m
+[0m    findConfig()[0m
+    [32m  [32m✔[39m[0m[90m should look for one of the config files using findup-sync[0m
+    [32m  [32m✔[39m[0m[90m should support an explicit `cwd`[0m
+[0m    parsers()[0m
+    [32m  [32m✔[39m[0m[90m should print error message for faulty require[0m
+    [32m  [32m✔[39m[0m[90m should print error message for non-existing file[0m
+
+[0m  node-flags[0m
+[0m    isNodeFlag()[0m
+[0m      for all allowed node environment flags[0m
+      [32m  [32m✔[39m[0m[90m --preserve-symlinks-main should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-preserve-symlinks-main should return true[0m
+      [32m  [32m✔[39m[0m[90m --allow-fs-write should return true[0m
+      [32m  [32m✔[39m[0m[90m --tls-max-v1.3 should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-tls-max-v1.3 should return true[0m
+      [32m  [32m✔[39m[0m[90m --pending-deprecation should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-pending-deprecation should return true[0m
+      [32m  [32m✔[39m[0m[90m --dns-result-order should return true[0m
+      [32m  [32m✔[39m[0m[90m --test-only should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-test-only should return true[0m
+      [32m  [32m✔[39m[0m[90m --tls-min-v1.2 should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-tls-min-v1.2 should return true[0m
+      [32m  [32m✔[39m[0m[90m --force-context-aware should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-force-context-aware should return true[0m
+      [32m  [32m✔[39m[0m[90m --max-semi-space-size should return true[0m
+      [32m  [32m✔[39m[0m[90m --perf-prof-unwinding-info should return true[0m
+      [32m  [32m✔[39m[0m[90m --warnings should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-warnings should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-network-imports should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-network-imports should return true[0m
+      [32m  [32m✔[39m[0m[90m --tls-min-v1.1 should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-tls-min-v1.1 should return true[0m
+      [32m  [32m✔[39m[0m[90m --addons should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-addons should return true[0m
+      [32m  [32m✔[39m[0m[90m --node-memory-debug should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-specifier-resolution should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-warnings should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-trace-warnings should return true[0m
+      [32m  [32m✔[39m[0m[90m --force-async-hooks-checks should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-force-async-hooks-checks should return true[0m
+      [32m  [32m✔[39m[0m[90m --diagnostic-dir should return true[0m
+      [32m  [32m✔[39m[0m[90m --deprecation should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-deprecation should return true[0m
+      [32m  [32m✔[39m[0m[90m --tls-min-v1.0 should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-tls-min-v1.0 should return true[0m
+      [32m  [32m✔[39m[0m[90m --insecure-http-parser should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-insecure-http-parser should return true[0m
+      [32m  [32m✔[39m[0m[90m --watch-preserve-output should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-watch-preserve-output should return true[0m
+      [32m  [32m✔[39m[0m[90m --heapsnapshot-near-heap-limit should return true[0m
+      [32m  [32m✔[39m[0m[90m --disable-warning should return true[0m
+      [32m  [32m✔[39m[0m[90m --heapsnapshot-signal should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-wasi-unstable-preview1 should return true[0m
+      [32m  [32m✔[39m[0m[90m --input-type should return true[0m
+      [32m  [32m✔[39m[0m[90m --jitless should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-repl-await should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-repl-await should return true[0m
+      [32m  [32m✔[39m[0m[90m --stack-trace-limit should return true[0m
+      [32m  [32m✔[39m[0m[90m --extra-info-on-fatal-exception should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-extra-info-on-fatal-exception should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-watch should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-default-type should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-deprecation should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-trace-deprecation should return true[0m
+      [32m  [32m✔[39m[0m[90m --disallow-code-generation-from-strings should return true[0m
+      [32m  [32m✔[39m[0m[90m --title should return true[0m
+      [32m  [32m✔[39m[0m[90m --throw-deprecation should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-throw-deprecation should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-vm-modules should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-vm-modules should return true[0m
+      [32m  [32m✔[39m[0m[90m --global-search-paths should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-global-search-paths should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-global-customevent should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-global-customevent should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-json-modules should return true[0m
+      [32m  [32m✔[39m[0m[90m --openssl-shared-config should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-openssl-shared-config should return true[0m
+      [32m  [32m✔[39m[0m[90m --watch-path should return true[0m
+      [32m  [32m✔[39m[0m[90m --tls-cipher-list should return true[0m
+      [32m  [32m✔[39m[0m[90m --disable-proto should return true[0m
+      [32m  [32m✔[39m[0m[90m --zero-fill-buffers should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-zero-fill-buffers should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-top-level-await should return true[0m
+      [32m  [32m✔[39m[0m[90m --openssl-legacy-provider should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-openssl-legacy-provider should return true[0m
+      [32m  [32m✔[39m[0m[90m --v8-pool-size should return true[0m
+      [32m  [32m✔[39m[0m[90m --force-fips should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-force-fips should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-shadow-realm should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-shadow-realm should return true[0m
+      [32m  [32m✔[39m[0m[90m --preserve-symlinks should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-preserve-symlinks should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-global-webcrypto should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-global-webcrypto should return true[0m
+      [32m  [32m✔[39m[0m[90m --secure-heap-min should return true[0m
+      [32m  [32m✔[39m[0m[90m --abort-on-uncaught-exception should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-event-categories should return true[0m
+      [32m  [32m✔[39m[0m[90m --report-dir should return true[0m
+      [32m  [32m✔[39m[0m[90m --unhandled-rejections should return true[0m
+      [32m  [32m✔[39m[0m[90m --snapshot-blob should return true[0m
+      [32m  [32m✔[39m[0m[90m --report-on-fatalerror should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-report-on-fatalerror should return true[0m
+      [32m  [32m✔[39m[0m[90m --huge-max-old-generation-size should return true[0m
+      [32m  [32m✔[39m[0m[90m --node-snapshot should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-node-snapshot should return true[0m
+      [32m  [32m✔[39m[0m[90m --icu-data-dir should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-uncaught should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-trace-uncaught should return true[0m
+      [32m  [32m✔[39m[0m[90m --openssl-config should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-abortcontroller should return true[0m
+      [32m  [32m✔[39m[0m[90m --report-filename should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-permission should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-permission should return true[0m
+      [32m  [32m✔[39m[0m[90m --interpreted-frames-native-stack should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-import-meta-resolve should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-import-meta-resolve should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-worker should return true[0m
+      [32m  [32m✔[39m[0m[90m --use-bundled-ca should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-use-bundled-ca should return true[0m
+      [32m  [32m✔[39m[0m[90m --test-shard should return true[0m
+      [32m  [32m✔[39m[0m[90m --use-largepages should return true[0m
+      [32m  [32m✔[39m[0m[90m --test-reporter should return true[0m
+      [32m  [32m✔[39m[0m[90m --secure-heap should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-loader should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-tls should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-trace-tls should return true[0m
+      [32m  [32m✔[39m[0m[90m --tls-max-v1.2 should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-tls-max-v1.2 should return true[0m
+      [32m  [32m✔[39m[0m[90m --perf-prof should return true[0m
+      [32m  [32m✔[39m[0m[90m --force-node-api-uncaught-exceptions-policy should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-force-node-api-uncaught-exceptions-policy should return true[0m
+      [32m  [32m✔[39m[0m[90m --perf-basic-prof-only-functions should return true[0m
+      [32m  [32m✔[39m[0m[90m --report-compact should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-report-compact should return true[0m
+      [32m  [32m✔[39m[0m[90m --debug-arraybuffer-allocations should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-debug-arraybuffer-allocations should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-sync-io should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-trace-sync-io should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-event-file-pattern should return true[0m
+      [32m  [32m✔[39m[0m[90m --test-reporter-destination should return true[0m
+      [32m  [32m✔[39m[0m[90m --max-http-header-size should return true[0m
+      [32m  [32m✔[39m[0m[90m --redirect-warnings should return true[0m
+      [32m  [32m✔[39m[0m[90m --enable-etw-stack-walking should return true[0m
+      [32m  [32m✔[39m[0m[90m --perf-basic-prof should return true[0m
+      [32m  [32m✔[39m[0m[90m --max-old-space-size should return true[0m
+      [32m  [32m✔[39m[0m[90m --allow-worker should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-allow-worker should return true[0m
+      [32m  [32m✔[39m[0m[90m --report-signal should return true[0m
+      [32m  [32m✔[39m[0m[90m --network-family-autoselection should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-network-family-autoselection should return true[0m
+      [32m  [32m✔[39m[0m[90m --tls-keylog should return true[0m
+      [32m  [32m✔[39m[0m[90m --report-uncaught-exception should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-report-uncaught-exception should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-exit should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-trace-exit should return true[0m
+      [32m  [32m✔[39m[0m[90m --frozen-intrinsics should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-frozen-intrinsics should return true[0m
+      [32m  [32m✔[39m[0m[90m --inspect-brk should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-inspect-brk should return true[0m
+      [32m  [32m✔[39m[0m[90m --inspect-publish-uid should return true[0m
+      [32m  [32m✔[39m[0m[90m --napi-modules should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-modules should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-report should return true[0m
+      [32m  [32m✔[39m[0m[90m --allow-child-process should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-allow-child-process should return true[0m
+      [32m  [32m✔[39m[0m[90m --allow-fs-read should return true[0m
+      [32m  [32m✔[39m[0m[90m --verify-base-objects should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-verify-base-objects should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-atomics-wait should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-trace-atomics-wait should return true[0m
+      [32m  [32m✔[39m[0m[90m --policy-integrity should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-detect-module should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-detect-module should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-sigint should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-trace-sigint should return true[0m
+      [32m  [32m✔[39m[0m[90m --import should return true[0m
+      [32m  [32m✔[39m[0m[90m --conditions should return true[0m
+      [32m  [32m✔[39m[0m[90m --report-on-signal should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-report-on-signal should return true[0m
+      [32m  [32m✔[39m[0m[90m --inspect should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-inspect should return true[0m
+      [32m  [32m✔[39m[0m[90m --use-openssl-ca should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-use-openssl-ca should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-wasm-modules should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-wasm-modules should return true[0m
+      [32m  [32m✔[39m[0m[90m --inspect-port should return true[0m
+      [32m  [32m✔[39m[0m[90m --enable-fips should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-enable-fips should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-websocket should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-websocket should return true[0m
+      [32m  [32m✔[39m[0m[90m --tls-min-v1.3 should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-tls-min-v1.3 should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-policy should return true[0m
+      [32m  [32m✔[39m[0m[90m --track-heap-objects should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-track-heap-objects should return true[0m
+      [32m  [32m✔[39m[0m[90m --experimental-fetch should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-experimental-fetch should return true[0m
+      [32m  [32m✔[39m[0m[90m --http-parser should return true[0m
+      [32m  [32m✔[39m[0m[90m --enable-source-maps should return true[0m
+      [32m  [32m✔[39m[0m[90m --no-enable-source-maps should return true[0m
+      [32m  [32m✔[39m[0m[90m --debug-port should return true[0m
+      [32m  [32m✔[39m[0m[90m --enable-network-family-autoselection should return true[0m
+      [32m  [32m✔[39m[0m[90m --loader should return true[0m
+      [32m  [32m✔[39m[0m[90m --prof-process should return true[0m
+      [32m  [32m✔[39m[0m[90m --trace-events-enabled should return true[0m
+      [32m  [32m✔[39m[0m[90m --es-module-specifier-resolution should return true[0m
+      [32m  [32m✔[39m[0m[90m --report-directory should return true[0m
+[0m      for all allowed node env flags which conflict with mocha flags[0m
+      [32m  [32m✔[39m[0m[90m --watch should return false[0m
+      [32m  [32m✔[39m[0m[90m --require should return false[0m
+      [32m  [32m✔[39m[0m[90m -C should return false[0m
+      [32m  [32m✔[39m[0m[90m -r should return false[0m
+[0m      when expecting leading dashes[0m
+      [32m  [32m✔[39m[0m[90m should require leading dashes[0m
+[0m      special cases[0m
+      [32m  [32m✔[39m[0m[90m should return true for flags starting with "preserve-symlinks"[0m
+      [32m  [32m✔[39m[0m[90m should return true for flags starting with "harmony-" or "harmony_"[0m
+      [32m  [32m✔[39m[0m[90m should return true for flags starting with "trace-" or "trace_"[0m
+      [32m  [32m✔[39m[0m[90m should return true for "harmony" itself[0m
+      [32m  [32m✔[39m[0m[90m should return true for "gc-global"[0m
+      [32m  [32m✔[39m[0m[90m should return true for "es-staging"[0m
+      [32m  [32m✔[39m[0m[90m should return true for "use-strict"[0m
+      [32m  [32m✔[39m[0m[90m should return true for flags starting with "--v8-"[0m
+[0m    impliesNoTimeouts()[0m
+    [32m  [32m✔[39m[0m[90m should return true for inspect flags[0m
+[0m    unparseNodeFlags()[0m
+    [32m  [32m✔[39m[0m[90m should handle single v8 flags[0m
+    [32m  [32m✔[39m[0m[90m should handle multiple v8 flags[0m
+
+[0m  options[0m
+[0m    loadOptions()[0m
+[0m      when no parameter provided[0m
+      [32m  [32m✔[39m[0m[90m should return an object containing positional args, defaults, and anti-reloading flags[0m
+[0m      when parameter provided[0m
+[0m        package.json[0m
+[0m          when path to package.json (`--package <path>`) is valid[0m
+          [32m  [32m✔[39m[0m[90m should return merged options incl. package.json opts[0m
+          [32m  [32m✔[39m[0m[90m should not try to find a package.json[0m
+          [32m  [32m✔[39m[0m[90m should set package = false[0m
+[0m          when path to package.json (`--package <path>`) is invalid[0m
+          [32m  [32m✔[39m[0m[90m should throw[0m
+[0m          when path to package.json unspecified[0m
+          [32m  [32m✔[39m[0m[90m should return merged options incl. found package.json[0m
+          [32m  [32m✔[39m[0m[90m should set package = false[0m
+[0m          when called with package = false (`--no-package`)[0m
+          [32m  [32m✔[39m[0m[90m should return parsed args and default config[0m
+          [32m  [32m✔[39m[0m[90m should not look for package.json[0m
+          [32m  [32m✔[39m[0m[90m should set package = false[0m
+[0m        rc file[0m
+[0m          when called with config = false (`--no-config`)[0m
+          [32m  [32m✔[39m[0m[90m should return parsed args, default config and package.json[0m
+          [32m  [32m✔[39m[0m[90m should not attempt to load a config file[0m
+          [32m  [32m✔[39m[0m[90m should not attempt to find a config file[0m
+          [32m  [32m✔[39m[0m[90m should set config = false[0m
+[0m          when path to config (`--config <path>`) is invalid[0m
+          [32m  [32m✔[39m[0m[90m should not look for a config[0m
+          [32m  [32m✔[39m[0m[90m should attempt to load file at path[0m
+          [32m  [32m✔[39m[0m[90m should throw to warn the user[0m
+[0m          when called with unspecified config[0m
+[0m            when an rc file would be found[0m
+            [32m  [32m✔[39m[0m[90m should look for a config[0m
+            [32m  [32m✔[39m[0m[90m should attempt to load file at found path[0m
+            [32m  [32m✔[39m[0m[90m should set config = false[0m
+[0m            when an rc file would not be found[0m
+            [32m  [32m✔[39m[0m[90m should look for a config[0m
+            [32m  [32m✔[39m[0m[90m should not attempt to load a config file[0m
+            [32m  [32m✔[39m[0m[90m should set config = false[0m
+[0m      env options[0m
+      [32m  [32m✔[39m[0m[90m should parse flags from MOCHA_OPTIONS[0m[33m (45ms)[0m
+[0m      config priority[0m
+      [32m  [32m✔[39m[0m[90m should prioritize package.json over defaults[0m[33m (38ms)[0m
+      [32m  [32m✔[39m[0m[90m should prioritize rc file over package.json[0m[33m (41ms)[0m
+      [32m  [32m✔[39m[0m[90m should prioritize args over rc file[0m
+      [32m  [32m✔[39m[0m[90m should prioritize env over rc file[0m
+[0m      when called with a one-and-done arg[0m
+[0m        "help"[0m
+        [32m  [32m✔[39m[0m[90m should return basic parsed arguments and flag[0m
+[0m        "h"[0m
+        [32m  [32m✔[39m[0m[90m should return basic parsed arguments and flag[0m
+[0m        "version"[0m
+        [32m  [32m✔[39m[0m[90m should return basic parsed arguments and flag[0m
+[0m        "V"[0m
+        [32m  [32m✔[39m[0m[90m should return basic parsed arguments and flag[0m
+[0m        "list-interfaces"[0m
+        [32m  [32m✔[39m[0m[90m should return basic parsed arguments and flag[0m
+[0m        "list-reporters"[0m
+        [32m  [32m✔[39m[0m[90m should return basic parsed arguments and flag[0m
+[0m      "extension" handling[0m
+[0m        when user supplies "extension" option[0m
+        [32m  [32m✔[39m[0m[90m should not concatenate the default value[0m
+[0m        when user does not supply "extension" option[0m
+        [32m  [32m✔[39m[0m[90m should retain the default[0m
+[0m      "spec" handling[0m
+[0m        when user supplies "spec" in config and positional arguments[0m
+        [32m  [32m✔[39m[0m[90m should place both - unsplitted - into the positional arguments array[0m
+[0m      "ignore" handling[0m
+      [32m  [32m✔[39m[0m[90m should not split option values by comma[0m
+
+[0m  helpers[0m
+[0m    validateLegacyPlugin()[0m
+[0m      when used with "reporter" key[0m
+      [32m  [32m✔[39m[0m[90m should disallow an array of names[0m
+      [32m  [32m✔[39m[0m[90m should fail to recognize an unknown reporter[0m
+[0m      when used with an "ui" key[0m
+      [32m  [32m✔[39m[0m[90m should disallow an array of names[0m
+      [32m  [32m✔[39m[0m[90m should fail to recognize an unknown interface[0m
+[0m      when used with an unknown plugin type[0m
+      [32m  [32m✔[39m[0m[90m should fail[0m
+[0m      when used with a third-party interface[0m
+      [32m  [32m✔[39m[0m[90m should add the interface to "Mocha.interfaces"[0m
+[0m      when a plugin throws an exception upon load[0m
+      [32m  [32m✔[39m[0m[90m should fail and report the original error[0m
+      [32m  [32m✔[39m[0m[90m should fail and report the original "MODULE_NOT_FOUND" error.message[0m
+[0m    list()[0m
+[0m      when provided a flat array[0m
+      [32m  [32m✔[39m[0m[90m should return a flat array[0m
+[0m      when provided a nested array[0m
+      [32m  [32m✔[39m[0m[90m should return a flat array[0m
+[0m      when given a comma-delimited string[0m
+      [32m  [32m✔[39m[0m[90m should return a flat array[0m
+
+[0m  command[0m
+[0m    run[0m
+[0m      builder[0m
+[0m        number type[0m
+        [32m  [32m✔[39m[0m[90m should include option retries[0m
+        [32m  [32m✔[39m[0m[90m should include option jobs[0m
+[0m        string type[0m
+        [32m  [32m✔[39m[0m[90m should include option config[0m
+        [32m  [32m✔[39m[0m[90m should include option fgrep[0m
+        [32m  [32m✔[39m[0m[90m should include option grep[0m
+        [32m  [32m✔[39m[0m[90m should include option package[0m
+        [32m  [32m✔[39m[0m[90m should include option reporter[0m
+        [32m  [32m✔[39m[0m[90m should include option ui[0m
+        [32m  [32m✔[39m[0m[90m should include option slow[0m
+        [32m  [32m✔[39m[0m[90m should include option timeout[0m
+[0m        boolean type[0m
+        [32m  [32m✔[39m[0m[90m should include option allow-uncaught[0m
+        [32m  [32m✔[39m[0m[90m should include option async-only[0m
+        [32m  [32m✔[39m[0m[90m should include option bail[0m
+        [32m  [32m✔[39m[0m[90m should include option check-leaks[0m
+        [32m  [32m✔[39m[0m[90m should include option color[0m
+        [32m  [32m✔[39m[0m[90m should include option delay[0m
+        [32m  [32m✔[39m[0m[90m should include option diff[0m
+        [32m  [32m✔[39m[0m[90m should include option dry-run[0m
+        [32m  [32m✔[39m[0m[90m should include option exit[0m
+        [32m  [32m✔[39m[0m[90m should include option pass-on-failing-test-suite[0m
+        [32m  [32m✔[39m[0m[90m should include option fail-zero[0m
+        [32m  [32m✔[39m[0m[90m should include option forbid-only[0m
+        [32m  [32m✔[39m[0m[90m should include option forbid-pending[0m
+        [32m  [32m✔[39m[0m[90m should include option full-trace[0m
+        [32m  [32m✔[39m[0m[90m should include option inline-diffs[0m
+        [32m  [32m✔[39m[0m[90m should include option invert[0m
+        [32m  [32m✔[39m[0m[90m should include option list-interfaces[0m
+        [32m  [32m✔[39m[0m[90m should include option list-reporters[0m
+        [32m  [32m✔[39m[0m[90m should include option no-colors[0m
+        [32m  [32m✔[39m[0m[90m should include option parallel[0m
+        [32m  [32m✔[39m[0m[90m should include option recursive[0m
+        [32m  [32m✔[39m[0m[90m should include option sort[0m
+        [32m  [32m✔[39m[0m[90m should include option watch[0m
+[0m        array type[0m
+        [32m  [32m✔[39m[0m[90m should include option extension[0m
+        [32m  [32m✔[39m[0m[90m should include option file[0m
+        [32m  [32m✔[39m[0m[90m should include option global[0m
+        [32m  [32m✔[39m[0m[90m should include option ignore[0m
+        [32m  [32m✔[39m[0m[90m should include option node-option[0m
+        [32m  [32m✔[39m[0m[90m should include option reporter-option[0m
+        [32m  [32m✔[39m[0m[90m should include option require[0m
+        [32m  [32m✔[39m[0m[90m should include option spec[0m
+        [32m  [32m✔[39m[0m[90m should include option watch-files[0m
+        [32m  [32m✔[39m[0m[90m should include option watch-ignore[0m
+
+[0m  esm-utils[0m
+[0m    loadFilesAsync()[0m
+    [32m  [32m✔[39m[0m[90m should not decorate imported module if no decorator passed[0m
+    [32m  [32m✔[39m[0m[90m should decorate imported module with passed decorator[0m
+
+[0m  Mocha[0m
+[0m    instance method[0m
+[0m      parallelMode()[0m
+[0m        when `Mocha` is running in Node.js[0m
+        [32m  [32m✔[39m[0m[90m should return the Mocha instance[0m
+[0m          when parallel mode is already enabled[0m
+          [32m  [32m✔[39m[0m[90m should not swap the Runner, nor change lazy loading setting[0m
+[0m          when parallel mode is already disabled[0m
+          [32m  [32m✔[39m[0m[90m should not swap the Runner, nor change lazy loading setting[0m
+[0m          when `Mocha` instance in serial mode[0m
+[0m            when passed `true` value[0m
+[0m              when `Mocha` instance is in `INIT` state[0m
+              [32m  [32m✔[39m[0m[90m should enable parallel mode[0m
+[0m              when `Mocha` instance is not in `INIT` state[0m
+              [32m  [32m✔[39m[0m[90m should throw[0m
+[0m            when passed non-`true` value[0m
+[0m              when `Mocha` instance is in `INIT` state[0m
+              [32m  [32m✔[39m[0m[90m should enable serial mode[0m
+[0m      addFile()[0m
+      [32m  [32m✔[39m[0m[90m should add the given file to the files array[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      loadFiles()[0m
+      [32m  [32m✔[39m[0m[90m should load all files from the files array[0m
+      [32m  [32m✔[39m[0m[90m should execute the optional callback if given[0m
+[0m      loadFilesAsync()[0m
+      [32m  [32m✔[39m[0m[90m shoud pass esmDecorator to actual load function[0m
+[0m      unloadFiles()[0m
+      [32m  [32m✔[39m[0m[90m should delegate Mocha.unloadFile() for each item in its list of files[0m
+      [32m  [32m✔[39m[0m[90m should be chainable[0m
+[0m      reporter()[0m
+[0m        when a reporter exists relative to the cwd[0m
+        [32m  [32m✔[39m[0m[90m should load from current working directory[0m
+[0m          when the reporter throws upon load[0m
+          [32m  [32m✔[39m[0m[90m should throw "invalid reporter" exception[0m
+[0m        when a reporter exists relative to the "mocha" module path[0m
+        [32m  [32m✔[39m[0m[90m should load from module path[0m
+[0m          when the reporter throws upon load[0m
+          [32m  [32m✔[39m[0m[90m should throw "invalid reporter" exception[0m
+[0m      unloadFiles()[0m
+      [32m  [32m✔[39m[0m[90m should reset referencesCleaned and allow for next run[0m
+      [32m  [32m✔[39m[0m[90m should not be allowed when the current instance is already disposed[0m
+[0m      lazyLoadFiles()[0m
+      [32m  [32m✔[39m[0m[90m should return the `Mocha` instance[0m
+[0m        when passed a non-`true` value[0m
+        [32m  [32m✔[39m[0m[90m should enable eager loading[0m
+[0m        when passed `true`[0m
+        [32m  [32m✔[39m[0m[90m should enable lazy loading[0m
+[0m    static method[0m
+[0m      unloadFile()[0m
+      [32m  [32m✔[39m[0m[90m should unload a specific file from cache[0m
+
+[0m  parallel-buffered-runner[0m
+[0m    ParallelBufferedRunner[0m
+[0m      constructor[0m
+      [32m  [32m✔[39m[0m[90m should start in "IDLE" state[0m
+[0m      instance property[0m
+[0m        _state[0m
+        [32m  [32m✔[39m[0m[90m should disallow an invalid state transition[0m
+[0m      event[0m
+[0m        EVENT_RUN_END[0m
+        [32m  [32m✔[39m[0m[90m should change the state to COMPLETE[0m
+[0m      instance method[0m
+[0m        run()[0m
+        [32m  [32m✔[39m[0m[90m should be chainable[0m
+        [32m  [32m✔[39m[0m[90m should emit `EVENT_RUN_BEGIN`[0m
+[0m          when instructed to link objects[0m
+          [32m  [32m✔[39m[0m[90m should create object references[0m
+[0m            when event data object is missing an ID[0m
+            [32m  [32m✔[39m[0m[90m should result in an uncaught exception[0m
+[0m          when a worker fails[0m
+          [32m  [32m✔[39m[0m[90m should recover[0m
+          [32m  [32m✔[39m[0m[90m should delegate to Runner#uncaught[0m
+[0m          when suite should bail[0m
+[0m            when no event contains an error[0m
+            [32m  [32m✔[39m[0m[90m should not force-terminate[0m
+[0m            when an event contains an error and has positive failures[0m
+[0m              when subsequent files have not yet been run[0m
+              [32m  [32m✔[39m[0m[90m should cleanly terminate the thread pool[0m
+[0m              when subsequent files already started running[0m
+              [32m  [32m✔[39m[0m[90m should cleanly terminate the thread pool[0m
+[0m          when a suite has a bail flag[0m
+[0m            when no event contains an error[0m
+            [32m  [32m✔[39m[0m[90m should not force-terminate[0m
+[0m            when an event contains an error and has positive failures[0m
+[0m              when subsequent files have not yet been run[0m
+              [32m  [32m✔[39m[0m[90m should cleanly terminate the thread pool[0m
+[0m              when subsequent files already started running[0m
+              [32m  [32m✔[39m[0m[90m should cleanly terminate the thread pool[0m
+[0m              when subsequent files have not yet been run[0m
+              [32m  [32m✔[39m[0m[90m should cleanly terminate the thread pool[0m
+[0m        linkPartialObjects()[0m
+        [32m  [32m✔[39m[0m[90m should return the runner[0m
+[0m        isParallelMode()[0m
+        [32m  [32m✔[39m[0m[90m should return true[0m
+[0m        workerReporter()[0m
+        [32m  [32m✔[39m[0m[90m should return its context[0m
+
+[0m  ParallelBuffered[0m
+[0m    constructor[0m
+    [32m  [32m✔[39m[0m[90m should listen for Runner events[0m
+    [32m  [32m✔[39m[0m[90m should listen for Runner events expecting to occur once[0m
+[0m    event[0m
+[0m      on EVENT_RUN_END[0m
+      [32m  [32m✔[39m[0m[90m should remove all listeners[0m
+[0m      on any other event listened for[0m
+      [32m  [32m✔[39m[0m[90m should populate its `events` array with SerializableEvents[0m
+[0m    instance method[0m
+[0m      done[0m
+      [32m  [32m✔[39m[0m[90m should execute its callback with a SerializableWorkerResult[0m
+      [32m  [32m✔[39m[0m[90m should reset its `events` prop[0m
+
+[0m  serializer[0m
+[0m    function[0m
+[0m      serialize[0m
+[0m        when passed a non-object value[0m
+        [32m  [32m✔[39m[0m[90m should return the value[0m
+[0m        when passed an object value[0m
+[0m          w/o a `serialize` method[0m
+          [32m  [32m✔[39m[0m[90m should return the value[0m
+[0m          having a `serialize` method[0m
+          [32m  [32m✔[39m[0m[90m should return the result of the `serialize` method[0m
+[0m        when not passed anything[0m
+        [32m  [32m✔[39m[0m[90m should return `undefined`[0m
+[0m      deserialize[0m
+[0m        when passed nothing[0m
+        [32m  [32m✔[39m[0m[90m should return `undefined`[0m
+[0m        when passed a non-object value[0m
+        [32m  [32m✔[39m[0m[90m should return the value[0m
+[0m        when passed an object value which is not a SerializedWorkerResult[0m
+        [32m  [32m✔[39m[0m[90m should return the value[0m
+[0m        when passed a SerializedWorkerResult object[0m
+        [32m  [32m✔[39m[0m[90m should return the result of `SerializableWorkerResult.deserialize` called on the value[0m
+[0m    SerializableEvent[0m
+[0m      constructor[0m
+[0m        when called without `eventName`[0m
+        [32m  [32m✔[39m[0m[90m should throw "invalid arg value" error[0m
+[0m        when called with a non-object `rawObject`[0m
+        [32m  [32m✔[39m[0m[90m should throw "invalid arg type" error[0m
+[0m      instance method[0m
+[0m        serialize[0m
+        [32m  [32m✔[39m[0m[90m should mutate the instance in-place[0m
+        [32m  [32m✔[39m[0m[90m should freeze the instance[0m
+[0m          when passed an object with a `serialize` method[0m
+          [32m  [32m✔[39m[0m[90m should call the `serialize` method[0m
+[0m          when passed an object containing an object with a `serialize` method[0m
+          [32m  [32m✔[39m[0m[90m should call the `serialize` method[0m
+[0m          when passed an object containing a non-`serialize` method[0m
+          [32m  [32m✔[39m[0m[90m should remove the method[0m
+[0m          when passed an object containing an array[0m
+          [32m  [32m✔[39m[0m[90m should serialize the array[0m
+[0m          when passed an error[0m
+          [32m  [32m✔[39m[0m[90m should serialize the error[0m
+          [32m  [32m✔[39m[0m[90m should retain own props[0m
+          [32m  [32m✔[39m[0m[90m should not retain not-own props[0m
+[0m          when passed an object containing a top-level prop with an Error value[0m
+          [32m  [32m✔[39m[0m[90m should serialize the Error[0m
+[0m          when passed an object containing a nested prop with an Error value[0m
+          [32m  [32m✔[39m[0m[90m should serialize the Error[0m
+[0m      static method[0m
+[0m        deserialize[0m
+        [32m  [32m✔[39m[0m[90m should return a new object w/ null prototype[0m
+[0m          when passed a falsy parameter[0m
+          [32m  [32m✔[39m[0m[90m should throw "invalid arg type" error[0m
+[0m          when passed value contains `data` prop[0m
+          [32m  [32m✔[39m[0m[90m should ignore __proto__[0m
+[0m            when `data` prop contains a nested serialized Error prop[0m
+            [32m  [32m✔[39m[0m[90m should create an Error instance from the nested serialized Error prop[0m
+[0m          when passed value contains an `error` prop[0m
+          [32m  [32m✔[39m[0m[90m should create an Error instance from the prop[0m
+[0m          when passed value data contains a prop beginning with "$$"[0m
+          [32m  [32m✔[39m[0m[90m should create a new prop having a function value[0m
+          [32m  [32m✔[39m[0m[90m should create a new prop returning the original value[0m
+          [32m  [32m✔[39m[0m[90m should remove the prop with the "$$" prefix[0m
+[0m          when the value data contains a prop with an array value[0m
+          [32m  [32m✔[39m[0m[90m should deserialize each prop[0m
+[0m        create[0m
+        [32m  [32m✔[39m[0m[90m should instantiate a SerializableEvent[0m
+[0m    SerializableWorkerResult[0m
+[0m      static method[0m
+[0m        create[0m
+        [32m  [32m✔[39m[0m[90m should return a new SerializableWorkerResult instance[0m
+[0m        isSerializedWorkerResult[0m
+[0m          when passed an instance[0m
+          [32m  [32m✔[39m[0m[90m should return `true`[0m
+[0m          when passed an object with an appropriate `__type` prop[0m
+          [32m  [32m✔[39m[0m[90m should return `true`[0m
+[0m          when passed an object without an appropriate `__type` prop[0m
+          [32m  [32m✔[39m[0m[90m should return `false`[0m
+[0m        deserialize[0m
+        [32m  [32m✔[39m[0m[90m should call SerializableEvent#deserialize on each item in its `events` prop[0m
+        [32m  [32m✔[39m[0m[90m should return the deserialized value[0m
+[0m      instance method[0m
+[0m        serialize[0m
+        [32m  [32m✔[39m[0m[90m should return a read-only value[0m
+        [32m  [32m✔[39m[0m[90m should call `SerializableEvent#serialize` of each of its events[0m
+[0m      constructor[0m
+      [32m  [32m✔[39m[0m[90m should add a readonly `__type` prop[0m
+
+[0m  stackTraceFilter()[0m
+[0m    on node[0m
+[0m      on POSIX OS[0m
+      [32m  [32m✔[39m[0m[90m should get a stack-trace as a string and prettify it[0m
+      [32m  [32m✔[39m[0m[90m does not ignore other bower_components and components[0m
+      [32m  [32m✔[39m[0m[90m should replace absolute with relative paths[0m
+      [32m  [32m✔[39m[0m[90m should not replace absolute path which has cwd as infix[0m
+[0m      on Windows[0m
+      [36m  - should work on Windows[0m
+[0m    on browser[0m
+    [32m  [32m✔[39m[0m[90m does not strip out other bower_components[0m
+
+[0m  utils[0m
+[0m    function[0m
+[0m      cwd()[0m
+      [32m  [32m✔[39m[0m[90m should return the current working directory[0m
+[0m      type()[0m
+      [32m  [32m✔[39m[0m[90m should return "function" if the parameter is an async function[0m
+      [32m  [32m✔[39m[0m[90m should return "error" if the parameter is an Error[0m
+[0m      canonicalType()[0m
+      [32m  [32m✔[39m[0m[90m should return "buffer" if the parameter is a Buffer[0m
+      [32m  [32m✔[39m[0m[90m should return "asyncfunction" if the parameter is an async function[0m
+
+[0m  worker[0m
+[0m    when run as main process[0m
+    [32m  [32m✔[39m[0m[90m should throw[0m
+[0m    when run as worker process[0m
+    [32m  [32m✔[39m[0m[90m should register itself with workerpool[0m
+[0m      function[0m
+[0m        run()[0m
+[0m          when called without arguments[0m
+          [32m  [32m✔[39m[0m[90m should reject[0m
+[0m          when passed a non-string `options` value[0m
+          [32m  [32m✔[39m[0m[90m should reject[0m
+[0m          when passed an invalid string `options` value[0m
+          [32m  [32m✔[39m[0m[90m should reject[0m
+[0m          when called with empty "filepath" argument[0m
+          [32m  [32m✔[39m[0m[90m should reject[0m
+[0m          when the file at "filepath" argument is unloadable[0m
+          [32m  [32m✔[39m[0m[90m should reject[0m
+[0m          when the file at "filepath" is loadable[0m
+          [32m  [32m✔[39m[0m[90m should handle "--require"[0m
+          [32m  [32m✔[39m[0m[90m should handle "--ui"[0m
+          [32m  [32m✔[39m[0m[90m should call Mocha#run[0m
+          [32m  [32m✔[39m[0m[90m should remove all uncaughtException listeners[0m
+          [32m  [32m✔[39m[0m[90m should remove all unhandledRejection listeners[0m
+[0m            when serialization succeeds[0m
+            [32m  [32m✔[39m[0m[90m should resolve with a SerializedWorkerResult[0m
+[0m            when serialization fails[0m
+            [32m  [32m✔[39m[0m[90m should reject[0m
+[0m            when run twice[0m
+            [32m  [32m✔[39m[0m[90m should initialize only once[0m
+
+
+[92m [0m[32m 957 passing[0m[90m (10s)[0m
+[36m [0m[36m 3 pending[0m
+
+nps is executing `test.node.integration` : node bin/mocha --parallel --timeout 10000 --slow 3750 "test/integration/**/*.spec.js" --forbid-only --color
+
+[0m[0m
+[0m  config[0m
+  [32m  [32m✔[39m[0m[90m should return the same values for all supported config types[0m
+[0m    when configuring Mocha via a ".js" file[0m
+    [32m  [32m✔[39m[0m[90m should load configuration given absolute path[0m
+    [32m  [32m✔[39m[0m[90m should load configuration given cwd-relative path[0m
+    [32m  [32m✔[39m[0m[90m should rethrow error from absolute path configuration[0m
+    [32m  [32m✔[39m[0m[90m should rethrow error from cwd-relative path configuration[0m
+[0m      when path is neither absolute or relative[0m
+      [32m  [32m✔[39m[0m[90m should load configuration given module-relative path[0m
+
+[0m[0m
+[0m  globbing like --compilers[0m
+  [31m  1) should find a file of each type[0m
+
+[0m[0m
+[0m  mocha binary[0m
+  [31m  2) should not output colors to pipe[0m
+
+[0m[0m
+[0m  utils.deprecate test[0m
+  [31m  3) should print unique deprecation only once[0m
+
+[0m[0m
+[0m  globbing test[0m
+  [32m  [32m✔[39m[0m[90m should find this test[0m
+
+[0m[0m
+[0m  globbing test[0m
+  [32m  [32m✔[39m[0m[90m should find this test[0m
+
+[0m[0m
+[0m  diffs[0m
+  [31m  4) "before all" hook for "should display a diff for small strings"[0m
+
+[0m[0m
+[0m  common js require[0m
+  [31m  5) should be able to run a test where all mocha exports are used[0m
+
+[0m[0m
+[0m  file utils[0m
+[0m    lookupFiles()[0m
+    [32m  [32m✔[39m[0m[90m should not return broken symlink file path[0m
+    [32m  [32m✔[39m[0m[90m should accept a glob "path" value[0m
+[0m      when given `extension` option[0m
+[0m        when provided a directory for the filepath[0m
+[0m          when `extension` option has leading dot[0m
+          [32m  [32m✔[39m[0m[90m should find the file w/ the extension[0m
+[0m          when `extension` option has no leading dot[0m
+          [32m  [32m✔[39m[0m[90m should find the file w/ the extension[0m
+[0m          when directory contains file without multipart extension[0m
+[0m            when provided multipart `extension` option[0m
+[0m              when `extension` option has no leading dot[0m
+              [32m  [32m✔[39m[0m[90m should not match the filepath[0m
+[0m              when `extension` option has a leading dot[0m
+              [32m  [32m✔[39m[0m[90m should not match the filepath[0m
+[0m          when directory contains matching file having a multipart extension[0m
+[0m            when provided multipart `extension` option[0m
+[0m              when `extension` option has no leading dot[0m
+              [32m  [32m✔[39m[0m[90m should find the matching file[0m
+[0m              when `extension` option has a leading dot[0m
+              [32m  [32m✔[39m[0m[90m should find the matching file[0m
+[0m      when provided a filepath with no extension[0m
+[0m        when `extension` option has a leading dot[0m
+[0m          when only provided a single extension[0m
+          [32m  [32m✔[39m[0m[90m should append provided extensions and find only the matching file[0m
+[0m          when provided multiple extensions[0m
+          [32m  [32m✔[39m[0m[90m should append provided extensions and find all matching files[0m
+[0m        when `extension` option has no leading dot[0m
+[0m          when only provided a single extension[0m
+          [32m  [32m✔[39m[0m[90m should append provided extensions and find only the matching file[0m
+[0m          when provided multiple extensions[0m
+          [32m  [32m✔[39m[0m[90m should append provided extensions and find all matching files[0m
+[0m        when `extension` option is multipart[0m
+[0m          when `extension` option has no leading dot[0m
+          [32m  [32m✔[39m[0m[90m should append provided extension and find only the matching file[0m
+[0m          when `extension` option has leading dot[0m
+          [32m  [32m✔[39m[0m[90m should append provided extension and find only the matching file[0m
+[0m      when no files match[0m
+      [32m  [32m✔[39m[0m[90m should throw an exception[0m
+[0m      when looking up a directory and no extensions provided[0m
+      [32m  [32m✔[39m[0m[90m should throw[0m
+
+[0m[0m
+[0m  when non-array argument is provided multiple times[0m
+[0m    when the same argument name is used[0m
+    [31m  6) should prefer the last value[0m
+[0m    when a different argument name is used[0m
+    [31m  7) should prefer the last value[0m
+
+[0m[0m
+[0m  invalid arguments[0m
+[0m    when argument is missing required value[0m
+    [32m  [32m✔[39m[0m[90m should exit with failure[0m[31m (7309ms)[0m
+
+[0m[0m
+[0m  hooks[0m
+  [31m  8) are ran in correct order[0m
+  [31m  9) current test title of all hooks[0m
+
+[0m[0m
+[0m  init command[0m
+  [32m  [32m✔[39m[0m[90m should create some files in the dest dir[0m[31m (7897ms)[0m
+[0m    when no path is supplied[0m
+    [32m  [32m✔[39m[0m[90m should fail[0m[31m (6346ms)[0m
+    [31m  10) should not throw[0m
+
+[0m[0m
+[0m  event order[0m
+[0m    trivial test case[0m
+    [31m  11) should assert trivial event order[0m
+[0m    --bail test case[0m
+    [31m  12) should assert --bail event order[0m
+[0m    --retries test case[0m
+    [31m  13) should assert --retries event order[0m
+[0m    --delay test case[0m
+    [31m  14) should assert --delay event order[0m
+[0m    --retries and --bail test case[0m
+    [31m  15) should assert --retries event order[0m
+
+[0m[0m
+[0m  no-diff[0m
+[0m    when enabled[0m
+    [31m  16) should not display a diff[0m
+[0m    when disabled[0m
+    [31m  17) should display a diff[0m
+
+node[556]: pthread_create: Resource temporarily unavailable
+
+  #  /usr/local/bin/node[570]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+
+  #  /usr/local/bin/node[583]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+
+  #  /usr/local/bin/node[575]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+[0m[0m
+[0m  esm[0m
+  [31m  18) should pass a passing esm test that uses esm[0m
+  [31m  19) should fail a failing esm test that uses esm[0m
+  [31m  20) should show file location when there is a syntax error in the test[0m
+  [31m  21) should recognize esm files ending with .js due to package.json type flag[0m
+  [31m  22) should enable requiring/loading a cjs module with "dir" as filename[0m
+  [31m  23) should throw an ERR_MODULE_NOT_FOUND and not ERR_REQUIRE_ESM if file imports a non-existing module[0m
+  [31m  24) should throw an ERR_MODULE_NOT_FOUND and not ERR_REQUIRE_ESM if file imports a non-existing module with a loader[0m
+
+[0m[0m
+[0m  .only()[0m
+[0m    bdd[0m
+    [31m  25) should run only tests that marked as `only`[0m
+[0m    tdd[0m
+    [31m  26) should run only tests that marked as `only`[0m
+    [31m  27) should run only tests that marked as `only`[0m
+[0m    qunit[0m
+    [31m  28) should run only tests that marked as `only`[0m
+    [31m  29) should run only tests that marked as `only`[0m
+
+[0m[0m
+[0m  --allow-uncaught[0m
+  [31m  30) should throw an uncaught error and exit process[0m
+  [31m  31) should run with conditional `this.skip()`[0m
+
+
+  #  /usr/local/bin/node[602]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+[0m[0m
+[0m  multiple calls to done()[0m
+[0m    from a spec[0m
+    [31m  32) "before all" hook for "results in failure"[0m
+[0m    with error passed on second call[0m
+    [31m  33) "before all" hook for "results in failure"[0m
+[0m    with multiple specs[0m
+    [31m  34) "before all" hook for "results in failure"[0m
+[0m    from a before hook[0m
+    [31m  35) "before all" hook for "results in failure"[0m
+[0m    from a "before each" hook[0m
+    [31m  36) "before all" hook for "results in a failure"[0m
+[0m    when done() called asynchronously[0m
+    [31m  37) "before all" hook for "results in error"[0m
+  [31m  38) "before all" hook for "results in error"[0m
+
+[0m[0m
+[0m  multiple runs[0m
+  [31m  39) should be allowed to run multiple times if cleanReferences is turned off[0m
+  [31m  40) should not be allowed if cleanReferences is true[0m
+  [31m  41) should not be allowed if the instance is disposed[0m
+  [31m  42) should not be allowed to run while a previous run is in progress[0m
+  [31m  43) should reset the hooks between runs[0m
+
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+node[601]: pthread_create: Resource temporarily unavailable
+[0m[0m
+[0m  globbing[0m
+[0m    by the shell[0m
+    [31m  44) should find the first level test[0m
+
+  #  /usr/local/bin/node[642]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+
+  #  /usr/local/bin/node[643]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+----- Native stack trace -----
+
+    [32m  [32m✔[39m[0m[90m should not find a non-matching pattern[0m[31m (8395ms)[0m
+    [31m  45) should handle multiple non-matching patterns[0m
+    [31m  46) should handle both matching and non-matching patterns in the same command[0m
+node[625]: pthread_create: Resource temporarily unavailable
+[0m    by Mocha[0m
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+
+  #  /usr/local/bin/node[640]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+    [31m  47) should find the first level test[0m
+    [31m  48) should not find a non-matching pattern[0m
+    [31m  49) should handle multiple non-matching patterns[0m
+    [31m  50) should handle both matching and non-matching patterns in the same command[0m
+[0m      double-starred[0m
+      [31m  51) should find the tests on multiple levels[0m
+      [31m  52) should not find a non-matching pattern[0m
+      [31m  53) should handle both matching and non-matching patterns in the same command[0m
+
+[0m[0m
+[0m  --async-only[0m
+  [31m  54) should fail synchronous specs[0m
+  [31m  55) should allow asynchronous specs[0m
+  [31m  56) should allow asynchronous specs[0m
+
+[0m[0m
+[0m  --compilers[0m
+  [31m  57) should report deprecation[0m
+
+
+  #  /usr/local/bin/node[641]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+----- Native stack trace -----
+
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+[0m[0m
+[0m  --delay[0m
+  [31m  58) should run the generated test suite[0m
+  [31m  59) should run the generated test suite[0m
+  [31m  60) should execute exclusive tests only[0m
+  [31m  61) should throw an error if the test suite failed to run[0m
+
+[0m[0m
+[0m  --bail[0m
+  [31m  62) should stop after the first error[0m
+  [31m  63) should stop after the first error - async[0m
+  [31m  64) should stop all tests after failing "before" hook[0m
+  [31m  65) should stop all tests after failing "before" hook[0m
+  [31m  66) should stop all tests after failing "beforeEach" hook[0m
+  [31m  67) should stop all tests after failing test[0m
+  [31m  68) should stop all tests after failing "after" hook[0m
+  [31m  69) should stop all tests after failing "after" hook[0m
+  [31m  70) should stop all tests after failing "afterEach" hook[0m
+  [31m  71) should stop all tests after failing "afterEach" hook[0m
+
+node[628]: pthread_create: Resource temporarily unavailable
+[0m[0m
+[0m  --fail-zero[0m
+  [31m  72) should fail since no tests are encountered[0m
+
+
+  #  /usr/local/bin/node[660]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+
+  #  /usr/local/bin/node[659]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+
+  #  /usr/local/bin/node[663]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+[0m[0m
+[0m  hook error handling[0m
+[0m    before hook error[0m
+
+  #  /usr/local/bin/node[665]: std::unique_ptr<long unsigned int> node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start() at ../src/node_platform.cc:68
+  #  Assertion failed: (0) == (uv_thread_create(t.get(), start_thread, this))
+
+----- Native stack trace -----
+
+    [31m  73) "before all" hook for "should verify results"[0m
+[0m    before hook error tip[0m
+ 1: 0xca5580 node::Abort() [/usr/local/bin/node]
+    [31m  74) "before all" hook for "should verify results"[0m
+[0m    before hook root error[0m
+    [31m  75) should verify results[0m
+[0m    before hook nested error[0m
+    [31m  76) should verify results[0m
+[0m    before hook deepnested error[0m
+ 2: 0xca5600 node::errors::SetPrepareStackTraceCallback(v8::FunctionCallbackInfo<v8::Value> const&) [/usr/local/bin/node]
+ 3: 0xd24949 node::WorkerThreadsTaskRunner::WorkerThreadsTaskRunner(int) [/usr/local/bin/node]
+ 4: 0xd24a6c node::NodePlatform::NodePlatform(int, v8::TracingController*, v8::PageAllocator*) [/usr/local/bin/node]
+    [31m  77) should verify results[0m
+[0m    before each hook error[0m
+ 5: 0xc5e5d3  [/usr/local/bin/node]
+ 6: 0xc5ef64 node::Start(int, char**) [/usr/local/bin/node]
+ 7: 0x7fffff2e624a  [/lib/x86_64-linux-gnu/libc.so.6]
+ 8: 0x7fffff2e6305 __libc_start_main [/lib/x86_64-linux-gnu/libc.so.6]
+ 9: 0xbb8eee _start [/usr/local/bin/node]
+    [31m  78) "before all" hook for "should verify results"[0m
+[0m    after hook error[0m
+    [31m  79) "before all" hook for "should verify results"[0m
+[0m    after hook nested error[0m
+    [31m  80) should verify results[0m
+    [31m  81) should verify results[0m
+[0m    after hook deepnested error[0m
+    [31m  82) should verify results[0m
+    [31m  83) should verify results[0m
+[0m    after each hook error[0m
+    [31m  84) "before all" hook for "should verify results"[0m
+[0m    multiple hook errors[0m
+    [31m  85) "before all" hook for "should verify results"[0m
+[0m    async - before hook error[0m
+    [31m  86) "before all" hook for "should verify results"[0m
+[0m    async - before hook error tip[0m
+    [31m  87) "before all" hook for "should verify results"[0m
+[0m    async - before each hook error[0m
+    [31m  88) "before all" hook for "should verify results"[0m
+[0m    async - after hook error[0m
+    [31m  89) "before all" hook for "should verify results"[0m
+[0m    async - after each hook error[0m
+    [31m  90) "before all" hook for "should verify results"[0m
+[0m    async - multiple hook errors[0m
+    [31m  91) "before all" hook for "should verify results"[0m
+[0m    "this.test.error()-style failure[0m
+    [31m  92) should fail the associated test[0m
+

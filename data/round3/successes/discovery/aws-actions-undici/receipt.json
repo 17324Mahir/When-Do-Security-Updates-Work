@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/search/issues?q=org%3Aaws-actions+is%3Apr+is%3Amerged+merged%3A2026-08-24..2026-11-22+%22undici%22+in%3Atitle&per_page=75",
+  "retrieved_at": "2026-11-22T18:05:28.689672Z",
+  "bytes": 175801,
+  "sha256": "3d8ebeccc60a0da07e6950f1fc35626b908ddb6762de9df7ef2e1ab0dad4f235"
+}

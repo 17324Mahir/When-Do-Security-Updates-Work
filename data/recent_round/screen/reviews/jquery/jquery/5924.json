@@ -1,0 +1,60 @@
+{
+  "data": {
+    "repo": "jquery/jquery",
+    "pr": 5924,
+    "pr_url": "https://github.com/jquery/jquery/pull/5924",
+    "title": "Build: Bump the npm-security group across 1 directory with 3 updates",
+    "head_sha": "50b6ac7f325f06565089d7ae6f82dedc2587af9f",
+    "merged": false,
+    "merge_sha": "189e9133bc2ca0e4ec7d5a9d97e21cc3f3a7dad2",
+    "state": "closed",
+    "files": [
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 2,
+    "runs": [
+      {
+        "id": 37748681036,
+        "name": "Browser Tests",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/jquery/jquery/actions/runs/37748681036",
+        "head_sha": "50b6ac7f325f06565089d7ae6f82dedc2587af9f"
+      },
+      {
+        "id": 37748680849,
+        "name": "Node",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/jquery/jquery/actions/runs/37748680849",
+        "head_sha": "50b6ac7f325f06565089d7ae6f82dedc2587af9f"
+      },
+      {
+        "id": 37748681196,
+        "name": "Code scanning - action",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/jquery/jquery/actions/runs/37748681196",
+        "head_sha": "50b6ac7f325f06565089d7ae6f82dedc2587af9f"
+      }
+    ],
+    "run_count": 3
+  },
+  "projection_sha256": "c964690b55fbe55b6a07cf22811970eb3a49e6924e2ef3b309cda32037ce848e",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/jquery/jquery/pulls/5924",
+      "sha256": "9332544bd95ca144404ae07b4fa0cb1183d01ba31dd79437fc8a1358ffb2e5f2"
+    },
+    {
+      "url": "https://api.github.com/repos/jquery/jquery/pulls/5924/files?per_page=100",
+      "sha256": "74fd3107648fc4c886ad9a4b53685ef6684b705274f6d59319dc7940c50bd8a5"
+    },
+    {
+      "url": "https://api.github.com/repos/jquery/jquery/actions/runs?head_sha=50b6ac7f325f06565089d7ae6f82dedc2587af9f&per_page=100",
+      "sha256": "d462cc24801cbb66f42e98b8d1e033a8a8fe94dcb0cbca728c54d1a5a7d39b2a"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:07.814032Z"
+}

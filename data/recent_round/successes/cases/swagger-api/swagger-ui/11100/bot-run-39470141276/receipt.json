@@ -1,0 +1,1 @@
+{"url": "https://api.github.com/repos/swagger-api/swagger-ui/actions/runs/39470141276/jobs?per_page=100", "http_status": 200, "sha256": "1b1587ff4399061734a3a9523b02596e3b1eecbdf37bf3394dcc39d0034817a0", "size_bytes": 1754, "collected_at": "2026-11-22T17:21:22.735504+00:00", "source": "gh api GET"}

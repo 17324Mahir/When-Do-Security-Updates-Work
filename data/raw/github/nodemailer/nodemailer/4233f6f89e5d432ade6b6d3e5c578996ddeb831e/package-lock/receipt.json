@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/nodemailer/nodemailer/4233f6f89e5d432ade6b6d3e5c578996ddeb831e/package-lock.json",
+  "collected_at": "2026-11-22T16:02:52.364667Z",
+  "http_status": 200,
+  "sha256": "322515dd759b6f0a7d352aaf742cdef605eb39714fb035ab5c486949ae02b08e",
+  "size_bytes": 193725,
+  "server_date": "Sun, 22 Nov 2026 16:02:52 GMT",
+  "etag": "\"080b29633120ad2209c03808d954e005d9395e19e7c870a41bd7369d28994593\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

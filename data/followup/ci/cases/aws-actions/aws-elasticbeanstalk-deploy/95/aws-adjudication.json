@@ -1,0 +1,65 @@
+{
+  "rank": 24,
+  "repo": "aws-actions/aws-elasticbeanstalk-deploy",
+  "pr": "95",
+  "decision": "UNKNOWN",
+  "reason": "Candidate passed 223 tests. The parent is a generated distribution commit with only a skipped job; its producer ran tests before regenerating the committed files.",
+  "details": {
+    "parent_files": [
+      "dist/index.js",
+      "dist/index.js.map"
+    ],
+    "parent_jobs": [
+      {
+        "id": 109530429938,
+        "name": "Package distribution file",
+        "head_sha": "bceb8a32cc76fd83e3ffd2f643ef3a0cc318bfec",
+        "workflow": "Package",
+        "workflow_id": 231444430,
+        "workflow_path": ".github/workflows/package.yml",
+        "run_id": 36604639848,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/36604639848/job/109530429938",
+        "steps": []
+      }
+    ],
+    "candidate": {
+      "id": 112137160328,
+      "status": 200,
+      "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37423269261/job/112137160328",
+      "expected_tree": "97a63999b196028d112ca7850d29ad5b67945303",
+      "checkout": [
+        "ef8e8695d6ea37e2fd1a2df1b0835634eb81ac16"
+      ],
+      "commands": [
+        "##[group]Run npm ci",
+        "> aws-elasticbeanstalk-deploy@0.1.0 test",
+        "> jest --collectCoverage --collectCoverageFrom=src/**/*.{ts,js}",
+        "> aws-elasticbeanstalk-deploy@0.1.0 build",
+        "> ncc build src/main.ts -o dist --source-map --license licenses.txt"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 24.x",
+        "node: v24.21.0",
+        "npm: 11.19.0",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 405 packages, and audited 406 packages in 5s",
+        "Test Suites: 6 passed, 6 total",
+        "Tests:       223 passed, 223 total"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "ef8e8695d6ea37e2fd1a2df1b0835634eb81ac16": "97a63999b196028d112ca7850d29ad5b67945303"
+      },
+      "tree_match": true,
+      "raw_sha256": "dd16ed54cf1273c47456d67077c28ea136998bd74897734e286c2a061c086606"
+    }
+  }
+}

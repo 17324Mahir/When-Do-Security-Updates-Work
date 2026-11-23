@@ -1,0 +1,96 @@
+{
+  "data": {
+    "repo": "actions/setup-node",
+    "pr": 1654,
+    "pr_url": "https://github.com/actions/setup-node/pull/1654",
+    "title": "Update dependencies and add security policy document",
+    "head_sha": "b6e72d96944901bca2f2e1827eb8ec54accfff83",
+    "merged": false,
+    "merge_sha": "5ff2df08bf5d84da4845e9d660e8f97f6a35b44b",
+    "state": "closed",
+    "files": [
+      ".github/workflows/e2e-cache.yml",
+      ".github/workflows/generator-generic-ossf-slsa3-publish.yml",
+      "SECURITY.md",
+      "action.yml",
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 6,
+    "runs": [
+      {
+        "id": 40430852663,
+        "name": "Basic validation",
+        "event": "pull_request",
+        "conclusion": "failure",
+        "html_url": "https://github.com/actions/setup-node/actions/runs/40430852663",
+        "head_sha": "b6e72d96944901bca2f2e1827eb8ec54accfff83"
+      },
+      {
+        "id": 40430852557,
+        "name": "Check dist",
+        "event": "pull_request",
+        "conclusion": "failure",
+        "html_url": "https://github.com/actions/setup-node/actions/runs/40430852557",
+        "head_sha": "b6e72d96944901bca2f2e1827eb8ec54accfff83"
+      },
+      {
+        "id": 40430852616,
+        "name": "CodeQL analysis",
+        "event": "pull_request",
+        "conclusion": "failure",
+        "html_url": "https://github.com/actions/setup-node/actions/runs/40430852616",
+        "head_sha": "b6e72d96944901bca2f2e1827eb8ec54accfff83"
+      },
+      {
+        "id": 40430852562,
+        "name": "Licensed",
+        "event": "pull_request",
+        "conclusion": "failure",
+        "html_url": "https://github.com/actions/setup-node/actions/runs/40430852562",
+        "head_sha": "b6e72d96944901bca2f2e1827eb8ec54accfff83"
+      },
+      {
+        "id": 40430852281,
+        "name": "versions",
+        "event": "pull_request",
+        "conclusion": "failure",
+        "html_url": "https://github.com/actions/setup-node/actions/runs/40430852281",
+        "head_sha": "b6e72d96944901bca2f2e1827eb8ec54accfff83"
+      },
+      {
+        "id": 40430852246,
+        "name": "e2e-cache",
+        "event": "pull_request",
+        "conclusion": "failure",
+        "html_url": "https://github.com/actions/setup-node/actions/runs/40430852246",
+        "head_sha": "b6e72d96944901bca2f2e1827eb8ec54accfff83"
+      },
+      {
+        "id": 40430852315,
+        "name": "proxy",
+        "event": "pull_request",
+        "conclusion": "failure",
+        "html_url": "https://github.com/actions/setup-node/actions/runs/40430852315",
+        "head_sha": "b6e72d96944901bca2f2e1827eb8ec54accfff83"
+      }
+    ],
+    "run_count": 7
+  },
+  "projection_sha256": "af7a0eba8a5a287e73ecc0ce88b6266f67c59c58ef4ebe0ed5e0056b6da2d8a3",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/actions/setup-node/pulls/1654",
+      "sha256": "c4e72408ff44af3a68532d5983e0c94be61da2088cb559b58f3e7a544b891458"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/setup-node/pulls/1654/files?per_page=100",
+      "sha256": "c6412ce35121d3b7bdf527efad60c3f6a52822613a340ccf0632179306a36943"
+    },
+    {
+      "url": "https://api.github.com/repos/actions/setup-node/actions/runs?head_sha=b6e72d96944901bca2f2e1827eb8ec54accfff83&per_page=100",
+      "sha256": "fb2c0b276f62ce98d092a2b2a1fd4ac35548fea8a9b000e2ddd5a0117172720b"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:05.904068Z"
+}

@@ -1,0 +1,4 @@
+advisory,package,affected_before,versions_before,versions_after,affected_after,published
+GHSA-6j4f-fj2g-mc7p,brace-expansion,1.1.18|2.1.4|5.0.9,1.1.18|2.1.4|5.0.9,1.1.22|2.1.8|5.0.13,none,2026-09-29T23:44:58Z
+GHSA-qhr7-859c-m2p7,brace-expansion,1.1.18|2.1.4|5.0.9,1.1.18|2.1.4|5.0.9,1.1.22|2.1.8|5.0.13,none,2026-09-29T23:45:17Z
+GHSA-q2hr-2g5m-vwhr,brace-expansion,1.1.18|2.1.4|5.0.9,1.1.18|2.1.4|5.0.9,1.1.22|2.1.8|5.0.13,none,2026-09-29T23:45:39Z

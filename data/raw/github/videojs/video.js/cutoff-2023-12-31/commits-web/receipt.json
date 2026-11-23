@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/videojs/video.js/commits/main?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:39.629803Z",
+  "http_status": 200,
+  "sha256": "9a8ef86f7ce922a577785bf1113d71e0d4719449bf1294ad9b8fa1767288316a",
+  "size_bytes": 76041,
+  "server_date": "Sun, 22 Nov 2026 16:02:39 GMT",
+  "etag": "W/\"9a8ef86f7ce922a577785bf1113d71e0\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

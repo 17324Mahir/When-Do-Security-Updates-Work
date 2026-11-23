@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=is%3Apr+is%3Aunmerged+is%3Aclosed+closed%3A2024-01-01..2024-12-31+in%3Atitle+%22glob-parent%22+repo%3Ahighlightjs%2Fhighlight.js+repo%3Amarkedjs%2Fmarked+repo%3Aswagger-api%2Fswagger-ui+repo%3Asemantic-release%2Fsemantic-release+repo%3Agruntjs%2Fgrunt+repo%3A11ty%2Feleventy&per_page=100&sort=created&order=asc",
+  "collected_at": "2026-11-22T16:02:24.743653Z",
+  "http_status": 200,
+  "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+  "size_bytes": 79,
+  "server_date": "Sun, 22 Nov 2026 16:02:24 GMT",
+  "etag": null,
+  "rate_limit_remaining": "6",
+  "rate_limit_reset": "1795363384",
+  "retry_after": null
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/processing/p5.js/0ff360e44a404a143a6108b350d2b60d4f8ba8c9/.github/workflows/ci-test.yml",
+  "collected_at": "2026-11-22T18:04:04.769579Z",
+  "http_status": 200,
+  "sha256": "5d5d1aa844c01be50e11b3ad68ff583211c3937abe285673acfcc26d21db395b",
+  "size_bytes": 2026,
+  "server_date": "Sun, 22 Nov 2026 18:04:04 GMT",
+  "etag": "\"28c59df7b7408e2c9889e209030353c4e8d037c2ff944fdeed0017db1a995404\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

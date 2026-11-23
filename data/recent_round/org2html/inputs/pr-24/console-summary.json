@@ -1,0 +1,102 @@
+[
+  {
+    "role": "Production build",
+    "job": 136456636298,
+    "url": "https://github.com/Kyonax/org2html/actions/runs/44784789232/job/136456636298",
+    "checkout": "bce507cdeb0dab61553a35364d748266d6cd498c",
+    "steps": [
+      [
+        "Set up job",
+        "success"
+      ],
+      [
+        "Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Run actions/setup-node@v4",
+        "success"
+      ],
+      [
+        "Run npm ci",
+        "success"
+      ],
+      [
+        "Type-check",
+        "success"
+      ],
+      [
+        "Run npm run build",
+        "success"
+      ],
+      [
+        "Upload dist artifact",
+        "success"
+      ],
+      [
+        "Post Run actions/setup-node@v4",
+        "success"
+      ],
+      [
+        "Post Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Complete job",
+        "success"
+      ]
+    ],
+    "log_lines": [
+      "added 340 packages, and audited 341 packages in 50s",
+      "ESM \u26a1\ufe0f Build success in 91ms",
+      "ESM \u26a1\ufe0f Build success in 123ms",
+      "DTS \u26a1\ufe0f Build success in 2178ms"
+    ]
+  },
+  {
+    "role": "Vitest",
+    "job": 136456636543,
+    "url": "https://github.com/Kyonax/org2html/actions/runs/44784789232/job/136456636543",
+    "checkout": "bce507cdeb0dab61553a35364d748266d6cd498c",
+    "steps": [
+      [
+        "Set up job",
+        "success"
+      ],
+      [
+        "Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Run actions/setup-node@v4",
+        "success"
+      ],
+      [
+        "Run npm ci",
+        "success"
+      ],
+      [
+        "Run npm test",
+        "success"
+      ],
+      [
+        "Post Run actions/setup-node@v4",
+        "success"
+      ],
+      [
+        "Post Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Complete job",
+        "success"
+      ]
+    ],
+    "log_lines": [
+      "added 340 packages, and audited 341 packages in 42s",
+      " Test Files  73 passed (73)",
+      "      Tests  780 passed (780)",
+      "   Duration  17.21s (transform 1.19s, setup 0ms, import 29.55s, tests 11.12s, environment 8ms)"
+    ]
+  }
+]

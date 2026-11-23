@@ -1,0 +1,6 @@
+repo_id,pr_number,discovery,disposition,reason
+jquery/jquery,5824,2025–26 Dependabot search,UNKNOWN,The undici and release-it update had a failing IE browser job. This review found no causal diagnostic linking that failure to the update.
+jquery/jquery,5923,2025–26 Dependabot search,UNKNOWN,The ip-address update had one failing Chrome ESM test job. An isolated job failure provides insufficient evidence of attribution.
+actions/setup-node,1497,2025–26 Dependabot search,UNKNOWN,The undici ancestor upgrade was superseded by another update. The archived exact-head check list was empty.
+louislam/uptime-kuma,7032,Maintainer rollback cross-reference,OUTSIDE_TARGET,The PR removed unused optional SDKs to reduce their size. A user-reported install regression and a rollback do not establish a vulnerability-remediation attempt here.
+mochajs/mocha,5683,PR cross-reference from 2024 Mocha follow-up,VERIFIED_FAILURE,Reviewed the intermediate February 2026 bulk security upgrade revision with lockfile-only changes relative to the target branch. The comparison build passed and candidate compilation failed. The following repair restored this job.

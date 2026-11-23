@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/setup-sam/commits?sha=main&per_page=100&page=1",
+  "captured_at": "2026-11-22T18:55:09.305018Z",
+  "http_status": 200,
+  "sha256": "bc06d0ac9a8296dde36760ba22615033fc08a63b22ffa4cefaf6bf2d9f20dd5b",
+  "bytes": 273640
+}

@@ -1,0 +1,22 @@
+{
+  "rank": 13,
+  "repo": "octokit/rest.js",
+  "pr": 649,
+  "base_sha": "cd6ace029871be60b361db7799cf0f81df098f8e",
+  "candidate_sha": "9fa1f2674a61c6624e8e39c1d437866e0de51bcc",
+  "package": "brace-expansion",
+  "advisory": "GHSA-3jxr-9vmj-r5cp",
+  "clearance_review": "data/followup/eligibility/reviews/octokit--rest.js/649.json",
+  "changed_file": "docs/package-lock.json",
+  "outcome": "UNKNOWN",
+  "gate": "changed_docs_package_unexercised",
+  "reason": "The changed lock belongs to the standalone docs/Gatsby project. The upstream candidate jobs installed and tested the root package. No job demonstrated installation and build of the changed docs package. The parent built the docs before a later deployment error.",
+  "verified_lanes": [],
+  "partial_evidence": {},
+  "baseline_ci": [
+    "https://github.com/octokit/rest.js/actions/runs/37224631209/job/111501638786"
+  ],
+  "candidate_ci": [
+    "https://github.com/octokit/rest.js/actions/runs/37224705522/job/111501854997"
+  ]
+}

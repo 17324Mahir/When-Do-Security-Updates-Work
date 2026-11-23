@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/amazon-ecs-deploy-task-definition/commits/a7758a0bfd9936a6f7b18054bd58c75c7b5e6dc2/statuses?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:49:05.590501Z",
+  "http_status": 200,
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "bytes": 2
+}

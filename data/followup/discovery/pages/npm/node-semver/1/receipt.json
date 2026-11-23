@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/node-semver",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "fada52b46210c2d7c246475e404e78d799602c38b620bd8371524f8496bb95d7",
+  "retrieved_at": "2026-11-22T18:42:16.124256Z"
+}

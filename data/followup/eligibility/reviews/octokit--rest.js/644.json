@@ -1,0 +1,120 @@
+{
+  "repo": "octokit/rest.js",
+  "pr": 644,
+  "created_at": "2026-10-01T14:11:55Z",
+  "title": "build(deps-dev): Bump moment from 2.30.1 to 2.31.0 in /docs",
+  "base_sha": "cd9cb8cd4965d99c7dac8c87d249308956250be3",
+  "candidate_sha": "988fe80b92c5d933d6e9efa01c5dfebfaf30faa3",
+  "lockfiles": [
+    {
+      "path": "docs/package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "moment": {
+          "before": [
+            {
+              "version": "2.30.1",
+              "slot": "node_modules/moment",
+              "path": [
+                "octokit-rest.js-docs",
+                "gatsby@5.16.1",
+                "moment@2.30.1"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-4p3w-j4w9-5jqw"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/moment": "2.31.0"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "moment"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 36874273995,
+      "name": "npm_and_yarn in /docs for moment - Update #1602880372",
+      "url": "https://github.com/octokit/rest.js/actions/runs/36874273995/job/110409578594",
+      "definition": {
+        "created": [
+          "updater | 2026/10/01 14:11:48 INFO <job_1602880372> Submitting moment pull request for creation",
+          "| created | moment ( from 2.30.1 to 2.31.0 ) |"
+        ],
+        "dependencies": [
+          "moment"
+        ],
+        "full_sha256": "d2afc5dd834816ddd1f5e032acf70604f1563b822180835165fd06bf3d177c0e",
+        "job": 110409578594,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 2.29.2 < 2.31.0"
+            ],
+            "dependency-name": "moment",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.18.0 < 2.29.4"
+            ],
+            "dependency-name": "moment",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.29.2"
+            ],
+            "dependency-name": "moment",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.11.2"
+            ],
+            "dependency-name": "moment",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.19.3"
+            ],
+            "dependency-name": "moment",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/docs"
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "octokit/rest.js"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "moment"
+  ],
+  "intent": ""
+}

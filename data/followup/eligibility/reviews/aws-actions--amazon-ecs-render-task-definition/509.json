@@ -1,0 +1,165 @@
+{
+  "repo": "aws-actions/amazon-ecs-render-task-definition",
+  "pr": 509,
+  "created_at": "2026-10-07T00:14:10Z",
+  "title": "chore: Bump eslint from 9.38.0 to 10.12.0",
+  "base_sha": "8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7",
+  "candidate_sha": "2fa9f488ba16b0572c335e5a206e98124a05a3a1",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "ajv": {
+          "before": [
+            {
+              "version": "6.12.6",
+              "slot": "node_modules/ajv",
+              "path": [
+                "aws-actions-amazon-ecs-render-task-definition@1.9.1",
+                "eslint@9.38.0",
+                "ajv@6.12.6"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-2g4f-4pwh-qvx6"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/ajv": "6.15.0"
+          }
+        },
+        "minimatch": {
+          "before": [
+            {
+              "version": "3.1.2",
+              "slot": "node_modules/minimatch",
+              "path": [
+                "aws-actions-amazon-ecs-render-task-definition@1.9.1",
+                "eslint@9.38.0",
+                "minimatch@3.1.2"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-23c5-xmqv-rm74",
+                "GHSA-3ppc-4f35-3m26",
+                "GHSA-7r86-cg39-jmmj"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@eslint/config-array/node_modules/minimatch": "10.2.6",
+            "node_modules/eslint/node_modules/minimatch": "10.2.6",
+            "node_modules/minimatch": "3.1.2"
+          }
+        },
+        "brace-expansion": {
+          "before": [
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/brace-expansion",
+              "path": [
+                "aws-actions-amazon-ecs-render-task-definition@1.9.1",
+                "eslint@9.38.0",
+                "minimatch@3.1.2",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@eslint/config-array/node_modules/brace-expansion": "5.0.12",
+            "node_modules/brace-expansion": "1.1.18",
+            "node_modules/eslint/node_modules/brace-expansion": "5.0.12"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "@cacheable/memory",
+        "@cacheable/utils",
+        "@eslint-community/regexpp",
+        "@eslint/config-array",
+        "@eslint/config-helpers",
+        "@eslint/core",
+        "@eslint/eslintrc",
+        "@eslint/js",
+        "@eslint/object-schema",
+        "@eslint/plugin-kit",
+        "@keyv/bigmap",
+        "@keyv/serialize",
+        "@types/esrecurse",
+        "@types/estree",
+        "acorn",
+        "ajv",
+        "argparse",
+        "balanced-match",
+        "brace-expansion",
+        "cacheable",
+        "eslint",
+        "eslint-scope",
+        "eslint-visitor-keys",
+        "espree",
+        "esquery",
+        "file-entry-cache",
+        "flat-cache",
+        "flatted",
+        "globals",
+        "hashery",
+        "hookified",
+        "import-fresh",
+        "js-yaml",
+        "json-buffer",
+        "keyv",
+        "lodash.merge",
+        "minimatch",
+        "parent-module",
+        "qified",
+        "resolve-from"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37535679253,
+      "name": "npm_and_yarn in /. - Update #1613914600",
+      "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37535679253/job/112515856089",
+      "definition": {
+        "created": [
+          "updater | 2026/10/07 00:13:45 INFO <job_1613914600> Submitting @aws-sdk/client-ecs pull request for creation",
+          "updater | 2026/10/07 00:14:04 INFO <job_1613914600> Submitting eslint pull request for creation",
+          "| created | @aws-sdk/client-ecs ( from 3.1141.0 to 3.1146.0 ) |",
+          "| created | eslint ( from 9.38.0 to 10.12.0 )                 |"
+        ],
+        "dependencies": null,
+        "full_sha256": "df3a3a3361c4cd1b03c77256cc7aa40c4e2cba15c6dddab80c8c918169ebcb56",
+        "job": 112515856089,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/amazon-ecs-render-task-definition"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

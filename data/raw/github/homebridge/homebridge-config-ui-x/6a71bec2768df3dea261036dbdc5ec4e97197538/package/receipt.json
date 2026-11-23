@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/homebridge/homebridge-config-ui-x/6a71bec2768df3dea261036dbdc5ec4e97197538/package.json",
+  "collected_at": "2026-11-22T16:02:33.375843Z",
+  "http_status": 200,
+  "sha256": "a864684f9096d03ad5a9bbd7576a596838f31e2493f66eee74d5c15ef8468bee",
+  "size_bytes": 4970,
+  "server_date": "Sun, 22 Nov 2026 16:02:33 GMT",
+  "etag": "\"951f497dca148140ef3dd056dcba18e001c4602e565fcde2df2ddd6b22f87b60\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

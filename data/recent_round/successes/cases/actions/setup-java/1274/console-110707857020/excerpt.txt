@@ -1,0 +1,14 @@
+2026-10-02T04:37:45.3205195Z Uses: actions/reusable-workflows/.github/workflows/basic-validation.yml@refs/heads/main (d468c63c53c1184242904d1a3ac74fd1081f36c8)
+2026-10-02T04:37:46.2914158Z b24925bc49b74c38e5a106894c14cfd876ac1ab5
+2026-10-02T04:37:46.3632069Z b24925bc49b74c38e5a106894c14cfd876ac1ab5
+2026-10-02T04:37:47.1165480Z ##[group]Run npm ci --ignore-scripts
+2026-10-02T04:37:53.3589687Z added 411 packages, and audited 412 packages in 6s
+2026-10-02T04:37:53.3632700Z found 0 vulnerabilities
+2026-10-02T04:37:59.9804041Z ##[group]Run npm run build
+2026-10-02T04:38:00.3341641Z ncc: Compiling file index.js into ESM
+2026-10-02T04:38:06.8196795Z ncc: Compiling file index.js into ESM
+2026-10-02T04:38:12.2781484Z ##[group]Run npm test
+2026-10-02T04:38:39.4388066Z Test Suites: 45 passed, 45 total
+2026-10-02T04:38:39.4389157Z Tests:       1523 passed, 1523 total
+2026-10-02T04:38:39.6079597Z ##[group]Run npm audit --audit-level=high
+2026-10-02T04:38:40.3204936Z found 0 vulnerabilities

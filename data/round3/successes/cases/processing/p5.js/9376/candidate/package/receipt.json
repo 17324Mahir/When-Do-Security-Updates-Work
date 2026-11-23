@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/processing/p5.js/56284d504ec4c12d3fcda96d2e39fc246c3faf38/package.json",
+  "collected_at": "2026-11-22T18:04:05.890863Z",
+  "http_status": 200,
+  "sha256": "537771fe504e7307020223c7ba6da0b9bd03536441b50d7afdcabf1412e74204",
+  "size_bytes": 3640,
+  "server_date": "Sun, 22 Nov 2026 18:04:05 GMT",
+  "etag": "\"63190df37a7cdc02f26d2221f4ac359a297634fb6026921e88a39bd48c48811c\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

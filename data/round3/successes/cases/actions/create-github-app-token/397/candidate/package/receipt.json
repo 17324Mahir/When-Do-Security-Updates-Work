@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/create-github-app-token/7e4e05d60a5a2b2f6ef6cd0466c7fa7a6aaa7b41/package.json",
+  "collected_at": "2026-11-22T18:03:04.104974Z",
+  "http_status": 200,
+  "sha256": "93468768622b23d05067669eca115dc1b8239b46cad64deb9ffebb6b69d74dca",
+  "size_bytes": 938,
+  "server_date": "Sun, 22 Nov 2026 18:03:04 GMT",
+  "etag": "\"fe584da9313c56b547ca2b835f760a3979a8f55f9c69e7365620b26d1b718137\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

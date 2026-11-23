@@ -1,0 +1,19 @@
+{
+  "case_id": "checkout-1703",
+  "scope": "primary",
+  "repo_id": "actions/checkout",
+  "pr_number": "1703",
+  "base_sha": "0ad4b8fadaa221de15dcec353f45205ec38ea70b",
+  "head_sha": "9c1e94e0ad997d618b6113a2171b055037589028",
+  "ghsa_id": "GHSA-c2qf-rxjj-qqgw",
+  "package_name": "semver",
+  "test_profile": "jest",
+  "selection_reason": "Full semver clearance from the general dependency refresh missed by title search.",
+  "attempted": "0",
+  "reproduced": "UNKNOWN",
+  "success_label": "UNKNOWN",
+  "vulnerability_removed": "UNKNOWN",
+  "assertions_preserved": "UNKNOWN",
+  "evidence_path": "experiments/results/lockfile-replays/checkout-1703/20261122T161231785490Z",
+  "notes": "Replay incomplete: ValueError: Conflicting tarball integrity"
+}

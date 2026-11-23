@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/Automattic/mongoose/91533a0b8ae6200ddfd7bb157066f9db11a47e72/package.json",
+  "collected_at": "2026-11-22T16:02:51.786575Z",
+  "http_status": 200,
+  "sha256": "3323c2b3a298a0c06d60a82ccdc86e6c18a807bfeb85cf61d89aa8ff5e7c17eb",
+  "size_bytes": 6606,
+  "server_date": "Sun, 22 Nov 2026 16:02:51 GMT",
+  "etag": "\"34d5e5922d181281ff2d43a67324f6b9f247065f32d75b3d8e12b29acc4bdca7\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

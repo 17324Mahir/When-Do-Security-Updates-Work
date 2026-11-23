@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/istanbuljs/nyc",
+  "collected_at": "2026-11-22T16:02:50.459554Z",
+  "http_status": 200,
+  "sha256": "1ace3b8e8282862a87d690d8bd97393f0e09ab1db8379fd15e824b20ae15710c",
+  "size_bytes": 70048,
+  "server_date": "Sun, 22 Nov 2026 16:02:50 GMT",
+  "etag": "W/\"1ace3b8e8282862a87d690d8bd97393f\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

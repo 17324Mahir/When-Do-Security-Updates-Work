@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/Automattic/mongoose/commits/master?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:51.432673Z",
+  "http_status": 200,
+  "sha256": "f839a06b748303e2a3da5570f0bbea5487544f6982eea3ff4ad04fe419ebba8a",
+  "size_bytes": 53047,
+  "server_date": "Sun, 22 Nov 2026 16:02:51 GMT",
+  "etag": "W/\"f839a06b748303e2a3da5570f0bbea54\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-11-23T06:37:39.249434Z",
+  "path": "jobs/110410193087/console.gz",
+  "raw_bytes": 29025,
+  "sha256": "164eb04d85abbe2f0fef6ce9aa44675707279e442db2c41a666655258ab6a63b",
+  "source": "repos/octokit/rest.js/actions/jobs/110410193087/logs",
+  "status": "saved"
+}

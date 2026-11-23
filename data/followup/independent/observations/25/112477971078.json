@@ -1,0 +1,48 @@
+{
+  "arm": "candidate",
+  "id": 112477971078,
+  "name": "Smoke Tests",
+  "conclusion": "success",
+  "url": "https://github.com/npm/cli/actions/runs/37524506435/job/112477971078",
+  "http": 200,
+  "checkout": [
+    "c749aeec00150a8af3f29cd0e662ef9b1a8a0c4b"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 855 packages, and changed 9 packages in 11s",
+    "# npm http fetch GET 200 {REGISTRY}/exec-test 33ms (cache miss)",
+    "# npm http fetch GET 200 {REGISTRY}/exec-test 10ms (cache miss)",
+    "# npm http fetch GET 200 {REGISTRY}/exec-test 35ms (cache updated)",
+    "# npm http fetch GET 200 {REGISTRY}/exec-test 10ms (cache updated)",
+    "# added 1264 packages in {TIME}",
+    "# npm http fetch GET 200 {REGISTRY}/safe-regex-test 19ms (cache miss)",
+    "# added 1297 packages in {TIME}",
+    "# npm http fetch GET {REGISTRY}/npm attempt 1 failed with 500",
+    "#       \"email\": \"test35965@gmail.com\"",
+    "# npm http fetch GET {REGISTRY}/npm attempt 1 failed with ENOTFOUND"
+  ],
+  "commands": [
+    "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+    "##[group]Run node scripts/git-dirty.js",
+    "##[group]Run node scripts/resetdeps.js",
+    "##[group]Run ./scripts/smoke-tests.sh"
+  ],
+  "extra": [
+    "TAP version 13",
+    "        # npm test           run this project's tests",
+    "        # npm test           run this project's tests",
+    "        # npm test           run this project's tests",
+    "        # Subtest: npm ci",
+    "        ok 22 - npm ci # time=1042.124ms",
+    "        # npm ci --registry={REGISTRY} --cache={NPM}/{TESTDIR}/cache --prefix={NPM}/{TESTDIR}/project --userconfig={NPM}/{TESTDIR}/home/.npmrc --globalconfig={NPM}/{TESTDIR}/global/.npmrc --no-audit -",
+    "        # npm error `npm ci` can only install packages when your package.json and package-lock.json are in sync. Please update your lock file with `npm install` before continuing.",
+    "        # npm error npm ci",
+    "        # npm test           run this project's tests",
+    "        # npm test           run this project's tests",
+    "        # npm verbose title npm run build",
+    "        # npm test           run this project's tests",
+    "        # npm test           run this project's tests",
+    "        # npm verbose title npm run build"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "repo": "aws-actions/configure-aws-credentials",
+  "pr": 1998,
+  "created_at": "2026-10-11T16:58:48Z",
+  "title": "chore(deps-dev): bump handlebars from 4.7.9 to 4.7.10",
+  "base_sha": "0abf1f82f0412ad4b6e7afed9156d7b8ce79f830",
+  "candidate_sha": "2cc4e7d131a02923b5915368271af3b218db4657",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "handlebars": {
+          "before": [
+            {
+              "version": "4.7.9",
+              "slot": "node_modules/handlebars",
+              "path": [
+                "configure-aws-credentials@6.3.0",
+                "standard-version@9.5.0",
+                "conventional-changelog@3.1.25",
+                "conventional-changelog-core@4.2.4",
+                "conventional-changelog-writer@5.0.1",
+                "handlebars@4.7.9"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-8r5x-fm3f-whwj",
+                "GHSA-p8wg-vrv2-v86f",
+                "GHSA-xw65-4hp5-5hc7"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/handlebars": "4.7.10"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "handlebars"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 38157628207,
+      "name": "npm_and_yarn in /. for handlebars - Update #1621553901",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38157628207/job/114523762996",
+      "definition": {
+        "created": [
+          "updater | 2026/10/11 16:58:40 INFO <job_1621553901> Submitting handlebars pull request for creation",
+          "| created | handlebars ( from 4.7.9 to 4.7.10 ) |"
+        ],
+        "dependencies": [
+          "handlebars"
+        ],
+        "full_sha256": "94fca83d74fc85a9c85c74ebde16e3b9fda432a5877b31e1662c5d7dde891c0e",
+        "job": 114523762996,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.6.0 <= 4.7.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.7.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.7.9"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.7.7"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.4.5"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.0.8",
+              ">= 4.0.0 < 4.5.3"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.0.8",
+              ">= 4.0.0 < 4.5.2"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.0",
+              "< 3.0.8"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.1.0"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.1.0 < 4.1.2",
+              ">= 4.0.0 < 4.0.14",
+              "< 3.0.7"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 4.0.0"
+            ],
+            "dependency-name": "handlebars",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "handlebars"
+  ],
+  "intent": ""
+}

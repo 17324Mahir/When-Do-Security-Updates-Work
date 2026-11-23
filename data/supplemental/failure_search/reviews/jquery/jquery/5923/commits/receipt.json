@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/jquery/jquery/pulls/5923/commits?per_page=100",
+  "collected_at": "2026-11-22T16:07:56.097316Z",
+  "http_status": 200,
+  "sha256": "b9a2306d359d9e2d4a60b43792393e6b25e3463ef6bf24bdad8e13721b2674a4",
+  "size_bytes": 5355,
+  "server_date": "Sun, 22 Nov 2026 16:07:56 GMT",
+  "etag": "W/\"02bfb843084610d33915be3ba8cd977bf794a22aae6190d8e848356349e98be7\"",
+  "rate_limit_remaining": "13",
+  "rate_limit_reset": "1795367111",
+  "retry_after": null
+}

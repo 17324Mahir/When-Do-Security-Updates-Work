@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/add-to-project/9f7fb3217f8872b0a02a43d56ed20b2dafaa3177/package.json",
+  "collected_at": "2026-11-22T18:02:56.693355Z",
+  "http_status": 200,
+  "sha256": "14a2dcaf8089ded8954865db9663c94bdb07cf7c80cc2fcd4d3d84d83511f441",
+  "size_bytes": 2316,
+  "server_date": "Sun, 22 Nov 2026 18:02:56 GMT",
+  "etag": "\"fc07abdfd7ce7beb7f4d9c0727ddb43d4c977a76812c1d9ad33c01cef97516f0\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

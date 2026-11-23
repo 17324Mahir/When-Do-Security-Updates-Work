@@ -1,0 +1,36 @@
+{
+  "id": 112990459231,
+  "status": 200,
+  "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37679185499/job/112990459231",
+  "expected_tree": "eca83b0d2e7d730e6ff5af5fda83045f2f569e14",
+  "checkout": [
+    "c0276ae3e4e75dd3141bf2f18707dd6201acf617"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "> aws-elasticbeanstalk-deploy@0.1.0 test",
+    "> jest --collectCoverage --collectCoverageFrom=src/**/*.{ts,js}",
+    "> aws-elasticbeanstalk-deploy@0.1.0 build",
+    "> ncc build src/main.ts -o dist --source-map --license licenses.txt",
+    "##[group]Run git config --global user.name \"github-actions[bot]\""
+  ],
+  "environment": [
+    "Image: ubuntu-24.04"
+  ],
+  "outcomes": [
+    "added 404 packages, and audited 405 packages in 8s",
+    "Test Suites: 6 passed, 6 total",
+    "Tests:       223 passed, 223 total"
+  ],
+  "diagnostics": [],
+  "checkout_trees": {
+    "c0276ae3e4e75dd3141bf2f18707dd6201acf617": "eca83b0d2e7d730e6ff5af5fda83045f2f569e14"
+  },
+  "tree_match": true,
+  "raw_sha256": "a7240dfaed95982544b5727bf4e14e89cb11baae6d0f6eb41175198bb6ab6fd7",
+  "arm": "candidate",
+  "name": "Package distribution file",
+  "job_conclusion": "success",
+  "workflow": "Package",
+  "workflow_id": 231444430
+}

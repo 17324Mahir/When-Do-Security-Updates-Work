@@ -1,0 +1,20 @@
+2026-11-03T20:21:31.1915251Z d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e
+2026-11-03T20:21:31.8866748Z d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e
+2026-11-03T20:21:33.9308591Z ##[group]Run npm ci
+2026-11-03T20:21:41.6421724Z added 925 packages, and audited 926 packages in 8s
+2026-11-03T20:21:48.0930055Z ##[group]Run npx gulp externaltest
+2026-11-03T20:21:49.4823206Z 4 specs, 0 failures
+2026-11-03T20:21:49.4879245Z [20:21:49] Finished 'externaltest' after 452 ms
+2026-11-03T20:21:49.5414425Z ##[group]Run npx gulp unittestcli --coverage --coverage-output build/coverage/unitcli
+2026-11-03T20:21:53.0343658Z webpack 5.112.2 compiled [1m[32msuccessfully[39m[22m
+2026-11-03T20:22:25.7107585Z webpack 5.112.2 compiled [1m[32msuccessfully[39m[22m
+2026-11-03T20:22:27.9895505Z webpack 5.112.2 compiled [1m[32msuccessfully[39m[22m
+2026-11-03T20:22:29.6732154Z webpack 5.112.2 compiled [1m[32msuccessfully[39m[22m
+2026-11-03T20:22:31.7693788Z webpack 5.112.2 compiled [1m[32msuccessfully[39m[22m
+2026-11-03T20:22:32.2971121Z webpack 5.112.2 compiled [1m[32msuccessfully[39m[22m
+2026-11-03T20:22:32.4073432Z [20:22:32] Finished 'generic-legacy' after 42 s
+2026-11-03T20:22:33.5724379Z webpack 5.112.2 compiled [1m[32msuccessfully[39m[22m
+2026-11-03T20:22:37.4588568Z webpack 5.112.2 compiled [1m[32msuccessfully[39m[22m
+2026-11-03T20:23:27.7688631Z [20:23:27] Finished 'lib-legacy' after 55 s
+2026-11-03T20:24:30.7079081Z 1809 specs, 0 failures, 82 pending specs
+2026-11-03T20:24:31.2367088Z [20:24:31] Finished 'unittestcli' after 2.68 min

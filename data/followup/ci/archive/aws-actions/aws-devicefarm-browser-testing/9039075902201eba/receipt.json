@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/aws-devicefarm-browser-testing/commits/2aed170af476dc341805e1259a6c223509a36a58/pulls?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:48:25.389479Z",
+  "http_status": 200,
+  "sha256": "2efe3f81a4e2b205a09edfa71af378b3c0f49ec747a98d1e1f1f4d0462738140",
+  "bytes": 39854
+}

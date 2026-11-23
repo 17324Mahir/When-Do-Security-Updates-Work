@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/homebridge/homebridge-config-ui-x/commits/latest?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:32.983766Z",
+  "http_status": 200,
+  "sha256": "b6ecb075ed8d2e0c7cedcde80590a696c9e1e4d5014c0abf1cd7a4aae73f4011",
+  "size_bytes": 40675,
+  "server_date": "Sun, 22 Nov 2026 16:02:32 GMT",
+  "etag": "W/\"b6ecb075ed8d2e0c7cedcde80590a696\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

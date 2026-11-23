@@ -1,0 +1,427 @@
+[
+  {
+    "head": "75af1cdff5b3a6ca3766d3d3afbc3115bb0811b8",
+    "parents": [
+      "90864b3a3fb52ede567f7dd70b055f1f45c162ef"
+    ],
+    "base": "90864b3a3fb52ede567f7dd70b055f1f45c162ef",
+    "committed_at": "2024-01-03T19:32:50+00:00",
+    "before": {
+      "package-lock.json": "074ca358c53670a0f2474ad0bf82ae0fd17970cb",
+      "package.json": "cd9156c51a4ab2a11c874eaf2ffae0fe5cbd20dd"
+    },
+    "after": {
+      "package-lock.json": "3e16204d0fbd29ddefd0ce77cdd949497ea04a5c",
+      "package.json": "0b15c9ae9cac2f1f3a86c91e5412be789a78d3c2"
+    },
+    "message": "fix(security): fixed security vulnerability in follow-redirects (#6163)\n\nCo-authored-by: Jay <jasonsaayman@gmail.com>"
+  },
+  {
+    "head": "8790b8e7847c7f450544e7195c837ffc10fcb160",
+    "parents": [
+      "0ad520de0f087b7e012e432660e44631be7f689e"
+    ],
+    "base": "0ad520de0f087b7e012e432660e44631be7f689e",
+    "committed_at": "2024-01-03T22:10:07+00:00",
+    "before": {
+      "package-lock.json": "3e16204d0fbd29ddefd0ce77cdd949497ea04a5c",
+      "package.json": "0b15c9ae9cac2f1f3a86c91e5412be789a78d3c2"
+    },
+    "after": {
+      "package-lock.json": "58aab832053373e5fa0073a9f5f4740bd6823768",
+      "package.json": "6109252a255729035b805df0625b264bfdc19aed"
+    },
+    "message": "chore(release): v1.6.4 (#6173)\n\nCo-authored-by: DigitalBrainJS <DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "6d4c421ee157d93b47f3f9082a7044b1da221461",
+    "parents": [
+      "0736f95ce8776366dc9ca569f49ba505feb6373c"
+    ],
+    "base": "0736f95ce8776366dc9ca569f49ba505feb6373c",
+    "committed_at": "2024-01-05T19:51:22+00:00",
+    "before": {
+      "package-lock.json": "58aab832053373e5fa0073a9f5f4740bd6823768",
+      "package.json": "6109252a255729035b805df0625b264bfdc19aed"
+    },
+    "after": {
+      "package-lock.json": "5090f806b551de063820d72e13f6239f97132a7d",
+      "package.json": "02c2bfd1a75b564ad290fd4956c46ec1a51a0952"
+    },
+    "message": "chore(release): v1.6.5 (#6177)\n\nCo-authored-by: DigitalBrainJS <DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "104aa3f65dc30d70273798dff413fb44edd1c9e6",
+    "parents": [
+      "a1938ff073fcb0f89011f001dfbc1fa1dc995e39"
+    ],
+    "base": "a1938ff073fcb0f89011f001dfbc1fa1dc995e39",
+    "committed_at": "2024-01-24T23:11:30+00:00",
+    "before": {
+      "package-lock.json": "5090f806b551de063820d72e13f6239f97132a7d",
+      "package.json": "02c2bfd1a75b564ad290fd4956c46ec1a51a0952"
+    },
+    "after": {
+      "package-lock.json": "80100d418c2e0c26681276842e6f9203c433f3fa",
+      "package.json": "a880826503729a4f3b602c483420b4eaa79f9cd7"
+    },
+    "message": "chore(release): v1.6.6 (#6199)\n\nCo-authored-by: DigitalBrainJS <DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "a52e4d9af51205959ef924f87bcf90c605e08a1e",
+    "parents": [
+      "2b69888dd5601bbc872452ccd24010219fb6e41a"
+    ],
+    "base": "2b69888dd5601bbc872452ccd24010219fb6e41a",
+    "committed_at": "2024-01-25T19:57:54+00:00",
+    "before": {
+      "package-lock.json": "80100d418c2e0c26681276842e6f9203c433f3fa",
+      "package.json": "a880826503729a4f3b602c483420b4eaa79f9cd7"
+    },
+    "after": {
+      "package-lock.json": "4ea20bab99f177ee32bd8997c295e8f952088483",
+      "package.json": "cf185bda8119e4c3c5f6ce4c86d342d19ebfcd80"
+    },
+    "message": "chore(release): v1.6.7 (#6204)\n\nCo-authored-by: DigitalBrainJS <DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "d844227411263fab39d447442879112f8b0c8de5",
+    "parents": [
+      "caa06252015003990958d7db96f63aa646bc58e8"
+    ],
+    "base": "caa06252015003990958d7db96f63aa646bc58e8",
+    "committed_at": "2024-02-16T11:28:57+00:00",
+    "before": {
+      "package-lock.json": "4ea20bab99f177ee32bd8997c295e8f952088483",
+      "package.json": "cf185bda8119e4c3c5f6ce4c86d342d19ebfcd80"
+    },
+    "after": {
+      "package-lock.json": "ecf90c862328d088b95936eb89efe2e40d9ffb0b",
+      "package.json": "7dc2c49c9ab77500bba08069c712d22c643be496"
+    },
+    "message": "chore: update and bump deps (#6238)\n\n* chore: update and bump deps where we can | covers deps in full dev-deps just bump\r\n\r\n* chore: added compiled lock\r\n\r\n---------\r\n\r\nCo-authored-by: Jason <jason@trooptravel.com>"
+  },
+  {
+    "head": "8786e0ff55a8c68d4ca989801ad26df924042e27",
+    "parents": [
+      "d844227411263fab39d447442879112f8b0c8de5"
+    ],
+    "base": "d844227411263fab39d447442879112f8b0c8de5",
+    "committed_at": "2024-03-15T15:59:42+00:00",
+    "before": {
+      "package-lock.json": "ecf90c862328d088b95936eb89efe2e40d9ffb0b",
+      "package.json": "7dc2c49c9ab77500bba08069c712d22c643be496"
+    },
+    "after": {
+      "package-lock.json": "98e6ae082581162bc65389d8b049265738442c8f",
+      "package.json": "76bbdf826cdfc9a370b13037823235bddd13274e"
+    },
+    "message": "fix(vulnerability): update follow-redirects to 1.15.6 (#6300)"
+  },
+  {
+    "head": "ab3f0f9a94853c821cb00f1112788ecdd3ae7ed1",
+    "parents": [
+      "2656612bc10fe2757e9832b708ed773ab340b5cb"
+    ],
+    "base": "2656612bc10fe2757e9832b708ed773ab340b5cb",
+    "committed_at": "2024-03-15T16:31:56+00:00",
+    "before": {
+      "package-lock.json": "98e6ae082581162bc65389d8b049265738442c8f",
+      "package.json": "76bbdf826cdfc9a370b13037823235bddd13274e"
+    },
+    "after": {
+      "package-lock.json": "55adb4cd923686a921902ab53404ec834c5ae045",
+      "package.json": "5b3f7fb2fe0de9231c677bb2cefea8ea609d3456"
+    },
+    "message": "chore(release): v1.6.8 (#6303)\n\nCo-authored-by: DigitalBrainJS <DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "a3ff99b59d8ec2ab5dd049e68c043617a4072e42",
+    "parents": [
+      "751133eb9ed794c6f6634c52f4fe116e33bf5f09"
+    ],
+    "base": "751133eb9ed794c6f6634c52f4fe116e33bf5f09",
+    "committed_at": "2024-04-28T19:33:49+00:00",
+    "before": {
+      "package-lock.json": "55adb4cd923686a921902ab53404ec834c5ae045",
+      "package.json": "5b3f7fb2fe0de9231c677bb2cefea8ea609d3456"
+    },
+    "after": {
+      "package-lock.json": "2e51dcdf714810b5abeed5ad951d52af56ed8108",
+      "package.json": "815439666a4838acd4334a80f7138fd2f7bf18e2"
+    },
+    "message": "feat(adapter): add fetch adapter; (#6371)"
+  },
+  {
+    "head": "8e4314bfd68773ef405a4c081cf30c3bce5447ee",
+    "parents": [
+      "a3ff99b59d8ec2ab5dd049e68c043617a4072e42"
+    ],
+    "base": "a3ff99b59d8ec2ab5dd049e68c043617a4072e42",
+    "committed_at": "2024-04-28T19:50:08+00:00",
+    "before": {
+      "package-lock.json": "2e51dcdf714810b5abeed5ad951d52af56ed8108",
+      "package.json": "815439666a4838acd4334a80f7138fd2f7bf18e2"
+    },
+    "after": {
+      "package-lock.json": "c8d70c5d94093cda6552b811dbd0935ae2427e2c",
+      "package.json": "46f751a17c583d2346b5e8c40448dea6bfc8019d"
+    },
+    "message": "chore(release): v1.7.0-beta.0 (#6373)\n\nCo-authored-by: DigitalBrainJS <DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "b9f4848f8c4c7d53dbe1a1ee06e9b3604c2e56ac",
+    "parents": [
+      "bb5f9a5ab768452de9e166dc28d0ffc234245ef1"
+    ],
+    "base": "bb5f9a5ab768452de9e166dc28d0ffc234245ef1",
+    "committed_at": "2024-05-07T18:37:01+00:00",
+    "before": {
+      "package-lock.json": "c8d70c5d94093cda6552b811dbd0935ae2427e2c",
+      "package.json": "82c8ef4c532f6bcd5f5fd95a996435ba9674c352"
+    },
+    "after": {
+      "package-lock.json": "f155e5fcd53a8ba82098419cf74e6df8e930aaee",
+      "package.json": "0da353a2b52562adef2b4d8624e4667b50058c21"
+    },
+    "message": "chore(release): v1.7.0-beta.1 (#6383)\n\nCo-authored-by: DigitalBrainJS <DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "b49aa8e3d837c36e4728a9fa8a5e23a1162e96ec",
+    "parents": [
+      "d57f03a77fef1eb3cd9a17e2973c4305e105a42e"
+    ],
+    "base": "d57f03a77fef1eb3cd9a17e2973c4305e105a42e",
+    "committed_at": "2024-05-19T18:00:36+00:00",
+    "before": {
+      "package-lock.json": "f155e5fcd53a8ba82098419cf74e6df8e930aaee",
+      "package.json": "0da353a2b52562adef2b4d8624e4667b50058c21"
+    },
+    "after": {
+      "package-lock.json": "00bb62b376f12a0c35ccededdc19a3ccdc07170c",
+      "package.json": "4d487782abf5bc002f8c635f5de316cd4ca59116"
+    },
+    "message": "chore(release): v1.7.0-beta.2 (#6403)\n\nCo-authored-by: DigitalBrainJS <12586868+DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "3041c61adaaac6d2c43eba28c134e7f4d43ab012",
+    "parents": [
+      "18b13cbaef66d8c266cf681165afe31787420100"
+    ],
+    "base": "18b13cbaef66d8c266cf681165afe31787420100",
+    "committed_at": "2024-05-19T20:24:05+00:00",
+    "before": {
+      "package-lock.json": "00bb62b376f12a0c35ccededdc19a3ccdc07170c",
+      "package.json": "4d487782abf5bc002f8c635f5de316cd4ca59116"
+    },
+    "after": {
+      "package-lock.json": "b506783b7b449aa6f4200e96f31ea56bc6a0e776",
+      "package.json": "477758dc8180035e054207d66f4f4a30b81fe0c1"
+    },
+    "message": "[Release] v1.7.0 (#6408)\n\nCo-authored-by: Dmitriy Mozgovoy <robotshara@gmail.com>"
+  },
+  {
+    "head": "67d1373131962d1f1f5b8d91f9a2f80ed3923bc8",
+    "parents": [
+      "733f15fe5bd2d67e1fadaee82e7913b70d45dc5e"
+    ],
+    "base": "733f15fe5bd2d67e1fadaee82e7913b70d45dc5e",
+    "committed_at": "2024-05-20T13:31:57+00:00",
+    "before": {
+      "package-lock.json": "b506783b7b449aa6f4200e96f31ea56bc6a0e776",
+      "package.json": "477758dc8180035e054207d66f4f4a30b81fe0c1"
+    },
+    "after": {
+      "package-lock.json": "c121b2a2cb55748b34b7a9f888b384a3c799f466",
+      "package.json": "33a739b6bdbc20e7a6fc6310e1fc51fb296a8720"
+    },
+    "message": "chore(release): v1.7.1 (#6411)\n\nCo-authored-by: DigitalBrainJS <12586868+DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "0e4f9fa29077ebee4499facea6be1492b42e8a26",
+    "parents": [
+      "4f79aef81b7c4644328365bfc33acf0a9ef595bc"
+    ],
+    "base": "4f79aef81b7c4644328365bfc33acf0a9ef595bc",
+    "committed_at": "2024-05-21T16:57:14+00:00",
+    "before": {
+      "package-lock.json": "c121b2a2cb55748b34b7a9f888b384a3c799f466",
+      "package.json": "33a739b6bdbc20e7a6fc6310e1fc51fb296a8720"
+    },
+    "after": {
+      "package-lock.json": "e8a4dc3dfa5407c967d25bfcd62de9ce98eea488",
+      "package.json": "860d614056358d73a0525022bfe41b2aaa0d9b7e"
+    },
+    "message": "chore(release): v1.7.2 (#6414)\n\nCo-authored-by: DigitalBrainJS <12586868+DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "c6cce43cd94489f655f4488c5a50ecaf781c94f2",
+    "parents": [
+      "e3c76fc9bdd03aa4d98afaf211df943e2031453f"
+    ],
+    "base": "e3c76fc9bdd03aa4d98afaf211df943e2031453f",
+    "committed_at": "2024-08-01T16:15:27+00:00",
+    "before": {
+      "package-lock.json": "e8a4dc3dfa5407c967d25bfcd62de9ce98eea488",
+      "package.json": "860d614056358d73a0525022bfe41b2aaa0d9b7e"
+    },
+    "after": {
+      "package-lock.json": "b98924e4162192b9f15efbeb0f36b4929dc45687",
+      "package.json": "c6f6c759eae84a4512997d86f5dde5eece98703e"
+    },
+    "message": "chore(release): v1.7.3 (#6521)\n\nCo-authored-by: DigitalBrainJS <12586868+DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "abd24a7367726616e60dfc04cb394b4be37cf597",
+    "parents": [
+      "6b6b605eaf73852fb2dae033f1e786155959de3a"
+    ],
+    "base": "6b6b605eaf73852fb2dae033f1e786155959de3a",
+    "committed_at": "2024-08-13T19:32:20+00:00",
+    "before": {
+      "package-lock.json": "b98924e4162192b9f15efbeb0f36b4929dc45687",
+      "package.json": "c6f6c759eae84a4512997d86f5dde5eece98703e"
+    },
+    "after": {
+      "package-lock.json": "4a1de1300653b530784f0aaf8110b4dba315bbae",
+      "package.json": "eb4105456d2e9c55826d83e0dd08d07c9daf8fa4"
+    },
+    "message": "chore(release): v1.7.4 (#6544)\n\nCo-authored-by: jasonsaayman <4814473+jasonsaayman@users.noreply.github.com>"
+  },
+  {
+    "head": "59cd6b0dece4050b190717a7c5cdf77906ce2104",
+    "parents": [
+      "6700a8adac06942205f6a7a21421ecb36c4e0852"
+    ],
+    "base": "6700a8adac06942205f6a7a21421ecb36c4e0852",
+    "committed_at": "2024-08-23T13:31:50+00:00",
+    "before": {
+      "package-lock.json": "4a1de1300653b530784f0aaf8110b4dba315bbae",
+      "package.json": "eb4105456d2e9c55826d83e0dd08d07c9daf8fa4"
+    },
+    "after": {
+      "package-lock.json": "f819abcd101b9963f0c18319fcb0a683673b4e3b",
+      "package.json": "1c1db59ea71d852119e279f606d68f57f54fba3b"
+    },
+    "message": "chore(release): v1.7.5 (#6574)\n\nCo-authored-by: DigitalBrainJS <12586868+DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "d584fcfa62ba5217baf2be0748b7c5eda6da16ad",
+    "parents": [
+      "bc03c6cbc41eb8449daa2f4b6b8048671a05bded"
+    ],
+    "base": "bc03c6cbc41eb8449daa2f4b6b8048671a05bded",
+    "committed_at": "2024-08-30T19:56:08+00:00",
+    "before": {
+      "package-lock.json": "f819abcd101b9963f0c18319fcb0a683673b4e3b",
+      "package.json": "1c1db59ea71d852119e279f606d68f57f54fba3b"
+    },
+    "after": {
+      "package-lock.json": "321e99793c211f2da03b2c3d6f4c143ac78c163a",
+      "package.json": "06c68e5057b6e4690705631e81e10914d30c3d6f"
+    },
+    "message": "chore(release): v1.7.6 (#6583)\n\nCo-authored-by: DigitalBrainJS <12586868+DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "5b8a826771b77ab30081d033fdba9ef3b90e439a",
+    "parents": [
+      "364993f0d8bc6e0e06f76b8a35d2d0a35cab054c"
+    ],
+    "base": "364993f0d8bc6e0e06f76b8a35d2d0a35cab054c",
+    "committed_at": "2024-08-31T22:01:25+00:00",
+    "before": {
+      "package-lock.json": "321e99793c211f2da03b2c3d6f4c143ac78c163a",
+      "package.json": "06c68e5057b6e4690705631e81e10914d30c3d6f"
+    },
+    "after": {
+      "package-lock.json": "d029ac915cb05687f2dd7facd69ed78fa5ad45c3",
+      "package.json": "a759d02f4d66c5cf834f0e291020b062ac9cabf7"
+    },
+    "message": "chore(release): v1.7.7 (#6585)\n\nCo-authored-by: DigitalBrainJS <12586868+DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "4e9b33d62e0b69f1635894d3797e6cd170b3b855",
+    "parents": [
+      "524ccdf44e77101c1ed610686825a7b46b56b6e4"
+    ],
+    "base": "524ccdf44e77101c1ed610686825a7b46b56b6e4",
+    "committed_at": "2024-11-12T12:00:06+00:00",
+    "before": {
+      "package-lock.json": "d029ac915cb05687f2dd7facd69ed78fa5ad45c3",
+      "package.json": "a759d02f4d66c5cf834f0e291020b062ac9cabf7"
+    },
+    "after": {
+      "package-lock.json": "24bcb9477313d1ec83cf7ae03644a5b7c1a2923b",
+      "package.json": "a759d02f4d66c5cf834f0e291020b062ac9cabf7"
+    },
+    "message": "chore(deps): bump send and express (#6699)\n\nBumps [send](https://github.com/pillarjs/send) to 0.19.0 and updates ancestor dependency [express](https://github.com/expressjs/express). These dependencies need to be updated together.\r\n\r\n\r\nUpdates `send` from 0.18.0 to 0.19.0\r\n- [Release notes](https://github.com/pillarjs/send/releases)\r\n- [Changelog](https://github.com/pillarjs/send/blob/master/HISTORY.md)\r\n- [Commits](https://github.com/pillarjs/send/compare/0.18.0...0.19.0)\r\n\r\nUpdates `express` from 4.18.2 to 4.21.1\r\n- [Release notes](https://github.com/expressjs/express/releases)\r\n- [Changelog](https://github.com/expressjs/express/blob/4.21.1/History.md)\r\n- [Commits](https://github.com/expressjs/express/compare/4.18.2...4.21.1)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: send\r\n  dependency-type: indirect\r\n- dependency-name: express\r\n  dependency-type: direct:development\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\r\nCo-authored-by: Jay <jasonsaayman@gmail.com>"
+  },
+  {
+    "head": "5ebb124b05ceb8429c35ffb06885bfa67a0eb8c6",
+    "parents": [
+      "4e9b33d62e0b69f1635894d3797e6cd170b3b855"
+    ],
+    "base": "4e9b33d62e0b69f1635894d3797e6cd170b3b855",
+    "committed_at": "2024-11-12T12:44:28+00:00",
+    "before": {
+      "package-lock.json": "24bcb9477313d1ec83cf7ae03644a5b7c1a2923b",
+      "package.json": "a759d02f4d66c5cf834f0e291020b062ac9cabf7"
+    },
+    "after": {
+      "package-lock.json": "02dfbdff31873af0f711954f9a8f8ea0bcb8419f",
+      "package.json": "a759d02f4d66c5cf834f0e291020b062ac9cabf7"
+    },
+    "message": "chore(deps-dev): bump elliptic from 6.5.4 to 6.6.0 (#6698)\n\nBumps [elliptic](https://github.com/indutny/elliptic) from 6.5.4 to 6.6.0.\r\n- [Commits](https://github.com/indutny/elliptic/compare/v6.5.4...v6.6.0)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: elliptic\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\r\nCo-authored-by: Jay <jasonsaayman@gmail.com>"
+  },
+  {
+    "head": "7139ce96c38a25ae575d0b7478dd890cc4a47074",
+    "parents": [
+      "5ebb124b05ceb8429c35ffb06885bfa67a0eb8c6"
+    ],
+    "base": "5ebb124b05ceb8429c35ffb06885bfa67a0eb8c6",
+    "committed_at": "2024-11-12T13:30:21+00:00",
+    "before": {
+      "package-lock.json": "02dfbdff31873af0f711954f9a8f8ea0bcb8419f",
+      "package.json": "a759d02f4d66c5cf834f0e291020b062ac9cabf7"
+    },
+    "after": {
+      "package-lock.json": "d4cc06ddaa128df7f77d69246b0d8aff0b46e62a",
+      "package.json": "a759d02f4d66c5cf834f0e291020b062ac9cabf7"
+    },
+    "message": "chore(deps): bump cookie and socket.io (#6704)\n\nBumps [cookie](https://github.com/jshttp/cookie) and [socket.io](https://github.com/socketio/socket.io). These dependencies needed to be updated together.\r\n\r\nUpdates `cookie` from 0.4.2 to 0.7.2\r\n- [Release notes](https://github.com/jshttp/cookie/releases)\r\n- [Commits](https://github.com/jshttp/cookie/compare/v0.4.2...v0.7.2)\r\n\r\nUpdates `socket.io` from 4.5.0 to 4.8.1\r\n- [Release notes](https://github.com/socketio/socket.io/releases)\r\n- [Changelog](https://github.com/socketio/socket.io/blob/main/CHANGELOG.md)\r\n- [Commits](https://github.com/socketio/socket.io/compare/4.5.0...socket.io@4.8.1)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: cookie\r\n  dependency-type: indirect\r\n- dependency-name: socket.io\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\r\nCo-authored-by: Jay <jasonsaayman@gmail.com>"
+  },
+  {
+    "head": "415ca9440195586dcd2149aa6f1e99f0ff6957c2",
+    "parents": [
+      "0a8d6e19da5b9899a2abafaaa06a75ee548597db"
+    ],
+    "base": "0a8d6e19da5b9899a2abafaaa06a75ee548597db",
+    "committed_at": "2024-11-25T21:13:12+00:00",
+    "before": {
+      "package-lock.json": "d4cc06ddaa128df7f77d69246b0d8aff0b46e62a",
+      "package.json": "a759d02f4d66c5cf834f0e291020b062ac9cabf7"
+    },
+    "after": {
+      "package-lock.json": "3129549a9381a460256c35723edfee5e953be547",
+      "package.json": "e06ee15ebe8ce1321c1aeff2e62a014f8752d91a"
+    },
+    "message": "chore(release): v1.7.8 (#6715)\n\nCo-authored-by: DigitalBrainJS <12586868+DigitalBrainJS@users.noreply.github.com>"
+  },
+  {
+    "head": "b2cb45d5a533a5465c99559b16987e4d5fc08cbc",
+    "parents": [
+      "c44d2f2316ad289b38997657248ba10de11deb6c"
+    ],
+    "base": "c44d2f2316ad289b38997657248ba10de11deb6c",
+    "committed_at": "2024-12-04T07:37:30+00:00",
+    "before": {
+      "package-lock.json": "3129549a9381a460256c35723edfee5e953be547",
+      "package.json": "e06ee15ebe8ce1321c1aeff2e62a014f8752d91a"
+    },
+    "after": {
+      "package-lock.json": "6419b4b2a586e181a2d421852bc7678dde315ad9",
+      "package.json": "feb4bb078627cdf282ffdee85b5f2e862ace95ce"
+    },
+    "message": "chore(release): v1.7.9 (#6730)\n\nCo-authored-by: jasonsaayman <4814473+jasonsaayman@users.noreply.github.com>"
+  }
+]

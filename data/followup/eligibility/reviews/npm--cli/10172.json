@@ -1,0 +1,72 @@
+{
+  "repo": "npm/cli",
+  "pr": 10172,
+  "created_at": "2026-10-27T18:24:36Z",
+  "title": "deps: Update dependencies",
+  "base_sha": "1e39046cfae5a28c06e048403199c35458133ff3",
+  "candidate_sha": "8d5c1a0127487a922c8d0f95aa9755e74a8963ae",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "undici": {
+          "before": [
+            {
+              "version": "6.29.0",
+              "slot": "node_modules/undici",
+              "path": [
+                "npm@11.21.1",
+                "node-gyp@12.4.0",
+                "undici@6.29.0"
+              ],
+              "registry": true,
+              "bundled": true,
+              "advisories": [
+                "GHSA-4qv8-2p9j-2685",
+                "GHSA-xjj6-f33q-929c"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/undici": "6.29.1"
+          }
+        },
+        "ip-address": {
+          "before": [
+            {
+              "version": "10.7.2",
+              "slot": "node_modules/ip-address",
+              "path": [
+                "npm@11.21.1",
+                "make-fetch-happen@15.0.6",
+                "@npmcli/agent@4.0.2",
+                "socks-proxy-agent@8.0.5",
+                "socks@2.8.9",
+                "ip-address@10.7.2"
+              ],
+              "registry": true,
+              "bundled": true,
+              "advisories": [
+                "GHSA-rxp7-6hxx-x8q5"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/ip-address": "10.7.5"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "ip-address",
+        "undici"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

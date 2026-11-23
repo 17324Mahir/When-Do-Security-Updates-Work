@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "revision": "923273f63d2f81149133d4ea06a31049154c3069",
+    "tree": "2c69b6be43e20d52ecb4af6eb4f6f0837b205407",
+    "run_heads": {
+      "923273f63d2f81149133d4ea06a31049154c3069": "exact",
+      "a5dbb6ab08e962fe0499c2a42693dfd3285fbd34": "pr_head_tree_equal"
+    },
+    "runs": [],
+    "jobs": [],
+    "external": [
+      {
+        "sha": "a5dbb6ab08e962fe0499c2a42693dfd3285fbd34",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/runs/110266900011"
+      }
+    ]
+  },
+  "candidate": {
+    "revision": "9edac673e7c3e9ef9856b64a8128836c70ba18ad",
+    "tree": "720de0ea642a39b46f7886ba956f5019767ec13f",
+    "run_heads": {
+      "9edac673e7c3e9ef9856b64a8128836c70ba18ad": "exact",
+      "0eb0def13bf23d943a2d67205a7f51db8dd965fd": "landed_tree_equal"
+    },
+    "runs": [],
+    "jobs": [],
+    "external": [
+      {
+        "sha": "9edac673e7c3e9ef9856b64a8128836c70ba18ad",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/runs/110268032693"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+PILOT_OS PRETTY_NAME="Debian GNU/Linux 12 (bookworm)" x86_64
+PILOT_VERSIONS v20.11.1 npm 10.2.4
+PILOT_GIT git version 2.39.2
+PILOT_BEGIN
+npm WARN deprecated w3c-hr-time@1.0.2: Use your platform's native performance.now() and performance.timeOrigin.
+npm WARN deprecated uuid@3.3.3: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+
+added 796 packages in 7s
+PILOT_PHASE resolver 0
+
+> checkout@4.1.3 build
+> tsc && ncc build && node lib/misc/generate-docs.js
+
+ncc: Version 0.36.1
+ncc: Compiling file index.js into CJS
+881kB  dist/index.js
+881kB  [1922ms] - ncc 0.36.1
+PILOT_PHASE build 0
+
+> checkout@4.1.3 test
+> jest --runInBand --json --outputFile=/work/jest-results.json
+
+FAIL __test__/git-auth-helper.test.ts
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'enableGlobally')
+
+      at jestAdapter (node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:36:25)
+
+FAIL __test__/git-directory-helper.test.ts
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'enableGlobally')
+
+      at jestAdapter (node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:36:25)
+
+FAIL __test__/git-command-manager.test.ts
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'enableGlobally')
+
+      at jestAdapter (node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:36:25)
+
+FAIL __test__/ref-helper.test.ts
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'enableGlobally')
+
+      at jestAdapter (node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:36:25)
+
+FAIL __test__/input-helper.test.ts
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'enableGlobally')
+
+      at jestAdapter (node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:36:25)
+
+FAIL __test__/git-version.test.ts
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'enableGlobally')
+
+      at jestAdapter (node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:36:25)
+
+FAIL __test__/retry-helper.test.ts
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'enableGlobally')
+
+      at jestAdapter (node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:36:25)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:401:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+Test Suites: 7 failed, 7 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        0.387 s
+Ran all test suites.
+Test results written to: ../jest-results.json
+PILOT_PHASE tests 1
+PILOT_JEST W10=
+PILOT_INSTALLED ["6.3.0","7.6.0"]

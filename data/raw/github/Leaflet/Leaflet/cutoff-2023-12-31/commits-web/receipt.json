@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/Leaflet/Leaflet/commits/main?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:38.640330Z",
+  "http_status": 200,
+  "sha256": "10b36663e247138cfdeb90a0bb1b5b1de00d24e9dbda4563d495aade911c589f",
+  "size_bytes": 67879,
+  "server_date": "Sun, 22 Nov 2026 16:02:38 GMT",
+  "etag": "W/\"10b36663e247138cfdeb90a0bb1b5b1d\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

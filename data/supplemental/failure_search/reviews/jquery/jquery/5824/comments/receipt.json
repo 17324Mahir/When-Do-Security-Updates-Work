@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/jquery/jquery/issues/5824/comments?per_page=100",
+  "collected_at": "2026-11-22T16:07:55.777407Z",
+  "http_status": 200,
+  "sha256": "2752bc147368971c29a7b2add09de618aa6773ac73f54971a75c2eaf4e810117",
+  "size_bytes": 3396,
+  "server_date": "Sun, 22 Nov 2026 16:07:55 GMT",
+  "etag": "W/\"bcd6fad103147e08b09d24b910a8b5818ae3188f8cc0fa04708199b2581b6df8\"",
+  "rate_limit_remaining": "14",
+  "rate_limit_reset": "1795367111",
+  "retry_after": null
+}

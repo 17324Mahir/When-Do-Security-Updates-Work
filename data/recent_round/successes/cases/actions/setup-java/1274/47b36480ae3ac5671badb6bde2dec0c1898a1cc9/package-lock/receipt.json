@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/setup-java/47b36480ae3ac5671badb6bde2dec0c1898a1cc9/package-lock.json",
+  "collected_at": "2026-11-22T17:17:48.015698Z",
+  "http_status": 200,
+  "sha256": "360e94ceab6a727b2c569e29483a368f207e3dc5254be318c1c6974106b01034",
+  "size_bytes": 227516,
+  "server_date": "Sun, 22 Nov 2026 17:17:48 GMT",
+  "etag": "\"279fe329436d3efe6bb93f449dbe358ddd71368def4dab3cedfb672deb2c2e6f\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

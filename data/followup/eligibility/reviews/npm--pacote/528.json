@@ -1,0 +1,94 @@
+{
+  "repo": "npm/pacote",
+  "pr": 528,
+  "created_at": "2026-11-02T02:35:04Z",
+  "title": "chore: bump @npmcli/template-oss from 4.29.0 to 5.1.1",
+  "base_sha": "936c625a8fba9b9e945715b4b6a80e803fc8c56a",
+  "candidate_sha": "9c4b957f98d44c83beb86115459a55bc6a8b9984",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "reason": "no baseline npm lockfile"
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 41378448221,
+      "name": "npm_and_yarn in /. - Update #1671975598",
+      "url": "https://github.com/npm/pacote/actions/runs/41378448221/job/125063758539",
+      "definition": {
+        "created": [],
+        "dependencies": null,
+        "full_sha256": "fc3c08ff6113c4430b9334bc1fd816ef0c3e8e981ea90b3022b7b7ac0b7689d3",
+        "job": 125063758539,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "release/v21",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/pacote"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 41378408251,
+      "name": "npm_and_yarn in /. - Update #1671974112",
+      "url": "https://github.com/npm/pacote/actions/runs/41378408251/job/125063639587",
+      "definition": {
+        "created": [
+          "updater | 2026/11/02 02:34:55 INFO <job_1671974112> Submitting @npmcli/template-oss pull request for creation",
+          "| created | @npmcli/template-oss ( from 4.29.0 to 5.1.1 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "f7176b9edafea4604fa194d873c6537063612e22319ece9337e58240460f3f7b",
+        "job": 125063639587,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "release/v19",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/pacote"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 41378408436,
+      "name": "npm_and_yarn in /. - Update #1671974118",
+      "url": "https://github.com/npm/pacote/actions/runs/41378408436/job/125063640327",
+      "definition": {
+        "created": [
+          "updater | 2026/11/02 02:34:49 INFO <job_1671974118> Submitting @npmcli/template-oss pull request for creation",
+          "| created | @npmcli/template-oss ( from 4.29.0 to 5.1.1 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "fd7ad6bef8416f5c4a576016c4c2f3c55d6e0753a55a76f83116e1bf917cd9a1",
+        "job": 125063640327,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "release/v20",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/pacote"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

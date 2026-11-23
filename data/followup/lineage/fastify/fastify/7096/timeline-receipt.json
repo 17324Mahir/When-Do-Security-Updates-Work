@@ -1,0 +1,8 @@
+{
+  "sha256": "a36e41c80940096a010b33e810fde8c031a92fae9f8560600dd7b7a4af11d4b7",
+  "url": "https://api.github.com/graphql",
+  "repository": "fastify/fastify",
+  "number": "7096",
+  "query_sha256": "f5bd83f10b713e1294db96b93f971c2f88eba279ddd2c96af086946c495df793",
+  "retrieved_at": "2026-11-22T18:44:03.578440Z"
+}

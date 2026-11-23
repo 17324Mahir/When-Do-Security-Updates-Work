@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/mochajs/mocha/dbf46ec263b35f82481bfe8a89471ae114f1d3b5/package-lock.json",
+  "collected_at": "2026-11-22T16:06:28.007386Z",
+  "http_status": 200,
+  "sha256": "3e726d7b912a3cf09f68febb2924019af41123d5920577ca61284dae0adb62a2",
+  "size_bytes": 1500796,
+  "server_date": "Sun, 22 Nov 2026 16:06:27 GMT",
+  "etag": "\"418557ddac4d18b5dd94733597363775c4e8c984e247635a8047bd70b820c044\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

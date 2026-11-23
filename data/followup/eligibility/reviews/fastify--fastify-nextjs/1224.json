@@ -1,0 +1,870 @@
+{
+  "repo": "fastify/fastify-nextjs",
+  "pr": 1224,
+  "created_at": "2026-10-01T10:14:56Z",
+  "title": "chore: Bump undici from 7.29.0 to 7.29.1",
+  "base_sha": "048ae84a6513b181df84c38ade7d63185ed17534",
+  "candidate_sha": "1dad758dfbc1f56637686290a5dd216295dd9e1c",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "postcss": {
+          "before": [
+            {
+              "version": "8.4.14",
+              "slot": "node_modules/postcss",
+              "path": [
+                "@fastify/nextjs@11.0.0",
+                "next@13.4.3",
+                "postcss@8.4.14"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6g55-p6wh-862q",
+                "GHSA-7fh5-64p2-3v2j",
+                "GHSA-fxqj-rqcc-2cmp",
+                "GHSA-qx2v-qp2m-jg93",
+                "GHSA-r28c-9q8g-f849"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/postcss": "8.4.14"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "undici"
+      ],
+      "baseline_direct": {
+        "next": "13.4.3",
+        "undici": "7.29.0"
+      }
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 36847785819,
+      "name": "npm_and_yarn in /. for next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, next, postcss, postcss, postcss, postcss, postcss, undici - Update #1602401661",
+      "url": "https://github.com/fastify/fastify-nextjs/actions/runs/36847785819/job/110321978169",
+      "definition": {
+        "created": [
+          "updater | 2026/10/01 10:14:49 INFO <job_1602401661> Submitting undici pull request for creation",
+          "updater | 2026/10/01 10:15:14 INFO <job_1602401661> Submitting next pull request for creation",
+          "| created | undici ( from 7.29.0 to 7.29.1 ) |",
+          "| created | next ( from 13.4.3 to 15.5.24 )  |"
+        ],
+        "dependencies": [
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "next",
+          "postcss",
+          "postcss",
+          "postcss",
+          "postcss",
+          "postcss",
+          "undici"
+        ],
+        "full_sha256": "edaca2754bd619e02b300682c5acaafdb780dfe44713faad518b12c7464a2554",
+        "job": 110321978169,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 16.2.0 < 16.3.6"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.11.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.28.1",
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.7.0 < 6.28.1",
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.15.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.1.0 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.24.1 < 7.29.1",
+              ">= 8.0.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 8.10.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.25.0 < 6.28.1",
+              ">= 7.28.0 < 7.29.1",
+              ">= 8.1.0 < 8.10.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.0.0 < 15.5.24",
+              ">= 16.0.0 < 16.3.3"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.4.0 < 15.5.24",
+              ">= 16.0.0 < 16.3.3"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.28.0",
+              ">= 7.0.0 < 7.29.0",
+              ">= 8.0.0 < 8.9.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.29.0",
+              ">= 8.0.0 < 8.9.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 8.5.22"
+            ],
+            "dependency-name": "postcss",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 8.5.17"
+            ],
+            "dependency-name": "postcss",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 8.5.11"
+            ],
+            "dependency-name": "postcss",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 14.1.1 < 15.5.21",
+              ">= 16.0.0 < 16.2.11"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.0.0 < 15.5.21",
+              ">= 16.0.0 < 16.2.11"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 12.0.0 < 15.5.21",
+              ">= 16.0.0 < 16.2.11"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.5.0 < 15.5.21",
+              ">= 16.0.0 < 16.2.11"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 16.0.0 < 16.2.11"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.27.0",
+              ">= 7.0.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.23.0 < 7.28.0",
+              ">= 8.0.0 < 8.2.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.23.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.28.0",
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 8.0.0 < 8.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.2.0 < 15.5.18",
+              ">= 16.0.0 < 16.2.6"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 12.2.0 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.4.0 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.4.6 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.0.0 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.0.0 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.0.0 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.4.13 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 14.2.0 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.2.0 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.4.0 < 15.5.16",
+              ">= 16.0.0 < 16.2.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 8.5.10"
+            ],
+            "dependency-name": "postcss",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.0.0 < 15.5.15",
+              ">= 16.0.0-beta.0 < 16.2.3"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 16.0.0-beta.0 < 16.1.7",
+              ">= 9.5.0 < 15.5.13"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 16.0.0-beta.0 < 16.1.7",
+              ">= 10.0.0 < 15.5.14"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 16.0.1 < 16.1.7"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 6.24.0",
+              ">= 7.0.0 < 7.24.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.17.0 < 7.24.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.0.0 < 6.24.0",
+              ">= 7.0.0 < 7.24.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.0.0 < 15.0.8",
+              ">= 15.1.1-canary.0 < 15.1.12",
+              ">= 15.2.0-canary.0 < 15.2.9",
+              ">= 15.3.0-canary.0 < 15.3.9",
+              ">= 15.4.0-canary.0 < 15.4.11",
+              ">= 15.5.1-canary.0 < 15.5.10",
+              ">= 15.6.0-canary.0 < 15.6.0-canary.61",
+              ">= 16.0.0-beta.0 < 16.0.11",
+              ">= 16.1.0-canary.0 < 16.1.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 16.0.0-beta.0 < 16.1.5",
+              ">= 15.6.0-canary.0 < 15.6.0-canary.61",
+              ">= 15.0.0-canary.0 <= 15.0.0-canary.205",
+              ">= 15.0.1-canary.0 <= 15.0.1-canary.3",
+              ">= 15.0.2-canary.0 <= 15.0.2-canary.11",
+              ">= 15.0.3-canary.0 <= 15.0.3-canary.9",
+              ">= 15.0.4-canary.0 <= 15.0.4-canary.52",
+              ">= 15.1.1-canary.0 <= 15.1.1-canary.27",
+              ">= 15.2.0-canary.0 <= 15.2.0-canary.77",
+              ">= 15.2.1-canary.0 <= 15.2.1-canary.6",
+              ">= 15.2.2-canary.0 <= 15.2.2-canary.7",
+              ">= 15.3.0-canary.0 <= 15.3.0-canary.46",
+              ">= 15.3.1-canary.0 <= 15.3.1-canary.15",
+              ">= 15.4.0-canary.0 <= 15.4.0-canary.130",
+              ">= 15.4.2-canary.0 <= 15.4.2-canary.56",
+              ">= 15.5.1-canary.0 <= 15.5.1-canary.39"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.0.0 < 15.5.10",
+              ">= 15.6.0-canary.0 < 16.1.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 7.0.0 < 7.18.2",
+              "< 6.23.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.3.1-canary.0 < 14.2.35",
+              ">= 15.0.6 < 15.0.7",
+              ">= 15.1.10 < 15.1.11",
+              ">= 15.2.7 < 15.2.8",
+              ">= 15.3.7 < 15.3.8",
+              ">= 15.4.9 < 15.4.10",
+              ">= 15.5.8 < 15.5.9",
+              ">= 15.6.0-canary.59 < 15.6.0-canary.60",
+              ">= 16.0.9 < 16.0.10",
+              ">= 16.1.0-canary.17 < 16.1.0-canary.19"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.0.0-canary.0 < 15.0.6",
+              ">= 15.1.1-canary.0 < 15.1.10",
+              ">= 15.2.0-canary.0 < 15.2.7",
+              ">= 15.3.0-canary.0 < 15.3.7",
+              ">= 15.4.0-canary.0 < 15.4.9",
+              ">= 15.5.1-canary.0 < 15.5.8",
+              ">= 15.6.0-canary.0 < 15.6.0-canary.59",
+              ">= 16.0.0-beta.0 < 16.0.9",
+              ">= 16.1.0-canary.0 < 16.1.0-canary.17"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.3.0 < 14.2.34",
+              ">= 15.0.0-canary.0 < 15.0.6",
+              ">= 15.1.1-canary.0 < 15.1.10",
+              ">= 15.2.0-canary.0 < 15.2.7",
+              ">= 15.3.0-canary.0 < 15.3.7",
+              ">= 15.4.0-canary.0 < 15.4.9",
+              ">= 15.5.1-canary.0 < 15.5.8",
+              ">= 15.6.0-canary.0 < 15.6.0-canary.59",
+              ">= 16.0.0-beta.0 < 16.0.9",
+              ">= 16.1.0-canary.0 < 16.1.0-canary.17"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 14.3.0-canary.77 < 15.0.5",
+              ">= 15.2.0-canary.0 < 15.2.6",
+              ">= 15.3.0-canary.0 < 15.3.6",
+              ">= 15.4.0-canary.0 < 15.4.8",
+              ">= 16.0.0-canary.0 < 16.0.7",
+              ">= 15.1.0-canary.0 < 15.1.9",
+              ">= 15.5.0-canary.0 < 15.5.7"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.0.0 <= 15.4.4",
+              ">= 0.9.9 < 14.2.31"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.0.0-canary.0 < 15.4.7",
+              ">= 0.9.9 < 14.2.32"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.0.4-canary.51 < 15.1.8"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.3.0 < 15.3.3"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.0.0 < 15.2.2",
+              ">= 13.0 < 14.2.30"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.29.0",
+              ">= 6.0.0 < 6.21.2",
+              ">= 7.0.0 < 7.5.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 15.0.0 < 15.1.6",
+              ">= 0.9.9 < 14.2.24"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 12.3.5",
+              "= 13.5.9",
+              "= 14.2.25",
+              "= 15.2.3"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.0.0 < 13.5.9",
+              ">= 14.0.0 < 14.2.25",
+              ">= 15.0.0 < 15.2.3",
+              ">= 12.0.0 < 12.3.5"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.5.0 < 5.28.5",
+              ">= 6.0.0 < 6.21.1",
+              ">= 7.0.0 < 7.2.3"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.0.0 < 13.5.8",
+              ">= 14.0.0 < 14.2.21",
+              ">= 15.0.0 < 15.1.2"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 9.5.5 < 14.2.15"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 10.0.0 < 14.2.7"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.5.1 < 13.5.7",
+              ">= 14.0.0 < 14.2.10"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.3.1 < 13.5.0"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.14.0 < 6.19.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.4.0 < 14.1.1"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 13.4.0 < 13.5.1"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.28.4",
+              ">= 6.0.0 < 6.11.1"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.28.2",
+              ">= 6.0.0 <= 6.6.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 6.0.0 <= 6.6.0"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 0.9.9 < 13.4.20-canary.13"
+            ],
+            "dependency-name": "next",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.26.2"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 8.4.31"
+            ],
+            "dependency-name": "postcss",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.0.0 < 5.19.1"
+            ],
+            "dependency-name": "undici",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "fastify/fastify-nextjs"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "next",
+    "postcss",
+    "undici"
+  ],
+  "intent": ""
+}

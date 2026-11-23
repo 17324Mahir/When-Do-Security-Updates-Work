@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/actions/checkout/pulls/1643",
+  "collected_at": "2026-11-22T15:46:57.454942Z",
+  "http_status": 200,
+  "sha256": "d35f6707721cc32f43fccdb153029b57dec1ea1fe36c0592444cacf34beb93ca",
+  "size_bytes": 23486,
+  "server_date": "Sun, 22 Nov 2026 15:46:57 GMT",
+  "etag": "\"863bf8ee1f87907e4ed9f86c595bbfa67ba879bdbbd98dd904d9e366d42ec3c3\"",
+  "rate_limit_remaining": "9",
+  "rate_limit_reset": "1795363208",
+  "retry_after": null
+}

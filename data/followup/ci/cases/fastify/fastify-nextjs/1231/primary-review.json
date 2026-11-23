@@ -1,0 +1,79 @@
+{
+  "rank": 28,
+  "repo": "fastify/fastify-nextjs",
+  "pr": 1231,
+  "base_sha": "8f82579c644a09d21a5c4d8233e0471de1795475",
+  "candidate_sha": "d7941aa6ccba69f0221ec8a9a5923701a3b21626",
+  "package": "source-map-js",
+  "advisory": "GHSA-68fv-2mgg-jv7q",
+  "clearance_review": "data/followup/eligibility/reviews/fastify--fastify-nextjs/1231.json",
+  "changed_file": "package-lock.json",
+  "outcome": "SUCCESS",
+  "gate": "install_build_test",
+  "reason": "The Next 13 Ubuntu lane kept the submitted dependency range, ran its npm install, compiled the production Next.js app, and passed 25 tests plus the type assertion on Node 22.23.3/npm 10.9.9. The project used npm i --ignore-scripts.",
+  "verified_lanes": [
+    {
+      "baseline": {
+        "job": 112179960136,
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960136",
+        "name": "Run tests for next 13 with node 22 on ubuntu-latest",
+        "workflow_id": 1504476,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "8f82579c644a09d21a5c4d8233e0471de1795475",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: 22",
+          "node: v22.23.3",
+          "npm: 10.9.9",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm i --ignore-scripts",
+          "> cross-env NODE_ENV=production next build",
+          "Compiled successfully",
+          "# tests 25",
+          "# pass 25",
+          "# fail 0",
+          "Assertions: 1 passed, 1 total"
+        ],
+        "schema_examples_checked": 0
+      },
+      "candidate": {
+        "job": 113894821600,
+        "url": "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821600",
+        "name": "Run tests for next 13 with node 22 on ubuntu-latest",
+        "workflow_id": 1504476,
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "checkout": "8a5cf25e0949252bfb103db73ef77fd27e22d435",
+        "environment": [
+          "Image: ubuntu-24.04",
+          "node-version: 22",
+          "node: v22.23.3",
+          "npm: 10.9.9",
+          "yarn: 1.22.22"
+        ],
+        "observed": [
+          "##[group]Run npm i --ignore-scripts",
+          "> cross-env NODE_ENV=production next build",
+          "Compiled successfully",
+          "# tests 25",
+          "# pass 25",
+          "# fail 0",
+          "Assertions: 1 passed, 1 total"
+        ],
+        "schema_examples_checked": 0
+      }
+    }
+  ],
+  "partial_evidence": {},
+  "baseline_ci": [
+    "https://github.com/fastify/fastify-nextjs/actions/runs/37436642319/job/112179960136"
+  ],
+  "candidate_ci": [
+    "https://github.com/fastify/fastify-nextjs/actions/runs/37952564407/job/113894821600"
+  ]
+}

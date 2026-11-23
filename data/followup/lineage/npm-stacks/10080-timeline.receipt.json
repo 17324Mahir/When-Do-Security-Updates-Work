@@ -1,0 +1,11 @@
+{
+  "parameters": [
+    "graphql",
+    "-f",
+    "query=query($n:Int!){repository(owner:\"npm\",name:\"cli\"){pullRequest(number:$n){id number createdAt mergedAt headRefOid baseRefOid headRefName baseRefName timelineItems(first: 100, itemTypes:[HEAD_REF_FORCE_PUSHED_EVENT,BASE_REF_FORCE_PUSHED_EVENT,PULL_REQUEST_COMMIT,BASE_REF_CHANGED_EVENT]){totalCount pageInfo{hasNextPage endCursor} nodes{__typename ... on HeadRefForcePushedEvent{createdAt beforeCommit{oid authoredDate committedDate} afterCommit{oid authoredDate committedDate}} ... on BaseRefForcePushedEvent{createdAt beforeCommit{oid} afterCommit{oid}} ... on PullRequestCommit{commit{oid committedDate authoredDate messageHeadline parents(first:3){nodes{oid}}}} ... on BaseRefChangedEvent{createdAt previousRefName currentRefName}}}}}}",
+    "-F",
+    "n=10080"
+  ],
+  "sha256": "34047eeb0679f66b599b8c2005d9d402d114ea5f1fa65c8bccdcb987fce93255",
+  "retrieved_at": "2026-11-22T18:44:50.814669+00:00"
+}

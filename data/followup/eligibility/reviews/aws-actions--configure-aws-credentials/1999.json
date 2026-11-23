@@ -1,0 +1,59 @@
+{
+  "repo": "aws-actions/configure-aws-credentials",
+  "pr": 1999,
+  "created_at": "2026-10-14T15:11:08Z",
+  "title": "chore(deps-dev): bump @types/node from 26.6.4 to 26.6.5",
+  "base_sha": "c9e2a2f463f6142c28674a8bc0f20b5ae9f8e83e",
+  "candidate_sha": "e8886e07e7e5e0c84f2164357fd2f17e1d5daf0f",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "@types/node"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [
+    "e8886e07e7e5e0c84f2164357fd2f17e1d5daf0f"
+  ],
+  "bot_jobs": [
+    {
+      "run": 38585609760,
+      "name": "npm_and_yarn in /. - Update #1626924247",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/38585609760/job/115926682639",
+      "definition": {
+        "created": [
+          "updater | 2026/10/14 15:10:58 INFO <job_1626924247> Submitting @types/node pull request for creation",
+          "updater | 2026/10/14 15:11:06 INFO <job_1626924247> Submitting @aws-sdk/credential-provider-env pull request for creation",
+          "updater | 2026/10/14 15:11:23 INFO <job_1626924247> Submitting @aws-sdk/client-sts pull request for creation",
+          "updater | 2026/10/14 15:11:44 INFO <job_1626924247> Submitting @aws-sdk/credential-provider-node pull request for creation",
+          "| created | @types/node ( from 26.6.4 to 26.6.5 )                           |",
+          "| created | @aws-sdk/credential-provider-env ( from 3.972.72 to 3.972.73 )  |",
+          "| created | @aws-sdk/client-sts ( from 3.1146.0 to 3.1149.0 )               |",
+          "| created | @aws-sdk/credential-provider-node ( from 3.972.84 to 3.972.85 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "a64014dbcc50188db2b992c2c9684a192b330f30e55de2ecf9e4c409216bfc95",
+        "job": 115926682639,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "main",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

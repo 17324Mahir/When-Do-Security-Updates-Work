@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/gruntjs/grunt/commits/main?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:45.644083Z",
+  "http_status": 200,
+  "sha256": "986ed48ef86ca13bdceb8ae0184a217750a67fe20b01d59228cc063fa4305a11",
+  "size_bytes": 43923,
+  "server_date": "Sun, 22 Nov 2026 16:02:45 GMT",
+  "etag": "W/\"986ed48ef86ca13bdceb8ae0184a2177\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

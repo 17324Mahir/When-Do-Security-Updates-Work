@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "istanbuljs/puppeteer-to-istanbul",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "b4181c15b4e24ac7a5f3b8bc693b667dc9cf45d746c094b9ff63f72216fb519c",
+  "retrieved_at": "2026-11-22T18:41:59.055354Z"
+}

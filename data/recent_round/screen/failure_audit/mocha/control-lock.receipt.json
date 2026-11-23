@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/repos/mochajs/mocha/contents/package-lock.json?ref=f25b140a05029d2bf170df2344452b234c61d6a1",
+  "github_cli_exit": 0,
+  "received_sha256": "0ef62b2bcf108f595dd7f2f1a5d18a99caf7d33b069e7c0932dc3b02b4c94f5f",
+  "archived_sha256": "0ef62b2bcf108f595dd7f2f1a5d18a99caf7d33b069e7c0932dc3b02b4c94f5f"
+}

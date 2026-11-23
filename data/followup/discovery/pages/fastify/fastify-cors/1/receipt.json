@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "fastify/fastify-cors",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "baa3c5ab0e5fa7c1b6d4d5afe6fe26170c3643feb467f9ab85ffa8fc33c0c2d7",
+  "retrieved_at": "2026-11-22T18:41:57.745075Z"
+}

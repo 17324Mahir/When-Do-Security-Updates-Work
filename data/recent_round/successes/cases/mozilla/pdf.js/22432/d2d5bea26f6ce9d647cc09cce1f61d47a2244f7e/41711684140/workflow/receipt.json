@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/mozilla/pdf.js/d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e/.github/workflows/prefs_tests.yml",
+  "collected_at": "2026-11-22T17:18:23.635178Z",
+  "http_status": 200,
+  "sha256": "f10f30c87047dd6a8e930d6e77ae367b9f1eeeadcdf431a4057a6ffa3cab5d58",
+  "size_bytes": 759,
+  "server_date": "Sun, 22 Nov 2026 17:18:23 GMT",
+  "etag": "\"f2325acccd1212f1704c24e1e9aa5a2dfd39524d4de8188f236885353599993c\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

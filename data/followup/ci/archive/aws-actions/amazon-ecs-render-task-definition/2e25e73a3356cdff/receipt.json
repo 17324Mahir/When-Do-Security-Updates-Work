@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/amazon-ecs-render-task-definition/commits/96e1958b8c56fedefdddacce299bdb714de41271/statuses?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:49:02.697604Z",
+  "http_status": 200,
+  "sha256": "532e484dbaa367bfbe2dd1dd917c186bb9fa60bddda816579f7cf1a06132bc50",
+  "bytes": 3723
+}

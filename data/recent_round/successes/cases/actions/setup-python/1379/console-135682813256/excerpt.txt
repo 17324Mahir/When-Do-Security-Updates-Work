@@ -1,0 +1,17 @@
+2026-11-19T15:48:52.9491616Z Uses: actions/reusable-workflows/.github/workflows/basic-validation.yml@refs/heads/main (e9d8b5a26aba5d8c9e1d44aa475ac98d0256ae29)
+2026-11-19T15:48:53.9891272Z 5043d30437de73e5e7500b5c41676e0c30aa54f2
+2026-11-19T15:48:54.0341204Z 5043d30437de73e5e7500b5c41676e0c30aa54f2
+2026-11-19T15:48:54.8502040Z ##[group]Run npm ci --ignore-scripts
+2026-11-19T15:49:32.7217991Z added 434 packages, and audited 435 packages in 38s
+2026-11-19T15:49:32.8619964Z 20 vulnerabilities (1 low, 19 moderate)
+2026-11-19T15:49:35.7741339Z ##[group]Run npm run build
+2026-11-19T15:49:36.0535094Z ncc: Compiling file index.js into ESM
+2026-11-19T15:49:40.7207129Z ncc: Compiling file index.js into ESM
+2026-11-19T15:49:44.8391501Z ##[group]Run npm test
+2026-11-19T15:49:56.1659707Z Test Suites: 11 passed, 11 total
+2026-11-19T15:49:56.1660347Z Tests:       249 passed, 249 total
+2026-11-19T15:49:56.2810202Z ##[group]Run npm audit --audit-level=high
+2026-11-19T15:49:57.7167411Z fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags - https://github.com/advisories/GHSA-474x-hrwr-fgx4
+2026-11-19T15:49:57.7170860Z Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal - https://github.com/advisories/GHSA-3g3m-2fjr-6pw4
+2026-11-19T15:49:57.7184856Z minimatch has potential denial of service via globparts amplification - https://github.com/advisories/GHSA-g3hv-75wg-m249
+2026-11-19T15:49:57.7195218Z 20 vulnerabilities (1 low, 19 moderate)

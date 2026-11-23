@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/octokit/types.ts/actions/runs/37106663627/jobs?per_page=100&page=1",
+  "captured_at": "2026-11-22T18:48:54.863928Z",
+  "http_status": 200,
+  "sha256": "cbdf4cf007723b31e2e36bd3c0cd49f825ddab5f62ecac54a40c39ee1ae6946d",
+  "bytes": 1820
+}

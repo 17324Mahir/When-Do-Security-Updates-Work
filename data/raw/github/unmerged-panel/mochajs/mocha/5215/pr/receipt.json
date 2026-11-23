@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mochajs/mocha/pull/5215",
+  "collected_at": "2026-11-22T16:08:45.219102Z",
+  "http_status": 200,
+  "sha256": "d9ebaef64be10fe7e7f5ea90dfc78585e9f0200da947f04c64db813955bbab85",
+  "size_bytes": 265825,
+  "server_date": "Sun, 22 Nov 2026 16:08:44 GMT",
+  "etag": null,
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

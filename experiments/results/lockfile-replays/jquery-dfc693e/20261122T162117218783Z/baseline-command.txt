@@ -1,0 +1,37 @@
+docker run --rm --interactive --name npm-pilot-jquery-dfc693e-baseline-1795364540 --pull never --platform linux/amd64 --network none --user 1000:1000 --read-only --cap-drop ALL --security-opt no-new-privileges=true --pids-limit 256 --cpus 2 --memory 4g --memory-swap 4g --tmpfs /work:rw,exec,nosuid,nodev,size=3g,uid=1000,gid=1000 --tmpfs /tmp:rw,nosuid,nodev,size=256m,mode=1777 node@sha256:e06aae17c40c7a6b5296ca6f942a02e6737ae61bbbf3e2158624bb0f887991b5 sh -c '
+set -eu
+cd /work
+tar xf -
+mkdir source
+tar xzf project.tar.gz --strip-components=1 -C source
+cd source
+git init -q && git index-pack --stdin < /work/revision.pack && echo bf11739f6c6926bc9bc1b5a1460505d3b7ef8b01 > .git/shallow && git update-ref HEAD bf11739f6c6926bc9bc1b5a1460505d3b7ef8b01 && git read-tree --reset -u HEAD
+export HOME=/work
+export npm_config_cache=/work/cache
+export CI=true
+export GITHUB_WORKSPACE=/work/source
+export RUNNER_TEMP=/tmp
+export GITHUB_ACTIONS=true
+echo "PILOT_OS $(cat /etc/os-release | head -1) $(uname -m)"
+echo "PILOT_VERSIONS $(node --version) npm $(npm --version)"
+echo "PILOT_GIT $(git --version)"
+echo "PILOT_BEGIN"
+set +e
+npm ci --offline --no-audit --no-fund
+rc=$?
+echo "PILOT_PHASE resolver $rc"
+if [ "$rc" -ne 0 ]; then
+    npm ci --offline --ignore-scripts --no-audit --no-fund
+    echo "PILOT_PHASE lock_install_no_scripts $?"
+    exit 0
+fi
+npm run build
+echo "PILOT_PHASE build $?"
+npm test
+echo "PILOT_PHASE tests $?"
+npm run test:promises_aplus
+echo "PILOT_PHASE promises_contract $?"
+printf '"'"'PILOT_INSTALLED '"'"'
+npm ls "$1" --all --json > /work/tree.json
+node -e "const r=require('"'"'fs'"'"').readFileSync('"'"'/work/tree.json'"'"');const v=[];const f=n=>Object.entries(n.dependencies||{}).forEach(([k,c])=>{if(k===process.argv[1]&&c.version)v.push(c.version);f(c)});f(JSON.parse(r));console.log(JSON.stringify([...new Set(v)].sort()))" "$1"
+' replay word-wrap

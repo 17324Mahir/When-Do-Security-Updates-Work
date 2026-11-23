@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/octokit/webhooks/actions/jobs/97958924607/logs",
+  "captured_at": "2026-11-22T18:54:09.693430Z",
+  "http_status": 200,
+  "sha256": "38ae8fd07f57545dabcbebbcd77ded7daf45490b49aca42a3bdf45505b9930b6",
+  "bytes": 25625
+}

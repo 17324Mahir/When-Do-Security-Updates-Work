@@ -1,0 +1,8 @@
+{
+  "organizations": ["aws-actions","fastify","istanbuljs","npm","octokit","webpack-contrib"],
+  "repository_rule": "For each organization, take the first 15 public, non-fork, non-archived, non-disabled repositories with primary language JavaScript or TypeScript in descending observed stargazer count, breaking ties by lowercase full name. Use all that qualify if fewer than 15. These six organizations cover tooling, libraries and application frameworks and were chosen before examining this sample's CI. Rank by popularity makes the target population explicit.",
+  "opened_from_inclusive": "2026-10-01T00:00:00Z",
+  "opened_until_exclusive": "2026-11-22T00:00:00Z",
+  "order": ["created_at UTC", "lowercase repository full_name", "numeric PR number"],
+  "time_design": "Retrospective status-blind sample of previously opened PRs, using a recent completed window to give public CI evidence a chance to survive. Compare any historical overlap only after locking the sample."
+}

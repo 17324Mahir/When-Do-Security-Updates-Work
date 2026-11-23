@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/checkout/commit/767e2edda0c5bd968a1eae23fe1764d2cbfc374f.json",
+  "collected_at": "2026-11-22T16:17:18.894876Z",
+  "http_status": 200,
+  "sha256": "e6c457ff4a6f5b1c9c5739c45e75666f19c3d197fdb98db6428dad2a35a77a9e",
+  "size_bytes": 3701,
+  "server_date": "Sun, 22 Nov 2026 16:17:18 GMT",
+  "etag": "W/\"e6c457ff4a6f5b1c9c5739c45e75666f\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

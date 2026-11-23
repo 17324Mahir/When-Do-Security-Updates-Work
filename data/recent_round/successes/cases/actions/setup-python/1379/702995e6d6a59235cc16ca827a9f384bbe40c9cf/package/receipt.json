@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/setup-python/702995e6d6a59235cc16ca827a9f384bbe40c9cf/package.json",
+  "collected_at": "2026-11-22T17:17:45.946674Z",
+  "http_status": 200,
+  "sha256": "73d578934f56cf27fdc59ea9c18bcbf9a2e104fc9b8ce1a953b7effd9fcc8d51",
+  "size_bytes": 1932,
+  "server_date": "Sun, 22 Nov 2026 17:17:45 GMT",
+  "etag": "\"f025832c5fa65ae443aa7f7e248c50c6fab60bd138785cdb930c6b6f6cc5f1a8\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

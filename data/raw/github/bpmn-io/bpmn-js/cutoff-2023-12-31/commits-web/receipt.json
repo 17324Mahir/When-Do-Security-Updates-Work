@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/bpmn-io/bpmn-js/commits/develop?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:41.258390Z",
+  "http_status": 200,
+  "sha256": "6b964864763d561c081caebc9344731c703398fa26838d4cb0f798c04912b6b9",
+  "size_bytes": 40724,
+  "server_date": "Sun, 22 Nov 2026 16:02:41 GMT",
+  "etag": "W/\"6b964864763d561c081caebc9344731c\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

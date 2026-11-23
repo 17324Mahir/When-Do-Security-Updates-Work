@@ -1,0 +1,146 @@
+{
+  "changed_path": "docs/package-lock.json",
+  "clock_utc": "2026-11-23T06:37:28.712820Z",
+  "completed_utc": "2026-11-23T06:37:39.253091Z",
+  "historical_manifest_evidence": {
+    "docs_build_script": "gatsby build",
+    "docs_name": "octokit-rest.js-docs",
+    "root_name": "@octokit/rest",
+    "sha256": "6e8a5c8cf5f9bee968644b73dd83f241fbd0cc9264a7f39f19f1107517c1b059",
+    "source": "data/followup/ci/cases/octokit/rest.js/644/scope.json"
+  },
+  "input_cohort": "data/followup/outcomes.csv",
+  "input_rank": "3",
+  "pr": "https://github.com/octokit/rest.js/pull/644",
+  "purpose": "Historical collector rehearsal, outside the prospective cohort and all prospective counts.",
+  "rehearsal_result": "Both lockfiles were recovered. The candidate ran 73 passing tests in the root @octokit/rest package. Its console supplies no comparable docs test or build. The parent console is gone. This pre-launch case is excluded from the prospective cohort.",
+  "selected_jobs_only": true,
+  "sides": {
+    "candidate": {
+      "job": {
+        "checkout_ambiguous": false,
+        "checkouts": [
+          {
+            "line": 135,
+            "sha": "988fe80b92c5d933d6e9efa01c5dfebfaf30faa3"
+          }
+        ],
+        "conclusion": "success",
+        "coverage_evidence": "The selected candidate job ran the repository-root @octokit/rest Vitest suite. The changed lockfile belongs to the separate docs package.",
+        "job_head_sha": "988fe80b92c5d933d6e9efa01c5dfebfaf30faa3",
+        "log": {
+          "captured_at": "2026-11-23T06:37:39.249434Z",
+          "path": "jobs/110410193087/console.gz",
+          "raw_bytes": 29025,
+          "sha256": "164eb04d85abbe2f0fef6ce9aa44675707279e442db2c41a666655258ab6a63b",
+          "source": "repos/octokit/rest.js/actions/jobs/110410193087/logs",
+          "status": "saved"
+        },
+        "metadata": "ci/metadata/5903216225d3ea7044f7fe2f8ba647a53d4d10dad8e2ae9995ca4071b489a904.json",
+        "metadata_sha256": "5903216225d3ea7044f7fe2f8ba647a53d4d10dad8e2ae9995ca4071b489a904",
+        "name": "test_matrix (20)",
+        "status": "completed",
+        "steps": [
+          [
+            "Run npm ci",
+            "success"
+          ],
+          [
+            "Run npm run start-fixtures-server &",
+            "success"
+          ],
+          [
+            "Run npm run test --ignore-scripts",
+            "success"
+          ]
+        ],
+        "test_blocks": [
+          {
+            "banner": "> @octokit/rest@0.0.0-development test",
+            "banner_line": 193,
+            "command": "npm run test --ignore-scripts",
+            "command_line": 188,
+            "directories": [
+              {
+                "line": 197,
+                "path": "."
+              }
+            ],
+            "script": "vitest run --coverage",
+            "summaries": [
+              {
+                "line": 278,
+                "text": "Test Files  35 passed | 3 skipped (38)"
+              },
+              {
+                "line": 279,
+                "text": "Tests  73 passed | 4 skipped (77)"
+              }
+            ]
+          }
+        ],
+        "url": "https://github.com/octokit/rest.js/actions/runs/36874457084/job/110410193087"
+      },
+      "lockfile": {
+        "archive": "objects/cbfc94f968879113b412c3889d216b410a2f1f0c",
+        "blob_url": "https://api.github.com/repos/octokit/rest.js/git/blobs/cbfc94f968879113b412c3889d216b410a2f1f0c",
+        "bytes": 762411,
+        "commit": "988fe80b92c5d933d6e9efa01c5dfebfaf30faa3",
+        "git_blob_sha": "cbfc94f968879113b412c3889d216b410a2f1f0c",
+        "moment_version": "2.31.0",
+        "package_name": "octokit-rest.js-docs",
+        "path": "docs/package-lock.json",
+        "request": "https://api.github.com/repos/octokit/rest.js/contents/docs/package-lock.json?ref=988fe80b92c5d933d6e9efa01c5dfebfaf30faa3",
+        "sha256": "169eaea7e32be15fa0ed88c64881d3c55cd17880b1ebeb7ec68579329868b6bb"
+      }
+    },
+    "parent": {
+      "job": {
+        "conclusion": "failure",
+        "coverage_evidence": "GitHub returned HTTP 410 for the console and an empty step list for this job during the live rehearsal. No fresh baseline console or step-level evidence was available.",
+        "earlier_step_evidence": {
+          "doc_steps": [
+            [
+              "Run npm --prefix ./docs ci ./docs",
+              "success"
+            ],
+            [
+              "Run npm run build --prefix ./docs -- --prefix-paths",
+              "success"
+            ]
+          ],
+          "entry": "update_docs.baseline",
+          "file_sha256": "b63c0f30c6abbb7c8ae1257be975ede70d869860a1299953d8e8368d79da2013",
+          "job_id": 91389448694,
+          "origin": "Earlier retrospective archive, not newly downloaded",
+          "source": "data/followup/ci/cases/octokit/rest.js/644/primary-lanes.json"
+        },
+        "job_head_sha": "cd9cb8cd4965d99c7dac8c87d249308956250be3",
+        "log": {
+          "http_status": 410,
+          "reason": "provider_reports_gone",
+          "source": "repos/octokit/rest.js/actions/jobs/91389448694/logs",
+          "status": "unavailable"
+        },
+        "metadata": "ci/metadata/7d064e434cb5743678c7624271fe40fa43a9e5477fde2368f2074c4bb0874982.json",
+        "metadata_sha256": "7d064e434cb5743678c7624271fe40fa43a9e5477fde2368f2074c4bb0874982",
+        "name": "update_docs",
+        "status": "completed",
+        "steps": [],
+        "url": "https://github.com/octokit/rest.js/actions/runs/30707657741/job/91389448694"
+      },
+      "lockfile": {
+        "archive": "objects/19a99c90461f4f6b842b84cffcfe77f2ea8e659c",
+        "blob_url": "https://api.github.com/repos/octokit/rest.js/git/blobs/19a99c90461f4f6b842b84cffcfe77f2ea8e659c",
+        "bytes": 762387,
+        "commit": "cd9cb8cd4965d99c7dac8c87d249308956250be3",
+        "git_blob_sha": "19a99c90461f4f6b842b84cffcfe77f2ea8e659c",
+        "moment_version": "2.30.1",
+        "package_name": "octokit-rest.js-docs",
+        "path": "docs/package-lock.json",
+        "request": "https://api.github.com/repos/octokit/rest.js/contents/docs/package-lock.json?ref=cd9cb8cd4965d99c7dac8c87d249308956250be3",
+        "sha256": "ef4787d105177c292276df3804839031e112136b2921956f2b1ae4f9e818d605"
+      }
+    }
+  }
+}

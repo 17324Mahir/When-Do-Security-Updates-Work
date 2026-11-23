@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat/9d6cf479510b53da3d8bb22e5edd3608cd1d4921/package-lock.json",
+  "collected_at": "2026-11-22T16:02:36.626523Z",
+  "http_status": 404,
+  "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+  "size_bytes": 14,
+  "server_date": "Sun, 22 Nov 2026 16:02:36 GMT",
+  "etag": null,
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

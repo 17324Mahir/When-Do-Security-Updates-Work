@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/dependency-review-action/commit/108c8ecde0ece9254115d0e660fce0c58e8dcb51.json",
+  "collected_at": "2026-11-22T17:17:54.087714Z",
+  "http_status": 200,
+  "sha256": "5badef26834f9cfb00f6329f49f3ec7cda7762527ab6928d720dbbcfbc225b96",
+  "size_bytes": 3828,
+  "server_date": "Sun, 22 Nov 2026 17:17:54 GMT",
+  "etag": "W/\"5badef26834f9cfb00f6329f49f3ec7c\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/cache/commits/main?until=2023-12-31T23%3A59%3A59Z",
+  "collected_at": "2026-11-22T16:02:29.910030Z",
+  "http_status": 200,
+  "sha256": "d3bb6fefefa02eb290462158df4ba4e35e5936f38965a8508725ce187e7074eb",
+  "size_bytes": 51940,
+  "server_date": "Sun, 22 Nov 2026 16:02:29 GMT",
+  "etag": "W/\"d3bb6fefefa02eb290462158df4ba4e3\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

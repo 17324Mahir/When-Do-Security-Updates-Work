@@ -1,0 +1,100 @@
+{
+  "data": {
+    "repo": "louislam/uptime-kuma",
+    "pr": 7781,
+    "pr_url": "https://github.com/louislam/uptime-kuma/pull/7781",
+    "title": "security: upgrade jsonata to 2.2.1 (CVE-2026-77415)",
+    "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71",
+    "merged": false,
+    "merge_sha": "7fb431e2606ca61ca0fa8575e32af039917546a2",
+    "state": "closed",
+    "files": [
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 2,
+    "runs": [
+      {
+        "id": 33141547637,
+        "name": "prevent-file-change",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/louislam/uptime-kuma/actions/runs/33141547637",
+        "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71"
+      },
+      {
+        "id": 33141547718,
+        "name": "validate",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/louislam/uptime-kuma/actions/runs/33141547718",
+        "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71"
+      },
+      {
+        "id": 33141547596,
+        "name": "CodeQL",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/louislam/uptime-kuma/actions/runs/33141547596",
+        "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71"
+      },
+      {
+        "id": 33141547628,
+        "name": "autofix.ci",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/louislam/uptime-kuma/actions/runs/33141547628",
+        "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71"
+      },
+      {
+        "id": 33141547580,
+        "name": "Auto Test",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/louislam/uptime-kuma/actions/runs/33141547580",
+        "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71"
+      },
+      {
+        "id": 33141546633,
+        "name": "New contributor message",
+        "event": "pull_request_target",
+        "conclusion": "success",
+        "html_url": "https://github.com/louislam/uptime-kuma/actions/runs/33141546633",
+        "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71"
+      },
+      {
+        "id": 33141546619,
+        "name": "PR description template check",
+        "event": "pull_request_target",
+        "conclusion": "success",
+        "html_url": "https://github.com/louislam/uptime-kuma/actions/runs/33141546619",
+        "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71"
+      },
+      {
+        "id": 33141546624,
+        "name": "PR Metadata",
+        "event": "pull_request_target",
+        "conclusion": "failure",
+        "html_url": "https://github.com/louislam/uptime-kuma/actions/runs/33141546624",
+        "head_sha": "0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71"
+      }
+    ],
+    "run_count": 8
+  },
+  "projection_sha256": "19c069c6ff519546598a361cc7bb6c4cf55a0bf6bc752650643a1fb9372554ef",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/louislam/uptime-kuma/pulls/7781",
+      "sha256": "d8bfcfcedeeabb55c8f558154e657b9c701a77ccd9d88a94d91ce97aabf1662f"
+    },
+    {
+      "url": "https://api.github.com/repos/louislam/uptime-kuma/pulls/7781/files?per_page=100",
+      "sha256": "2c1818c635a91828146686654079536c7a1d6f887e66cd59223b29647df02c97"
+    },
+    {
+      "url": "https://api.github.com/repos/louislam/uptime-kuma/actions/runs?head_sha=0b9b8b361680d2da62f8e3fc8bb1ee87343f2a71&per_page=100",
+      "sha256": "3f266bcef5e73978f564f4d73b6f2ab21d6c45de9767465247065299e064d5ea"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:10.235399Z"
+}

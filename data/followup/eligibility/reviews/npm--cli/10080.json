@@ -1,0 +1,375 @@
+{
+  "repo": "npm/cli",
+  "pr": 10080,
+  "created_at": "2026-10-05T12:00:56Z",
+  "title": "deps: update vulnerable transitive dependencies",
+  "base_sha": "b317f16c80df02ea3628cfa77170d5ae9b59720c",
+  "candidate_sha": "c6618c55ef19a0a8c20e527981ac6d7a2c9c87d9",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "http-cache-semantics": {
+          "before": [
+            {
+              "version": "4.2.0",
+              "slot": "node_modules/http-cache-semantics",
+              "path": [
+                "npm@12.2.0",
+                "make-fetch-happen@16.0.1",
+                "http-cache-semantics@4.2.0"
+              ],
+              "registry": false,
+              "bundled": true,
+              "advisories": [
+                "GHSA-ch52-4w7c-c8xp"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/http-cache-semantics": "4.2.0"
+          }
+        },
+        "brace-expansion": {
+          "before": [
+            {
+              "version": "5.0.9",
+              "slot": "node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "minimatch@10.2.5",
+                "brace-expansion@5.0.9"
+              ],
+              "registry": true,
+              "bundled": true,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/eslint/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "@npmcli/eslint-config@5.1.0",
+                "eslint@8.57.1",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/eslint-plugin-import/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "@npmcli/eslint-config@5.1.0",
+                "eslint-plugin-import@2.32.0",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/eslint-plugin-node/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "@npmcli/eslint-config@5.1.0",
+                "eslint-plugin-node@11.1.0",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.11",
+              "slot": "node_modules/tap/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "tap@16.3.10",
+                "glob@7.2.3",
+                "minimatch@3.1.2",
+                "brace-expansion@1.1.11"
+              ],
+              "registry": false,
+              "bundled": true,
+              "advisories": [
+                "GHSA-3jxr-9vmj-r5cp",
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-f886-m6hf-6m8v",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895",
+                "GHSA-v6h2-p8h4-qcjw"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/@eslint/eslintrc/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "@npmcli/eslint-config@5.1.0",
+                "eslint@8.57.1",
+                "@eslint/eslintrc@2.1.4",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/@humanwhocodes/config-array/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "@npmcli/eslint-config@5.1.0",
+                "eslint@8.57.1",
+                "@humanwhocodes/config-array@0.13.0",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/nyc/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "tap@16.3.10",
+                "nyc@15.1.0",
+                "glob@7.2.3",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/test-exclude/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "tap@16.3.10",
+                "nyc@15.1.0",
+                "test-exclude@6.0.0",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/tap-mocha-reporter/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "tap@16.3.10",
+                "tap-mocha-reporter@5.0.4",
+                "glob@7.2.3",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/istanbul-lib-processinfo/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "tap@16.3.10",
+                "istanbul-lib-processinfo@2.0.3",
+                "rimraf@3.0.2",
+                "glob@7.2.3",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/spawn-wrap/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "tap@16.3.10",
+                "nyc@15.1.0",
+                "spawn-wrap@2.0.0",
+                "rimraf@3.0.2",
+                "glob@7.2.3",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/flat-cache/node_modules/brace-expansion",
+              "path": [
+                "npm@12.2.0",
+                "@npmcli/eslint-config@5.1.0",
+                "eslint@8.57.1",
+                "file-entry-cache@6.0.1",
+                "flat-cache@3.2.0",
+                "rimraf@3.0.2",
+                "glob@7.2.3",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@eslint/eslintrc/node_modules/brace-expansion": "1.1.21",
+            "node_modules/@humanwhocodes/config-array/node_modules/brace-expansion": "1.1.21",
+            "node_modules/brace-expansion": "5.0.12",
+            "node_modules/eslint-plugin-import/node_modules/brace-expansion": "1.1.21",
+            "node_modules/eslint-plugin-node/node_modules/brace-expansion": "1.1.21",
+            "node_modules/eslint/node_modules/brace-expansion": "1.1.21",
+            "node_modules/flat-cache/node_modules/brace-expansion": "1.1.21",
+            "node_modules/istanbul-lib-processinfo/node_modules/brace-expansion": "1.1.21",
+            "node_modules/nyc/node_modules/brace-expansion": "1.1.21",
+            "node_modules/spawn-wrap/node_modules/brace-expansion": "1.1.21",
+            "node_modules/tap-mocha-reporter/node_modules/brace-expansion": "1.1.21",
+            "node_modules/tap/node_modules/brace-expansion": "1.1.11",
+            "node_modules/test-exclude/node_modules/brace-expansion": "1.1.21"
+          }
+        },
+        "undici": {
+          "before": [
+            {
+              "version": "6.28.0",
+              "slot": "node_modules/undici",
+              "path": [
+                "npm@12.2.0",
+                "node-gyp@13.0.0",
+                "undici@6.28.0"
+              ],
+              "registry": true,
+              "bundled": true,
+              "advisories": [
+                "GHSA-3wwx-pv8p-q78v",
+                "GHSA-r53p-7pc4-xj5r",
+                "GHSA-rfgv-xxqx-mfg5"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/undici": "6.29.0"
+          }
+        },
+        "ip-address": {
+          "before": [
+            {
+              "version": "10.5.0",
+              "slot": "node_modules/ip-address",
+              "path": [
+                "npm@12.2.0",
+                "make-fetch-happen@16.0.1",
+                "@npmcli/agent@5.0.2",
+                "socks-proxy-agent@10.1.0",
+                "socks@2.8.9",
+                "ip-address@10.5.0"
+              ],
+              "registry": true,
+              "bundled": true,
+              "advisories": [
+                "GHSA-2vr4-cq9g-pvrc",
+                "GHSA-h3mg-xc3c-68pw",
+                "GHSA-j6r3-76f7-8jcv",
+                "GHSA-rpw4-54j3-4h4q"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/ip-address": "10.7.3"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "brace-expansion",
+        "ip-address",
+        "undici"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [
+    "brace-expansion",
+    "http-cache-semantics",
+    "ip-address",
+    "picomatch",
+    "postcss-selector-parser",
+    "undici"
+  ],
+  "intent": ""
+}

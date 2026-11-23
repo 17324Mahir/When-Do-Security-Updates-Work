@@ -1,0 +1,63 @@
+{
+  "repo": "aws-actions/configure-aws-credentials",
+  "pr": 1993,
+  "created_at": "2026-10-06T03:47:23Z",
+  "title": "chore(deps-dev): bump @vitest/coverage-v8 from 5.0.0 to 5.0.3",
+  "base_sha": "a1831f246e33da58263720d178cf1c2817a6321b",
+  "candidate_sha": "2b06303d39d3c55268ce14136ffa3de4bce23d4d",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "@vitest/coverage-v8"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [
+    "2b06303d39d3c55268ce14136ffa3de4bce23d4d"
+  ],
+  "bot_jobs": [
+    {
+      "run": 37410259286,
+      "name": "npm_and_yarn in /. - Update #1612022560",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37410259286/job/112096888800",
+      "definition": {
+        "created": [
+          "updater | 2026/10/06 03:46:23 INFO <job_1612022560> Submitting @biomejs/biome pull request for creation",
+          "updater | 2026/10/06 03:46:39 INFO <job_1612022560> Submitting vitest pull request for creation",
+          "updater | 2026/10/06 03:46:47 INFO <job_1612022560> Submitting @aws-sdk/client-sts pull request for creation",
+          "updater | 2026/10/06 03:47:09 INFO <job_1612022560> Submitting memfs pull request for creation",
+          "updater | 2026/10/06 03:47:17 INFO <job_1612022560> Submitting @vitest/coverage-v8 pull request for creation",
+          "updater | 2026/10/06 03:47:26 INFO <job_1612022560> Submitting @types/node pull request for creation",
+          "| created | @biomejs/biome ( from 2.5.14 to 2.5.15 )          |",
+          "| created | vitest ( from 5.0.0 to 5.0.3 )                    |",
+          "| created | @aws-sdk/client-sts ( from 3.1141.0 to 3.1146.0 ) |",
+          "| created | memfs ( from 4.79.0 to 4.80.0 )                   |",
+          "| created | @vitest/coverage-v8 ( from 5.0.0 to 5.0.3 )       |",
+          "| created | @types/node ( from 26.6.3 to 26.6.4 )             |"
+        ],
+        "dependencies": null,
+        "full_sha256": "017cf2e825d12539314a8219c2a41beb58d85a7c7adb1e0e92b86c0b14c45cbf",
+        "job": 112096888800,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "main",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

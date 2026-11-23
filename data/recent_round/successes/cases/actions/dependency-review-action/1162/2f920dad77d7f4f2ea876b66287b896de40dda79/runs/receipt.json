@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/actions/dependency-review-action/actions/runs?head_sha=2f920dad77d7f4f2ea876b66287b896de40dda79&per_page=100",
+  "collected_at": "2026-11-22T17:17:58.637447Z",
+  "http_status": 200,
+  "sha256": "bc293bf4c40625d573caa2984d4916f4fe54080af21f4fb4bcc0d16c17750577",
+  "size_bytes": 406602,
+  "server_date": "Sun, 22 Nov 2026 17:17:55 GMT",
+  "etag": "W/\"1f17b51c303a13e473c610f86b22917e5c6c1f369357d62b89d0c8d7f32db684\"",
+  "rate_limit_remaining": "25",
+  "rate_limit_reset": "1795371339",
+  "retry_after": null
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/jasmine/jasmine/409d2e29e5195d91c9ff381bccfb7cbecacb6419/package.json",
+  "collected_at": "2026-11-22T16:02:48.880675Z",
+  "http_status": 200,
+  "sha256": "4bca51626a36c2ae44a56f461fad654c06eb4c18516f3fe0ab76d218ee2ec70c",
+  "size_bytes": 2728,
+  "server_date": "Sun, 22 Nov 2026 16:02:48 GMT",
+  "etag": "\"6e15e5faf4760c1b393a16033fe9f307c8bb63ea8a2a64c93b6da3f74e1ad5ae\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

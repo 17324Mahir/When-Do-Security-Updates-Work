@@ -1,0 +1,45 @@
+{
+  "rank": 21,
+  "repo": "aws-actions/amazon-ecs-deploy-express-service",
+  "pr": "79",
+  "decision": "SUCCESS",
+  "reason": "Both verified trees passed npm ci, ncc distribution compilation and the unchanged 45-test suite; named advisory cleared.",
+  "details": {
+    "arms": [
+      {
+        "job": "https://github.com/aws-actions/amazon-ecs-deploy-express-service/actions/runs/35918697336/job/107385742871",
+        "result": "success",
+        "tree": "1117cbc6745f3b53c86d0058562c9fa2ea3e56e2",
+        "source_revision": "5183e22c7904f2c66661580102784822d92136e8",
+        "checkout": [
+          "5f5a751edcc95735336ce18b77625f38a091aba5"
+        ],
+        "subsequent_checkout": null,
+        "full_log_sha256": "7ef9757b6f545e335b5d684ae3ca06be9e6df017e191629f0ca9e0ce3f99c667",
+        "tests_passed": 45,
+        "build": "ncc distribution"
+      },
+      {
+        "job": "https://github.com/aws-actions/amazon-ecs-deploy-express-service/actions/runs/37316393675/job/111784097530",
+        "result": "success",
+        "tree": "5e26d71b02cae7320fc1815ae9386392e58268bf",
+        "source_revision": "ac4406421f79029b50f62e473b6f7ee8c6130e21",
+        "checkout": [
+          "ac4406421f79029b50f62e473b6f7ee8c6130e21"
+        ],
+        "subsequent_checkout": null,
+        "full_log_sha256": "af7578b2a47e823980a057627c46cceceffaf951f5c7827a4f2ce37e586b96b1",
+        "tests_passed": 45,
+        "build": "ncc distribution"
+      }
+    ],
+    "files": [
+      "package-lock.json"
+    ],
+    "package_scripts": {
+      "lint": "eslint **.js",
+      "package": "ncc build index.js -o dist",
+      "test": "eslint **.js && jest --coverage"
+    }
+  }
+}

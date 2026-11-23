@@ -1,0 +1,40 @@
+{
+  "author": {
+    "date": "2026-10-04T18:26:14Z",
+    "email": "49699333+dependabot[bot]@users.noreply.github.com",
+    "name": "dependabot[bot]"
+  },
+  "committer": {
+    "date": "2026-10-04T18:26:14Z",
+    "email": "noreply@github.com",
+    "name": "GitHub"
+  },
+  "html_url": "https://github.com/octokit/request.js/commit/853151d00cabee4fca45bc3bf586b788c3ffe956",
+  "message": "Merge 3cfc1d02eec143046c9dc325737d0bcffd985200 into 3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+  "node_id": "C_kwDOCS5nBtoAKDg1MzE1MWQwMGNhYmVlNGZjYTQ1YmMzYmY1ODZiNzg4YzNmZmU5NTY",
+  "parents": [
+    {
+      "html_url": "https://github.com/octokit/request.js/commit/3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+      "sha": "3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a",
+      "url": "https://api.github.com/repos/octokit/request.js/git/commits/3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a"
+    },
+    {
+      "html_url": "https://github.com/octokit/request.js/commit/3cfc1d02eec143046c9dc325737d0bcffd985200",
+      "sha": "3cfc1d02eec143046c9dc325737d0bcffd985200",
+      "url": "https://api.github.com/repos/octokit/request.js/git/commits/3cfc1d02eec143046c9dc325737d0bcffd985200"
+    }
+  ],
+  "sha": "853151d00cabee4fca45bc3bf586b788c3ffe956",
+  "tree": {
+    "sha": "bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9",
+    "url": "https://api.github.com/repos/octokit/request.js/git/trees/bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9"
+  },
+  "url": "https://api.github.com/repos/octokit/request.js/git/commits/853151d00cabee4fca45bc3bf586b788c3ffe956",
+  "verification": {
+    "payload": "tree bd6d043b65a68bc4cc3d1324a29a33e052a7fbb9\nparent 3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a\nparent 3cfc1d02eec143046c9dc325737d0bcffd985200\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1791138374 +0000\ncommitter GitHub <noreply@github.com> 1791138374 +0000\n\nMerge 3cfc1d02eec143046c9dc325737d0bcffd985200 into 3d57d979aece5fe9d4e16fae0fb0c3e63b38f86a\n",
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqwppGCRC1aQ7uu5UhlAAAmxYQAKvYgVrfeTKYls0IcxFuhhmv\nh855DfgxyfmZG6gOJFXU7YVUKkGoVaAhw/jfeJt6AhFTNGRc0wb0Hvd8MBnGm5Ee\ngAccuxOZ89Pa/j3173+97t0FsKur1KSfLKruzu0zjumD5BM2BfK6ckTxA17FQZ0q\n6DrQ/U4XNk+GEOAObFLF3OS/DdGdSZcQvQbbGkfxU7lTt0sut8zxZMgO2qaU62i+\nhKcRn+zqa/YyDFGKwae2X/6hT02uLvnIZ0QDgslXfjxxBAcR4KN36FA1E9HJIhIX\nTkJ+ETR371d/RCNdf0xPThFRM5pAxvTN0rGhNSF6HGDndFFPADttgCvQ6qPUpoXV\ngqvMsFSSsJ15AUu/wumEwgCLPIcbAgQpeqW6FKFKz0EaoGs31jUERtdxgVOvMho2\n1QoRXQq4+yB8SXFZ5MNlqgQJb1huM0HplSsfqAgLlSCNeCkVaqjny1mzILptP32N\nzssfsLvgoQIirArs5awQvtusVsDx+A8zK96tusVWiRj0Vf33UJZ/lV8eFdhZj4Pp\nXcQ7vcl9HYskf2+UbhgEIkpzjUpW8+ZzGFSmmBpo3EggLYu4pkdzuYACrHRap7Dg\n7Pwc1Kv3u/VwaZwerfLLgzwDEOPXp4glRohDQdUmSBrYu3HiAmG8C59pIYDt7Swz\nh8JPsX9+7TIuepZZxto7\n=48fO\n-----END PGP SIGNATURE-----\n",
+    "verified": true,
+    "verified_at": "2026-10-04T18:26:15Z"
+  }
+}

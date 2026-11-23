@@ -1,0 +1,351 @@
+{
+  "repo": "octokit/rest.js",
+  "pr": 647,
+  "created_at": "2026-10-04T18:29:21Z",
+  "title": "build(deps): lock file maintenance",
+  "base_sha": "9103914ac7977508b477112f9afdd0fdf97c1448",
+  "candidate_sha": "64fd86083f8251a74290c257c912ab7f7288b857",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "@vitest/mocker": {
+          "before": [
+            {
+              "version": "4.0.6",
+              "slot": "node_modules/vitest/node_modules/@vitest/mocker",
+              "path": [
+                "@octokit/rest@0.0.0-development",
+                "vitest@4.0.6",
+                "@vitest/mocker@4.0.6"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-82fw-gwwq-j7x9"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/@vitest/mocker": "4.1.11"
+          }
+        },
+        "vite": {
+          "before": [
+            {
+              "version": "7.3.2",
+              "slot": "node_modules/vite",
+              "path": [
+                "@octokit/rest@0.0.0-development",
+                "vitest@4.0.6",
+                "vite@7.3.2"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-fx2h-pf6j-xcff",
+                "GHSA-v6wh-96g9-6wx3"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/vite": "8.3.2"
+          }
+        },
+        "qs": {
+          "before": [
+            {
+              "version": "6.15.2",
+              "slot": "node_modules/qs",
+              "path": [
+                "@octokit/rest@0.0.0-development",
+                "@octokit/fixtures-server@8.1.7",
+                "express@5.2.1",
+                "qs@6.15.2"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-4mjr-xmp4-gh2g",
+                "GHSA-x5fp-wj9c-mxmx"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/qs": "6.16.0"
+          }
+        },
+        "source-map-js": {
+          "before": [
+            {
+              "version": "1.2.1",
+              "slot": "node_modules/source-map-js",
+              "path": [
+                "@octokit/rest@0.0.0-development",
+                "@vitest/coverage-v8@4.0.6",
+                "magicast@0.3.5",
+                "source-map-js@1.2.1"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-68fv-2mgg-jv7q"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/source-map-js": "1.2.2"
+          }
+        },
+        "brace-expansion": {
+          "before": [
+            {
+              "version": "5.0.7",
+              "slot": "node_modules/brace-expansion",
+              "path": [
+                "@octokit/rest@0.0.0-development",
+                "glob@13.0.6",
+                "minimatch@10.2.4",
+                "brace-expansion@5.0.7"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-mh99-v99m-4gvg",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7",
+                "GHSA-rgw5-rvv9-x895"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/brace-expansion": "5.0.12"
+          }
+        },
+        "esbuild": {
+          "before": [
+            {
+              "version": "0.27.7",
+              "slot": "node_modules/vite/node_modules/esbuild",
+              "path": [
+                "@octokit/rest@0.0.0-development",
+                "vitest@4.0.6",
+                "vite@7.3.2",
+                "esbuild@0.27.7"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-g7r4-m6w7-qqqr"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/esbuild": "0.28.2"
+          }
+        },
+        "nanoid": {
+          "before": [
+            {
+              "version": "3.3.16",
+              "slot": "node_modules/nanoid",
+              "path": [
+                "@octokit/rest@0.0.0-development",
+                "vitest@4.0.6",
+                "vite@7.3.2",
+                "postcss@8.5.23",
+                "nanoid@3.3.16"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-2v37-7h3g-55p8"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/nanoid": "3.3.19"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "@babel/helper-string-parser",
+        "@babel/helper-validator-identifier",
+        "@babel/parser",
+        "@babel/types",
+        "@esbuild/aix-ppc64",
+        "@esbuild/android-arm",
+        "@esbuild/android-arm64",
+        "@esbuild/android-x64",
+        "@esbuild/darwin-arm64",
+        "@esbuild/darwin-x64",
+        "@esbuild/freebsd-arm64",
+        "@esbuild/freebsd-x64",
+        "@esbuild/linux-arm",
+        "@esbuild/linux-arm64",
+        "@esbuild/linux-ia32",
+        "@esbuild/linux-loong64",
+        "@esbuild/linux-mips64el",
+        "@esbuild/linux-ppc64",
+        "@esbuild/linux-riscv64",
+        "@esbuild/linux-s390x",
+        "@esbuild/linux-x64",
+        "@esbuild/netbsd-arm64",
+        "@esbuild/netbsd-x64",
+        "@esbuild/openbsd-arm64",
+        "@esbuild/openbsd-x64",
+        "@esbuild/openharmony-arm64",
+        "@esbuild/sunos-x64",
+        "@esbuild/win32-arm64",
+        "@esbuild/win32-ia32",
+        "@esbuild/win32-x64",
+        "@jridgewell/sourcemap-codec",
+        "@mswjs/interceptors",
+        "@octokit/auth-action",
+        "@octokit/auth-app",
+        "@octokit/auth-oauth-app",
+        "@octokit/auth-oauth-device",
+        "@octokit/auth-oauth-user",
+        "@octokit/core",
+        "@octokit/endpoint",
+        "@octokit/graphql",
+        "@octokit/oauth-methods",
+        "@octokit/openapi-types",
+        "@octokit/request",
+        "@octokit/request-error",
+        "@octokit/types",
+        "@oxc-project/types",
+        "@rolldown/binding-android-arm-eabi",
+        "@rolldown/binding-android-arm64",
+        "@rolldown/binding-darwin-arm64",
+        "@rolldown/binding-darwin-x64",
+        "@rolldown/binding-freebsd-x64",
+        "@rolldown/binding-linux-arm-gnueabihf",
+        "@rolldown/binding-linux-arm64-gnu",
+        "@rolldown/binding-linux-arm64-musl",
+        "@rolldown/binding-linux-ppc64-gnu",
+        "@rolldown/binding-linux-s390x-gnu",
+        "@rolldown/binding-linux-x64-gnu",
+        "@rolldown/binding-linux-x64-musl",
+        "@rolldown/binding-openharmony-arm64",
+        "@rolldown/binding-win32-arm64-msvc",
+        "@rolldown/binding-win32-x64-msvc",
+        "@rolldown/pluginutils",
+        "@rollup/rollup-android-arm-eabi",
+        "@rollup/rollup-android-arm64",
+        "@rollup/rollup-darwin-arm64",
+        "@rollup/rollup-darwin-x64",
+        "@rollup/rollup-freebsd-arm64",
+        "@rollup/rollup-freebsd-x64",
+        "@rollup/rollup-linux-arm-gnueabihf",
+        "@rollup/rollup-linux-arm-musleabihf",
+        "@rollup/rollup-linux-arm64-gnu",
+        "@rollup/rollup-linux-arm64-musl",
+        "@rollup/rollup-linux-loong64-gnu",
+        "@rollup/rollup-linux-loong64-musl",
+        "@rollup/rollup-linux-ppc64-gnu",
+        "@rollup/rollup-linux-ppc64-musl",
+        "@rollup/rollup-linux-riscv64-gnu",
+        "@rollup/rollup-linux-riscv64-musl",
+        "@rollup/rollup-linux-s390x-gnu",
+        "@rollup/rollup-linux-x64-gnu",
+        "@rollup/rollup-linux-x64-musl",
+        "@rollup/rollup-openbsd-x64",
+        "@rollup/rollup-openharmony-arm64",
+        "@rollup/rollup-win32-arm64-msvc",
+        "@rollup/rollup-win32-ia32-msvc",
+        "@rollup/rollup-win32-x64-gnu",
+        "@rollup/rollup-win32-x64-msvc",
+        "@standard-schema/spec",
+        "@types/estree",
+        "@types/node",
+        "@vitest/coverage-v8",
+        "@vitest/expect",
+        "@vitest/mocker",
+        "@vitest/pretty-format",
+        "@vitest/runner",
+        "@vitest/snapshot",
+        "@vitest/spy",
+        "@vitest/utils",
+        "ansi-regex",
+        "ast-v8-to-istanbul",
+        "brace-expansion",
+        "chai",
+        "content-type",
+        "convert-source-map",
+        "cors",
+        "detect-libc",
+        "emoji-regex",
+        "es-module-lexer",
+        "esbuild",
+        "escalade",
+        "expect-type",
+        "fast-content-type-parse",
+        "fdir",
+        "fetch-mock",
+        "follow-redirects",
+        "iconv-lite",
+        "is-plain-object",
+        "is-subset-of",
+        "istanbul-lib-source-maps",
+        "js-tokens",
+        "json-with-bigint",
+        "lightningcss",
+        "lightningcss-android-arm64",
+        "lightningcss-darwin-arm64",
+        "lightningcss-darwin-x64",
+        "lightningcss-freebsd-x64",
+        "lightningcss-linux-arm-gnueabihf",
+        "lightningcss-linux-arm64-gnu",
+        "lightningcss-linux-arm64-musl",
+        "lightningcss-linux-x64-gnu",
+        "lightningcss-linux-x64-musl",
+        "lightningcss-win32-arm64-msvc",
+        "lightningcss-win32-x64-msvc",
+        "lru-cache",
+        "magicast",
+        "media-typer",
+        "minimatch",
+        "nanoid",
+        "negotiator",
+        "nock",
+        "obug",
+        "picomatch",
+        "postcss",
+        "prettier",
+        "proxy-addr",
+        "qs",
+        "range-parser",
+        "rolldown",
+        "rollup",
+        "semver",
+        "source-map-js",
+        "std-env",
+        "string-width",
+        "strip-ansi",
+        "tinyexec",
+        "tinyglobby",
+        "tinyrainbow",
+        "toad-cache",
+        "typedescriptor",
+        "typescript",
+        "undici",
+        "undici-types",
+        "universal-github-app-jwt",
+        "universal-user-agent",
+        "vite",
+        "vitest",
+        "wrap-ansi",
+        "yargs"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

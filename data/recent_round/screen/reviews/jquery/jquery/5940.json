@@ -1,0 +1,60 @@
+{
+  "data": {
+    "repo": "jquery/jquery",
+    "pr": 5940,
+    "pr_url": "https://github.com/jquery/jquery/pull/5940",
+    "title": "Build: Bump the npm-security group across 1 directory with 2 updates",
+    "head_sha": "2c92d1112db436f0c3871037cdfc1b4adff69a2a",
+    "merged": false,
+    "merge_sha": null,
+    "state": "closed",
+    "files": [
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 2,
+    "runs": [
+      {
+        "id": 43933928943,
+        "name": "Node",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/jquery/jquery/actions/runs/43933928943",
+        "head_sha": "2c92d1112db436f0c3871037cdfc1b4adff69a2a"
+      },
+      {
+        "id": 43933928973,
+        "name": "Code scanning - action",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/jquery/jquery/actions/runs/43933928973",
+        "head_sha": "2c92d1112db436f0c3871037cdfc1b4adff69a2a"
+      },
+      {
+        "id": 43933928995,
+        "name": "Browser Tests",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/jquery/jquery/actions/runs/43933928995",
+        "head_sha": "2c92d1112db436f0c3871037cdfc1b4adff69a2a"
+      }
+    ],
+    "run_count": 3
+  },
+  "projection_sha256": "d0a063b20521e080112e78f28ccc37a94fbaf8e4465024b80988c87e23be005b",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/jquery/jquery/pulls/5940",
+      "sha256": "a9b346039fe689aaf299ee36f22d2916872f38a2c9a200fd2a3df82b2360d3c8"
+    },
+    {
+      "url": "https://api.github.com/repos/jquery/jquery/pulls/5940/files?per_page=100",
+      "sha256": "739fe3e3b742e745a4dad4efe692d6b1564d20dfec233321858350e087a54c44"
+    },
+    {
+      "url": "https://api.github.com/repos/jquery/jquery/actions/runs?head_sha=2c92d1112db436f0c3871037cdfc1b4adff69a2a&per_page=100",
+      "sha256": "5782d41a9e1fbda337d0da190a2309a7a35afe11f8e049eb1799bae08c829ee1"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:09.635226Z"
+}

@@ -1,0 +1,410 @@
+{
+  "repo": "aws-actions/configure-aws-credentials",
+  "pr": 1988,
+  "created_at": "2026-10-03T05:13:53Z",
+  "title": "chore(deps): bump brace-expansion",
+  "base_sha": "488db2424be700cc4c08b63a5b4b11a130c24849",
+  "candidate_sha": "a72a10b022443b6090d58f08b79053c59dc452b6",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {
+        "brace-expansion": {
+          "before": [
+            {
+              "version": "5.0.9",
+              "slot": "node_modules/brace-expansion",
+              "path": [
+                "configure-aws-credentials@6.3.0",
+                "markdownlint-cli@0.49.1",
+                "minimatch@10.2.5",
+                "brace-expansion@5.0.9"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            },
+            {
+              "version": "1.1.18",
+              "slot": "node_modules/dotgitignore/node_modules/brace-expansion",
+              "path": [
+                "configure-aws-credentials@6.3.0",
+                "standard-version@9.5.0",
+                "dotgitignore@2.1.0",
+                "minimatch@3.1.5",
+                "brace-expansion@1.1.18"
+              ],
+              "registry": true,
+              "bundled": false,
+              "advisories": [
+                "GHSA-6j4f-fj2g-mc7p",
+                "GHSA-q2hr-2g5m-vwhr",
+                "GHSA-qhr7-859c-m2p7"
+              ]
+            }
+          ],
+          "after": {
+            "node_modules/brace-expansion": "5.0.12",
+            "node_modules/dotgitignore/node_modules/brace-expansion": "1.1.21"
+          }
+        }
+      },
+      "baseline_lock_version": 3,
+      "changed": [
+        "brace-expansion"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37099097315,
+      "name": "npm_and_yarn in /. for brace-expansion - Update #1606314100",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099097315/job/111134936178",
+      "definition": {
+        "created": [
+          "updater | 2026/10/03 05:13:44 INFO <job_1606314100> Submitting brace-expansion, brace-expansion pull request for creation",
+          "| created | brace-expansion ( from 5.0.9 to 5.0.12 ), brace-expansion ( from 1.1.18 to 1.1.21 ) |"
+        ],
+        "dependencies": [
+          "brace-expansion"
+        ],
+        "full_sha256": "c954d0eaa6b40d3ad7f1740dcc74cf3c394c0ba330c52951101c09fde25ffe06",
+        "job": 111134936178,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.12",
+              ">= 3.0.0 < 3.0.9",
+              ">= 2.0.0 < 2.1.7",
+              "< 1.1.21"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.11",
+              ">= 3.0.0 < 3.0.8",
+              ">= 2.0.0 < 2.1.6",
+              "< 1.1.20"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.10",
+              ">= 3.0.0 < 3.0.7",
+              ">= 2.0.0 < 2.1.5",
+              "< 1.1.19"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.1.18",
+              ">= 2.0.0 < 2.1.4",
+              ">= 3.0.0 < 3.0.6",
+              ">= 4.0.0 < 5.0.9"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.8",
+              ">= 3.0.0 < 3.0.3",
+              ">= 2.0.0 < 2.1.3",
+              "< 1.1.17"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 < 5.0.7",
+              "< 1.1.16",
+              ">= 2.0.0 < 2.1.2"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 < 5.0.6"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 5.0.5",
+              ">= 3.0.0 < 3.0.2",
+              ">= 2.0.0 < 2.0.3",
+              "< 1.1.13"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 2.0.0 <= 2.0.1",
+              ">= 1.0.0 <= 1.1.11",
+              "= 3.0.0",
+              "= 4.0.0"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 1.1.7"
+            ],
+            "dependency-name": "brace-expansion",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 37099096251,
+      "name": "npm_and_yarn in /. for basic-ftp - Update #1606314037",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099096251/job/111134932676",
+      "definition": {
+        "created": [],
+        "dependencies": [
+          "basic-ftp"
+        ],
+        "full_sha256": "2d4c5faab91083e84caf08f6722226cc404ddd61a75a6065231026f4769ce780",
+        "job": 111134932676,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              "<= 6.2.0"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.3.0"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.2.2"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "<= 5.2.1"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "= 5.2.0"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 5.2.0"
+            ],
+            "dependency-name": "basic-ftp",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    },
+    {
+      "run": 37099096447,
+      "name": "npm_and_yarn in /. for js-yaml - Update #1606314056",
+      "url": "https://github.com/aws-actions/configure-aws-credentials/actions/runs/37099096447/job/111134934030",
+      "definition": {
+        "created": [],
+        "dependencies": [
+          "js-yaml"
+        ],
+        "full_sha256": "ff4da0f92b2d2eb70345c9b8d417f81047fbc89d477b0eadcc3a1e6ebf9aed71",
+        "job": 111134934030,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.4.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.2",
+              ">= 3.0.0 < 3.15.2"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.3.1",
+              ">= 3.0.0 < 3.15.1"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.2.1"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.1.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 3.0.0 < 3.15.0",
+              ">= 4.0.0 < 4.3.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 5.0.0 <= 5.2.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 <= 4.1.1",
+              "< 3.15.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              ">= 4.0.0 < 4.1.1",
+              "< 3.14.2"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.13.0"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 3.13.1"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          },
+          {
+            "affected-versions": [
+              "< 2.0.5"
+            ],
+            "dependency-name": "js-yaml",
+            "patched-versions": [],
+            "unaffected-versions": []
+          }
+        ],
+        "security-updates-only": true,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directories": [
+            "/."
+          ],
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/configure-aws-credentials"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [
+    "brace-expansion"
+  ],
+  "intent": ""
+}

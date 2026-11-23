@@ -1,0 +1,8 @@
+{
+  "source_url": "https://api.github.com/repos/msx752/SharpTicker/pulls/243/files?per_page=100",
+  "sha256": "888ec500321f2201dba263f0917e281923bc1d1b1c9b8889ed8499b24c3115d5",
+  "data": [
+    "src/SharpTicker.Dashboard/wwwroot/package-lock.json",
+    "src/SharpTicker.Dashboard/wwwroot/package.json"
+  ]
+}

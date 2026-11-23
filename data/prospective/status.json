@@ -1,0 +1,21 @@
+{
+  "started_at": "2026-11-23T06:32:46Z",
+  "repositories": 75,
+  "last_complete_discovery_until_exclusive": "2026-11-23T06:47:46Z",
+  "openings": 0,
+  "awaiting_eligibility": 0,
+  "eligible": 0,
+  "excluded": 0,
+  "outcomes": {
+    "pending": 0,
+    "inconclusive": 0,
+    "success": 0,
+    "failure": 0
+  },
+  "case_errors": 0,
+  "cases_with_paired_lockfiles": 0,
+  "cases_with_both_ci_consoles": 0,
+  "cases_with_partial_ci": 0,
+  "cases_pending_revision_or_file_retry": 0,
+  "last_poll": "polls/2026-11-23T064746Z.json"
+}

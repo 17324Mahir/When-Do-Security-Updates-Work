@@ -1,0 +1,24 @@
+{
+  "repo": "octokit/plugin-rest-endpoint-methods.js",
+  "pr": 879,
+  "created_at": "2026-10-12T10:58:38Z",
+  "title": "chore(deps): update dependency camelcase to v10",
+  "base_sha": "72b969439000425a16b46c61f369a3c9d52c2b0f",
+  "candidate_sha": "fe8fbcf36abdf553bef32842a2e2edb87ffa7e56",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "camelcase"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

@@ -1,0 +1,24 @@
+{
+  "repo": "octokit/action.js",
+  "pr": 769,
+  "created_at": "2026-10-06T04:40:10Z",
+  "title": "build(deps): lock file maintenance",
+  "base_sha": "90396cffcf11326f250f5c0ba35ca3df2898054c",
+  "candidate_sha": "cc3c89af5c804d57dda39f62b3a628a60a4b458c",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "@types/node"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

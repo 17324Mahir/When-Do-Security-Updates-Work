@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "aws-actions/aws-devicefarm-browser-testing",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "0f8460f7214ad778796ab5c82ed9bc1ee05e64e25b1f12dc38f60390175372dd",
+  "retrieved_at": "2026-11-22T18:41:34.518126Z"
+}

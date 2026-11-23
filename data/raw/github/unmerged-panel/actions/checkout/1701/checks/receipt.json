@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/checkout/pull/1701/checks",
+  "collected_at": "2026-11-22T16:17:18.365565Z",
+  "http_status": 200,
+  "sha256": "28ae44325e71c1f4b27022e5d6df643ec8d2d931503ddab3ee3f5d2156717b13",
+  "size_bytes": 185207,
+  "server_date": "Sun, 22 Nov 2026 16:17:16 GMT",
+  "etag": "W/\"9543aff31d1d491ce896a2d63b80687c\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

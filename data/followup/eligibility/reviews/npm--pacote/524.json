@@ -1,0 +1,45 @@
+{
+  "repo": "npm/pacote",
+  "pr": 524,
+  "created_at": "2026-10-26T02:33:21Z",
+  "title": "chore: bump nock from 13.5.6 to 15.0.5",
+  "base_sha": "453a0adac3592e5f93c8f782fb1b1b320ac95009",
+  "candidate_sha": "f043be525bb2230ca2638b9a24651b36bb4d28a6",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "reason": "no baseline npm lockfile"
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 40259539825,
+      "name": "npm_and_yarn in /. - Update #1652664839",
+      "url": "https://github.com/npm/pacote/actions/runs/40259539825/job/121368701909",
+      "definition": {
+        "created": [
+          "updater | 2026/10/26 02:33:11 INFO <job_1652664839> Submitting nock pull request for creation",
+          "| created | nock ( from 13.5.6 to 15.0.5 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "5d93688b36e7d1b52ee16489d85d98391b1773bb4da054232046fe4df1558465",
+        "job": 121368701909,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": "main",
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "npm/pacote"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

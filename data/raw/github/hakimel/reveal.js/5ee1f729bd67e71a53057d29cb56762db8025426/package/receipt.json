@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/hakimel/reveal.js/5ee1f729bd67e71a53057d29cb56762db8025426/package.json",
+  "collected_at": "2026-11-22T16:02:33.560208Z",
+  "http_status": 200,
+  "sha256": "3930a144dc917187add1b3c9e4679593658927356e077c0225c694484a872493",
+  "size_bytes": 2393,
+  "server_date": "Sun, 22 Nov 2026 16:02:33 GMT",
+  "etag": "\"a4394efeb283d0a574740abbafb9e20fd34874fa162d9e371877a39f0812c49b\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

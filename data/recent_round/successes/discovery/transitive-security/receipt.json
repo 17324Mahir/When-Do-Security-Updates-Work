@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/search/issues?q=is%3Apr+is%3Amerged+merged%3A2026-08-24..2026-11-22+%22security%22+%22transitive%22+%22package-lock.json%22+in%3Abody&per_page=60&sort=updated&order=desc",
+  "collected_at": "2026-11-22T17:16:13.652173Z",
+  "http_status": 200,
+  "sha256": "4125581c4082f3f8b07a6af37063e47410f90afa8f1afc823281a6cdcabea791",
+  "size_bytes": 757039,
+  "server_date": "Sun, 22 Nov 2026 17:16:05 GMT",
+  "etag": null,
+  "rate_limit_remaining": "7",
+  "rate_limit_reset": "1795367814",
+  "retry_after": null
+}

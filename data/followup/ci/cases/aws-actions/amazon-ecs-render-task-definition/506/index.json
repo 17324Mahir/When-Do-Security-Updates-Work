@@ -1,0 +1,526 @@
+{
+  "baseline": {
+    "revision": "96e1958b8c56fedefdddacce299bdb714de41271",
+    "tree": "d3f2f4c567b40ec2718135c14ed7d1035303323a",
+    "run_heads": {
+      "96e1958b8c56fedefdddacce299bdb714de41271": "exact",
+      "676004cb57f1effcce098ae8bd3772d6b5ff26d4": "pr_head_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 37314502640,
+        "head_sha": "96e1958b8c56fedefdddacce299bdb714de41271",
+        "name": "Send Notifications to Slack",
+        "event": "issue_comment",
+        "workflow_id": 98460563,
+        "path": ".github/workflows/notifications.yml",
+        "head_branch": "master",
+        "conclusion": "failure",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314502640"
+      },
+      {
+        "id": 37314480216,
+        "head_sha": "96e1958b8c56fedefdddacce299bdb714de41271",
+        "name": "CodeQL",
+        "event": "push",
+        "workflow_id": 2865632,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "master",
+        "conclusion": "failure",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314480216"
+      },
+      {
+        "id": 36523029257,
+        "head_sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "name": "Package",
+        "event": "pull_request",
+        "workflow_id": 108317,
+        "path": ".github/workflows/package.yml",
+        "head_branch": "dependabot/npm_and_yarn/undici-6.29.0",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/36523029257"
+      },
+      {
+        "id": 36523029279,
+        "head_sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "name": "Check",
+        "event": "pull_request",
+        "workflow_id": 62807,
+        "path": ".github/workflows/check.yml",
+        "head_branch": "dependabot/npm_and_yarn/undici-6.29.0",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/36523029279"
+      },
+      {
+        "id": 36523029251,
+        "head_sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "name": "CodeQL",
+        "event": "pull_request",
+        "workflow_id": 2865632,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "dependabot/npm_and_yarn/undici-6.29.0",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/36523029251"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 111777720581,
+        "name": "Send Notifications",
+        "head_sha": "96e1958b8c56fedefdddacce299bdb714de41271",
+        "workflow": "Send Notifications to Slack",
+        "workflow_id": 98460563,
+        "workflow_path": ".github/workflows/notifications.yml",
+        "run_id": 37314502640,
+        "event": "issue_comment",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "failure",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314502640/job/111777720581",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/github-script@v7",
+            "success"
+          ],
+          [
+            "Send notifications on Pull Request",
+            "skipped"
+          ],
+          [
+            "Send notification on new issues",
+            "skipped"
+          ],
+          [
+            "Send notification on Issues and Pull Requests Comments",
+            "failure"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111776867750,
+        "name": "Package distribution file",
+        "head_sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "workflow": "Package",
+        "workflow_id": 108317,
+        "workflow_path": ".github/workflows/package.yml",
+        "run_id": 36523029257,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/36523029257/job/111776867750",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Init a git repo",
+            "success"
+          ],
+          [
+            "Checkout PR",
+            "success"
+          ],
+          [
+            "Node setup",
+            "success"
+          ],
+          [
+            "Package",
+            "success"
+          ],
+          [
+            "Commit to PR",
+            "skipped"
+          ],
+          [
+            "Check git diff",
+            "success"
+          ],
+          [
+            "Post Node setup",
+            "success"
+          ],
+          [
+            "Post Init a git repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111776866745,
+        "name": "Run Unit Tests",
+        "head_sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "workflow": "Check",
+        "workflow_id": 62807,
+        "workflow_path": ".github/workflows/check.yml",
+        "run_id": 36523029279,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/36523029279/job/111776866745",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Node setup",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Node setup",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111776867291,
+        "name": "Semantic Pull Request",
+        "head_sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "workflow": "Check",
+        "workflow_id": 62807,
+        "workflow_path": ".github/workflows/check.yml",
+        "run_id": 36523029279,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/36523029279/job/111776867291",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "validate",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "96e1958b8c56fedefdddacce299bdb714de41271",
+        "provider": "commit_status",
+        "name": "AWS CodeBuild us-west-2 (githubactionsamazonecsrende-w1hXZe7Scct4)",
+        "url": "https://us-west-2.console.aws.amazon.com/codebuild/home?region=us-west-2#/builds/githubactionsamazonecsrende-w1hXZe7Scct4:66b5a145-5c54-406c-9e25-d7f84f6cd78f/view/new"
+      },
+      {
+        "sha": "96e1958b8c56fedefdddacce299bdb714de41271",
+        "provider": "commit_status",
+        "name": "AWS CodeBuild us-west-2 (githubactionsamazonecsrende-w1hXZe7Scct4)",
+        "url": "https://us-west-2.console.aws.amazon.com/codebuild/home?region=us-west-2#/builds/githubactionsamazonecsrende-w1hXZe7Scct4:66b5a145-5c54-406c-9e25-d7f84f6cd78f/view/new"
+      },
+      {
+        "sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/runs/111777478311"
+      },
+      {
+        "sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "provider": "mergify",
+        "name": "Summary",
+        "url": "https://dashboard.mergify.com/orgs/aws-actions/repos/amazon-ecs-render-task-definition/activity-log?pull_request=504"
+      },
+      {
+        "sha": "676004cb57f1effcce098ae8bd3772d6b5ff26d4",
+        "provider": "mergify",
+        "name": "Mergify Merge Queue",
+        "url": "https://dashboard.mergify.com/orgs/aws-actions/repos/amazon-ecs-render-task-definition/queues/status?branch=master&pull=504"
+      }
+    ]
+  },
+  "candidate": {
+    "revision": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+    "tree": "22b8bf883d19d591cc90efb764b071966bff5f7c",
+    "run_heads": {
+      "1ead8f00c3a3aca2928479826e373bcb788363d7": "exact"
+    },
+    "runs": [
+      {
+        "id": 37314660333,
+        "head_sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "name": "CodeQL",
+        "event": "pull_request",
+        "workflow_id": 2865632,
+        "path": ".github/workflows/codeql-analysis.yml",
+        "head_branch": "dependabot/npm_and_yarn/brace-expansion-1.1.21",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660333"
+      },
+      {
+        "id": 37314660494,
+        "head_sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "name": "Check",
+        "event": "pull_request",
+        "workflow_id": 62807,
+        "path": ".github/workflows/check.yml",
+        "head_branch": "dependabot/npm_and_yarn/brace-expansion-1.1.21",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660494"
+      },
+      {
+        "id": 37314660352,
+        "head_sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "name": "Package",
+        "event": "pull_request",
+        "workflow_id": 108317,
+        "path": ".github/workflows/package.yml",
+        "head_branch": "dependabot/npm_and_yarn/brace-expansion-1.1.21",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660352"
+      },
+      {
+        "id": 37314660405,
+        "head_sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "name": "Send Notifications to Slack",
+        "event": "pull_request",
+        "workflow_id": 98460563,
+        "path": ".github/workflows/notifications.yml",
+        "head_branch": "dependabot/npm_and_yarn/brace-expansion-1.1.21",
+        "conclusion": "failure",
+        "html_url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660405"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 111778253194,
+        "name": "Run Unit Tests",
+        "head_sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "workflow": "Check",
+        "workflow_id": 62807,
+        "workflow_path": ".github/workflows/check.yml",
+        "run_id": 37314660494,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660494/job/111778253194",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Node setup",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Node setup",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111778253220,
+        "name": "Semantic Pull Request",
+        "head_sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "workflow": "Check",
+        "workflow_id": 62807,
+        "workflow_path": ".github/workflows/check.yml",
+        "run_id": 37314660494,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-22.04"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660494/job/111778253220",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "validate",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111778251588,
+        "name": "Package distribution file",
+        "head_sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "workflow": "Package",
+        "workflow_id": 108317,
+        "workflow_path": ".github/workflows/package.yml",
+        "run_id": 37314660352,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660352/job/111778251588",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Init a git repo",
+            "success"
+          ],
+          [
+            "Checkout PR",
+            "success"
+          ],
+          [
+            "Node setup",
+            "success"
+          ],
+          [
+            "Package",
+            "success"
+          ],
+          [
+            "Commit to PR",
+            "success"
+          ],
+          [
+            "Check git diff",
+            "skipped"
+          ],
+          [
+            "Post Node setup",
+            "success"
+          ],
+          [
+            "Post Init a git repo",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 111778251590,
+        "name": "Send Notifications",
+        "head_sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "workflow": "Send Notifications to Slack",
+        "workflow_id": 98460563,
+        "workflow_path": ".github/workflows/notifications.yml",
+        "run_id": 37314660405,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "failure",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/actions/runs/37314660405/job/111778251590",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/github-script@v7",
+            "success"
+          ],
+          [
+            "Send notifications on Pull Request",
+            "failure"
+          ],
+          [
+            "Send notification on new issues",
+            "skipped"
+          ],
+          [
+            "Send notification on Issues and Pull Requests Comments",
+            "skipped"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "provider": "mergify",
+        "name": "Rule: Automatically approve and merge Dependabot PRs (queue)",
+        "url": "https://dashboard.mergify.com/orgs/aws-actions/repos/amazon-ecs-render-task-definition/queues/status?branch=master&pull=506"
+      },
+      {
+        "sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/amazon-ecs-render-task-definition/runs/111778751522"
+      },
+      {
+        "sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "provider": "mergify",
+        "name": "Summary",
+        "url": "https://dashboard.mergify.com/orgs/aws-actions/repos/amazon-ecs-render-task-definition/activity-log?pull_request=506"
+      },
+      {
+        "sha": "1ead8f00c3a3aca2928479826e373bcb788363d7",
+        "provider": "mergify",
+        "name": "Mergify Merge Queue",
+        "url": "https://dashboard.mergify.com/orgs/aws-actions/repos/amazon-ecs-render-task-definition/queues/status?branch=master&pull=506"
+      }
+    ]
+  }
+}

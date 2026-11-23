@@ -1,0 +1,257 @@
+[
+  {
+    "head": "556e4c3cb0b8b54b734286d5439adadcb0a8cb92",
+    "parents": [
+      "b32f140b0c872d58512e0a66172253c302617b90"
+    ],
+    "base": "b32f140b0c872d58512e0a66172253c302617b90",
+    "committed_at": "2024-03-05T17:49:25+00:00",
+    "before": {
+      "package-lock.json": "3a8851a323831b05ec494b41fb3c3b89e505b578",
+      "package.json": "0fd7c5c9c015b29ce3254b78cc02bd74936fc3ef"
+    },
+    "after": {
+      "package-lock.json": "d1dbfffb8b4d3c506df6ec30d869dcbecf7c06f7",
+      "package.json": "0fd7c5c9c015b29ce3254b78cc02bd74936fc3ef"
+    },
+    "message": "Bump tough-cookie from 4.0.0 to 4.1.3 (#1406)\n\nBumps [tough-cookie](https://github.com/salesforce/tough-cookie) from 4.0.0 to 4.1.3.\r\n- [Release notes](https://github.com/salesforce/tough-cookie/releases)\r\n- [Changelog](https://github.com/salesforce/tough-cookie/blob/master/CHANGELOG.md)\r\n- [Commits](https://github.com/salesforce/tough-cookie/compare/v4.0.0...v4.1.3)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: tough-cookie\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "8eb1f6a495037164bea451156472f35fdd6bafc0",
+    "parents": [
+      "556e4c3cb0b8b54b734286d5439adadcb0a8cb92"
+    ],
+    "base": "556e4c3cb0b8b54b734286d5439adadcb0a8cb92",
+    "committed_at": "2024-03-05T18:09:59+00:00",
+    "before": {
+      "package-lock.json": "d1dbfffb8b4d3c506df6ec30d869dcbecf7c06f7",
+      "package.json": "0fd7c5c9c015b29ce3254b78cc02bd74936fc3ef"
+    },
+    "after": {
+      "package-lock.json": "77a32b8ba989d837e97b3aa1c08ed2cd37ebf52e",
+      "package.json": "0fd7c5c9c015b29ce3254b78cc02bd74936fc3ef"
+    },
+    "message": "Bump @babel/traverse from 7.20.5 to 7.24.0 (#1642)\n\nBumps [@babel/traverse](https://github.com/babel/babel/tree/HEAD/packages/babel-traverse) from 7.20.5 to 7.24.0.\r\n- [Release notes](https://github.com/babel/babel/releases)\r\n- [Changelog](https://github.com/babel/babel/blob/main/CHANGELOG.md)\r\n- [Commits](https://github.com/babel/babel/commits/v7.24.0/packages/babel-traverse)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: \"@babel/traverse\"\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "9bb56186c3b09b4f86b1c65136769dd318469633",
+    "parents": [
+      "8eb1f6a495037164bea451156472f35fdd6bafc0"
+    ],
+    "base": "8eb1f6a495037164bea451156472f35fdd6bafc0",
+    "committed_at": "2024-03-12T11:11:01+00:00",
+    "before": {
+      "package-lock.json": "77a32b8ba989d837e97b3aa1c08ed2cd37ebf52e",
+      "package.json": "0fd7c5c9c015b29ce3254b78cc02bd74936fc3ef"
+    },
+    "after": {
+      "package-lock.json": "9834e50ee33848419395a9c422ebe4258e48c32e",
+      "package.json": "651d6a02a1196650774e9ab851b9f7a79ba77fc1"
+    },
+    "message": "Prep for release of  v4.1.2  (#1649)\n\n* Add v4.1.2 and v4.1.1 to CHANGELOG.md\r\n* Bump version in package.json to 4.1.2\r\n* Ran `npm i` to regenerate package-lock.json"
+  },
+  {
+    "head": "cd7d8d697e10461458bc61a30d094dc601a8b017",
+    "parents": [
+      "8410ad0602e1e429cee44a835ae9f77f654a6694"
+    ],
+    "base": "8410ad0602e1e429cee44a835ae9f77f654a6694",
+    "committed_at": "2024-03-14T14:40:14+00:00",
+    "before": {
+      "package-lock.json": "9834e50ee33848419395a9c422ebe4258e48c32e",
+      "package.json": "651d6a02a1196650774e9ab851b9f7a79ba77fc1"
+    },
+    "after": {
+      "package-lock.json": "f2c410044af548e39ebae9fcb5f11c40ea4b1fe3",
+      "package.json": "4bed137104119c2b1521fdce371ec9a845c3fe9a"
+    },
+    "message": "Check git version before attempting to disable `sparse-checkout` (#1656)\n\n* Check git version before attempting to disable `sparse-checkout`\r\n* Bump `MinimumGitSparseCheckoutVersion` to 2.28 due to #1386\r\n* Initial prep for release 4.1.3"
+  },
+  {
+    "head": "9b4c13b0bfa31b4514c14f74b5a166c2708f43c6",
+    "parents": [
+      "1d96c772d19495a3b5c517cd2bc0cb401ea0529f"
+    ],
+    "base": "1d96c772d19495a3b5c517cd2bc0cb401ea0529f",
+    "committed_at": "2024-04-23T10:52:06+00:00",
+    "before": {
+      "package-lock.json": "f2c410044af548e39ebae9fcb5f11c40ea4b1fe3",
+      "package.json": "4bed137104119c2b1521fdce371ec9a845c3fe9a"
+    },
+    "after": {
+      "package-lock.json": "9f6dbf761d0e4e798e2dcd1ca00c3ad0190a1036",
+      "package.json": "4bed137104119c2b1521fdce371ec9a845c3fe9a"
+    },
+    "message": "Bump word-wrap from 1.2.3 to 1.2.5 (#1643)\n\nBumps [word-wrap](https://github.com/jonschlinkert/word-wrap) from 1.2.3 to 1.2.5.\r\n- [Release notes](https://github.com/jonschlinkert/word-wrap/releases)\r\n- [Commits](https://github.com/jonschlinkert/word-wrap/compare/1.2.3...1.2.5)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: word-wrap\r\n  dependency-type: indirect\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "0ad4b8fadaa221de15dcec353f45205ec38ea70b",
+    "parents": [
+      "43045ae669be728bd34ed56fcd1a230c0dc4d8e2"
+    ],
+    "base": "43045ae669be728bd34ed56fcd1a230c0dc4d8e2",
+    "committed_at": "2024-04-24T13:29:05+00:00",
+    "before": {
+      "package-lock.json": "9f6dbf761d0e4e798e2dcd1ca00c3ad0190a1036",
+      "package.json": "4bed137104119c2b1521fdce371ec9a845c3fe9a"
+    },
+    "after": {
+      "package-lock.json": "d453f7c0f2763269066a08aae55c3ee135554518",
+      "package.json": "238cdcf0521be8e924c1ac1caca9b0b711b84303"
+    },
+    "message": "Prep Release v4.1.4 (#1704)\n\n* Update package.json and package-lock.json to reflect v4.1.4\r\n* Update CHANGELOG"
+  },
+  {
+    "head": "9c1e94e0ad997d618b6113a2171b055037589028",
+    "parents": [
+      "0ad4b8fadaa221de15dcec353f45205ec38ea70b"
+    ],
+    "base": "0ad4b8fadaa221de15dcec353f45205ec38ea70b",
+    "committed_at": "2024-04-24T16:04:10+00:00",
+    "before": {
+      "package-lock.json": "d453f7c0f2763269066a08aae55c3ee135554518",
+      "package.json": "238cdcf0521be8e924c1ac1caca9b0b711b84303"
+    },
+    "after": {
+      "package-lock.json": "47a0b5e1ec4211f9f8cef1c3d00bda5066822c0f",
+      "package.json": "323c4c2301affed17f70276ec12d72427cdd271a"
+    },
+    "message": "Update NPM dependencies (#1703)\n\n* Update dependencies manually\r\n* Format files\r\n* Update licenses"
+  },
+  {
+    "head": "a5ac7e51b41094c92402da3b24376905380afc29",
+    "parents": [
+      "24ed1a352802348c9e4e8d13de9177fb95b537ba"
+    ],
+    "base": "24ed1a352802348c9e4e8d13de9177fb95b537ba",
+    "committed_at": "2024-05-16T18:08:36+00:00",
+    "before": {
+      "package-lock.json": "47a0b5e1ec4211f9f8cef1c3d00bda5066822c0f",
+      "package.json": "323c4c2301affed17f70276ec12d72427cdd271a"
+    },
+    "after": {
+      "package-lock.json": "69ddc06ae02d09fec7b46a84e70c070775cd0f6c",
+      "package.json": "e043c784883a0db5f48bd68cb9dc7f9cdab8077d"
+    },
+    "message": "Update for 4.1.6 release (#1733)"
+  },
+  {
+    "head": "b1ec3021b8fa02164da82ca1557d017d83b0e179",
+    "parents": [
+      "a5ac7e51b41094c92402da3b24376905380afc29"
+    ],
+    "base": "a5ac7e51b41094c92402da3b24376905380afc29",
+    "committed_at": "2024-05-20T13:56:19+00:00",
+    "before": {
+      "package-lock.json": "69ddc06ae02d09fec7b46a84e70c070775cd0f6c",
+      "package.json": "e043c784883a0db5f48bd68cb9dc7f9cdab8077d"
+    },
+    "after": {
+      "package-lock.json": "d4916d6683a9b6e0fee9ad4ac6a8170d59d4edc1",
+      "package.json": "7ce079343210d2f72bf613f43de123da6294f4fc"
+    },
+    "message": "Bump the minor-npm-dependencies group across 1 directory with 4 updates (#1739)\n\nBumps the minor-npm-dependencies group with 4 updates in the / directory: [@types/node](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/node), [@typescript-eslint/eslint-plugin](https://github.com/typescript-eslint/typescript-eslint/tree/HEAD/packages/eslint-plugin), [@typescript-eslint/parser](https://github.com/typescript-eslint/typescript-eslint/tree/HEAD/packages/parser) and [eslint-plugin-jest](https://github.com/jest-community/eslint-plugin-jest).\r\n\r\n\r\nUpdates `@types/node` from 20.12.7 to 20.12.12\r\n- [Release notes](https://github.com/DefinitelyTyped/DefinitelyTyped/releases)\r\n- [Commits](https://github.com/DefinitelyTyped/DefinitelyTyped/commits/HEAD/types/node)\r\n\r\nUpdates `@typescript-eslint/eslint-plugin` from 7.7.1 to 7.9.0\r\n- [Release notes](https://github.com/typescript-eslint/typescript-eslint/releases)\r\n- [Changelog](https://github.com/typescript-eslint/typescript-eslint/blob/main/packages/eslint-plugin/CHANGELOG.md)\r\n- [Commits](https://github.com/typescript-eslint/typescript-eslint/commits/v7.9.0/packages/eslint-plugin)\r\n\r\nUpdates `@typescript-eslint/parser` from 7.7.1 to 7.9.0\r\n- [Release notes](https://github.com/typescript-eslint/typescript-eslint/releases)\r\n- [Changelog](https://github.com/typescript-eslint/typescript-eslint/blob/main/packages/parser/CHANGELOG.md)\r\n- [Commits](https://github.com/typescript-eslint/typescript-eslint/commits/v7.9.0/packages/parser)\r\n\r\nUpdates `eslint-plugin-jest` from 28.2.0 to 28.5.0\r\n- [Release notes](https://github.com/jest-community/eslint-plugin-jest/releases)\r\n- [Changelog](https://github.com/jest-community/eslint-plugin-jest/blob/main/CHANGELOG.md)\r\n- [Commits](https://github.com/jest-community/eslint-plugin-jest/compare/v28.2.0...v28.5.0)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: \"@types/node\"\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-patch\r\n  dependency-group: minor-npm-dependencies\r\n- dependency-name: \"@typescript-eslint/eslint-plugin\"\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-minor\r\n  dependency-group: minor-npm-dependencies\r\n- dependency-name: \"@typescript-eslint/parser\"\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-minor\r\n  dependency-group: minor-npm-dependencies\r\n- dependency-name: eslint-plugin-jest\r\n  dependency-type: direct:development\r\n  update-type: version-update:semver-minor\r\n  dependency-group: minor-npm-dependencies\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "692973e3d937129bcbf40652eb9f2f61becf3332",
+    "parents": [
+      "6ccd57f4c5d15bdc2fef309bd9fb6cc9db2ef1c6"
+    ],
+    "base": "6ccd57f4c5d15bdc2fef309bd9fb6cc9db2ef1c6",
+    "committed_at": "2024-06-12T18:41:43+00:00",
+    "before": {
+      "package-lock.json": "d4916d6683a9b6e0fee9ad4ac6a8170d59d4edc1",
+      "package.json": "7ce079343210d2f72bf613f43de123da6294f4fc"
+    },
+    "after": {
+      "package-lock.json": "2742b5f776d1d6dd863286a164f83dbcd8817b03",
+      "package.json": "b45b792c93826481bce7e43a73059bfed5344f0c"
+    },
+    "message": "Prepare 4.1.7 release (#1775)\n\n* Prepare 4.1.7 release\r\n\r\n* Include #1776 in 4.1.7 release"
+  },
+  {
+    "head": "db0cee9a514becbbd4a101a5fbbbf47865ee316c",
+    "parents": [
+      "b6849436894e144dbce29d7d7fda2ae3bf9d8365"
+    ],
+    "base": "b6849436894e144dbce29d7d7fda2ae3bf9d8365",
+    "committed_at": "2024-09-05T19:04:17+00:00",
+    "before": {
+      "package-lock.json": "2742b5f776d1d6dd863286a164f83dbcd8817b03",
+      "package.json": "b45b792c93826481bce7e43a73059bfed5344f0c"
+    },
+    "after": {
+      "package-lock.json": "04ea2f45c3a6343f766d391b30a15ff796b40867",
+      "package.json": "93121e432e42c632ca1ad3cc8eadc7277577f6c7"
+    },
+    "message": "Bump the minor-npm-dependencies group across 1 directory with 4 updates (#1872)\n\n* Bump the minor-npm-dependencies group across 1 directory with 4 updates\n\nBumps the minor-npm-dependencies group with 4 updates in the / directory: [eslint-plugin-jest](https://github.com/jest-community/eslint-plugin-jest), [prettier](https://github.com/prettier/prettier), [ts-jest](https://github.com/kulshekhar/ts-jest) and [typescript](https://github.com/Microsoft/TypeScript).\n\n\nUpdates `eslint-plugin-jest` from 28.5.0 to 28.8.2\n- [Release notes](https://github.com/jest-community/eslint-plugin-jest/releases)\n- [Changelog](https://github.com/jest-community/eslint-plugin-jest/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/jest-community/eslint-plugin-jest/compare/v28.5.0...v28.8.2)\n\nUpdates `prettier` from 3.2.5 to 3.3.3\n- [Release notes](https://github.com/prettier/prettier/releases)\n- [Changelog](https://github.com/prettier/prettier/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/prettier/prettier/compare/3.2.5...3.3.3)\n\nUpdates `ts-jest` from 29.1.2 to 29.2.5\n- [Release notes](https://github.com/kulshekhar/ts-jest/releases)\n- [Changelog](https://github.com/kulshekhar/ts-jest/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/kulshekhar/ts-jest/compare/v29.1.2...v29.2.5)\n\nUpdates `typescript` from 5.4.5 to 5.5.4\n- [Release notes](https://github.com/Microsoft/TypeScript/releases)\n- [Changelog](https://github.com/microsoft/TypeScript/blob/main/azure-pipelines.release.yml)\n- [Commits](https://github.com/Microsoft/TypeScript/compare/v5.4.5...v5.5.4)\n\n---\nupdated-dependencies:\n- dependency-name: eslint-plugin-jest\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n  dependency-group: minor-npm-dependencies\n- dependency-name: prettier\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n  dependency-group: minor-npm-dependencies\n- dependency-name: ts-jest\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n  dependency-group: minor-npm-dependencies\n- dependency-name: typescript\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n  dependency-group: minor-npm-dependencies\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\n\n* `npm run build`\n\n---------\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Josh Gross <joshmgross@github.com>"
+  },
+  {
+    "head": "6d193bf28034eafb982f37bd894289fe649468fc",
+    "parents": [
+      "db0cee9a514becbbd4a101a5fbbbf47865ee316c"
+    ],
+    "base": "db0cee9a514becbbd4a101a5fbbbf47865ee316c",
+    "committed_at": "2024-09-05T19:04:42+00:00",
+    "before": {
+      "package-lock.json": "04ea2f45c3a6343f766d391b30a15ff796b40867",
+      "package.json": "93121e432e42c632ca1ad3cc8eadc7277577f6c7"
+    },
+    "after": {
+      "package-lock.json": "b65cc27532a1b08e2e28f7a7e5e318e167c4ea13",
+      "package.json": "93121e432e42c632ca1ad3cc8eadc7277577f6c7"
+    },
+    "message": "Bump braces from 3.0.2 to 3.0.3 (#1777)\n\nBumps [braces](https://github.com/micromatch/braces) from 3.0.2 to 3.0.3.\n- [Changelog](https://github.com/micromatch/braces/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/micromatch/braces/compare/3.0.2...3.0.3)\n\n---\nupdated-dependencies:\n- dependency-name: braces\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+  },
+  {
+    "head": "d632683dd7b4114ad314bca15554477dd762a938",
+    "parents": [
+      "6d193bf28034eafb982f37bd894289fe649468fc"
+    ],
+    "base": "6d193bf28034eafb982f37bd894289fe649468fc",
+    "committed_at": "2024-09-25T17:51:15+00:00",
+    "before": {
+      "package-lock.json": "b65cc27532a1b08e2e28f7a7e5e318e167c4ea13",
+      "package.json": "93121e432e42c632ca1ad3cc8eadc7277577f6c7"
+    },
+    "after": {
+      "package-lock.json": "a84d3bd8dbc1eebe96c9f111113d29140ec54977",
+      "package.json": "cdccbfc337dc363f1ada6aa390170bcb0ca8af46"
+    },
+    "message": "Prepare 4.2.0 release (#1878)\n\n* Bump package version to 4.1.8\n\n* Add v4.1.8 changelog\n\n* Bump version to `4.2.0`"
+  },
+  {
+    "head": "eef61447b9ff4aafe5dcd4e0bbf5d482be7e7871",
+    "parents": [
+      "6b42224f41ee5dfe5395e27c8b2746f1f9955030"
+    ],
+    "base": "6b42224f41ee5dfe5395e27c8b2746f1f9955030",
+    "committed_at": "2024-10-07T16:38:04+00:00",
+    "before": {
+      "package-lock.json": "a84d3bd8dbc1eebe96c9f111113d29140ec54977",
+      "package.json": "cdccbfc337dc363f1ada6aa390170bcb0ca8af46"
+    },
+    "after": {
+      "package-lock.json": "281b2eaf77306783eabe16bc52f1b341d93bbbce",
+      "package.json": "e145004cf144330ec96065d5b453503a13f0499b"
+    },
+    "message": "Prepare 4.2.1 release (#1925)"
+  },
+  {
+    "head": "11bd71901bbe5b1630ceea73d27597364c9af683",
+    "parents": [
+      "e3d2460bbb42d7710191569f88069044cfb9d8cf"
+    ],
+    "base": "e3d2460bbb42d7710191569f88069044cfb9d8cf",
+    "committed_at": "2024-10-23T14:24:28+00:00",
+    "before": {
+      "package-lock.json": "281b2eaf77306783eabe16bc52f1b341d93bbbce",
+      "package.json": "e145004cf144330ec96065d5b453503a13f0499b"
+    },
+    "after": {
+      "package-lock.json": "25753a2fd197fb25c16a7f39d6f5cee0bd8410d5",
+      "package.json": "5661d700668413bb4b3dd76b1238c017681efec8"
+    },
+    "message": "Prepare 4.2.2 Release (#1953)\n\n* Prepare 4.2.2 Release\n\n---------\n\nCo-authored-by: Josh Gross <joshmgross@github.com>"
+  }
+]

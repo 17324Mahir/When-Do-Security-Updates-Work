@@ -1,0 +1,114 @@
+{
+  "repo": "npm/cli",
+  "pr": 10079,
+  "base_sha": "b317f16c80df02ea3628cfa77170d5ae9b59720c",
+  "candidate_sha": "aa12ac07a9b6a07b6f698d1350b7e2677ac34bbe",
+  "scope": "production",
+  "advisory_match_date": "2026-10-05T10:24:59Z",
+  "lock_review": "data/followup/eligibility/reviews/npm--cli/10079.json",
+  "targets": [
+    {
+      "package": "brace-expansion",
+      "advisory": "GHSA-6j4f-fj2g-mc7p",
+      "path": [
+        "npm@12.2.0",
+        "minimatch@10.2.5",
+        "brace-expansion@5.0.9"
+      ],
+      "before": "5.0.9",
+      "after": "5.0.12",
+      "remaining": {}
+    },
+    {
+      "package": "brace-expansion",
+      "advisory": "GHSA-q2hr-2g5m-vwhr",
+      "path": [
+        "npm@12.2.0",
+        "minimatch@10.2.5",
+        "brace-expansion@5.0.9"
+      ],
+      "before": "5.0.9",
+      "after": "5.0.12",
+      "remaining": {}
+    },
+    {
+      "package": "brace-expansion",
+      "advisory": "GHSA-qhr7-859c-m2p7",
+      "path": [
+        "npm@12.2.0",
+        "minimatch@10.2.5",
+        "brace-expansion@5.0.9"
+      ],
+      "before": "5.0.9",
+      "after": "5.0.12",
+      "remaining": {}
+    },
+    {
+      "package": "ip-address",
+      "advisory": "GHSA-2vr4-cq9g-pvrc",
+      "path": [
+        "npm@12.2.0",
+        "make-fetch-happen@16.0.1",
+        "@npmcli/agent@5.0.2",
+        "socks-proxy-agent@10.1.0",
+        "socks@2.8.9",
+        "ip-address@10.5.0"
+      ],
+      "before": "10.5.0",
+      "after": "10.7.3",
+      "remaining": {}
+    },
+    {
+      "package": "ip-address",
+      "advisory": "GHSA-h3mg-xc3c-68pw",
+      "path": [
+        "npm@12.2.0",
+        "make-fetch-happen@16.0.1",
+        "@npmcli/agent@5.0.2",
+        "socks-proxy-agent@10.1.0",
+        "socks@2.8.9",
+        "ip-address@10.5.0"
+      ],
+      "before": "10.5.0",
+      "after": "10.7.3",
+      "remaining": {}
+    },
+    {
+      "package": "ip-address",
+      "advisory": "GHSA-j6r3-76f7-8jcv",
+      "path": [
+        "npm@12.2.0",
+        "make-fetch-happen@16.0.1",
+        "@npmcli/agent@5.0.2",
+        "socks-proxy-agent@10.1.0",
+        "socks@2.8.9",
+        "ip-address@10.5.0"
+      ],
+      "before": "10.5.0",
+      "after": "10.7.3",
+      "remaining": {}
+    },
+    {
+      "package": "ip-address",
+      "advisory": "GHSA-rpw4-54j3-4h4q",
+      "path": [
+        "npm@12.2.0",
+        "make-fetch-happen@16.0.1",
+        "@npmcli/agent@5.0.2",
+        "socks-proxy-agent@10.1.0",
+        "socks@2.8.9",
+        "ip-address@10.5.0"
+      ],
+      "before": "10.5.0",
+      "after": "10.7.3",
+      "remaining": {}
+    },
+    {
+      "package": "postcss-selector-parser",
+      "advisory": null,
+      "note": "No published match in pinned database at opening",
+      "before": "7.1.4",
+      "after": "7.1.6"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "sha256": "c48030148df68b11ac347251766e7108c8f6a956c6d6fc7dd5e85059dadb32d9",
+  "url": "https://api.github.com/graphql",
+  "repository": "fastify/fastify-nextjs",
+  "number": "1229",
+  "query_sha256": "f5bd83f10b713e1294db96b93f971c2f88eba279ddd2c96af086946c495df793",
+  "retrieved_at": "2026-11-22T18:44:01.278959Z"
+}

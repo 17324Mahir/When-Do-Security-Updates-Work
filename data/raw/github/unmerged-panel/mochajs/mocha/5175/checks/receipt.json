@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/mochajs/mocha/pull/5175/checks",
+  "collected_at": "2026-11-22T16:06:45.189521Z",
+  "http_status": 200,
+  "sha256": "8079df39c4b5da017914e4047e83685151ccc713c9c3bc037c0820c9cbc590f0",
+  "size_bytes": 185797,
+  "server_date": "Sun, 22 Nov 2026 16:06:44 GMT",
+  "etag": "W/\"a5b1f1aec103c00818b4b5865699c8bf\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

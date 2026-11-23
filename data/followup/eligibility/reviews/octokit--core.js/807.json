@@ -1,0 +1,24 @@
+{
+  "repo": "octokit/core.js",
+  "pr": 807,
+  "created_at": "2026-10-10T09:29:22Z",
+  "title": "chore(deps): update dependency prettier to v3.10.1",
+  "base_sha": "6432a6fa68e89c296e927cbbb6c02f16a1040ba1",
+  "candidate_sha": "32ee6f028b0ee6a3f929d06048c21e421a9bad91",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "prettier"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

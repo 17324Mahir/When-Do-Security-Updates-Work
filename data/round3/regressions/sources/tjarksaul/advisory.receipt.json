@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/advisories/GHSA-m5mm-p8h7-m29v",
+  "sha256": "3c35227051b420eb88d6627d244262c668750c4510a5ef8973837a02495d9b3f",
+  "bytes": 425,
+  "response_sha256": "6467e0394d43a61c315051e8644db39d0af03d06a83b71fe15a251b874bb32e3"
+}

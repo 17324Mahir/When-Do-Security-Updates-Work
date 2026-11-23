@@ -1,0 +1,22 @@
+{
+  "rank": 14,
+  "repo": "octokit/rest.js",
+  "pr": 650,
+  "base_sha": "351ee1dc7d6fe1f65ddf2c1f82b79fb9df9cd7c5",
+  "candidate_sha": "bbbe60ee9288c1eb181961bf971ad58961a7f653",
+  "package": "@babel/core",
+  "advisory": "GHSA-4x5r-pxfx-6jf8",
+  "clearance_review": "data/followup/eligibility/reviews/octokit--rest.js/650.json",
+  "changed_file": "docs/package-lock.json",
+  "outcome": "UNKNOWN",
+  "gate": "changed_docs_package_unexercised",
+  "reason": "The changed lock belongs to the standalone docs/Gatsby project. The upstream candidate jobs installed and tested the root package. No job demonstrated installation and build of the changed docs package. The parent built the docs before a later deployment error.",
+  "verified_lanes": [],
+  "partial_evidence": {},
+  "baseline_ci": [
+    "https://github.com/octokit/rest.js/actions/runs/37225047522/job/111502868264"
+  ],
+  "candidate_ci": [
+    "https://github.com/octokit/rest.js/actions/runs/37225135846/job/111503125563"
+  ]
+}

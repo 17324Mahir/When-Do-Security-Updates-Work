@@ -1,0 +1,84 @@
+{
+  "data": {
+    "repo": "mochajs/mocha",
+    "pr": 6480,
+    "pr_url": "https://github.com/mochajs/mocha/pull/6480",
+    "title": "fix(deps): update dependency minimatch to v11 [security]",
+    "head_sha": "35dad1d69cd7b81289989c2c980022c195b400fc",
+    "merged": false,
+    "merge_sha": "c87fc6a1e6077b0a4ec7b0de0b0607b4bc6058ec",
+    "state": "open",
+    "files": [
+      "package-lock.json",
+      "package.json"
+    ],
+    "changed_files": 2,
+    "runs": [
+      {
+        "id": 44850525017,
+        "name": "Format",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/mochajs/mocha/actions/runs/44850525017",
+        "head_sha": "35dad1d69cd7b81289989c2c980022c195b400fc"
+      },
+      {
+        "id": 44850524924,
+        "name": "Blocked PR Check",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/mochajs/mocha/actions/runs/44850524924",
+        "head_sha": "35dad1d69cd7b81289989c2c980022c195b400fc"
+      },
+      {
+        "id": 44850524963,
+        "name": "Build site (not deploy)",
+        "event": "pull_request",
+        "conclusion": "success",
+        "html_url": "https://github.com/mochajs/mocha/actions/runs/44850524963",
+        "head_sha": "35dad1d69cd7b81289989c2c980022c195b400fc"
+      },
+      {
+        "id": 44850524933,
+        "name": "Tests",
+        "event": "pull_request",
+        "conclusion": "failure",
+        "html_url": "https://github.com/mochajs/mocha/actions/runs/44850524933",
+        "head_sha": "35dad1d69cd7b81289989c2c980022c195b400fc"
+      },
+      {
+        "id": 44850521735,
+        "name": "Adjust labels on author activity",
+        "event": "pull_request_target",
+        "conclusion": "success",
+        "html_url": "https://github.com/mochajs/mocha/actions/runs/44850521735",
+        "head_sha": "35dad1d69cd7b81289989c2c980022c195b400fc"
+      },
+      {
+        "id": 44850518637,
+        "name": "PR #6480",
+        "event": "dynamic",
+        "conclusion": "success",
+        "html_url": "https://github.com/mochajs/mocha/actions/runs/44850518637",
+        "head_sha": "35dad1d69cd7b81289989c2c980022c195b400fc"
+      }
+    ],
+    "run_count": 6
+  },
+  "projection_sha256": "87f0e74bea0d571bed39bb799ebcbd0be17e3886f8208720ba2815b6b0117185",
+  "source_receipts": [
+    {
+      "url": "https://api.github.com/repos/mochajs/mocha/pulls/6480",
+      "sha256": "322b0f9d2244636c3d03877833435e50a517b37922ac78feff5fefba3144a646"
+    },
+    {
+      "url": "https://api.github.com/repos/mochajs/mocha/pulls/6480/files?per_page=100",
+      "sha256": "f00799f9320310e501dbc6ae3e83142bbc30b29df56005323dce6eba913511ff"
+    },
+    {
+      "url": "https://api.github.com/repos/mochajs/mocha/actions/runs?head_sha=35dad1d69cd7b81289989c2c980022c195b400fc&per_page=100",
+      "sha256": "c5a16d12169388b7a0f288078817bcc0bf0a14f7683fdf23dc6f94d6eb4accea"
+    }
+  ],
+  "captured_at": "2026-11-22T17:23:10.237243Z"
+}

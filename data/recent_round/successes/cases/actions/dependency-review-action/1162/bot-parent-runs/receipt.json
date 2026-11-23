@@ -1,0 +1,1 @@
+{"url": "https://api.github.com/repos/actions/dependency-review-action/actions/runs?head_sha=5dd1a818453bcefdd972f23546c3cee641dc0e34&per_page=100", "http_status": 200, "sha256": "22f7a6daa59442d41390a4255c8a42276f336a6b164a58af6d8a91ae9edce4af", "size_bytes": 126838, "collected_at": "2026-11-22T17:21:22.763261+00:00", "source": "gh api GET"}

@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/mozilla/pdf.js/d2d5bea26f6ce9d647cc09cce1f61d47a2244f7e/.github/workflows/types_tests.yml",
+  "collected_at": "2026-11-22T17:18:23.695836Z",
+  "http_status": 200,
+  "sha256": "57d32c736c2354706f62b8c1ba701161b8a8d2c01d39e86f059695939179244d",
+  "size_bytes": 759,
+  "server_date": "Sun, 22 Nov 2026 17:18:23 GMT",
+  "etag": "\"fced4fbc3143a2fb6962727380f8e41f41a3361098ee6b6b159cf1d90d2ea10c\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

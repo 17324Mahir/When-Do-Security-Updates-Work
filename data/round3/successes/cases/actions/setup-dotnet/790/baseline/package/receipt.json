@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/setup-dotnet/67290a9d23faa2b6594ee5c5b2d3338b56d927b2/package.json",
+  "collected_at": "2026-11-22T18:02:56.820415Z",
+  "http_status": 200,
+  "sha256": "28b38151d186516f7fe7758ba8b2bcfe8d30790e2b44c6928ce83212d867d178",
+  "size_bytes": 2091,
+  "server_date": "Sun, 22 Nov 2026 18:02:56 GMT",
+  "etag": "\"4f84f67432267a7627cb1e1d6f01c943a8e169938399dd937c0ac209995d0fd7\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

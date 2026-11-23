@@ -1,0 +1,273 @@
+{
+  "baseline": {
+    "revision": "bceb8a32cc76fd83e3ffd2f643ef3a0cc318bfec",
+    "tree": "e5046d48c1ca500148410a6effdee019e455f974",
+    "run_heads": {
+      "bceb8a32cc76fd83e3ffd2f643ef3a0cc318bfec": "exact"
+    },
+    "runs": [
+      {
+        "id": 36604639848,
+        "head_sha": "bceb8a32cc76fd83e3ffd2f643ef3a0cc318bfec",
+        "name": "Package",
+        "event": "push",
+        "workflow_id": 231444430,
+        "path": ".github/workflows/package.yml",
+        "head_branch": "main",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/36604639848"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 109530429938,
+        "name": "Package distribution file",
+        "head_sha": "bceb8a32cc76fd83e3ffd2f643ef3a0cc318bfec",
+        "workflow": "Package",
+        "workflow_id": 231444430,
+        "workflow_path": ".github/workflows/package.yml",
+        "run_id": 36604639848,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "skipped",
+        "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/36604639848/job/109530429938",
+        "steps": []
+      }
+    ],
+    "external": []
+  },
+  "candidate": {
+    "revision": "f886efb4974aa8c186a46632a6cc1fde2d7b634a",
+    "tree": "97a63999b196028d112ca7850d29ad5b67945303",
+    "run_heads": {
+      "f886efb4974aa8c186a46632a6cc1fde2d7b634a": "exact",
+      "483d47ac64e749490702299052347a7657bcc2e7": "landed_tree_equal"
+    },
+    "runs": [
+      {
+        "id": 37423269261,
+        "head_sha": "f886efb4974aa8c186a46632a6cc1fde2d7b634a",
+        "name": "Check",
+        "event": "pull_request",
+        "workflow_id": 231443816,
+        "path": ".github/workflows/check.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-57637e47fe",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37423269261"
+      },
+      {
+        "id": 37423267412,
+        "head_sha": "f886efb4974aa8c186a46632a6cc1fde2d7b634a",
+        "name": "Integration Test",
+        "event": "pull_request_target",
+        "workflow_id": 243742240,
+        "path": ".github/workflows/integ.yml",
+        "head_branch": "dependabot/npm_and_yarn/multi-57637e47fe",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37423267412"
+      },
+      {
+        "id": 37487988025,
+        "head_sha": "483d47ac64e749490702299052347a7657bcc2e7",
+        "name": "Package",
+        "event": "push",
+        "workflow_id": 231444430,
+        "path": ".github/workflows/package.yml",
+        "head_branch": "main",
+        "conclusion": "success",
+        "html_url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37487988025"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 112137160328,
+        "name": "Run Unit Tests",
+        "head_sha": "f886efb4974aa8c186a46632a6cc1fde2d7b634a",
+        "workflow": "Check",
+        "workflow_id": 231443816,
+        "workflow_path": ".github/workflows/check.yml",
+        "run_id": 37423269261,
+        "event": "pull_request",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37423269261/job/112137160328",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "success"
+          ],
+          [
+            "Use Node.js 24.x",
+            "success"
+          ],
+          [
+            "Run tests",
+            "success"
+          ],
+          [
+            "Post Use Node.js 24.x",
+            "success"
+          ],
+          [
+            "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112137156279,
+        "name": "Integration Test",
+        "head_sha": "f886efb4974aa8c186a46632a6cc1fde2d7b634a",
+        "workflow": "Integration Test",
+        "workflow_id": 243742240,
+        "workflow_path": ".github/workflows/integ.yml",
+        "run_id": 37423267412,
+        "event": "pull_request_target",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37423267412/job/112137156279",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Checkout PR branch",
+            "success"
+          ],
+          [
+            "Mask role ID",
+            "success"
+          ],
+          [
+            "Setup Node.js",
+            "success"
+          ],
+          [
+            "Build action",
+            "success"
+          ],
+          [
+            "Create test application zip",
+            "success"
+          ],
+          [
+            "Configure AWS Credentials",
+            "success"
+          ],
+          [
+            "Get latest Python platform",
+            "success"
+          ],
+          [
+            "Deploy - Create Environment",
+            "success"
+          ],
+          [
+            "Verify Create Outputs",
+            "success"
+          ],
+          [
+            "Deploy - Update Environment",
+            "success"
+          ],
+          [
+            "Verify Update Outputs",
+            "success"
+          ],
+          [
+            "Cleanup",
+            "success"
+          ],
+          [
+            "Post Configure AWS Credentials",
+            "success"
+          ],
+          [
+            "Post Setup Node.js",
+            "success"
+          ],
+          [
+            "Post Checkout PR branch",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      },
+      {
+        "id": 112352969578,
+        "name": "Package distribution file",
+        "head_sha": "483d47ac64e749490702299052347a7657bcc2e7",
+        "workflow": "Package",
+        "workflow_id": 231444430,
+        "workflow_path": ".github/workflows/package.yml",
+        "run_id": 37487988025,
+        "event": "push",
+        "labels": [
+          "ubuntu-latest"
+        ],
+        "conclusion": "success",
+        "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37487988025/job/112352969578",
+        "steps": [
+          [
+            "Set up job",
+            "success"
+          ],
+          [
+            "Generate GitHub App token",
+            "success"
+          ],
+          [
+            "Checkout",
+            "success"
+          ],
+          [
+            "Package",
+            "success"
+          ],
+          [
+            "Commit",
+            "success"
+          ],
+          [
+            "Post Checkout",
+            "success"
+          ],
+          [
+            "Post Generate GitHub App token",
+            "success"
+          ],
+          [
+            "Complete job",
+            "success"
+          ]
+        ]
+      }
+    ],
+    "external": [
+      {
+        "sha": "f886efb4974aa8c186a46632a6cc1fde2d7b634a",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/runs/112137141318"
+      }
+    ]
+  }
+}

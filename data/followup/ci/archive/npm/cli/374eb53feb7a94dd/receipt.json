@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/npm/cli/actions/jobs/102182428481/logs",
+  "captured_at": "2026-11-22T18:50:52.022192Z",
+  "http_status": 200,
+  "sha256": "83d6ba52e29fb78d953b7232829902c0f99fed3524b21411f6b78a1f30c09bcb",
+  "bytes": 968456
+}

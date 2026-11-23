@@ -1,0 +1,24 @@
+{
+  "repo": "octokit/action.js",
+  "pr": 768,
+  "created_at": "2026-10-04T18:25:50Z",
+  "title": "fix(deps): update dependency undici to v8 - autoclosed",
+  "base_sha": "90396cffcf11326f250f5c0ba35ca3df2898054c",
+  "candidate_sha": "3fa8d94eed08aa9b265eb8029e20a876dc41e1e3",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "undici"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [],
+  "nominated_targets": [],
+  "intent": ""
+}

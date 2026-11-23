@@ -1,0 +1,6 @@
+{
+  "url": "https://api.github.com/repos/eslint/eslint/actions/runs?head_sha=19211b32713d2b0d0fdb0b8c894d4e776597bf51&per_page=100",
+  "github_cli_exit": 0,
+  "received_sha256": "025e0bbe7bfd3a18ac11a207d0be10d610a3dba29bc58a4c75a0075f98a13a8a",
+  "archived_sha256": "2ecdcb92af718bd1c38297db07678c34d5a5decaf55e0d44ba632669f34e88da"
+}

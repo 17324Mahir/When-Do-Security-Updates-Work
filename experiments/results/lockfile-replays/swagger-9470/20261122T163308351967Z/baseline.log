@@ -1,0 +1,59 @@
+PILOT_OS PRETTY_NAME="Debian GNU/Linux 12 (bookworm)" x86_64
+PILOT_VERSIONS v20.11.1 npm 10.2.4
+PILOT_GIT git version 2.39.2
+PILOT_BEGIN
+npm WARN deprecated readdir-scoped-modules@1.1.0: This functionality has been moved to @npmcli/fs
+npm WARN deprecated debuglog@1.0.1: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+npm WARN deprecated abab@2.0.6: Use your platform's native atob() and btoa() methods instead
+npm WARN deprecated domexception@4.0.0: Use your platform's native DOMException instead
+npm WARN deprecated argv@0.0.2: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+npm WARN deprecated vm2@3.9.19: The library contains critical security issues and should not be used for production! The maintenance of the project has been discontinued. Consider migrating your code to isolated-vm.
+npm ERR! code 1
+npm ERR! path /work/source/node_modules/cypress
+npm ERR! command failed
+npm ERR! command sh -c node index.js --exec install
+npm ERR! Installing Cypress (version: 13.6.2)
+npm ERR! 
+npm ERR! [STARTED] Task without title.
+npm ERR! The Cypress App could not be downloaded.
+npm ERR! 
+npm ERR! Does your workplace require a proxy to be used to access the Internet? If so, you must configure the HTTP_PROXY environment variable before downloading Cypress. Read more: https://on.cypress.io/proxy-configuration
+npm ERR! 
+npm ERR! Otherwise, please check network connectivity and try again:
+npm ERR! 
+npm ERR! ----------
+npm ERR! 
+npm ERR! URL: https://download.cypress.io/desktop/13.6.2?platform=linux&arch=x64
+npm ERR! Error: getaddrinfo EAI_AGAIN download.cypress.io
+npm ERR! 
+npm ERR! ----------
+npm ERR! 
+npm ERR! Platform: linux-x64 (Debian - 12.5)
+npm ERR! Cypress Version: 13.6.2
+npm ERR! [FAILED] The Cypress App could not be downloaded.
+npm ERR! [FAILED] 
+npm ERR! [FAILED] Does your workplace require a proxy to be used to access the Internet? If so, you must configure the HTTP_PROXY environment variable before downloading Cypress. Read more: https://on.cypress.io/proxy-configuration
+npm ERR! [FAILED] 
+npm ERR! [FAILED] Otherwise, please check network connectivity and try again:
+npm ERR! [FAILED] 
+npm ERR! [FAILED] ----------
+npm ERR! [FAILED] 
+npm ERR! [FAILED] URL: https://download.cypress.io/desktop/13.6.2?platform=linux&arch=x64
+npm ERR! [FAILED] Error: getaddrinfo EAI_AGAIN download.cypress.io
+npm ERR! [FAILED] 
+npm ERR! [FAILED] ----------
+npm ERR! [FAILED] 
+npm ERR! [FAILED] Platform: linux-x64 (Debian - 12.5)
+npm ERR! [FAILED] Cypress Version: 13.6.2
+
+npm ERR! A complete log of this run can be found in: /work/cache/_logs/2026-11-22T16_36_05_866Z-debug-0.log
+PILOT_PHASE resolver 1
+npm WARN deprecated readdir-scoped-modules@1.1.0: This functionality has been moved to @npmcli/fs
+npm WARN deprecated debuglog@1.0.1: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+npm WARN deprecated abab@2.0.6: Use your platform's native atob() and btoa() methods instead
+npm WARN deprecated domexception@4.0.0: Use your platform's native DOMException instead
+npm WARN deprecated argv@0.0.2: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+npm WARN deprecated vm2@3.9.19: The library contains critical security issues and should not be used for production! The maintenance of the project has been discontinued. Consider migrating your code to isolated-vm.
+
+added 2359 packages in 12s
+PILOT_PHASE lock_install_no_scripts 0

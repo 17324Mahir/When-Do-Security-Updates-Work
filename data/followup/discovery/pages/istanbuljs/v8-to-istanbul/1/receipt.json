@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "istanbuljs/v8-to-istanbul",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "eba5c4d3afdbabda9b2db8ccd4e8b8c513f8e533b772abe5ef48f65b51dda728",
+  "retrieved_at": "2026-11-22T18:42:03.263566Z"
+}

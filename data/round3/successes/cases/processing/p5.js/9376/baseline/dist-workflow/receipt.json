@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/processing/p5.js/0ff360e44a404a143a6108b350d2b60d4f8ba8c9/.github/workflows/continuous-release.yml",
+  "collected_at": "2026-11-22T18:05:50.519289Z",
+  "http_status": 200,
+  "sha256": "564bb344020907aa8f5053a14caf6962e6052cc85bc89ff5c438690b8f945c3d",
+  "size_bytes": 1662,
+  "server_date": "Sun, 22 Nov 2026 18:05:50 GMT",
+  "etag": "\"153657eadae68a44387fbc4a250adca3c63eaa54f1dbc9d0dcd3ac39c27c43f8\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

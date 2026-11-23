@@ -1,0 +1,43 @@
+{
+  "changed_files": [
+    "package-lock.json"
+  ],
+  "manifests": {
+    "baseline": {
+      "package.json": {
+        "oid": "203e9be6996ff7bbd579276645a9f85e696a5bdc",
+        "name": "@octokit/types",
+        "scripts": {
+          "build": "node scripts/build.mjs && tsc -p tsconfig.json",
+          "docs": "typedoc --readme none --out docs src/index.ts && touch docs/.nojekyll",
+          "lint": "prettier --check \"{src,test,scripts}/**/*.{js,mjs,ts,json}\" README.md package.json !src/generated/* !scripts/update-endpoints/generated/*",
+          "lint:fix": "prettier --write \"{src,test,scripts}/**/*.{js,mjs,ts,json}\" README.md package.json !src/generated/* !scripts/update-endpoints/generated/*",
+          "pretest": "npm run -s lint",
+          "test": "tsc --generateTrace ./traces --project tsconfig.test.json",
+          "update-endpoints": "npm-run-all update-endpoints:*",
+          "update-endpoints:fetch-json": "node scripts/update-endpoints/fetch-json.mjs",
+          "update-endpoints:typescript": "node scripts/update-endpoints/typescript.mjs",
+          "update-endpoints:package": "node scripts/update-endpoints/package.mjs"
+        }
+      }
+    },
+    "candidate": {
+      "package.json": {
+        "oid": "203e9be6996ff7bbd579276645a9f85e696a5bdc",
+        "name": "@octokit/types",
+        "scripts": {
+          "build": "node scripts/build.mjs && tsc -p tsconfig.json",
+          "docs": "typedoc --readme none --out docs src/index.ts && touch docs/.nojekyll",
+          "lint": "prettier --check \"{src,test,scripts}/**/*.{js,mjs,ts,json}\" README.md package.json !src/generated/* !scripts/update-endpoints/generated/*",
+          "lint:fix": "prettier --write \"{src,test,scripts}/**/*.{js,mjs,ts,json}\" README.md package.json !src/generated/* !scripts/update-endpoints/generated/*",
+          "pretest": "npm run -s lint",
+          "test": "tsc --generateTrace ./traces --project tsconfig.test.json",
+          "update-endpoints": "npm-run-all update-endpoints:*",
+          "update-endpoints:fetch-json": "node scripts/update-endpoints/fetch-json.mjs",
+          "update-endpoints:typescript": "node scripts/update-endpoints/typescript.mjs",
+          "update-endpoints:package": "node scripts/update-endpoints/package.mjs"
+        }
+      }
+    }
+  }
+}

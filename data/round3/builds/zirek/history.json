@@ -1,0 +1,86 @@
+[
+  {
+    "sha": "23d2d30bc90e11a554cb1ab365f0a9b9dbb4f15d",
+    "parent": "9d9d132b2ae828c3224643b70aacc543bc613c0b",
+    "date": "2026-09-18T07:42:20Z",
+    "title": "Merge pull request #5 from ZirekHQ/renovate/npm-handlebars-vulnerability"
+  },
+  {
+    "sha": "9d9d132b2ae828c3224643b70aacc543bc613c0b",
+    "parent": "bde98b539ec96251067eb4ec2aa2b78e9b808f02",
+    "date": "2026-09-18T07:41:58Z",
+    "title": "chore(deps): update dependency js-yaml to ~3.15.0 [security] (#6)"
+  },
+  {
+    "sha": "b74d9c05bf04f7cc019bfe1c63540cd7faf360f0",
+    "parent": "bde98b539ec96251067eb4ec2aa2b78e9b808f02",
+    "date": "2026-09-18T07:38:42Z",
+    "title": "chore(deps): update dependency handlebars to v4.7.9 [security]"
+  },
+  {
+    "sha": "bde98b539ec96251067eb4ec2aa2b78e9b808f02",
+    "parent": "50f832fa1b402b22faf0183b4b50cb5ecc46b941",
+    "date": "2026-09-18T07:36:46Z",
+    "title": "Merge pull request #4 from ZirekHQ/renovate/npm-mermaid-vulnerability"
+  },
+  {
+    "sha": "50f832fa1b402b22faf0183b4b50cb5ecc46b941",
+    "parent": "d6322a302025ec32d194d0fd49d7050621ccc782",
+    "date": "2026-09-18T07:36:10Z",
+    "title": "Merge pull request #3 from ZirekHQ/renovate/npm-highlight.js-vulnerability"
+  },
+  {
+    "sha": "d0f46e41bf82a42dfc08fa50f4a24da481c96e7a",
+    "parent": "d6322a302025ec32d194d0fd49d7050621ccc782",
+    "date": "2026-09-16T19:37:39Z",
+    "title": "chore(deps): update dependency mermaid to v10 [security]"
+  },
+  {
+    "sha": "1822cc315915b4a7912acb2b8bfcbdc99cfb3a55",
+    "parent": "d6322a302025ec32d194d0fd49d7050621ccc782",
+    "date": "2026-09-16T19:37:27Z",
+    "title": "chore(deps): update dependency highlight.js to v10 [security]"
+  },
+  {
+    "sha": "d6322a302025ec32d194d0fd49d7050621ccc782",
+    "parent": "74feeed264958a4ac85ecb16e6eadf89c58f99d9",
+    "date": "2026-09-16T19:36:13Z",
+    "title": "Merge pull request #2 from ZirekHQ/feature/org-avatar-logo-favicon"
+  },
+  {
+    "sha": "a859be8a638d3ceb6bec6a3ad7861e88d760873e",
+    "parent": "74feeed264958a4ac85ecb16e6eadf89c58f99d9",
+    "date": "2026-09-16T19:34:41Z",
+    "title": "use ZirekHQ org avatar as site logo and favicon"
+  },
+  {
+    "sha": "74feeed264958a4ac85ecb16e6eadf89c58f99d9",
+    "parent": "00fc1bbc24b36a4dd878e4dad4fb6bca4a18e2f6",
+    "date": "2026-09-10T02:12:31Z",
+    "title": "Merge pull request #1 from ZirekHQ/chore/add-renovate-config"
+  },
+  {
+    "sha": "1a42d689ca690a13d8789205fcbf069c613fb283",
+    "parent": "00fc1bbc24b36a4dd878e4dad4fb6bca4a18e2f6",
+    "date": "2026-09-09T17:57:25Z",
+    "title": "chore: add shared renovate config"
+  },
+  {
+    "sha": "00fc1bbc24b36a4dd878e4dad4fb6bca4a18e2f6",
+    "parent": "45c121013f4640a26b96327d4de107442f5537db",
+    "date": "2026-09-06T09:50:26Z",
+    "title": "Add Mermaid diagram rendering for C4 architecture diagrams"
+  },
+  {
+    "sha": "45c121013f4640a26b96327d4de107442f5537db",
+    "parent": "85abcd0bb81ad782580861a7dffcf6150cc3617d",
+    "date": "2026-09-05T21:29:33Z",
+    "title": "Rebrand for ZirekHQ and complete the language switcher"
+  },
+  {
+    "sha": "85abcd0bb81ad782580861a7dffcf6150cc3617d",
+    "parent": "21e27685a927452907feb16edc22d38dc9a899d5",
+    "date": "2026-08-27T08:58:55Z",
+    "title": "Edit to the global UI contributing link."
+  }
+]

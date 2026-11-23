@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/actions/cache",
+  "collected_at": "2026-11-22T16:02:29.101889Z",
+  "http_status": 200,
+  "sha256": "52f86b7e230245ecb6b50bcedb89cf7e7ac07ffa67182dfdd6e5d7ec94b3f1a3",
+  "size_bytes": 68220,
+  "server_date": "Sun, 22 Nov 2026 16:02:28 GMT",
+  "etag": "W/\"52f86b7e230245ecb6b50bcedb89cf7e\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

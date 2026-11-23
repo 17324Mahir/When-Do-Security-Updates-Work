@@ -1,0 +1,1378 @@
+{
+  "edition": "historical",
+  "source": {
+    "cutoff": "2023-09-30T23:59:59Z",
+    "commit": "019001ef70a4bd8ef61468f54abfe23c1d42c84a",
+    "committed": "2023-09-30T21:33:01Z",
+    "reviewed_tree": "b5f575e4dce8ca69dda6144eb30f0b2db98475f9"
+  },
+  "total_reviewed_json_files": 14632,
+  "records": [
+    {
+      "ghsa_id": "GHSA-832h-xg76-4gv6",
+      "package": "brace-expansion",
+      "aliases": [
+        "CVE-2017-18077"
+      ],
+      "published": "2018-01-29T15:50:46Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.1.7"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2018/01/GHSA-832h-xg76-4gv6/GHSA-832h-xg76-4gv6.json",
+      "git_blob": "a9b8eb08346e548e0bba1a6d998bd92a90b02caf",
+      "source_sha256": "1bd8b60b241d59dd408337ac744be7b7877f455d58da4a8a312ddf1e5e8a29a7"
+    },
+    {
+      "ghsa_id": "GHSA-74fj-2j2h-c42q",
+      "package": "follow-redirects",
+      "aliases": [
+        "CVE-2022-0155"
+      ],
+      "published": "2022-01-12T22:46:26Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.14.7"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/01/GHSA-74fj-2j2h-c42q/GHSA-74fj-2j2h-c42q.json",
+      "git_blob": "fa8ea3cfe75529499235a9c2415f7ba52da8f8c6",
+      "source_sha256": "cf3621aa86c40794cc3ec2a1a45386c22b18a489a23f6d4788a20b31a120d91d"
+    },
+    {
+      "ghsa_id": "GHSA-pw2r-vq6v-hr8c",
+      "package": "follow-redirects",
+      "aliases": [
+        "CVE-2022-0536"
+      ],
+      "published": "2022-02-10T00:00:31Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.14.8"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/02/GHSA-pw2r-vq6v-hr8c/GHSA-pw2r-vq6v-hr8c.json",
+      "git_blob": "961ecb5ca4227932125f4d1bfc8231ddcfc46ffc",
+      "source_sha256": "4f5ab142d4dd9370b038bf44c077abf5a2dd2dbe4c598a9fc1daa09e0c5c46db"
+    },
+    {
+      "ghsa_id": "GHSA-29mw-wpgm-hmr9",
+      "package": "lodash",
+      "aliases": [
+        "CVE-2020-28500"
+      ],
+      "published": "2022-01-06T20:30:46Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.17.21"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/01/GHSA-29mw-wpgm-hmr9/GHSA-29mw-wpgm-hmr9.json",
+      "git_blob": "5f88faf305aa540d471ebd15dbc751b01f8a6c99",
+      "source_sha256": "84f58879532867d02797ca7a0e8463cc9671a6c354483fa41a70de084820005f"
+    },
+    {
+      "ghsa_id": "GHSA-35jh-r3h4-6jhm",
+      "package": "lodash",
+      "aliases": [
+        "CVE-2021-23337"
+      ],
+      "published": "2021-05-06T16:05:51Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.17.21"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2021/05/GHSA-35jh-r3h4-6jhm/GHSA-35jh-r3h4-6jhm.json",
+      "git_blob": "39c0d4ea0c7be6a9d3343fb6ecfa780afc2e3d5e",
+      "source_sha256": "a5c584e2d58958606c0ee15263a8620ef309fd900eb3113165f0de337f027fa9"
+    },
+    {
+      "ghsa_id": "GHSA-4xc9-xhrj-v574",
+      "package": "lodash",
+      "aliases": [
+        "CVE-2018-16487"
+      ],
+      "published": "2019-02-07T18:16:48Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.17.11"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2019/02/GHSA-4xc9-xhrj-v574/GHSA-4xc9-xhrj-v574.json",
+      "git_blob": "a89cf921106cf640da7f229b5138082f3f392c9b",
+      "source_sha256": "e4a321e89bf0f211145e76d8bd6620453937d69cf54f530bff5de74f02867ac9"
+    },
+    {
+      "ghsa_id": "GHSA-fvqr-27wr-82fm",
+      "package": "lodash",
+      "aliases": [
+        "CVE-2018-3721"
+      ],
+      "published": "2018-07-26T15:14:52Z",
+      "withdrawn": null,
+      "severity": "LOW",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.17.5"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2018/07/GHSA-fvqr-27wr-82fm/GHSA-fvqr-27wr-82fm.json",
+      "git_blob": "8a7b71f092513598dd85baef26ea69b9b2be8b83",
+      "source_sha256": "471215322ce4b9494bdebba99a9e471fb0afcac0e4fae834da39724f200a4e95"
+    },
+    {
+      "ghsa_id": "GHSA-jf85-cpcp-j695",
+      "package": "lodash",
+      "aliases": [
+        "CVE-2019-10744"
+      ],
+      "published": "2019-07-10T19:45:23Z",
+      "withdrawn": null,
+      "severity": "CRITICAL",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.17.12"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2019/07/GHSA-jf85-cpcp-j695/GHSA-jf85-cpcp-j695.json",
+      "git_blob": "59603d6dac18632b755954e85185e0ed568c5656",
+      "source_sha256": "bb18f0b13f44d922b20c0eb8aa0dd9fc8d196a2302d3665a09a1de4945de6ed0"
+    },
+    {
+      "ghsa_id": "GHSA-p6mc-m468-83gw",
+      "package": "lodash",
+      "aliases": [
+        "CVE-2020-8203"
+      ],
+      "published": "2020-07-15T19:15:48Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.17.20"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2020/07/GHSA-p6mc-m468-83gw/GHSA-p6mc-m468-83gw.json",
+      "git_blob": "d1100c9835a3735fb1fdb77da387c58fe1e0a9ba",
+      "source_sha256": "c4953605a7b53c9c6ec1f8f5fdd1c3c0e888cd3111026d8f01434ea78752af83"
+    },
+    {
+      "ghsa_id": "GHSA-x5rq-j2xg-h7qm",
+      "package": "lodash",
+      "aliases": [
+        "CVE-2019-1010266"
+      ],
+      "published": "2019-07-19T16:13:07Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.17.11"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2019/07/GHSA-x5rq-j2xg-h7qm/GHSA-x5rq-j2xg-h7qm.json",
+      "git_blob": "4980e7aed87e3f12ff6589e92bd611a2c2008217",
+      "source_sha256": "fb178955167951f5901fa27bba40ded959c7e02a95a47b189d64d429814bb85e"
+    },
+    {
+      "ghsa_id": "GHSA-f8q6-p94x-37v3",
+      "package": "minimatch",
+      "aliases": [
+        "CVE-2022-3517"
+      ],
+      "published": "2022-10-18T12:00:32Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.0.5"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/10/GHSA-f8q6-p94x-37v3/GHSA-f8q6-p94x-37v3.json",
+      "git_blob": "7a1d50a435661def6c3659676725d862f6ab71cc",
+      "source_sha256": "0b4cd3d8251cb8c6cfd24bda8127ef0d35e6ae99ecfa7a7100f48976718a99d8"
+    },
+    {
+      "ghsa_id": "GHSA-hxm2-r34f-qmc5",
+      "package": "minimatch",
+      "aliases": [
+        "CVE-2016-10540"
+      ],
+      "published": "2018-10-09T00:40:41Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.0.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2018/10/GHSA-hxm2-r34f-qmc5/GHSA-hxm2-r34f-qmc5.json",
+      "git_blob": "8bd800f4fa13d235137a7263e6e080ae78bb4ede",
+      "source_sha256": "29d96e2599f4517e0f739e168c2c3a84c5474b64691ce6fbc696b14231ad0ce0"
+    },
+    {
+      "ghsa_id": "GHSA-566m-qj78-rww5",
+      "package": "postcss",
+      "aliases": [
+        "CVE-2021-23382"
+      ],
+      "published": "2022-01-07T00:21:36Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "8.0.0"
+                },
+                {
+                  "fixed": "8.2.13"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "7.0.36"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/01/GHSA-566m-qj78-rww5/GHSA-566m-qj78-rww5.json",
+      "git_blob": "a71c78a35500b4e71e3b2fe2b25f4072f302a4fc",
+      "source_sha256": "1b831a2b33d481ee2e8279b31f9d1207490a37ddee74ea2e90a3efca1da41db7"
+    },
+    {
+      "ghsa_id": "GHSA-hwj9-h5mp-3pm3",
+      "package": "postcss",
+      "aliases": [
+        "CVE-2021-23368"
+      ],
+      "published": "2021-05-10T15:29:24Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.0.36"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "8.0.0"
+                },
+                {
+                  "fixed": "8.2.10"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2021/05/GHSA-hwj9-h5mp-3pm3/GHSA-hwj9-h5mp-3pm3.json",
+      "git_blob": "ef2e97a142ee35498c79c7b47f7df1f4177c519e",
+      "source_sha256": "39a7209db14acd8d81c7473d35c95437c91b830247ffc66eb5aeae8fdb8abfee"
+    },
+    {
+      "ghsa_id": "GHSA-3jfq-g458-7qm9",
+      "package": "tar",
+      "aliases": [
+        "CVE-2021-32804"
+      ],
+      "published": "2021-08-03T19:06:36Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.2.2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "4.4.14"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0"
+                },
+                {
+                  "fixed": "5.0.6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.1.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2021/08/GHSA-3jfq-g458-7qm9/GHSA-3jfq-g458-7qm9.json",
+      "git_blob": "47edc27b4c9bb262ebfaeac48728000ea7747e04",
+      "source_sha256": "e441b31680d05ba7edb60928ac9b425461ee82c6dfef2de0775a14caddff3681"
+    },
+    {
+      "ghsa_id": "GHSA-5955-9wpr-37jh",
+      "package": "tar",
+      "aliases": [
+        "CVE-2021-37713"
+      ],
+      "published": "2021-08-31T16:05:05Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.4.18"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0"
+                },
+                {
+                  "fixed": "5.0.10"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.1.9"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2021/08/GHSA-5955-9wpr-37jh/GHSA-5955-9wpr-37jh.json",
+      "git_blob": "60c8b8ffc2df970c9d80b3c510463e5817786ece",
+      "source_sha256": "b8a58b70c75e000495a222130cd50d006c21893bc7dd4802d3598e0ac8403487"
+    },
+    {
+      "ghsa_id": "GHSA-9r2w-394v-53qc",
+      "package": "tar",
+      "aliases": [
+        "CVE-2021-37701"
+      ],
+      "published": "2021-08-31T16:05:27Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.4.16"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0"
+                },
+                {
+                  "fixed": "5.0.8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.1.7"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2021/08/GHSA-9r2w-394v-53qc/GHSA-9r2w-394v-53qc.json",
+      "git_blob": "f20d2ad0f512469e70ac73640b9b8b86ce8bc80d",
+      "source_sha256": "84b36b44f42e1192119da3cda4b27ac4ebb8b30171500231a8eda4735a60bfdf"
+    },
+    {
+      "ghsa_id": "GHSA-gfjr-3jmm-4g9v",
+      "package": "tar",
+      "aliases": [
+        "CVE-2015-8860"
+      ],
+      "published": "2017-10-24T18:33:36Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2017/10/GHSA-gfjr-3jmm-4g9v/GHSA-gfjr-3jmm-4g9v.json",
+      "git_blob": "59402ce4c1cb21580b755f4457b341cceded7802",
+      "source_sha256": "eeab851993910cab35448b224e268ada45cc85758572b9329683beaef21aa217"
+    },
+    {
+      "ghsa_id": "GHSA-j44m-qm6p-hp7m",
+      "package": "tar",
+      "aliases": [
+        "CVE-2018-20834"
+      ],
+      "published": "2019-05-01T18:37:31Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.0.0"
+                },
+                {
+                  "fixed": "4.4.2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.2.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2019/05/GHSA-j44m-qm6p-hp7m/GHSA-j44m-qm6p-hp7m.json",
+      "git_blob": "e4b507c161dbb99d89965d2edccabf21a6208385",
+      "source_sha256": "2ec162099f93128f58ca598330f1541b0cc22fef6a35c87555e328be6b7bbb81"
+    },
+    {
+      "ghsa_id": "GHSA-qq89-hq3f-393p",
+      "package": "tar",
+      "aliases": [
+        "CVE-2021-37712"
+      ],
+      "published": "2021-08-31T16:05:17Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "4.4.18"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0"
+                },
+                {
+                  "fixed": "5.0.10"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.1.9"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2021/08/GHSA-qq89-hq3f-393p/GHSA-qq89-hq3f-393p.json",
+      "git_blob": "a2dc82d1d3ddc60bd614d1325652c70c61e0f56b",
+      "source_sha256": "99da483eaf6e812308695c3149a19ccda8aa0fbe4bc0fcb1f102cce5baa84ea1"
+    },
+    {
+      "ghsa_id": "GHSA-r628-mhmh-qjhw",
+      "package": "tar",
+      "aliases": [
+        "CVE-2021-32803"
+      ],
+      "published": "2021-08-03T19:00:40Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "3.2.3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "4.4.15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0"
+                },
+                {
+                  "fixed": "5.0.7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.1.2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2021/08/GHSA-r628-mhmh-qjhw/GHSA-r628-mhmh-qjhw.json",
+      "git_blob": "a4702f98b4233c4a4bf747f874d7be31c9e9f422",
+      "source_sha256": "c40388b881cd8eff8d6a1e1d46183c42019cad3b4a0773c63a8f9f36c265f25b"
+    },
+    {
+      "ghsa_id": "GHSA-3cvr-822r-rqcc",
+      "package": "undici",
+      "aliases": [
+        "CVE-2022-31150"
+      ],
+      "published": "2022-07-21T20:30:10Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "5.8.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/07/GHSA-3cvr-822r-rqcc/GHSA-3cvr-822r-rqcc.json",
+      "git_blob": "682f2180b5653318f2b624db184ebc8984e33bd5",
+      "source_sha256": "f52f6c56b5e120ab338451efbabcc829daf0ddaf6e9e17f17a4e4b4c4a4d9083"
+    },
+    {
+      "ghsa_id": "GHSA-5r9g-qh6m-jxff",
+      "package": "undici",
+      "aliases": [
+        "CVE-2023-23936"
+      ],
+      "published": "2023-02-16T20:46:30Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "2.0.0"
+                },
+                {
+                  "fixed": "5.19.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2023/02/GHSA-5r9g-qh6m-jxff/GHSA-5r9g-qh6m-jxff.json",
+      "git_blob": "fa68cd23a94bed92448897c05968e3929dc2bd66",
+      "source_sha256": "7a514dfa73656c0f3193f9ece1946e505185e3d67276f1f5041e95c392c03673"
+    },
+    {
+      "ghsa_id": "GHSA-8qr4-xgw6-wmr3",
+      "package": "undici",
+      "aliases": [
+        "CVE-2022-35949"
+      ],
+      "published": "2022-08-18T18:59:46Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "5.8.2"
+                }
+              ]
+            }
+          ],
+          "last_known_affected_version_range": "<= 5.8.1"
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/08/GHSA-8qr4-xgw6-wmr3/GHSA-8qr4-xgw6-wmr3.json",
+      "git_blob": "2cd093e8e7327a2833ea35144dead345c768cd01",
+      "source_sha256": "fbfd13e3cfe0af598fa91bce0ea469e70c29cd2972494459ce3a688bf57fea52"
+    },
+    {
+      "ghsa_id": "GHSA-f772-66g8-q5h3",
+      "package": "undici",
+      "aliases": [
+        "CVE-2022-35948"
+      ],
+      "published": "2022-08-18T19:02:56Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "5.8.2"
+                }
+              ]
+            }
+          ],
+          "last_known_affected_version_range": "<= 5.8.1"
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/08/GHSA-f772-66g8-q5h3/GHSA-f772-66g8-q5h3.json",
+      "git_blob": "24165b13221073c637a6091a77abeb0d6a7d4291",
+      "source_sha256": "47ad0376709b79f6e3def3a49e6079f5607c0b1195110045390d66e8da6ae3fa"
+    },
+    {
+      "ghsa_id": "GHSA-pgw7-wx7w-2w33",
+      "package": "undici",
+      "aliases": [
+        "CVE-2022-32210"
+      ],
+      "published": "2022-06-17T01:02:29Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.8.2"
+                },
+                {
+                  "fixed": "5.5.1"
+                }
+              ]
+            }
+          ],
+          "last_known_affected_version_range": "<= 5.5.0"
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/06/GHSA-pgw7-wx7w-2w33/GHSA-pgw7-wx7w-2w33.json",
+      "git_blob": "1e744f6d5be7769594d40b567c04952e6aa66188",
+      "source_sha256": "ac6d30d60a67cb51bff9aa1504b42eaafdbd6a8ae472a43bb35ca28be377a750"
+    },
+    {
+      "ghsa_id": "GHSA-q768-x9m6-m9qp",
+      "package": "undici",
+      "aliases": [
+        "CVE-2022-31151"
+      ],
+      "published": "2022-07-21T20:31:05Z",
+      "withdrawn": null,
+      "severity": "LOW",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "5.8.0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/07/GHSA-q768-x9m6-m9qp/GHSA-q768-x9m6-m9qp.json",
+      "git_blob": "56ae13b9c0a57e68ca5823559bfb85b8fa02a611",
+      "source_sha256": "f95f6fa3bf78a726446b07bb7ff1ae702dcf736d1718a6069c48ee38af229b0a"
+    },
+    {
+      "ghsa_id": "GHSA-r6ch-mqf9-qc9w",
+      "package": "undici",
+      "aliases": [
+        "CVE-2023-24807"
+      ],
+      "published": "2023-02-16T20:46:10Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "5.19.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2023/02/GHSA-r6ch-mqf9-qc9w/GHSA-r6ch-mqf9-qc9w.json",
+      "git_blob": "f80c3c634b56d515bd403f5123fc5d2d2435c8e8",
+      "source_sha256": "2a410376f2045ad5269c343a6037644e81a9504d81067880b003cd07a7dfb0c8"
+    },
+    {
+      "ghsa_id": "GHSA-353f-5xf4-qw67",
+      "package": "vite",
+      "aliases": [
+        "CVE-2023-34092"
+      ],
+      "published": "2023-06-06T02:01:39Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.9.16"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "3.0.2"
+                },
+                {
+                  "fixed": "3.2.7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.0.0"
+                },
+                {
+                  "fixed": "4.0.5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.1.0"
+                },
+                {
+                  "fixed": "4.1.5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.2.0"
+                },
+                {
+                  "fixed": "4.2.3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "4.3.0"
+                },
+                {
+                  "fixed": "4.3.9"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2023/06/GHSA-353f-5xf4-qw67/GHSA-353f-5xf4-qw67.json",
+      "git_blob": "b0bfe2bf5094b985b85a948989c8111eeec1ad3c",
+      "source_sha256": "866496b3f730eb1d4a4dd71085bab530e8bc60599dc3c61e2585b685883e01f4"
+    },
+    {
+      "ghsa_id": "GHSA-mv48-hcvh-8jj8",
+      "package": "vite",
+      "aliases": [
+        "CVE-2022-35204"
+      ],
+      "published": "2022-08-19T00:00:20Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "2.9.13"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2022/08/GHSA-mv48-hcvh-8jj8/GHSA-mv48-hcvh-8jj8.json",
+      "git_blob": "55331c8d54b78a3525dea253512d927d99382e08",
+      "source_sha256": "36c3ac21d6cd16241d449ef946382d7c3bf796133cde08c9b6501ef4829d30fa"
+    },
+    {
+      "ghsa_id": "GHSA-2mhh-w6q8-5hxw",
+      "package": "ws",
+      "aliases": [
+        "CVE-2016-10518"
+      ],
+      "published": "2019-02-18T23:56:42Z",
+      "withdrawn": null,
+      "severity": "LOW",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.0.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2019/02/GHSA-2mhh-w6q8-5hxw/GHSA-2mhh-w6q8-5hxw.json",
+      "git_blob": "aff52317c71bd0036e83cfd4b3ba8bf0313575ce",
+      "source_sha256": "605c6e05e1215027d84f6ed87ee78c3e46e0be2415b5969a1d921877fa2f0eff"
+    },
+    {
+      "ghsa_id": "GHSA-5v72-xg48-5rpm",
+      "package": "ws",
+      "aliases": [],
+      "published": "2019-06-04T19:37:52Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0.2.6"
+                },
+                {
+                  "fixed": "1.1.5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "2.0.0"
+                },
+                {
+                  "fixed": "3.3.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2019/06/GHSA-5v72-xg48-5rpm/GHSA-5v72-xg48-5rpm.json",
+      "git_blob": "0394b60da5a81d6e2a2f22e688639d1f162222fb",
+      "source_sha256": "f1084f5c8ff474dc3f980fd1b03f0df9aee23dd75027d5e962211ec96485a8e9"
+    },
+    {
+      "ghsa_id": "GHSA-6663-c963-2gqg",
+      "package": "ws",
+      "aliases": [
+        "CVE-2016-10542"
+      ],
+      "published": "2019-02-18T23:58:35Z",
+      "withdrawn": null,
+      "severity": "HIGH",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.1.1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2019/02/GHSA-6663-c963-2gqg/GHSA-6663-c963-2gqg.json",
+      "git_blob": "22d0312263b0eaaefb4fb0b3523cfb014870c7e3",
+      "source_sha256": "2b58919859821b7411c0a7729dd444294a3be752dc9560f17e20aa1fe96dcfd6"
+    },
+    {
+      "ghsa_id": "GHSA-6fc8-4gx4-v693",
+      "package": "ws",
+      "aliases": [
+        "CVE-2021-32640"
+      ],
+      "published": "2021-05-28T19:19:03Z",
+      "withdrawn": null,
+      "severity": "MODERATE",
+      "entries": [
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "7.0.0"
+                },
+                {
+                  "fixed": "7.4.6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "6.0.0"
+                },
+                {
+                  "fixed": "6.2.2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "5.0.0"
+                },
+                {
+                  "fixed": "5.2.3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_path": "advisories/github-reviewed/2021/05/GHSA-6fc8-4gx4-v693/GHSA-6fc8-4gx4-v693.json",
+      "git_blob": "c8968af474550d0cf7bca40afd8f709f7040bfba",
+      "source_sha256": "ea871770eae5172065a192917b7f7d1c65cd2c7d08720b02093bc29251295338"
+    }
+  ]
+}

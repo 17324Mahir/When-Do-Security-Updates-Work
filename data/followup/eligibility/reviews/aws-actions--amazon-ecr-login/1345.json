@@ -1,0 +1,59 @@
+{
+  "repo": "aws-actions/amazon-ecr-login",
+  "pr": 1345,
+  "created_at": "2026-10-07T01:10:13Z",
+  "title": "chore(deps-dev): bump eslint from 10.11.0 to 10.12.0",
+  "base_sha": "49a95fd5050b435e5d388549d56125b56ea7de22",
+  "candidate_sha": "b180c10b3269e93143de1a796aa8bb7b57f7b2c5",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "eslint"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37548857737,
+      "name": "npm_and_yarn in /. - Update #1614085677",
+      "url": "https://github.com/aws-actions/amazon-ecr-login/actions/runs/37548857737/job/112559301866",
+      "definition": {
+        "created": [
+          "updater | 2026/10/07 01:10:02 INFO <job_1614085677> Submitting globals pull request for creation",
+          "updater | 2026/10/07 01:10:07 INFO <job_1614085677> Submitting eslint pull request for creation",
+          "updater | 2026/10/07 01:10:14 INFO <job_1614085677> Submitting @aws-sdk/client-ecr pull request for creation",
+          "updater | 2026/10/07 01:10:35 INFO <job_1614085677> Submitting @aws-sdk/client-ecr-public pull request for creation",
+          "updater | 2026/10/07 01:10:58 INFO <job_1614085677> Submitting @aws-sdk/credential-providers pull request for creation",
+          "| created | globals ( from 17.12.0 to 17.13.0 )                         |",
+          "| created | eslint ( from 10.11.0 to 10.12.0 )                          |",
+          "| created | @aws-sdk/client-ecr ( from 3.1141.0 to 3.1146.0 )           |",
+          "| created | @aws-sdk/client-ecr-public ( from 3.1141.0 to 3.1146.0 )    |",
+          "| created | @aws-sdk/credential-providers ( from 3.1141.0 to 3.1146.0 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "06564c768bebc00d8b97a4458d7225f45cf69b1675531d0634922363eccd799c",
+        "job": 112559301866,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/amazon-ecr-login"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

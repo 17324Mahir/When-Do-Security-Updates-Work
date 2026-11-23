@@ -1,0 +1,67 @@
+{
+  "url": "https://api.github.com/search/issues?q=security+in%3Atitle+is%3Apr+created%3A2026-08-24..2026-11-22+repo%3ALeaflet%2FLeaflet+repo%3Amozilla%2Fpdf.js+repo%3Avideojs%2Fvideo.js+repo%3Abpmn-io%2Fbpmn-js+repo%3Ahighlightjs%2Fhighlight.js&sort=created&order=asc&per_page=100&page=1",
+  "captured_at": "2026-11-22T17:16:58.766861Z",
+  "response_sha256": "2858257f1d354aae7782fd97a12c5adb83f5534d4cf37b9ece28a53a343aa74d",
+  "projection_sha256": "76705eb3d80b1e6457599acd9e02ae551dad79a071f3adddb3adb75e31c97a2c",
+  "data": {
+    "total_count": 5,
+    "incomplete_results": false,
+    "items": [
+      {
+        "id": 5737383751,
+        "title": "docs(root): add security policy and v8 issue routing",
+        "html_url": "https://github.com/videojs/video.js/pull/9248",
+        "repository_url": "https://api.github.com/repos/videojs/video.js",
+        "number": 9248,
+        "state": "closed",
+        "created_at": "2026-10-07T00:35:39Z",
+        "updated_at": "2026-10-07T01:02:21Z",
+        "closed_at": "2026-10-07T01:02:19Z"
+      },
+      {
+        "id": 5753545360,
+        "title": "docs(root): route v8 security reports and issues to videojs-v8",
+        "html_url": "https://github.com/videojs/video.js/pull/9321",
+        "repository_url": "https://api.github.com/repos/videojs/video.js",
+        "number": 9321,
+        "state": "closed",
+        "created_at": "2026-10-07T23:52:01Z",
+        "updated_at": "2026-10-08T00:05:18Z",
+        "closed_at": "2026-10-08T00:05:16Z"
+      },
+      {
+        "id": 5883462232,
+        "title": "ci: add npmscan dependency security check",
+        "html_url": "https://github.com/mozilla/pdf.js/pull/22202",
+        "repository_url": "https://api.github.com/repos/mozilla/pdf.js",
+        "number": 22202,
+        "state": "closed",
+        "created_at": "2026-10-16T11:36:05Z",
+        "updated_at": "2026-10-16T21:11:07Z",
+        "closed_at": "2026-10-16T20:14:33Z"
+      },
+      {
+        "id": 5883489061,
+        "title": "ci: add npmscan dependency security check",
+        "html_url": "https://github.com/Leaflet/Leaflet/pull/10428",
+        "repository_url": "https://api.github.com/repos/Leaflet/Leaflet",
+        "number": 10428,
+        "state": "closed",
+        "created_at": "2026-10-16T11:38:14Z",
+        "updated_at": "2026-10-16T16:14:37Z",
+        "closed_at": "2026-10-16T16:14:37Z"
+      },
+      {
+        "id": 6297530362,
+        "title": "docs: fix typos in security policy and contributor docs",
+        "html_url": "https://github.com/highlightjs/highlight.js/pull/4580",
+        "repository_url": "https://api.github.com/repos/highlightjs/highlight.js",
+        "number": 4580,
+        "state": "closed",
+        "created_at": "2026-11-10T00:27:16Z",
+        "updated_at": "2026-11-11T07:20:44Z",
+        "closed_at": "2026-11-11T07:20:44Z"
+      }
+    ]
+  }
+}

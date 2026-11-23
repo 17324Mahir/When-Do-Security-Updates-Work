@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/octokit/rest.js/actions/jobs/110410520574/logs",
+  "captured_at": "2026-11-22T18:50:08.500063Z",
+  "http_status": 200,
+  "sha256": "6d1324622e2388b72ba83335aa0aa71c1dc830dc6bae85d534e5a82ec2e054fe",
+  "bytes": 16841
+}

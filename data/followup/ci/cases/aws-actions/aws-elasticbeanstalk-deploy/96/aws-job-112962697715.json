@@ -1,0 +1,39 @@
+{
+  "id": 112962697715,
+  "status": 200,
+  "url": "https://github.com/aws-actions/aws-elasticbeanstalk-deploy/actions/runs/37671078545/job/112962697715",
+  "expected_tree": "eca83b0d2e7d730e6ff5af5fda83045f2f569e14",
+  "checkout": [
+    "61e59432c3e5cf7df6c44c64dbe3b4092f849390"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "> aws-elasticbeanstalk-deploy@0.1.0 test",
+    "> jest --collectCoverage --collectCoverageFrom=src/**/*.{ts,js}",
+    "> aws-elasticbeanstalk-deploy@0.1.0 build",
+    "> ncc build src/main.ts -o dist --source-map --license licenses.txt"
+  ],
+  "environment": [
+    "Image: ubuntu-24.04",
+    "node-version: 24.x",
+    "node: v24.21.0",
+    "npm: 11.19.0",
+    "yarn: 1.22.22"
+  ],
+  "outcomes": [
+    "added 404 packages, and audited 405 packages in 6s",
+    "Test Suites: 6 passed, 6 total",
+    "Tests:       223 passed, 223 total"
+  ],
+  "diagnostics": [],
+  "checkout_trees": {
+    "61e59432c3e5cf7df6c44c64dbe3b4092f849390": "eca83b0d2e7d730e6ff5af5fda83045f2f569e14"
+  },
+  "tree_match": true,
+  "raw_sha256": "3f43ffb67d84318e548f786590f9e073ecac35cadac507b9ae0d238393536f1e",
+  "arm": "candidate",
+  "name": "Run Unit Tests",
+  "job_conclusion": "success",
+  "workflow": "Check",
+  "workflow_id": 231443816
+}

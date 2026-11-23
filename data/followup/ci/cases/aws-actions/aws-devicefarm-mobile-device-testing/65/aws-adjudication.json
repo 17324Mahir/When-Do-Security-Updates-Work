@@ -1,0 +1,25 @@
+{
+  "rank": 2,
+  "repo": "aws-actions/aws-devicefarm-mobile-device-testing",
+  "pr": "65",
+  "decision": "UNKNOWN",
+  "reason": "Only CodeQL was reported. No project install, bundle or tests were retained on either revision.",
+  "details": {
+    "external_baseline": [
+      {
+        "sha": "a5dbb6ab08e962fe0499c2a42693dfd3285fbd34",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/runs/110266900011"
+      }
+    ],
+    "external_candidate": [
+      {
+        "sha": "9edac673e7c3e9ef9856b64a8128836c70ba18ad",
+        "provider": "github-advanced-security",
+        "name": "CodeQL",
+        "url": "https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/runs/110268032693"
+      }
+    ]
+  }
+}

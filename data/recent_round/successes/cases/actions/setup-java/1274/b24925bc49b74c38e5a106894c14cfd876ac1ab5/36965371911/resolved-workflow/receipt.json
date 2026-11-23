@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/actions/reusable-workflows/d468c63c53c1184242904d1a3ac74fd1081f36c8/.github/workflows/basic-validation.yml",
+  "collected_at": "2026-11-22T17:25:16.454119Z",
+  "http_status": 200,
+  "sha256": "60903602fe1f0a81e136d6d6f0045ef10a48a35900a312b0f651be65148b4c2c",
+  "size_bytes": 2157,
+  "server_date": "Sun, 22 Nov 2026 17:25:16 GMT",
+  "etag": "\"b3225796eebf9d7741c59bf99574efb781d4e9a126bf22297f21f2f5fa9cb459\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

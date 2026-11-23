@@ -1,0 +1,348 @@
+{
+  "Publish Dry-Run": {
+    "baseline": {
+      "id": 110028581994,
+      "status": 200,
+      "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028581994",
+      "expected_tree": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4",
+      "checkout": [
+        "e9f182ab8b45f7e2e87da4076e62376e99d7df54"
+      ],
+      "commands": [
+        "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+        "##[group]Run node scripts/git-dirty.js",
+        "##[group]Run node scripts/resetdeps.js",
+        "> npm@11.21.0 dependencies",
+        "##[group]Run node ./scripts/publish.js --pack-destination=$RUNNER_TEMP --smoke-publish=true",
+        "> npm@11.21.0 resetdeps",
+        "> npm@11.21.0-smoke.0 prepack",
+        "> node . run build -w docs",
+        "> @npmcli/docs@1.0.0 build"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 22.x",
+        "node: v22.23.2",
+        "npm: 10.9.8",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 845 packages, and changed 9 packages in 12s",
+        "added 845 packages, and changed 9 packages in 11s",
+        "added 802 packages in 10s",
+        "added 41 packages, and audited 1170 packages in 4s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "e9f182ab8b45f7e2e87da4076e62376e99d7df54": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4"
+      },
+      "tree_match": true,
+      "raw_sha256": "fc65bbf34733aea13049d97d19a9dee76df45a90bf275d18ac21e1a22d9a9d7f"
+    },
+    "candidate": {
+      "id": 112495367323,
+      "status": 200,
+      "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367323",
+      "expected_tree": "009018d9a7a8119077d7664bf63b6655afe768b3",
+      "checkout": [
+        "24a894f0bebfa33320f6fad586e73b04bbb9f9d7"
+      ],
+      "commands": [
+        "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+        "##[group]Run node scripts/git-dirty.js",
+        "##[group]Run node scripts/resetdeps.js",
+        "> npm@11.21.0 dependencies",
+        "##[group]Run node ./scripts/publish.js --pack-destination=$RUNNER_TEMP --smoke-publish=true",
+        "> npm@11.21.0 resetdeps",
+        "> npm@11.21.0-smoke.0 prepack",
+        "> node . run build -w docs",
+        "> @npmcli/docs@1.0.0 build"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 22.x",
+        "node: v22.23.3",
+        "npm: 10.9.9",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 845 packages, and changed 9 packages in 13s",
+        "added 845 packages, and changed 9 packages in 11s",
+        "added 802 packages in 10s",
+        "added 41 packages, and audited 1170 packages in 5s"
+      ],
+      "diagnostics": [],
+      "checkout_trees": {
+        "24a894f0bebfa33320f6fad586e73b04bbb9f9d7": "009018d9a7a8119077d7664bf63b6655afe768b3"
+      },
+      "tree_match": true,
+      "raw_sha256": "6dabf828719689917ef74190be7984c01381c552dfaeb84c0ad15a1546b38a30"
+    }
+  },
+  "Smoke Tests": {
+    "baseline": {
+      "id": 110028582401,
+      "status": 200,
+      "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582401",
+      "expected_tree": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4",
+      "checkout": [
+        "e9f182ab8b45f7e2e87da4076e62376e99d7df54"
+      ],
+      "commands": [
+        "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+        "##[group]Run node scripts/git-dirty.js",
+        "##[group]Run node scripts/resetdeps.js",
+        "> npm@11.21.0 dependencies",
+        "##[group]Run ./scripts/smoke-tests.sh",
+        "> npm@11.21.0-e9f182ab8b45f7e2e87da4076e62376e99d7df54.0 prepack",
+        "> node . run build -w docs",
+        "> @npmcli/docs@1.0.0 build",
+        "> @npmcli/smoke-tests@1.0.1 test",
+        "> tap"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 22.x",
+        "node: v22.23.2",
+        "npm: 10.9.8",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 845 packages, and changed 9 packages in 10s",
+        "# npm http fetch GET 200 {REGISTRY}/exec-test 27ms (cache miss)",
+        "# npm http fetch GET 200 {REGISTRY}/exec-test 7ms (cache miss)",
+        "# npm http fetch GET 200 {REGISTRY}/exec-test 31ms (cache updated)",
+        "# npm http fetch GET 200 {REGISTRY}/exec-test 9ms (cache updated)",
+        "# added 1264 packages in {TIME}",
+        "# npm http fetch GET 200 {REGISTRY}/safe-regex-test 20ms (cache miss)",
+        "# added 1297 packages in {TIME}",
+        "# npm http fetch GET {REGISTRY}/npm attempt 1 failed with 500",
+        "#       \"email\": \"test35965@gmail.com\"",
+        "# npm http fetch GET {REGISTRY}/npm attempt 1 failed with ENOTFOUND"
+      ],
+      "diagnostics": [
+        "# npm error code EUSAGE",
+        "# npm error Invalid: lock file's abbrev@1.0.4 does not satisfy abbrev@1.1.1",
+        "# Error: Cannot find module './LAZY_REQUIRE_CANARY'",
+        "# npm error code E404"
+      ],
+      "checkout_trees": {
+        "e9f182ab8b45f7e2e87da4076e62376e99d7df54": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4"
+      },
+      "tree_match": true,
+      "raw_sha256": "1c94d92fa112a371658847ff85bc1656c9f656152ac45d76654a33f667ab8d25"
+    },
+    "candidate": {
+      "id": 112495367243,
+      "status": 200,
+      "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367243",
+      "expected_tree": "009018d9a7a8119077d7664bf63b6655afe768b3",
+      "checkout": [
+        "24a894f0bebfa33320f6fad586e73b04bbb9f9d7"
+      ],
+      "commands": [
+        "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+        "##[group]Run node scripts/git-dirty.js",
+        "##[group]Run node scripts/resetdeps.js",
+        "> npm@11.21.0 dependencies",
+        "##[group]Run ./scripts/smoke-tests.sh",
+        "> npm@11.21.0-24a894f0bebfa33320f6fad586e73b04bbb9f9d7.0 prepack",
+        "> node . run build -w docs",
+        "> @npmcli/docs@1.0.0 build",
+        "> @npmcli/smoke-tests@1.0.1 test",
+        "> tap"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 22.x",
+        "node: v22.23.3",
+        "npm: 10.9.9",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 845 packages, and changed 9 packages in 13s",
+        "# npm http fetch GET 200 {REGISTRY}/exec-test 34ms (cache miss)",
+        "# npm http fetch GET 200 {REGISTRY}/exec-test 10ms (cache miss)",
+        "# npm http fetch GET 200 {REGISTRY}/exec-test 48ms (cache updated)",
+        "# npm http fetch GET 200 {REGISTRY}/exec-test 10ms (cache updated)",
+        "# added 1264 packages in {TIME}",
+        "# npm http fetch GET 200 {REGISTRY}/safe-regex-test 31ms (cache miss)",
+        "# added 1297 packages in {TIME}",
+        "# npm http fetch GET {REGISTRY}/npm attempt 1 failed with 500",
+        "#       \"email\": \"test35965@gmail.com\"",
+        "# npm http fetch GET {REGISTRY}/npm attempt 1 failed with ENOTFOUND"
+      ],
+      "diagnostics": [
+        "# npm error code EUSAGE",
+        "# npm error Invalid: lock file's abbrev@1.0.4 does not satisfy abbrev@1.1.1",
+        "# Error: Cannot find module './LAZY_REQUIRE_CANARY'",
+        "# npm error code E404"
+      ],
+      "checkout_trees": {
+        "24a894f0bebfa33320f6fad586e73b04bbb9f9d7": "009018d9a7a8119077d7664bf63b6655afe768b3"
+      },
+      "tree_match": true,
+      "raw_sha256": "ffa5c112e1099898b6b4e98f4da2b88da83d6459cc6a7d73b24323759e88fc3a"
+    }
+  },
+  "Test - Linux - 20.17.0": {
+    "baseline": {
+      "id": 110028582701,
+      "status": 200,
+      "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582701",
+      "expected_tree": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4",
+      "checkout": [
+        "e9f182ab8b45f7e2e87da4076e62376e99d7df54"
+      ],
+      "commands": [
+        "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+        "##[group]Run node scripts/git-dirty.js",
+        "##[group]Run node scripts/resetdeps.js",
+        "> npm@11.21.0 dependencies",
+        "##[group]Run echo \"::add-matcher::.github/matchers/tap.json\"",
+        "##[group]Run node . test --ignore-scripts",
+        "> npm@11.21.0 test",
+        "> tap",
+        "> a@1.0.0 test",
+        "> echo test"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20.17.0",
+        "node: v20.17.0",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 845 packages, and changed 9 packages in 10s"
+      ],
+      "diagnostics": [
+        "npm error code EUSAGE"
+      ],
+      "checkout_trees": {
+        "e9f182ab8b45f7e2e87da4076e62376e99d7df54": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4"
+      },
+      "tree_match": true,
+      "raw_sha256": "2afdbe5bd78f2dd1833b72411efba56eb6b99cabc4c4e88dad27397b44bf48b9"
+    },
+    "candidate": {
+      "id": 112495367296,
+      "status": 200,
+      "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367296",
+      "expected_tree": "009018d9a7a8119077d7664bf63b6655afe768b3",
+      "checkout": [
+        "24a894f0bebfa33320f6fad586e73b04bbb9f9d7"
+      ],
+      "commands": [
+        "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+        "##[group]Run node scripts/git-dirty.js",
+        "##[group]Run node scripts/resetdeps.js",
+        "> npm@11.21.0 dependencies",
+        "##[group]Run echo \"::add-matcher::.github/matchers/tap.json\"",
+        "##[group]Run node . test --ignore-scripts",
+        "> npm@11.21.0 test",
+        "> tap",
+        "> a@1.0.0 test",
+        "> echo test"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 20.17.0",
+        "node: v20.17.0",
+        "npm: 10.8.2",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 845 packages, and changed 9 packages in 9s"
+      ],
+      "diagnostics": [
+        "npm error code EUSAGE"
+      ],
+      "checkout_trees": {
+        "24a894f0bebfa33320f6fad586e73b04bbb9f9d7": "009018d9a7a8119077d7664bf63b6655afe768b3"
+      },
+      "tree_match": true,
+      "raw_sha256": "043a9b5a0724cae50f59bb7d523b7557d7e016f8d028aeec0a7e633756798508"
+    }
+  },
+  "Test - Linux - 22.9.0": {
+    "baseline": {
+      "id": 110028582885,
+      "status": 200,
+      "url": "https://github.com/npm/cli/actions/runs/36756678607/job/110028582885",
+      "expected_tree": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4",
+      "checkout": [
+        "e9f182ab8b45f7e2e87da4076e62376e99d7df54"
+      ],
+      "commands": [
+        "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+        "##[group]Run node scripts/git-dirty.js",
+        "##[group]Run node scripts/resetdeps.js",
+        "> npm@11.21.0 dependencies",
+        "##[group]Run echo \"::add-matcher::.github/matchers/tap.json\"",
+        "##[group]Run node . test --ignore-scripts",
+        "> npm@11.21.0 test",
+        "> tap",
+        "> a@1.0.0 test",
+        "> echo test"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 22.9.0",
+        "node: v22.9.0",
+        "npm: 10.8.3",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 845 packages, and changed 9 packages in 9s"
+      ],
+      "diagnostics": [
+        "npm error code EUSAGE"
+      ],
+      "checkout_trees": {
+        "e9f182ab8b45f7e2e87da4076e62376e99d7df54": "e2b769dd7d4aba8f31dd6194a9b4498d6567b3c4"
+      },
+      "tree_match": true,
+      "raw_sha256": "0051f2ec595791d9365461dfc6b72d394c9fc8466dac43af8a1e7a05c28d0e5e"
+    },
+    "candidate": {
+      "id": 112495367239,
+      "status": 200,
+      "url": "https://github.com/npm/cli/actions/runs/37529622939/job/112495367239",
+      "expected_tree": "009018d9a7a8119077d7664bf63b6655afe768b3",
+      "checkout": [
+        "24a894f0bebfa33320f6fad586e73b04bbb9f9d7"
+      ],
+      "commands": [
+        "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+        "##[group]Run node scripts/git-dirty.js",
+        "##[group]Run node scripts/resetdeps.js",
+        "> npm@11.21.0 dependencies",
+        "##[group]Run echo \"::add-matcher::.github/matchers/tap.json\"",
+        "##[group]Run node . test --ignore-scripts",
+        "> npm@11.21.0 test",
+        "> tap",
+        "> a@1.0.0 test",
+        "> echo test"
+      ],
+      "environment": [
+        "Image: ubuntu-24.04",
+        "node-version: 22.9.0",
+        "node: v22.9.0",
+        "npm: 10.8.3",
+        "yarn: 1.22.22"
+      ],
+      "outcomes": [
+        "added 845 packages, and changed 9 packages in 13s"
+      ],
+      "diagnostics": [
+        "npm error code EUSAGE"
+      ],
+      "checkout_trees": {
+        "24a894f0bebfa33320f6fad586e73b04bbb9f9d7": "009018d9a7a8119077d7664bf63b6655afe768b3"
+      },
+      "tree_match": true,
+      "raw_sha256": "8448de5a1fc5668de600529d24b6df470ae5bd0a24f0a2c6a15d5ac8aebfc543"
+    }
+  }
+}

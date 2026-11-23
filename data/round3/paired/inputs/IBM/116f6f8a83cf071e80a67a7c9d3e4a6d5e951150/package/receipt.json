@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/IBM/data-product-exchange-node-sdk/116f6f8a83cf071e80a67a7c9d3e4a6d5e951150/package.json",
+  "collected_at": "2026-11-22T18:06:07.199914Z",
+  "http_status": 200,
+  "sha256": "49ab36cc33eddb805eeb40de4878f84dfce4db301a28fe81b94f0fb147df7944",
+  "size_bytes": 2995,
+  "server_date": "Sun, 22 Nov 2026 18:06:07 GMT",
+  "etag": "\"ec6040912c408fa925e2d24af1182b44088e952fa0dec6049bac0215a71706eb\"",
+  "rate_limit_remaining": null,
+  "rate_limit_reset": null,
+  "retry_after": null
+}

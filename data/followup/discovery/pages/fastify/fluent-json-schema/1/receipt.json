@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "fastify/fluent-json-schema",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "cc45699dea4a3e4f2a4ca74fe99b49cd588040e0675fd1d44f4134d5fb31ba12",
+  "retrieved_at": "2026-11-22T18:41:53.036134Z"
+}

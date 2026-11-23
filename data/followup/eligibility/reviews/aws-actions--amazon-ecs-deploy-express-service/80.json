@@ -1,0 +1,67 @@
+{
+  "repo": "aws-actions/amazon-ecs-deploy-express-service",
+  "pr": 80,
+  "created_at": "2026-10-06T07:35:52Z",
+  "title": "chore(deps-dev): bump eslint from 10.9.0 to 10.12.0",
+  "base_sha": "cbb8d5e54b8aacfed2a4cf9acab976628bc9b17f",
+  "candidate_sha": "7e8e4c108b6ee51726721b4d925d67e220a40282",
+  "lockfiles": [
+    {
+      "path": "package-lock.json",
+      "graph_status": "resolved",
+      "targets": {},
+      "baseline_lock_version": 3,
+      "changed": [
+        "@cacheable/memory",
+        "@cacheable/utils",
+        "@eslint/plugin-kit",
+        "@keyv/bigmap",
+        "@keyv/serialize",
+        "cacheable",
+        "eslint",
+        "file-entry-cache",
+        "flat-cache",
+        "flatted",
+        "hashery",
+        "hookified",
+        "json-buffer",
+        "keyv",
+        "qified"
+      ],
+      "baseline_direct": {}
+    }
+  ],
+  "pre_force_lineage": [],
+  "bot_jobs": [
+    {
+      "run": 37430560407,
+      "name": "npm_and_yarn in /. - Update #1612422199",
+      "url": "https://github.com/aws-actions/amazon-ecs-deploy-express-service/actions/runs/37430560407/job/112160188485",
+      "definition": {
+        "created": [
+          "updater | 2026/10/06 07:35:43 INFO <job_1612422199> Submitting eslint pull request for creation",
+          "updater | 2026/10/06 07:35:51 INFO <job_1612422199> Submitting @aws-sdk/client-ecs pull request for creation",
+          "| created | eslint ( from 10.9.0 to 10.12.0 )                 |",
+          "| created | @aws-sdk/client-ecs ( from 3.1136.0 to 3.1146.0 ) |"
+        ],
+        "dependencies": null,
+        "full_sha256": "2b8b0057c2eef5f4af721d2a7418302c208321f89e559a536724948c2592aeae",
+        "job": 112160188485,
+        "package-manager": "npm_and_yarn",
+        "security-advisories": [],
+        "security-updates-only": false,
+        "source": {
+          "api-endpoint": "https://api.github.com/",
+          "branch": null,
+          "directory": "/.",
+          "hostname": "github.com",
+          "provider": "github",
+          "repo": "aws-actions/amazon-ecs-deploy-express-service"
+        },
+        "updating-a-pull-request": false
+      }
+    }
+  ],
+  "nominated_targets": [],
+  "intent": ""
+}

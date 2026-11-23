@@ -1,0 +1,108 @@
+{
+  "check_run_url": "https://api.github.com/repos/octokit/rest.js/check-runs/110410193087",
+  "completed_at": "2026-10-01T14:12:29Z",
+  "conclusion": "success",
+  "created_at": "2026-10-01T14:11:57Z",
+  "head_branch": "dependabot/npm_and_yarn/docs/moment-2.31.0",
+  "head_sha": "988fe80b92c5d933d6e9efa01c5dfebfaf30faa3",
+  "html_url": "https://github.com/octokit/rest.js/actions/runs/36874457084/job/110410193087",
+  "id": 110410193087,
+  "labels": [
+    "ubuntu-latest"
+  ],
+  "name": "test_matrix (20)",
+  "node_id": "CR_kwDOFWkwyc8AAAAZtPXYvw",
+  "run_attempt": 1,
+  "run_id": 36874457084,
+  "run_url": "https://api.github.com/repos/octokit/rest.js/actions/runs/36874457084",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions",
+  "runner_id": 1019821341,
+  "runner_name": "GitHub Actions 1019821341",
+  "started_at": "2026-10-01T14:12:01Z",
+  "status": "completed",
+  "steps": [
+    {
+      "completed_at": "2026-10-01T14:12:02Z",
+      "conclusion": "success",
+      "name": "Set up job",
+      "number": 1,
+      "started_at": "2026-10-01T14:12:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:03Z",
+      "conclusion": "success",
+      "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "number": 2,
+      "started_at": "2026-10-01T14:12:02Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:09Z",
+      "conclusion": "success",
+      "name": "Test with Node.js 20",
+      "number": 3,
+      "started_at": "2026-10-01T14:12:03Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:12Z",
+      "conclusion": "success",
+      "name": "Run npm ci",
+      "number": 4,
+      "started_at": "2026-10-01T14:12:09Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:17Z",
+      "conclusion": "success",
+      "name": "Run npm run start-fixtures-server &",
+      "number": 5,
+      "started_at": "2026-10-01T14:12:12Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:20Z",
+      "conclusion": "success",
+      "name": "Run sleep 3",
+      "number": 6,
+      "started_at": "2026-10-01T14:12:17Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:26Z",
+      "conclusion": "success",
+      "name": "Run npm run test --ignore-scripts",
+      "number": 7,
+      "started_at": "2026-10-01T14:12:20Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:26Z",
+      "conclusion": "success",
+      "name": "Post Test with Node.js 20",
+      "number": 13,
+      "started_at": "2026-10-01T14:12:26Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:27Z",
+      "conclusion": "success",
+      "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "number": 14,
+      "started_at": "2026-10-01T14:12:26Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-10-01T14:12:27Z",
+      "conclusion": "success",
+      "name": "Complete job",
+      "number": 15,
+      "started_at": "2026-10-01T14:12:27Z",
+      "status": "completed"
+    }
+  ],
+  "url": "https://api.github.com/repos/octokit/rest.js/actions/jobs/110410193087",
+  "workflow_name": "Test"
+}

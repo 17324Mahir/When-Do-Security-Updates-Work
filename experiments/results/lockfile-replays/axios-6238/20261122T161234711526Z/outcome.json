@@ -1,0 +1,19 @@
+{
+  "case_id": "axios-6238",
+  "scope": "primary",
+  "repo_id": "axios/axios",
+  "pr_number": "6238",
+  "base_sha": "caa06252015003990958d7db96f63aa646bc58e8",
+  "head_sha": "d844227411263fab39d447442879112f8b0c8de5",
+  "ghsa_id": "GHSA-j8xg-fqg3-53r7",
+  "package_name": "word-wrap",
+  "test_profile": "project",
+  "selection_reason": "First exposed Axios lockfile update clearing a cohort advisory.",
+  "attempted": "0",
+  "reproduced": "UNKNOWN",
+  "success_label": "UNKNOWN",
+  "vulnerability_removed": "UNKNOWN",
+  "assertions_preserved": "UNKNOWN",
+  "evidence_path": "experiments/results/lockfile-replays/axios-6238/20261122T161234711526Z",
+  "notes": "Replay incomplete: ValueError: Conflicting tarball integrity"
+}

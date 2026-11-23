@@ -1,0 +1,12 @@
+{
+  "url": "https://api.github.com/repos/actions/setup-python/actions/runs/44558729136/jobs?per_page=100",
+  "collected_at": "2026-11-22T17:18:22.817358Z",
+  "http_status": 200,
+  "sha256": "e9df45bf85218cdcf0f1d945b5619f55810c14151c485a2c0a8ed89f43167cdf",
+  "size_bytes": 8336,
+  "server_date": "Sun, 22 Nov 2026 17:18:22 GMT",
+  "etag": "W/\"a7a6bd318d31f0f699d93ecb7d36e921f7ed0ea5d951364ff80bacf53b09e44d\"",
+  "rate_limit_remaining": "4",
+  "rate_limit_reset": "1795371339",
+  "retry_after": null
+}

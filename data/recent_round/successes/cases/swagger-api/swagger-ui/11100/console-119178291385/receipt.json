@@ -1,0 +1,32 @@
+{
+  "source": "GitHub connector fetch_workflow_job_logs; complete decoded text received, original lines selected without editing",
+  "url": "https://api.github.com/repos/swagger-api/swagger-ui/actions/jobs/119178291385/logs",
+  "http_status": 200,
+  "collected_at": "2026-11-22T17:25:59.293722+00:00",
+  "size_bytes": 1385,
+  "sha256": "cce78c0aa4b138b0977135a73422871120b1ac4c9cb74a571e1d215a8fe600de",
+  "job_id": 119178291385,
+  "full_decoded_utf8_sha256": "a4d3c63c35a281a954829cec247f1aa77ad826e6061846d107978aaad1c87197",
+  "full_decoded_utf8_bytes": 38590,
+  "full_line_count": 454,
+  "excerpt_line_numbers": [
+    110,
+    122,
+    154,
+    165,
+    170,
+    192,
+    284,
+    285,
+    288,
+    309,
+    328,
+    339,
+    362,
+    378,
+    396,
+    397,
+    411,
+    412
+  ]
+}

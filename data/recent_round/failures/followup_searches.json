@@ -1,0 +1,275 @@
+{
+  "provider": "GitHub pull request search",
+  "queries": [
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"minimatch\" \"first CI\"",
+      "limit": 12,
+      "results": [
+        {
+          "url": "https://github.com/varvedesign/varve/pull/245",
+          "title": "chore(deps): coordinated @wdio 10 upgrade"
+        },
+        {
+          "url": "https://github.com/thinknimble/tn-spa-bootstrapper/pull/666",
+          "title": "fix(security): update minimatch 9.x and 10.x to 11.0.8 to close 2 medium CVEs"
+        },
+        {
+          "url": "https://github.com/pitkanentuukka/avoinvaalikone/pull/170",
+          "title": "Update vulnerable development dependencies (#154)"
+        },
+        {
+          "url": "https://github.com/Pawel123j/CYBERSENTINEL/pull/2",
+          "title": "security + CI: dependency floors (#1), first CI pipeline, minimatch override"
+        },
+        {
+          "url": "https://github.com/cloudscape-design/test-utils/pull/142",
+          "title": "chore: Remediate 2 Dependabot security alerts"
+        },
+        {
+          "url": "https://github.com/infosupport/huddle/pull/167",
+          "title": "ci: trustworthy test gate, image scan, dependency updates and smoke tests"
+        },
+        {
+          "url": "https://github.com/Daniel88dev/flexi-day/pull/337",
+          "title": "chore(deps): weekly dependency maintenance 2026-11-18"
+        },
+        {
+          "url": "https://github.com/getlarge/themoltnet/pull/3064",
+          "title": "feat(ci): report Renovate dependency parents from lockfiles"
+        },
+        {
+          "url": "https://github.com/LAF-US/IDAHO-VAULT/pull/1100",
+          "title": "fix(deps): override minimatch to ^11.0.1 (clears GHSA-g3hv-75wg-m249; fixes recurring Dependabot failure)"
+        },
+        {
+          "url": "https://github.com/cloudscape-design/chat-components/pull/190",
+          "title": "chore: Remediate 2 Dependabot security alerts (lockfile only)"
+        },
+        {
+          "url": "https://github.com/cloudscape-design/chart-components/pull/287",
+          "title": "chore: Remediate 3 Dependabot security alerts (lockfile only)"
+        },
+        {
+          "url": "https://github.com/Eppo-exp/react-native-sdk/pull/123",
+          "title": "fix(FFESUPPORT-1121): remediate November 2026 dependabot vulnerabilities"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"minimatch\" \"CI failed\" \"override\"",
+      "limit": 12,
+      "results": [
+        {
+          "url": "https://github.com/aniruddhaadak80/swellread/pull/7",
+          "title": "fix(deps): drop the minimatch 11 override that breaks eslint"
+        },
+        {
+          "url": "https://github.com/251fa04c84-boop/traceback-context-engine/pull/2",
+          "title": "[Draft] Remediate transitive dependency advisories with tested overrides"
+        },
+        {
+          "url": "https://github.com/bslyuk240/julinemart-pwa/pull/154",
+          "title": "Scope brace-expansion overrides so npm 10 accepts the lock file"
+        },
+        {
+          "url": "https://github.com/agorischek/fill-in-the-blank/pull/25",
+          "title": "Repair audit failure for TypeScript ESLint update"
+        },
+        {
+          "url": "https://github.com/fecktk1/forgenotes-recorder/pull/36",
+          "title": "Pin minimatch 11.0.3 so npm audit passes"
+        },
+        {
+          "url": "https://github.com/open-mercato/cezar/pull/2365",
+          "title": "fix(deps): remove vulnerable mobile minimatch path"
+        },
+        {
+          "url": "https://github.com/Vertexvis/vertex-nuxtjs-starter/pull/10",
+          "title": "[SCA] Fix 7 vulnerable dependencies: braces, lodash, minimatch, +4 more"
+        },
+        {
+          "url": "https://github.com/Bamboosato/draw-lab/pull/49",
+          "title": "fix(deps-dev): apply compatible security patches (partial remediation)"
+        },
+        {
+          "url": "https://github.com/GOD13emad/OpenInternetGateway/pull/36",
+          "title": "chore(deps): refresh build-tool minimatch to 11.0.9 [NoPromote]"
+        },
+        {
+          "url": "https://github.com/emgiezet/aisdlc/pull/91",
+          "title": "chore(slopguard): refresh mature analyser pins and document the held minimatch fix"
+        },
+        {
+          "url": "https://github.com/opencrvs/opencrvs-core/pull/14477",
+          "title": "feat: prescreen Renovate security PRs with Claude"
+        },
+        {
+          "url": "https://github.com/openshift/console/pull/17465",
+          "title": "OCPBUGS-136330: update minimatch devDependency to clean scanner findings"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"brace-expansion\" \"CI failed\" \"vulnerability\"",
+      "limit": 12,
+      "results": [
+        {
+          "url": "https://github.com/DataDog/datadog-api-client-typescript/pull/5822",
+          "title": "fix(deps): vuln minor upgrades — 13 packages (minor: 8 · patch: 5) [package.json]"
+        },
+        {
+          "url": "https://github.com/ForgeRock/ping-javascript-sdk/pull/865",
+          "title": "chore(deps): update dependency brace-expansion@>=2 <3 to v5 [security]"
+        },
+        {
+          "url": "https://github.com/jprbom/continue/pull/1",
+          "title": "Bump the npm_and_yarn group across 5 directories with 17 updates"
+        },
+        {
+          "url": "https://github.com/VisionaryArchitects/grok-mobile-app-project/pull/2",
+          "title": "Bump the npm_and_yarn group across 1 directory with 2 updates"
+        },
+        {
+          "url": "https://github.com/mayankkmauryaa/awesome-agentic-patterns/pull/1",
+          "title": "build(deps): bump the npm_and_yarn group across 1 directory with 20 updates"
+        },
+        {
+          "url": "https://github.com/Haseeb-MernStack/react/pull/2",
+          "title": "Bump the npm_and_yarn group across 3 directories with 13 updates"
+        },
+        {
+          "url": "https://github.com/martinlepage26-bit/aequitas/pull/14",
+          "title": "Complete pilot workflow with reviewed deletion, tagged exports and optional case agent"
+        },
+        {
+          "url": "https://github.com/Digital-Frontier-LDA/console-air/pull/44",
+          "title": "chore(deps): bump zod from 3.23.8 to 4.6.6 in /packages/logging"
+        },
+        {
+          "url": "https://github.com/Digital-Frontier-LDA/pg-boss/pull/51",
+          "title": "chore(deps): bump zod from 4.3.6 to 4.6.7 in /packages/proxy"
+        },
+        {
+          "url": "https://github.com/Digital-Frontier-LDA/console-air/pull/45",
+          "title": "chore(deps): bump zod from 3.25.76 to 4.6.6 in /apps/deploy-web"
+        },
+        {
+          "url": "https://github.com/FlyingGorillaz/openai-cookbook/pull/4",
+          "title": "Bump the npm_and_yarn group across 4 directories with 17 updates"
+        },
+        {
+          "url": "https://github.com/DataDog/documentation/pull/41276",
+          "title": "fix(deps): vuln minor upgrades — 14 packages (minor: 6 · patch: 8) [astro/package.json]"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"npm ci\" \"second commit\" \"security\"",
+      "limit": 12,
+      "results": [
+        {
+          "url": "https://github.com/lavega13-cmd/copper-m2/pull/4",
+          "title": "Upgrade Next.js to 16.4.5 (security)"
+        },
+        {
+          "url": "https://github.com/Hacktherails/seedfinder/pull/4",
+          "title": "fix(security): Aikido round 2 (pbf ≥ 5.1.2, no file reads per request, no key-like test values)"
+        },
+        {
+          "url": "https://github.com/amulxc/kalinga/pull/2",
+          "title": "fix(security): clear all npm audit vulnerabilities"
+        },
+        {
+          "url": "https://github.com/windmill-labs/windmill/pull/11303",
+          "title": "chore(deps): bump colord from 2.9.3 to 2.10.0 in /frontend in the frontend-security group across 1 directory"
+        },
+        {
+          "url": "https://github.com/IBTIKAR-Technologies/sekyro-examples/pull/1",
+          "title": "security(deps): remediate vulnerable dependencies"
+        },
+        {
+          "url": "https://github.com/ferni-ai/voiceai/pull/3944",
+          "title": "ci(design-system): publish new package versions to npm on merge"
+        },
+        {
+          "url": "https://github.com/attestate/kiwistand/pull/382",
+          "title": "Security: authorizations are single-use; index the upvote dedupe (stacked on #381)"
+        },
+        {
+          "url": "https://github.com/thinknimble/tn-spa-bootstrapper/pull/666",
+          "title": "fix(security): update minimatch 9.x and 10.x to 11.0.8 to close 2 medium CVEs"
+        },
+        {
+          "url": "https://github.com/blackrock633/harada-goal-app/pull/1",
+          "title": "Security audit: fixes, cross-user isolation tests, security CI"
+        },
+        {
+          "url": "https://github.com/BLoe/benloe-server/pull/14",
+          "title": "Sweep 2026-10-22: security fixes across app lockfiles; retire root gamenight-frontend"
+        },
+        {
+          "url": "https://github.com/Youngkwon-Lee/hermes-agent/pull/7",
+          "title": "fix(deps): remediate Hermes npm audit findings"
+        },
+        {
+          "url": "https://github.com/ssakram134-cyber/abu-bassam-library/pull/63",
+          "title": "Stage 62: integrate archive file, folder, local trash and restore features without weakening main security"
+        }
+      ]
+    },
+    {
+      "query": "is:pr created:2026-08-24..2026-11-22 \"minimatch\" \"failed run\" \"security\"",
+      "limit": 12,
+      "results": [
+        {
+          "url": "https://github.com/pranavprem/ReactCalculator/pull/3",
+          "title": "security: minimatch 11 override (GHSA-g3hv-75wg-m249)"
+        },
+        {
+          "url": "https://github.com/adobecom/milo-pink/pull/24",
+          "title": "Bump minimatch"
+        },
+        {
+          "url": "https://github.com/opencrvs/opencrvs-core/pull/14477",
+          "title": "feat: prescreen Renovate security PRs with Claude"
+        },
+        {
+          "url": "https://github.com/actions/setup-dotnet/pull/795",
+          "title": "fix(security): patch dependencies and rebuild action bundles"
+        },
+        {
+          "url": "https://github.com/stackedideas/site-health-monitor/pull/1",
+          "title": "Security: patch vulnerable dependencies (2026-10-22)"
+        },
+        {
+          "url": "https://github.com/pranavprem/Automatic_Reconnect_Dlink/pull/2",
+          "title": "security: minimatch 11 override (GHSA-g3hv-75wg-m249)"
+        },
+        {
+          "url": "https://github.com/kirbyliu99M/Open_Mouse/pull/245",
+          "title": "security: fix all 50 open Dependabot alerts (Pillow, vite, vitest, minimatch)"
+        },
+        {
+          "url": "https://github.com/Security-Phoenix-demo/vulnerable-app/pull/6",
+          "title": "Phoenix Security: Unverified dependency update proposal"
+        },
+        {
+          "url": "https://github.com/thinknimble/tn-spa-bootstrapper/pull/666",
+          "title": "fix(security): update minimatch 9.x and 10.x to 11.0.8 to close 2 medium CVEs"
+        },
+        {
+          "url": "https://github.com/open-mercato/cezar/pull/2365",
+          "title": "fix(deps): remove vulnerable mobile minimatch path"
+        },
+        {
+          "url": "https://github.com/misospace/dispatch/pull/1684",
+          "title": "fix(deps): refresh the lockfile past minimatch GHSA-g3hv-75wg-m249 and pin the advisory ranges"
+        },
+        {
+          "url": "https://github.com/Slid-Phi-Labs/BlokVerse/pull/27",
+          "title": "security: clear critical and high npm advisories"
+        }
+      ]
+    }
+  ]
+}

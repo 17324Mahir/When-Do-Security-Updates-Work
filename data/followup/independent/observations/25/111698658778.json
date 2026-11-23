@@ -1,0 +1,29 @@
+{
+  "arm": "baseline",
+  "id": 111698658778,
+  "name": "Test - Linux - 22.x",
+  "conclusion": "success",
+  "url": "https://github.com/npm/cli/actions/runs/37290231244/job/111698658778",
+  "http": 200,
+  "checkout": [
+    "b317f16c80df02ea3628cfa77170d5ae9b59720c"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 855 packages, and changed 9 packages in 11s"
+  ],
+  "commands": [
+    "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+    "##[group]Run node scripts/git-dirty.js",
+    "##[group]Run node scripts/resetdeps.js",
+    "##[group]Run echo \"::add-matcher::.github/matchers/tap.json\"",
+    "##[group]Run npm test --ignore-scripts --workspace libnpmorg",
+    "> libnpmorg@9.0.0 test",
+    "> tap"
+  ],
+  "extra": [
+    "##[group]Run npm test --ignore-scripts --workspace libnpmorg",
+    "npm test --ignore-scripts --workspace libnpmorg",
+    "TAP version 13"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "npm/rfcs",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "b4ffab6b9a473ce5d490924613c6ef5f578991a36f69675830546e18c9ca64a9",
+  "retrieved_at": "2026-11-22T18:42:14.316766Z"
+}

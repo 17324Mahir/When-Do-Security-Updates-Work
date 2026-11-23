@@ -1,0 +1,8 @@
+{
+  "url": "https://api.github.com/graphql",
+  "repo": "fastify/aws-lambda-fastify",
+  "after": null,
+  "query_sha256": "550f9a68449345d291ac602dd0aeb13028564d5257c44f4ad2c691cf93e4de18",
+  "sha256": "e2d740cbe12aa27c94de6fd53d574276b3be67078aa72696c2f7e8efa5ea523a",
+  "retrieved_at": "2026-11-22T18:41:48.291994Z"
+}

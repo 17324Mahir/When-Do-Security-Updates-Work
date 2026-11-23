@@ -1,0 +1,55 @@
+{
+  "arm": "baseline",
+  "id": 111695282888,
+  "name": "Test - Linux - 22.x",
+  "conclusion": "success",
+  "url": "https://github.com/npm/cli/actions/runs/37289183140/job/111695282888",
+  "http": 200,
+  "checkout": [
+    "b317f16c80df02ea3628cfa77170d5ae9b59720c"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 855 packages, and changed 9 packages in 13s",
+    "# npm http fetch GET 200 {REGISTRY}/exec-test 37ms (cache miss)",
+    "# npm http fetch GET 200 {REGISTRY}/exec-test 12ms (cache miss)",
+    "# npm http fetch GET 200 {REGISTRY}/exec-test 48ms (cache updated)",
+    "# npm http fetch GET 200 {REGISTRY}/exec-test 12ms (cache updated)",
+    "# added 1264 packages in {TIME}",
+    "# npm http fetch GET 200 {REGISTRY}/safe-regex-test 15ms (cache miss)",
+    "# added 1297 packages in {TIME}",
+    "# npm http fetch GET {REGISTRY}/npm attempt 1 failed with ENOTFOUND",
+    "# npm http fetch GET {REGISTRY}/npm attempt 1 failed with 500",
+    "#       \"email\": \"test35965@gmail.com\""
+  ],
+  "commands": [
+    "##[group]Run git config --global user.email \"npm-cli+bot@github.com\"",
+    "##[group]Run node scripts/git-dirty.js",
+    "##[group]Run node scripts/resetdeps.js",
+    "##[group]Run echo \"::add-matcher::.github/matchers/tap.json\"",
+    "##[group]Run npm test --ignore-scripts --workspace @npmcli/smoke-tests",
+    "> @npmcli/smoke-tests@1.0.1 test",
+    "> tap"
+  ],
+  "extra": [
+    "##[group]Run npm test --ignore-scripts --workspace @npmcli/smoke-tests",
+    "npm test --ignore-scripts --workspace @npmcli/smoke-tests",
+    "TAP version 13",
+    "        # npm test           run this project's tests",
+    "        # npm test           run this project's tests",
+    "        # npm test           run this project's tests",
+    "        # Subtest: npm ci",
+    "        ok 22 - npm ci # time=1196.074ms",
+    "        # npm error `npm ci` can only install packages when your package.json and package-lock.json are in sync. Please update your lock file with `npm install` before continuing.",
+    "        # npm error npm ci",
+    "        # npm verbose title npm run build",
+    "        # npm test           run this project's tests",
+    "        # npm test           run this project's tests",
+    "        # npm verbose title npm run build",
+    "        # npm verbose title npm run build",
+    "        # npm test           run this project's tests",
+    "        # npm test           run this project's tests",
+    "        # npm verbose title npm run build",
+    "        # npm verbose title npm run build"
+  ]
+}

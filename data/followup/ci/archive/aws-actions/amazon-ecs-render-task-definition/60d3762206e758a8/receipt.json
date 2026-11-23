@@ -1,0 +1,7 @@
+{
+  "url": "https://api.github.com/repos/aws-actions/amazon-ecs-render-task-definition/actions/jobs/111776867750/logs",
+  "captured_at": "2026-11-22T18:49:33.066299Z",
+  "http_status": 200,
+  "sha256": "3ca4fe6f6beed0734f2b5e99a7e735f25c32e425eb62bdb2b6bc1c166b3cd759",
+  "bytes": 20244
+}

@@ -1,0 +1,28 @@
+{
+  "arm": "candidate",
+  "id": 111781398644,
+  "name": "Run Unit Tests",
+  "conclusion": "success",
+  "url": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/actions/runs/37315591467/job/111781398644",
+  "http": 200,
+  "checkout": [
+    "6250bf3e1d776770bf4764d610870e9220dcf306"
+  ],
+  "tree_match": true,
+  "counts": [
+    "added 376 packages, and audited 377 packages in 5s",
+    "Test Suites: 1 passed, 1 total",
+    "Tests:       51 passed, 51 total"
+  ],
+  "commands": [
+    "##[group]Run npm ci",
+    "> aws-actions-amazon-ecs-deploy-task-definition@2.6.3 test"
+  ],
+  "extra": [
+    "##[group]Run npm ci",
+    "npm ci",
+    "npm test",
+    "Test Suites: 1 passed, 1 total",
+    "Tests:       51 passed, 51 total"
+  ]
+}
