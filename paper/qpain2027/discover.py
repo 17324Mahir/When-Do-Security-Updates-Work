@@ -1,10 +1,12 @@
 """Freeze bounded, outcome-blind GitHub search results before screening."""
+import concurrent.futures
 import datetime as dt
 import gzip
 import json
 import re
+import os
 import time
-from storage import HERE, PROTOCOL as P, Store, encoded, graphql, pack, sha
+from storage import HERE, PROTOCOL as P, WORK, Store, encoded, graphql, pack, sha
 
 FIELDS = """issueCount nodes { ... on PullRequest {
  id number title createdAt headRefName author {login}
@@ -26,6 +28,12 @@ def run():
     store = Store()
     protocol_bytes=(HERE/'protocol.json').read_bytes()
     store.put('protocol-v1.json', protocol_bytes)
+    if os.environ.get('QP_FRAME_WAIT')=='1' and 'frame-v1.json.gz' not in store.names:
+        # The initial metadata-only selection can be prepared by a separate authenticated collector.
+        for _ in range(30):
+            time.sleep(15)
+            store=Store()
+            if 'frame-v1.json.gz' in store.names:break
     if 'frame-v1.json.gz' in store.names:
         frame=json.loads(gzip.decompress(store.read('frame-v1.json.gz')))
         assert frame['protocol_sha256']==sha(protocol_bytes)
@@ -33,13 +41,19 @@ def run():
         return
     candidates={}; receipts=[]
     tasks=list(strata())
-    for start in range(0,len(tasks),3):
-        batch=tasks[start:start+3]
-        fields=' '.join(f's{i}:search(query:$q{i}, type:ISSUE, first:{P["search_page_size"]}) {{ {FIELDS} }}' for i in range(len(batch)))
-        args=','.join(f'$q{i}:String!' for i in range(len(batch)))
-        records=graphql('query('+args+'){'+fields+'}',{f'q{i}':q for i,(_,q) in enumerate(batch)})
-        for i,(pkg,query) in enumerate(batch):
-            page=records['s'+str(i)];ids=[];kept=[]
+    def fetch(task):
+        pkg,query=task
+        path=WORK/('search-'+sha(query.encode())+'.json.gz')
+        if path.exists():
+            return json.loads(gzip.decompress(path.read_bytes()))
+        reply=graphql('query($q:String!){s:search(query:$q,type:ISSUE,first:'+str(P['search_page_size'])+'){'+FIELDS+'}}',{'q':query})['s']
+        result={'page':reply,'observed_utc':dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+        tmp=path.with_suffix('.part')
+        tmp.write_bytes(pack(result));tmp.replace(path)
+        return result
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        for (pkg,query),result in zip(tasks,pool.map(fetch,tasks)):
+            page=result['page'];ids=[];kept=[]
             for pr in page['nodes']:
                 if not pr or not pr.get('id'):
                     continue
@@ -54,9 +68,8 @@ def run():
                     owner_id=owner['id'],number=pr['number'],opened=pr['createdAt'],package=pkg,strata=[]))
                 row['strata'].append(len(receipts))
             receipts.append(dict(package=pkg,query=query,reported_hits=page['issueCount'],returned_ids=ids,passed_metadata=kept,
-                                 observed_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')))
-        print(f'{start+len(batch)}/{len(tasks)} strata; {len(candidates)} candidate PRs',flush=True)
-        time.sleep(1.5)
+                                 observed_utc=result['observed_utc']))
+            if len(receipts)%10==0: print(f'{len(receipts)}/{len(tasks)} strata; {len(candidates)} candidate PRs',flush=True)
     ranked=sorted(candidates.values(),key=lambda r:(sha((P['seed']+'|'+r['id']).encode()),r['id']))
     for n,row in enumerate(ranked,1):row['rank']=n
     frame=dict(protocol_sha256=sha(protocol_bytes),frozen_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),strata=receipts,ordered_candidates=ranked)

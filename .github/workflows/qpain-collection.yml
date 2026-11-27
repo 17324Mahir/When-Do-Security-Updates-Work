@@ -29,6 +29,7 @@ jobs:
           sparse-checkout-cone-mode: false
       - name: Freeze search frame
         env:
+          QP_FRAME_WAIT: "1"
           GH_TOKEN: ${{ github.token }}
         run: python3 -B paper/qpain2027/discover.py
       - name: Screen and archive owner-separated cases
@@ -37,3 +38,7 @@ jobs:
         run: |
           python3 -B -c 'import sys;sys.path.insert(0,"paper/qpain2027");from storage import HERE,Store;Store().put("ci-plan-v1.json",(HERE/"ci-plan.json").read_bytes())'
           python3 -B paper/qpain2027/screen.py
+      - name: Inventory paired CI and prepare independent review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B paper/qpain2027/ci.py

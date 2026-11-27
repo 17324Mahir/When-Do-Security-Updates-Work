@@ -12,7 +12,7 @@ import zipfile
 from collections import Counter
 from pathlib import Path, PurePosixPath
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 from urllib.request import Request, urlopen
 
 from discover import named_in_title
@@ -21,7 +21,7 @@ from storage import HERE, PROTOCOL as P, REPOSITORY, TAG, Store, encoded, graphq
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT/'scripts'))
 from recent_panel import affected_version
-from reconstruct_graph import normalize_packages, package_name, reconstruct
+from reconstruct_graph import REGISTRIES, normalize_packages, package_name, reconstruct, registry_version
 from collect_repositories import TLS
 
 COMMIT = 'oid committedDate tree{oid} messageHeadline parents(first:2){totalCount nodes{oid tree{oid}}}'
@@ -77,8 +77,8 @@ def valid_path(path):
 
 def opening(pr, pkg):
     events=pr['timelineItems']
-    if events['totalCount']:
-        event=events['nodes'][0] if events['nodes'] else None
+    if events['nodes']:
+        event=events['nodes'][0]
         c=event and event.get('beforeCommit')
         if not c or c['committedDate']>pr['createdAt'] or not named_in_title(c['messageHeadline'],pkg):
             uncertain('opening_rewrite_unresolved')
@@ -116,6 +116,10 @@ def evidence_copy(v, lock=False):
         if not isinstance(e,dict):return {}
         d={k:e[k] for k in ('name','version','dev','optional','devOptional','inBundle','link','bundleDependencies','bundledDependencies','workspaces') if k in e}
         if e.get('link') and isinstance(e.get('resolved'),str) and valid_path(e['resolved']):d['resolved']=e['resolved']
+        resolved=e.get('resolved')
+        if isinstance(resolved,str) and resolved.startswith(('https://','http://')):
+            host=urlsplit(resolved).hostname
+            d['registry_host']=host if host in REGISTRIES else '[other host]'
         for key in ('dependencies','devDependencies','peerDependencies','optionalDependencies'):
             deps=e.get(key,{})
             if isinstance(deps,dict) and deps:
@@ -153,7 +157,7 @@ def inspect(row,pr,index):
     if L.get('lockfileVersion') not in (2,3) or not isinstance(L.get('packages'),dict):uncertain('unsupported_lock_schema')
     M,mr=raw(name,ident['parent'],mp)
     if M is None:uncertain('parent_manifest_unavailable')
-    if not isinstance(L['packages'].get(''),dict):uncertain('missing_root_lock_entry')
+    if not isinstance(L['packages'].get(''),dict) or any(not isinstance(e,dict) for e in L['packages'].values()):uncertain('missing_root_lock_entry')
     roots = [M, L['packages']['']]
     direct=any(pkg in x.get(k,{}) for x in roots for k in ('dependencies','devDependencies','optionalDependencies','peerDependencies'))
     if direct:reject('named_package_declared_directly')
@@ -176,17 +180,22 @@ def inspect(row,pr,index):
             matched[e['child_location']]=json.loads(e['dependency_path'])
     targets=[a for a in preliminary if any(s in matched and affected(a,v) is True for s,v in installs)]
     if not targets:uncertain('indirect_path_or_package_identity_unresolved')
-    C,cr=raw(name,ident['candidate'],lp)
-    N,nr=raw(name,ident['candidate'],mp)
+    def after(path):
+        try:
+            return raw(name,ident['candidate'],path)
+        except Decision as exc:
+            return None,{'url':f'https://raw.githubusercontent.com/{name}/{ident["candidate"]}/{quote(path)}','http':None,'reason':exc.reason,'retrieved':now()}
+    C,cr=after(lp)
+    N,nr=after(mp)
     if not exact_diff and (C is None or L==C) and (N is None or M==N):
         uncertain('opening_npm_change_unproven')
     if exact_diff and C==L and N==M:uncertain('opening_npm_change_unproven')
-    inspectable=C is not None and C.get('lockfileVersion') in (2,3) and isinstance(C.get('packages'),dict) and '' in C['packages']
+    inspectable=C is not None and C.get('lockfileVersion') in (2,3) and isinstance(C.get('packages'),dict) and isinstance(C['packages'].get(''),dict) and all(isinstance(e,dict) for e in C['packages'].values())
     candidate=[(s,v) for s,v in C['packages'].items() if s and isinstance(v,dict) and package_name(s,v)==pkg] if inspectable else []
     results=[]
     for a in targets:
         pre=[dict(path=s,version=v.get('version'),affected=affected(a,v),chain=matched.get(s)) for s,v in installs]
-        post=[dict(path=s,version=v.get('version'),affected=affected(a,v)) for s,v in candidate]
+        post=[dict(path=s,version=v.get('version'),affected=affected(a,v) if registry_version(v) or v.get('inBundle') else None) for s,v in candidate]
         results.append(dict(advisory=a['id'],published=a['published'],range_blob=a['blob'],ranges=a['entries'],
                             parent_copies=pre,candidate_copies=post,clearance=verdict([x['affected'] for x in post]) if inspectable else 'unresolved'))
     clear=verdict([True if a['clearance']=='residual' else None if a['clearance']=='unresolved' else False for a in results])

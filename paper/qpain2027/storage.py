@@ -28,10 +28,13 @@ def pack(obj):
 
 def gh(args, payload=None):
     for attempt in range(6):
-        cmd = subprocess.run(['gh', *args], input=payload, capture_output=True, timeout=120)
-        if not cmd.returncode:
-            return cmd.stdout
-        message = cmd.stderr.decode(errors='replace')
+        try:
+            cmd = subprocess.run(['gh', *args], input=payload, capture_output=True, timeout=120)
+            if not cmd.returncode:
+                return cmd.stdout
+            message = cmd.stderr.decode(errors='replace')
+        except subprocess.TimeoutExpired:
+            message = 'GitHub request timeout'
         if any(t in message.lower() for t in ('rate limit', 'abuse', 'secondary', '502', '503', '504', 'timeout', 'temporarily', 'something went wrong', 'connection reset', 'connection refused', 'unexpected eof')) and attempt < 5:
             time.sleep(min(60, 8 * 2**attempt))
             continue
