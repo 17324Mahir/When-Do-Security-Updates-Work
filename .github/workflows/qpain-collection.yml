@@ -13,6 +13,10 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: read
+  checks: read
+  statuses: read
+  pull-requests: read
 jobs:
   collect:
     runs-on: ubuntu-latest
