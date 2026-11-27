@@ -13,6 +13,8 @@ This collection records what public npm lockfiles and continuous integration (CI
 | [ci-status.json](https://github.com/17324Mahir/When-Do-Security-Updates-Work/releases/download/network-cohort-v1/ci-status.json), ci-*.json.gz, ci-review-sources.json.gz and ci-review-form.csv | Check inventories, status contexts, log availability and blank response fields for the preselected sample. |
 | [validation.json](https://github.com/17324Mahir/When-Do-Security-Updates-Work/releases/download/network-cohort-v1/validation.json) | Automated checks of case identities, enrollment order, graph hashes, CI records and review forms, plus counts by package and month. |
 
+For the prespecified human review, download [the independent review kit](https://github.com/17324Mahir/When-Do-Security-Updates-Work/releases/download/network-cohort-v1/review-kit-v1.zip). It includes one folder per selected case, the relevant graph extracts and CI records, instructions and a blank response sheet.
+
 For a case, locate its frame rank in the latest checkpoint. Its four source records give the original lockfile and manifest URLs, revision and, when the file could be retrieved, its SHA-256. The case's archive map identifies the before-and-after JSON graph extracts inside its named ZIP. These extracts preserve package names, locations, versions and dependency declarations. Original source bytes are available through revision-specific URLs while upstream retains them. Third-party dependency archives, repository clones and raw CI console text are not part of this release.
 
 ## Reading the results
