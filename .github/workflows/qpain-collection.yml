@@ -1,0 +1,32 @@
+name: QPAIN network dependency dataset
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'paper/qpain2027/**.py'
+      - 'paper/qpain2027/protocol.json'
+      - '.github/workflows/qpain-collection.yml'
+concurrency:
+  group: qp-network-cohort-v1
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            paper/qpain2027
+            scripts
+            data/followup/eligibility/advisories.json.gz
+            data/recent_round/panel/selection.json
+          sparse-checkout-cone-mode: false
+      - name: Freeze search frame
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B paper/qpain2027/discover.py
