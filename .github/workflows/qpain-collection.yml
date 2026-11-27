@@ -6,6 +6,7 @@ on:
     paths:
       - 'paper/qpain2027/**.py'
       - 'paper/qpain2027/protocol.json'
+      - 'paper/qpain2027/ci-plan.json'
       - '.github/workflows/qpain-collection.yml'
 concurrency:
   group: qp-network-cohort-v1
@@ -30,3 +31,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -B paper/qpain2027/discover.py
+      - name: Screen and archive owner-separated cases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -B -c 'import sys;sys.path.insert(0,"paper/qpain2027");from storage import HERE,Store;Store().put("ci-plan-v1.json",(HERE/"ci-plan.json").read_bytes())'
+          python3 -B paper/qpain2027/screen.py

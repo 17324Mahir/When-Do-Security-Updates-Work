@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "all_cases": "Inventory upstream CI on parent and proposed commits after enrollment. Preserve source revision, observed time, check names, conclusions, URLs, counts and any listing limits. Missing and inaccessible records remain in the denominator.",
+  "deep_sample": "Every tenth enrolled case in frozen order (10, 20, ..., 700). Review both sides for identity, checkout, component, install, applicable build, and previously passing tests; retain missing records as a result. A check badge or PR merge is insufficient. Select cases before looking at CI.",
+  "log_capture": "For the deep sample, obtain up to two relevant GitHub Actions jobs per side, prioritizing project test and build jobs; capture source hashes and allowlisted structural signals only. Immutable source links permit checking additional lanes. An inaccessible log is not a negative test result.",
+  "independent_review": "Have a second human reviewer independently code the deep sample before adjudication. Report separate clearance, component coverage, direct package execution, integration and combined verdicts. Preserve discrepancies and unresolved evidence.",
+  "primary_outcomes": ["clearance of baseline-matched advisory ranges in the recorded lockfile", "availability of revision-specific CI records"],
+  "secondary_outcome": "Human-verifiable integration on the preselected sample; keep unassessed cases distinct from reviewed inconclusives."
+}
