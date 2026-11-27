@@ -7,7 +7,7 @@ import re
 import zipfile
 from collections import Counter, defaultdict
 from storage import HERE, PROTOCOL as P, Store, encoded, pack, sha
-from screen import now, verdict
+from screen import now, raw as fetch_source, verdict
 
 def load_gzip(store,name):
     return json.loads(gzip.decompress(store.read(name)))
@@ -106,6 +106,24 @@ def run():
             transitions[(c['package'],versions('parent_copies'),versions('candidate_copies'))]+=1
         report['distinct_package_version_transitions']=len(transitions)
         report['largest_shared_package_version_transition']={'cases':max(transitions.values()),'transition':transitions.most_common(1)[0][0]}
+    source_checks=Counter()
+    for c in cases[99::100]:
+        for role in ('parent','candidate'):
+            ref=c['sources'][role+'_lock']
+            if ref.get('http')!=200:
+                source_checks['originally_unavailable']+=1;continue
+            lock,receipt=fetch_source(c['repo'],c['identity'][role],c['lockfile'])
+            if lock is None:
+                source_checks['no_longer_available']+=1;continue
+            assert receipt.get('sha256')==ref['sha256']
+            if role+'_lock' in c['archives']:
+                actual=sorted((slot,str(entry.get('version'))) for slot,entry in lock['packages'].items()
+                              if slot and (entry.get('name') or slot.split('node_modules/')[-1])==c['package'])
+                for a in c['targets']:
+                    expected=sorted((x['path'],str(x['version'])) for x in a[role+'_copies'])
+                    assert expected==actual
+            source_checks['hash_and_available_installations_checked']+=1
+    report['upstream_spot_check_every_100th_case']=dict(source_checks)
     store.put('validation.json',json.dumps(report,indent=2).encode(),True)
     print('Verified screening, all graph hashes, paired CI inventories and review forms for',len(cases),'cases.',flush=True)
 if __name__=='__main__':
