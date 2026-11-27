@@ -7,6 +7,7 @@ import io
 import json
 import re
 import subprocess
+import time
 from collections import Counter
 from urllib.parse import urlsplit, urlunsplit
 from storage import HERE, PROTOCOL as P, Store, encoded, graphql, pack, sha
@@ -84,11 +85,18 @@ def actions_jobs(side,repo):
     return [(r[2],r[3]) for r in sorted(candidates.values())[:2]]
 
 def log_signals(repo,job,url,revision):
+    for attempt in range(3):
+        result=read_log(repo,job,url,revision)
+        if result['availability']!='request_error':return result
+        if attempt<2:time.sleep(3*(attempt+1))
+    return {**result,'availability':'request_failed_after_retries','attempts':3}
+
+def read_log(repo,job,url,revision):
     # Stream to memory one line at a time. Retain only predefined counters and command categories.
     endpoint=f'repos/{repo}/actions/jobs/{job}/logs'
     meta={'url':url,'job_id':job,'revision_requested':revision,'observed_utc':utc()}
     digest=hashlib.sha256();size=0;cmds=Counter();totals=set();mentions=False
-    with subprocess.Popen(['gh','api',endpoint],stdout=subprocess.PIPE,stderr=subprocess.PIPE) as proc:
+    with subprocess.Popen(['gh','api','--allow-escape-sequences',endpoint],stdout=subprocess.PIPE,stderr=subprocess.PIPE) as proc:
         while True:
             b=proc.stdout.readline(256*1024)
             if not b:break
@@ -97,7 +105,7 @@ def log_signals(repo,job,url,revision):
                 proc.kill();proc.communicate()
                 return {**meta,'availability':'exceeds_capture_limit','limit_bytes':RAW_LIMIT}
             digest.update(b)
-            row=b.decode(errors='replace')
+            row=re.sub(r'\x1b\[[0-?]*[ -/]*[@-~]','',b.decode(errors='replace'))
             mentions=mentions or revision in row
             for m in COMMAND.finditer(row):cmds[m[1].lower()]+=1
             for m in TOTAL.finditer(row):
@@ -105,9 +113,9 @@ def log_signals(repo,job,url,revision):
         error=proc.stderr.read().decode(errors='replace');rc=proc.wait()
     if rc:
         code=re.search(r'HTTP (\d{3})',error);status=code[1] if code else None
-        if status in ('401','403','404','410','451') and 'rate limit' not in error.lower():
+        if status in ('400','401','403','404','410','422','451') and 'rate limit' not in error.lower():
             return {**meta,'availability':'inaccessible_at_capture','http':int(status)}
-        raise RuntimeError('Transient GitHub job log access failure')
+        return {**meta,'availability':'request_error','http':int(status) if status else None}
     return {**meta,'availability':'captured' if size else 'empty_response','sha256':digest.hexdigest(),'bytes':size,
             'requested_sha_mentioned':mentions,'command_mentions':dict(cmds),'reported_count_mentions':sorted(totals)}
 
