@@ -54,3 +54,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -B paper/qpain2027/review_kit.py
+      - name: Check commit totals for capped listings with no visible job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B paper/qpain2027/ci_totals.py
