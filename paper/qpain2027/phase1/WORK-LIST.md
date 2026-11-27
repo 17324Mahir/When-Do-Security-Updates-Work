@@ -1,0 +1,26 @@
+# Phase 1 work list
+
+Updated 28 November 2026, Asia/Dhaka. Eight of the nine preparation checks are complete. For the remaining check, the package identities, functions and prior freeze were verified. The records do not document how the original researcher chose these 14 from all possible networking packages.
+
+| # | Requested preparation | Status and evidence |
+| ---: | --- | --- |
+| 1 | Compare Mohayeji et al. | Completed. Read the full study, inspected the versioned detection and CI scripts, and joined the published PR table to the 700. Documented prior evidence of 133 residual cases in Yarn. [Comparison](literature/comparison.md) |
+| 2 | Compare Maksymiuk and the replication materials | Completed. Read the full thesis and verified both files in the published Zenodo deposit against its checksums. Recomputed the experiment, anonymized-PR and non-reproducibility totals and joined the named inputs. [Artifact receipts](literature/replication-comparison.json) |
+| 3 | Establish internal sample overlap | Completed. Joined by owner, repository, PR and revision pair. Kept 30 chronological, 20 targeted PRs/22 pairs, 15 primary replay pairs and one supplementary replay distinct from the 700. [Overlap ledger](audit/cohort-overlap.csv) |
+| 4 | Verify why these 14 packages were selected | **Partially recoverable.** The exact pre-screening list and all 14 networking functions were verified. The original universe, ranking and reasons for exclusions are undocumented. Publish as a purposive panel unless a contemporaneous selection record becomes available. [Package table](audit/package-panel.csv) |
+| 5 | Reconcile 426 and 475 CI pairs | Completed. Recovered the 88 revision-side checks across 63 proposals, all 76 newly observed sides and all 49 newly paired proposals. [Side ledger](audit/ci-reconciliation-88-sides.csv) · [New pairs](audit/ci-reconciliation-49-proposals.csv) |
+| 6 | Establish historical advisory rules | Completed and applied to all 700. Compared reviewed GHAD at PR opening, pinned GHAD at two cutoffs and 182 OSV records. Five target sets and one verdict changed historically. [Advisory results](audit/advisory-source-summary.json) |
+| 7 | Finalize four operational RQs | Completed. Defined physical-slot clearance, structural characteristics, exact-commit CI availability and seven separate dimensions of verification. [Protocol](analysis-plan.md) |
+| 8 | Freeze statistical protocol | Completed before the new comparisons. Recorded the RQ2 thresholds, three-test Holm family, paired review, missingness, weights and eight sensitivities. The original headline counts were already known. [Protocol](analysis-plan.md) · [Numerical results](audit/results.json) |
+| 9 | Build and verify the bibliography | Completed. 42 unique scholarly works, including 15 journal articles, 24 proceedings papers, one thesis and two preprints. Each entry identifies its source and relevance. [CSV](literature/bibliography.csv) · [BibTeX](literature/bibliography.bib) |
+
+## Data and review work delivered
+
+- Preserved the byte-identical 700-row original, published search frame, original CI inventories and source receipts. Additional analyses reside in this Phase 1 folder. [Frozen public release](https://github.com/17324Mahir/When-Do-Security-Updates-Work/releases/tag/network-cohort-v1)
+- Recovered and rehashed 2,800 immutable upstream files and independently re-derived the original archived projections. Recomputed every original proposal and advisory judgment and preserved matched versions, physical slots, alternative dependency paths and source editions. [Source audit](audit/upstream-source-checks.csv) · [Working dataset](audit/final-analysis.csv)
+- Exported all 168 original queries and their returned identifiers, the 4,157 ranked candidates and every screening disposition. [Queries](audit/package-week-frame.csv) · [Screening](audit/screening.csv)
+- Collected exact-commit check IDs for every proposal. The bounded source export contains 21,093 individual check records across 1,400 revision sides. Combining these with the archived individual statuses reproduced the corrected CI visibility classification for every proposal. [Identifier cross-check](audit/ci-identifier-crosscheck.csv)
+- Drew and archived the stratified 200 and its 50-case second-reviewer subset. Expanded CI metadata on all 400 revision sides, captured 212 of 238 selected logs and obtained paired logs for 51 cases. The enrolled 200 and their inclusion probabilities are fixed. [Sampling probabilities](audit/selection-probabilities.csv) · [Retrieval results](audit/ci-review-yield-by-stratum.csv)
+- Prepared two independent review packets and an agreement/adjudication workflow. The coordinator's data remain separate from the files intended for a reviewer. [Coordinator instructions](RUNBOOK.md)
+
+**Pending human work.** Reviewer A completes 200 cases. A second person independently completes the 50 assigned overlaps. Then calculate agreement per dimension, resolve disagreements with evidence, and report both the weighted verification yield and the conditional result among assessable pairs. H4, a dependency-specific testing rate and an independently verified integration success/failure count remain pending. The manuscript rewrite is deferred through that decision.

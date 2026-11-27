@@ -1,0 +1,11 @@
+group_a,group_b,rows_a,rows_b,owners,repositories,prs,revision_pairs,shared_repositories,missing_pr_a,missing_pr_b
+chronological30,targeted20,30,22,0,0,0,0,,0,0
+chronological30,replay15,30,15,0,0,0,0,,0,3
+chronological30,replay_supplement,30,1,0,0,0,0,,0,0
+chronological30,main700,30,700,0,0,0,0,,0,0
+targeted20,replay15,22,15,3,2,0,0,jquery/jquery|swagger-api/swagger-ui,0,3
+targeted20,replay_supplement,22,1,1,0,0,0,,0,0
+targeted20,main700,22,700,0,0,0,0,,0,0
+replay15,replay_supplement,15,1,1,1,0,0,actions/checkout,3,0
+replay15,main700,15,700,0,0,0,0,,3,0
+replay_supplement,main700,1,700,0,0,0,0,,0,0

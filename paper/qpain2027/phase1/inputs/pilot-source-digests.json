@@ -1,0 +1,18 @@
+[
+  {
+    "source": "data/followup/sample.csv",
+    "sha256": "6920b76f6dd7f8e5ecbabd51cf1d075f50df03376c7fd51b4869f10eb15c5e80"
+  },
+  {
+    "source": "data/round3/verified_outcomes.csv",
+    "sha256": "082d97e9e0ab94619b909f7fba33fbc71624232f19e3c3f4c163d75ce27c470c"
+  },
+  {
+    "source": "data/processed/replay_ledger.csv",
+    "sha256": "a6907650fc5e8f905fc9e21d08cc93938cb6295adb556e0f0c42eb0c2dcb8601"
+  },
+  {
+    "source": "paper/qpain2027/phase1/inputs/original/cases.csv",
+    "sha256": "b1fd7a22dc33cf9d32321f956e5cef4fb12c10ef4055e04937e9509734215fbc"
+  }
+]

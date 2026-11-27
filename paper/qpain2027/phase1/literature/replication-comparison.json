@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "name": "mohayeji.csv",
+      "url": "https://raw.githubusercontent.com/piwvh/dependabot-emse/7816e6d5b2575d733b6171ca44cbade762290ba5/data/csv/pr_vulnerabilities.csv",
+      "publisher_digest_algorithm": "sha256",
+      "verified_digest": "05a694b457743715d60fa5682d1415c92e7dda2ff996c6966585877f20fc14e2",
+      "sha256": "05a694b457743715d60fa5682d1415c92e7dda2ff996c6966585877f20fc14e2",
+      "bytes": 800960
+    },
+    {
+      "name": "dependency-update-reproducibility-0.2.0-zenodo.zip",
+      "url": "https://zenodo.org/api/records/20774694/files/dependency-update-reproducibility-0.2.0-zenodo.zip/content",
+      "publisher_digest_algorithm": "md5",
+      "verified_digest": "6cc07d7b030cac0e821f21a9dd818ddc",
+      "sha256": "2dd16783761aa77ecaf3cf9fb6c60a16154afea872ec832652568c5e29a29f24",
+      "bytes": 642092
+    },
+    {
+      "name": "dependency-update-reproducibility-analyses-public-3142.csv",
+      "url": "https://zenodo.org/api/records/20774694/files/dependency-update-reproducibility-analyses-public-3142.csv/content",
+      "publisher_digest_algorithm": "md5",
+      "verified_digest": "cf44e8f8c025824946c00fdf98ca92cc",
+      "sha256": "c89114f03826896f71469c262a8c53c2f27a60b02bd4e2756b798337c15197df",
+      "bytes": 8871412
+    }
+  ],
+  "mohayeji": {
+    "identifiable_pairs": 4416,
+    "repositories": 978,
+    "overlap_pairs": [],
+    "overlap_repositories": [
+      "inaturalist/seekreactnative",
+      "thorium-sim/thorium"
+    ],
+    "rows": 4416,
+    "states": {
+      "CLOSED": 1804,
+      "MERGED": 2391,
+      "OPEN": 221
+    }
+  },
+  "maksymiuk": {
+    "identifiable_pairs": 3078,
+    "repositories": 2752,
+    "overlap_pairs": [],
+    "overlap_repositories": [],
+    "input_rows": 3078,
+    "paper_input_count": 3083,
+    "public_rows": 3142,
+    "public_anonymous_ids": 2777,
+    "non_reproducible_rows": 152,
+    "non_reproducible_prs": 111,
+    "variants": {
+      "update": 3025,
+      "baseline": 117
+    },
+    "source_files": {
+      "dependency-update-reproducibility-0.2.0-zenodo-ce6fe04/pipeline/experiment_classification.py": "2ef3f6a38339d7354762e26770a45406f3337c6c9b2da87636637212f40ef2a0",
+      "dependency-update-reproducibility-0.2.0-zenodo-ce6fe04/services/runner/command_policy_ci.py": "55de044433a42778db5e259b9035a975122c12b0e1a443feca1fcb5f33f50183"
+    }
+  }
+}

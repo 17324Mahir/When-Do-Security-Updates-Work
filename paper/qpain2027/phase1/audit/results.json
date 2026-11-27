@@ -1,0 +1,88 @@
+{
+  "proposals": 700,
+  "views": {
+    "frozen": {
+      "cleared": 665,
+      "residual": 35
+    },
+    "pinned_at_open": {
+      "cleared": 665,
+      "residual": 35
+    },
+    "asof_open": {
+      "cleared": 666,
+      "residual": 34
+    },
+    "osv_now_at_open": {
+      "cleared": 665,
+      "residual": 35
+    }
+  },
+  "targetset_changes": 5,
+  "affected_candidate_slots": 41,
+  "affected_parent_transitive_slots": 758,
+  "suite_ci": {
+    "both": 619,
+    "parent_only": 72,
+    "neither": 9
+  },
+  "concrete_ci": {
+    "parent_only": 204,
+    "both": 475,
+    "neither": 17,
+    "candidate_only": 4
+  },
+  "ci_intervals": {
+    "ci_suite_or_status": [
+      0.8584634527921796,
+      0.905913230703325
+    ],
+    "concrete_before": [
+      0.5719167345439853,
+      0.6440409901610644
+    ],
+    "concrete_after": [
+      0.6430805403526513,
+      0.7121130858069699
+    ]
+  },
+  "paired_evidence_original70": {
+    "unsampled": 630,
+    "neither": 57,
+    "candidate_only": 1,
+    "both": 9,
+    "parent_only": 3
+  },
+  "original70_paired_wilson": [
+    0.06914100115337508,
+    0.22664755949425175
+  ],
+  "expanded200": {
+    "unsampled": 500,
+    "candidate_only": 16,
+    "neither": 118,
+    "both": 51,
+    "parent_only": 15
+  },
+  "expanded_weighted_paired": 0.2714032869785082,
+  "expanded_weighted_approx95": [
+    0.219227548202343,
+    0.3235790257546734
+  ],
+  "old_new_overlap": {
+    "neither -> neither": 17,
+    "neither -> both": 2,
+    "both -> both": 3
+  },
+  "expanded_capture": {
+    "enumerated_revision_sides": 400,
+    "metadata_capped_sides": 4,
+    "other_sha_withheld": 0,
+    "lookup_error_sides": 0,
+    "selected_logs": 238,
+    "captured_logs": 212,
+    "captured_jobs_with_npm_version_banner": 153
+  },
+  "exact_commit_tree_requests_verified": 1400,
+  "check_rows": 5035
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "original_cases_sha256": "b1fd7a22dc33cf9d32321f956e5cef4fb12c10ef4055e04937e9509734215fbc",
+  "analysis_protocol_sha256": "db917f3d6c53fbd985eaa515cfe4a46de60054441d391174137c2cd3f8af1461",
+  "verified_original_assets": 33,
+  "graph_assets_verified_this_run": 15,
+  "matched_upstream_files": 2800,
+  "verified_case_pairs": 700,
+  "validated_check_records": 21093,
+  "validated_review_packets": {
+    "A": 200,
+    "B": 50
+  },
+  "independent_ratings_received": 0
+}

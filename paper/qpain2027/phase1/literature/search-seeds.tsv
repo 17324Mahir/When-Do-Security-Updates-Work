@@ -1,0 +1,41 @@
+key	role	title	or_doi
+01	Bot security outcomes	Securing dependencies: A comprehensive study of Dependabot’s impact on vulnerability mitigation	10.1007/s10664-025-10638-w
+03	Test adequacy	Can we trust tests to automate dependency updates? A case study of Java Projects	10.1016/j.jss.2021.111097
+04	Breaking-update benchmark	BUMP: A Benchmark of Reproducible Breaking Dependency Updates	10.1109/SANER60148.2024.00024
+06	Fix adoption	Lags in the release, adoption, and propagation of npm vulnerability fixes	10.1007/s10664-021-09951-x
+07	Transitive exposure	On the impact of security vulnerabilities in the npm and RubyGems dependency networks	
+08	CI scope	Dependency-Induced Waste in Continuous Integration: An Empirical Study of Unused Dependencies in the npm Ecosystem	10.1145/3660823
+09	Advisory sources	A dataset on vulnerabilities affecting dependencies in software package managers	10.1016/j.dib.2025.111903
+10	Remediation strategies	Mitigating Persistence of Open-Source Vulnerabilities in Maven Ecosystem	10.1109/ASE56229.2023.00058
+11	SCA practice	Software Composition Analysis and Supply Chain Security in Apache Projects: an Empirical Study	10.1109/MSR66628.2025.00027
+12	Dependency structure	Dependency Network Structure and Security Vulnerabilities in Software Supply Chains	10.1080/07421222.2025.2561385
+13	Detection limits	Study of JavaScript Static Analysis Tools for Vulnerability Detection in Node.js Packages	10.1109/TR.2023.3286301
+14	npm exposure	On the impact of security vulnerabilities in the npm package dependency network	
+15	npm version adoption	On the evolution of technical lag in the npm package dependency network	
+16	Package ecosystem sampling	An empirical comparison of dependency network evolution in seven software packaging ecosystems	
+17	Resolution constraints	An empirical comparison of dependency issues in OSS packaging ecosystems	
+18	Bot adoption	Dependency management bots in open-source systems—prevalence and adoption	10.7717/peerj-cs.849
+19	Bot PR practices	Automating Dependency Updates in Practice: An Exploratory Study on GitHub Dependabot	
+20	Package versus call reachability	Präzi: from package-based to call-based dependency networks	
+21	Update policy	Dependency Update Strategies and Package Characteristics	
+22	Dependency risk	Small World with High Risks: A Study of Security Threats in the npm Ecosystem	USENIX
+23	Updating practice	Do developers update their library dependencies?	
+24	Update negotiations	When it breaks, it breaks: How ecosystem developers reason about the stability of dependencies	
+25	Compatibility across ecosystems	How to Break an API: Cost Negotiation and Community Values in Three Software Ecosystems	
+26	Version adoption	Measuring dependency freshness in software systems	
+27	Updability	Keep me Updated: An Empirical Study of Third-Party Library Updatability on Android	10.1145/3133956.3134059
+28	Paired upgrade compatibility	Up-To-Crash: Evaluating Third-Party Library Updatability on Android	
+29	CI provider changes	On the Rise and Fall of CI Services in GitHub	
+30	CI interpretation	Continuous Integration in a Social-Coding World: Empirical Evidence from GitHub	
+31	Security PR adoption	On the Use of Dependabot Security Pull Requests	10.1109/MSR52588.2021.00037
+32	CI and project selection	The Impact of Continuous Integration on Other Software Development Practices: A Large-Scale Empirical Study	
+33	CI scope	Coverage Is Not Strongly Correlated with Test Suite Effectiveness	
+34	Test flakiness	An Empirical Analysis of Flaky Tests	
+35	Mining bias	The Promises and Perils of Mining GitHub	
+36	Security PR dataset and baselines	Dependabot and security pull requests: large empirical study	10.1007/s10664-024-10523-y
+37	Third-party vulnerability reachability	Vulnerable open source dependencies: Counting those that matter	10.1145/3239235.3268920
+38	Advisory matching	Beyond Metadata: Code-Centric and Usage-Based Analysis of Known Vulnerabilities in Open-Source Software	10.1109/ICSME.2018.00054
+39	Upgrade compatibility	UpCy: Safely Updating Outdated Dependencies	
+40	Predecessor of the 2025 mitigation study	Investigating the Resolution of Vulnerable Dependencies with Dependabot Security Updates	10.1109/MSR59073.2023.00042
+41	Crowdsourced CI compatibility	Leveraging the Crowd for Dependency Management: An Empirical Study on the Dependabot Compatibility Score	
+42	Installed dependency trees	Demystifying the Vulnerability Propagation and Its Evolution via Dependency Trees in the NPM Ecosystem	

@@ -1,0 +1,19 @@
+{
+  "pinned_ghsa": 182,
+  "osv_ids": 182,
+  "ghad_revisions": 193,
+  "opening_trees": 241,
+  "records_differing": {
+    "same_ranges": 182,
+    "same_boundary_events_ignoring_range_type": 0,
+    "same_explicit_versions": 0,
+    "same_fallback": 0,
+    "same_aliases": 3,
+    "same_published": 0,
+    "same_modified": 178,
+    "same_withdrawn": 0
+  },
+  "changed_case_advisory_pairs": 11,
+  "changed_cases": 5,
+  "unique_changed_ids": 9
+}

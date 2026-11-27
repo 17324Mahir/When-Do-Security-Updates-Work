@@ -1,0 +1,39 @@
+key,doi,role
+01,10.1007/s10664-025-10638-w,Bot security outcomes
+03,10.1016/j.jss.2021.111097,Test adequacy
+04,10.1109/saner60148.2024.00024,Breaking-update benchmark
+06,10.1007/s10664-021-09951-x,Fix adoption
+07,10.1007/s10664-022-10154-1,Transitive exposure
+08,10.1145/3660823,CI scope
+09,10.1016/j.dib.2025.111903,Advisory sources
+10,10.1109/ase56229.2023.00058,Remediation strategies
+11,10.1109/msr66628.2025.00027,SCA practice
+12,10.1080/07421222.2025.2561385,Dependency structure
+13,10.1109/tr.2023.3286301,Detection limits
+14,10.1145/3196398.3196401,npm exposure
+15,10.1109/icsme.2018.00050,npm version adoption
+16,10.1007/s10664-017-9589-y,Package ecosystem sampling
+17,10.1109/saner.2017.7884604,Resolution constraints
+18,10.7717/peerj-cs.849,Bot adoption
+19,10.1109/tse.2023.3278129,Bot PR practices
+20,10.1007/s10664-021-10071-9,Package versus call reachability
+21,10.1145/3603110,Update policy
+23,10.1007/s10664-017-9521-5,Updating practice
+24,10.1109/asew.2015.21,Update negotiations
+25,10.1145/2950290.2950325,Compatibility across ecosystems
+26,10.1109/icse.2015.140,Version adoption
+27,10.1145/3133956.3134059,Updability
+28,10.1109/eurosp.2019.00012,Paired upgrade compatibility
+29,10.1109/saner53432.2022.00084,CI provider changes
+30,10.1109/icsme.2014.62,CI interpretation
+31,10.1109/msr52588.2021.00037,Security PR adoption
+32,10.1109/ase.2017.8115619,CI and project selection
+33,10.1145/2568225.2568271,CI scope
+34,10.1145/2635868.2635920,Test flakiness
+35,10.1145/2597073.2597074,Mining bias
+36,10.1007/s10664-024-10523-y,Security PR dataset and baselines
+37,10.1145/3239235.3268920,Third-party vulnerability reachability
+38,10.1109/icsme.2018.00054,Advisory matching
+39,10.1109/icse48619.2023.00031,Upgrade compatibility
+40,10.1109/msr59073.2023.00042,Predecessor of the 2025 mitigation study
+42,10.1145/3510003.3510142,Installed dependency trees

@@ -1,0 +1,7 @@
+measurement,outcome,n,minimum,q1,median,q3,maximum
+minimum_affected_depth,cleared,665,2,2.0,3.0,3.0,8
+minimum_affected_depth,residual,35,2,2.0,3.0,4.0,5
+parent_slots,cleared,665,1,1.0,1.0,1.0,7
+parent_slots,residual,35,1,1.0,1.0,1.0,8
+changed_install_slots,cleared,665,1,1.0,1.0,7.0,1867
+changed_install_slots,residual,35,1,2.0,3.0,4.0,323
