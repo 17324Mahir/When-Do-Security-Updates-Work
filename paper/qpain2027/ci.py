@@ -113,12 +113,17 @@ def log_signals(repo,job,url,revision):
 
 def review_form(store,selected):
     fields=['case','repository','pr_url','package','component','parent_sha','candidate_sha','evidence_file','parent_install','candidate_install',
-            'applicable_build','baseline_tests_preserved','component_exercised','target_package_exercised','integration','limitation','citations']
+            'applicable_build','baseline_tests_preserved','component_exercised','target_package_exercised','scoped_clearance','integration','combined_verdict','limitation','citations']
     buf=io.StringIO(newline='');w=csv.DictWriter(buf,fieldnames=fields);w.writeheader()
     for case,c,asset in selected:
         w.writerow(dict(case=case,repository=c['repo'],pr_url=c['url'],package=c['package'],component=c['component'],
                         parent_sha=c['identity']['parent'],candidate_sha=c['identity']['candidate'],evidence_file=asset))
     store.put('ci-review-form.csv',buf.getvalue().encode(),True)
+    sources=[{'case':case,'repository':c['repo'],'pr':c['url'],'package':c['package'],'component':c['component'],
+              'identity':c['identity'],'source_files':c['sources'],'graph_bundle':c['asset'],'graph_hashes':c['archives'],
+              'advisory_sources':[{'id':t['advisory'],'blob':t['range_blob'],'published':t['published'],'ranges':t['ranges']} for t in c['targets']],
+              'ci_file':asset} for case,c,asset in selected]
+    store.put('ci-review-sources.json.gz',pack(sources),True)
 
 def run():
     store=Store();plan=(HERE/'ci-plan.json').read_bytes();store.put('ci-plan-v1.json',plan)
