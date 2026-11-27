@@ -88,6 +88,24 @@ def run():
             'matched_advisory_case_counts_nonexclusive':table(target_ids),'ci':ci['inventory'],'independent_review_forms':len(forms),
             'evidence_bundles':len(state['assets']),'compressed_graph_bytes':archive_bytes,'content_verified_graphs_across_bundles':n_docs,
             'frame_sha256':sha(frozen),'case_index_sha256':sha(store.read('cases.csv')),'ci_assets_verified':len(ci['artifacts'])}
+    if cases:
+        top_package=sorted(packages,key=lambda x:(-packages[x],x))[0]
+        top_advisory=sorted(target_ids,key=lambda x:(-target_ids[x],x))[0]
+        removed=[('omit_most_frequent_package',top_package,[c for c in cases if c['package']!=top_package]),
+                 ('omit_most_frequent_advisory',top_advisory,[c for c in cases if all(a['advisory']!=top_advisory for a in c['targets'])])]
+        sensitivity={}
+        for label,omitted,subset in removed:
+            cleared=sum(c['clearance']=='cleared' for c in subset)
+            sensitivity[label]={'omitted':omitted,'remaining':len(subset),'cleared':cleared,
+                                'clearance_change_percentage_points':round(100*(cleared/len(subset)-counts['cleared']/len(cases)),3) if subset else None}
+        report['concentration_sensitivity']=sensitivity
+        transitions=Counter()
+        for c in cases:
+            def versions(field):
+                return tuple(sorted({str(x.get('version')) for t in c['targets'] for x in t[field]}))
+            transitions[(c['package'],versions('parent_copies'),versions('candidate_copies'))]+=1
+        report['distinct_package_version_transitions']=len(transitions)
+        report['largest_shared_package_version_transition']={'cases':max(transitions.values()),'transition':transitions.most_common(1)[0][0]}
     store.put('validation.json',json.dumps(report,indent=2).encode(),True)
     print('Verified screening, all graph hashes, paired CI inventories and review forms for',len(cases),'cases.',flush=True)
 if __name__=='__main__':
