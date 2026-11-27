@@ -1,0 +1,28 @@
+{
+  "release": "network-cohort-v1",
+  "collector_source_revision": "47302b7925725f2b767fb2b09105529e5d28be97",
+  "file_sha256": {
+    "paper/qpain2027/discover.py": "e9a80ae8a290c133970889bf4440f084ab7a8c6dc7d9e8e2b66ce2bb74f4cdb9",
+    "paper/qpain2027/screen.py": "797bf125f8e169ee6ee390fd9d3ca3d74db329ec6f9e6cf61a1b463cdd93a312",
+    "paper/qpain2027/ci.py": "e13e2c63e592524e7a93050023f6a6b2598e18cf684e6ebcfb8863dc5bde3e2f",
+    "paper/qpain2027/verify.py": "78db5426e321060d1be9599ed05444d0c4494a4debf978dd7de736f19770b485",
+    "paper/qpain2027/review_kit.py": "0beabca8bd20b239e527b1fa8052ddd4dc555ae78d1776f24f2f336d4275f61d",
+    "paper/qpain2027/storage.py": "3a4e3b1c218e8edea12963654d640ef3dd77201f563bc93383c93e7295a08a5e",
+    "paper/qpain2027/protocol.json": "9177fec0829b34355e40b3d161d6f7ed1c485cf754b26f3cae7fbea6a2b38d2d",
+    "paper/qpain2027/ci-plan.json": "98eb4f5315731e3f5bc008a31674dfa0a33b3d23cb6a43a7372e472ed8b7011b"
+  },
+  "framing": "small authenticated metadata search; the hosted runner screened revisions and archived dependency evidence and CI",
+  "initial_screen_run": "https://github.com/17324Mahir/When-Do-Security-Updates-Work/actions/runs/46050501289",
+  "completed_screen_run": "https://github.com/17324Mahir/When-Do-Security-Updates-Work/actions/runs/46051492836",
+  "completed_ci_validation_review_run": "https://github.com/17324Mahir/When-Do-Security-Updates-Work/actions/runs/46052620065",
+  "supplemental_commit_totals_source": "c3b98058ce08c138b9e47e80682354ff730ffd2c",
+  "supplemental_commit_totals_run": "https://github.com/17324Mahir/When-Do-Security-Updates-Work/actions/runs/46053501461",
+  "collector_files_supplemental": {
+    "paper/qpain2027/ci_totals.py": "e75399b2f2e485d5b14f8d9787322d38069431138983cf862b66cdd5a6581898"
+  },
+  "commit_totals_case_csv_sha256": "e4d5946f417df53a385feb61c73f646dbd6dd1dd7f484e1b8b4d43ee5e3a901c",
+  "frame_sha256": "c25b311614935b4dd3dd61b21552ab66405204222ae4c7cf77da7e7cfc3a6c39",
+  "case_index_sha256": "b1fd7a22dc33cf9d32321f956e5cef4fb12c10ef4055e04937e9509734215fbc",
+  "validation_report_sha256": "02373c7284eb3b8a6ff3bb6eb08d9819772a271b9d20850ca33c3a769c0effc0",
+  "review_kit_sha256": "dc1ad56d3d764e6efddb66a2d3e5a5f04e82d29451cb83c151e9e14351a04a85"
+}

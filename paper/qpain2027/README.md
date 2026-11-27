@@ -2,6 +2,10 @@
 
 This collection records what public npm lockfiles and continuous integration (CI) show after Dependabot proposes a security update to a networking dependency. Each case represents one opening proposal, its immediate parent and one recorded npm component. The release is the dataset. Browsing the case table or reviewing a single case does not require cloning this repository. [Dataset release](https://github.com/17324Mahir/When-Do-Security-Updates-Work/releases/tag/network-cohort-v1)
 
+## Frozen cohort results
+
+The dataset reached 700 distinct repositories and owners. [Result tables](RESULTS.md) · [Browse the case index](cases.csv) · [CI availability by case](ci-availability.csv)
+
 ## Open the data
 
 | Release file | What it contains |

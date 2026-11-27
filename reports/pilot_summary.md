@@ -1,5 +1,11 @@
 # Expanded npm pilot — work completed
 
+## Conference paper dataset completed on 28 November 2026
+
+- Froze the networking package panel, time window, search receipts, ordering rule and CI sampling plan. Screened 1,383 of 4,157 ranked candidate PRs and enrolled one historical security proposal from each of 700 GitHub owners and 700 repositories. The 30-PR pilot remains a separate study.
+- Archived paired dependency graph evidence, source links, file fingerprints and CI inventories in the repository’s release. The proposed lockfiles cleared all matched ranges in 665 cases, retained an affected copy in 35, and left 0 unresolved. Public suites or status records were returned for both exact revisions in 619 of 700 cases. After checking capped listings, 475 had a concrete check run or legacy status on both sides.
+- Verified enrollment order, unique owners and repositories, the compressed graph contents and paired CI records. Prepared a label-blind review kit for the 70 prespecified cases. Independent human ratings remain pending. [Dataset and results](../paper/qpain2027/RESULTS.md) · [Evidence release](https://github.com/17324Mahir/When-Do-Security-Updates-Work/releases/tag/network-cohort-v1)
+
 <!-- prospective-study:start -->
 ## Prospective tracking of new security pull requests
 

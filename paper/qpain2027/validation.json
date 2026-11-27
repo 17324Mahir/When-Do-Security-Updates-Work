@@ -1,0 +1,287 @@
+{
+  "verified_utc": "2026-11-27T19:01:02+00:00",
+  "status": "passed",
+  "checkpoint": "checkpoint-001383.json.gz",
+  "eligible": 700,
+  "screened": 1383,
+  "frame": 4157,
+  "unique_owner_ids": 700,
+  "unique_repository_ids": 700,
+  "scope_clearance": {
+    "cleared": 665,
+    "residual": 35
+  },
+  "cases_by_package": {
+    "undici": 106,
+    "qs": 101,
+    "http-proxy-middleware": 85,
+    "ip-address": 79,
+    "@fastify/busboy": 61,
+    "body-parser": 53,
+    "follow-redirects": 46,
+    "ws": 35,
+    "form-data": 34,
+    "axios": 32,
+    "http-cache-semantics": 31,
+    "path-to-regexp": 25,
+    "tough-cookie": 9,
+    "cookie": 3
+  },
+  "clearance_by_package": {
+    "path-to-regexp": {
+      "cleared": 25
+    },
+    "http-cache-semantics": {
+      "cleared": 30,
+      "residual": 1
+    },
+    "axios": {
+      "cleared": 32
+    },
+    "tough-cookie": {
+      "cleared": 9
+    },
+    "@fastify/busboy": {
+      "cleared": 60,
+      "residual": 1
+    },
+    "ip-address": {
+      "cleared": 79
+    },
+    "form-data": {
+      "cleared": 34
+    },
+    "undici": {
+      "cleared": 100,
+      "residual": 6
+    },
+    "qs": {
+      "cleared": 74,
+      "residual": 27
+    },
+    "ws": {
+      "cleared": 35
+    },
+    "body-parser": {
+      "cleared": 53
+    },
+    "http-proxy-middleware": {
+      "cleared": 85
+    },
+    "follow-redirects": {
+      "cleared": 46
+    },
+    "cookie": {
+      "cleared": 3
+    }
+  },
+  "opening_months": {
+    "2026-09": 285,
+    "2026-10": 244,
+    "2026-11": 171
+  },
+  "matched_advisory_case_counts_nonexclusive": {
+    "GHSA-4mjr-xmp4-gh2g": 92,
+    "GHSA-64mm-vxmg-q3vj": 85,
+    "GHSA-x5fp-wj9c-mxmx": 64,
+    "GHSA-x8mw-p69m-v3mx": 58,
+    "GHSA-mwp4-54f8-5fhr": 55,
+    "GHSA-gxm5-99cw-xjw9": 49,
+    "GHSA-8xcm-r25x-g524": 48,
+    "GHSA-m8rv-5g2x-5cg5": 48,
+    "GHSA-v3r7-h72x-cjcm": 48,
+    "GHSA-xjh9-v7x6-24jw": 48,
+    "GHSA-4qv8-2p9j-2685": 46,
+    "GHSA-xjj6-f33q-929c": 44,
+    "GHSA-f72v-6w45-q472": 41,
+    "GHSA-rpw4-54j3-4h4q": 39,
+    "GHSA-r53p-7pc4-xj5r": 38,
+    "GHSA-22jq-vg5j-6vgg": 37,
+    "GHSA-4xrf-jv44-h6hh": 37,
+    "GHSA-3wwx-pv8p-q78v": 36,
+    "GHSA-rfgv-xxqx-mfg5": 36,
+    "GHSA-96hv-2xvq-fx4p": 35,
+    "GHSA-27r3-jxmh-p828": 34,
+    "GHSA-2m5v-pch6-74hx": 34,
+    "GHSA-35p6-xmwp-9g52": 34,
+    "GHSA-9fm3-97px-rjf6": 34,
+    "GHSA-g8m3-5g58-fq7m": 34,
+    "GHSA-hmw2-7cc7-3qxx": 34,
+    "GHSA-p88m-4jfj-68fv": 34,
+    "GHSA-qrxm-fqhp-jwvm": 34,
+    "GHSA-vxpw-j846-p89q": 34,
+    "GHSA-6pq8-jhm2-2vcw": 33,
+    "GHSA-4w7w-5xrc-9h26": 32,
+    "GHSA-w7fw-mjwx-w883": 32,
+    "GHSA-4cwx-7wf7-3272": 31,
+    "GHSA-55wc-3pg8-jfw6": 31,
+    "GHSA-jr45-8vmc-qm54": 31,
+    "GHSA-mrwp-f3q8-3g9p": 31,
+    "GHSA-q8mj-m7cp-5q26": 30,
+    "GHSA-v422-hmwv-36x6": 30,
+    "GHSA-2gqq-gqf2-x968": 29,
+    "GHSA-2jfj-6hjv-fm6j": 29,
+    "GHSA-2vr4-cq9g-pvrc": 29,
+    "GHSA-6rw7-vpxm-498p": 29,
+    "GHSA-8436-99hf-9mmv": 29,
+    "GHSA-pmjh-fq2x-6v4x": 29,
+    "GHSA-rx4f-c7p8-82vq": 29,
+    "GHSA-3xpg-4rpp-hhhm": 28,
+    "GHSA-ch52-4w7c-c8xp": 28,
+    "GHSA-58qx-3vcg-4xpx": 26,
+    "GHSA-w293-vg96-wgc3": 25,
+    "GHSA-h3mg-xc3c-68pw": 24,
+    "GHSA-j6r3-76f7-8jcv": 24,
+    "GHSA-2mjp-6q6p-2qxm": 21,
+    "GHSA-4992-7rv2-5pvq": 21,
+    "GHSA-9fr6-4gfg-395g": 21,
+    "GHSA-fjxv-7rqg-78g4": 21,
+    "GHSA-j8rh-479h-cp32": 21,
+    "GHSA-v9p9-hfj2-hcw8": 21,
+    "GHSA-vh66-26gq-q6x8": 21,
+    "GHSA-vrm6-8vpv-qv8q": 21,
+    "GHSA-rxp7-6hxx-x8q5": 20,
+    "GHSA-3pq3-5fj3-cg6v": 19,
+    "GHSA-4hqw-qxg8-jxx2": 19,
+    "GHSA-542g-h47m-68v8": 19,
+    "GHSA-4www-5p9h-95mh": 18,
+    "GHSA-7q8q-rj6j-mhjq": 18,
+    "GHSA-9gqv-wp59-fq42": 18,
+    "GHSA-mmx7-hfxf-jppx": 18,
+    "GHSA-pr7r-676h-xcf6": 18,
+    "GHSA-v2v4-37r5-5v8g": 18,
+    "GHSA-37ch-88jc-xwx2": 17,
+    "GHSA-44g4-m2mj-wpvx": 17,
+    "GHSA-m8m8-qj5v-23w3": 17,
+    "GHSA-mghh-pgcx-3jjj": 17,
+    "GHSA-x97p-jq2g-jp4f": 17,
+    "GHSA-f269-vfmq-vjvj": 16,
+    "GHSA-g9mf-h72j-4rw9": 16,
+    "GHSA-898c-q2cr-xwhg": 15,
+    "GHSA-8r9p-f939-6h3c": 15,
+    "GHSA-9wv6-86v2-598j": 15,
+    "GHSA-c29m-xwm3-cm6r": 15,
+    "GHSA-hfxv-24rg-xrqf": 15,
+    "GHSA-j5f8-grm9-p9fc": 15,
+    "GHSA-p92q-9vqr-4j8v": 15,
+    "GHSA-q3jh-wrc6-jgq8": 15,
+    "GHSA-r4gj-5m52-g5wh": 15,
+    "GHSA-3g43-6gmg-66jw": 14,
+    "GHSA-5c9x-8gcm-mpgx": 14,
+    "GHSA-62hf-57xw-28j9": 14,
+    "GHSA-6chq-wfr3-2hj9": 14,
+    "GHSA-m7pr-hjqh-92cm": 14,
+    "GHSA-pf86-5x62-jrwf": 14,
+    "GHSA-pmwg-cvhr-8vh7": 14,
+    "GHSA-vf2m-468p-8v99": 14,
+    "GHSA-w9j2-pvgh-6h63": 14,
+    "GHSA-xhjh-pmcv-23jw": 14,
+    "GHSA-xx6v-rp6x-q39c": 14,
+    "GHSA-3p68-rc4w-qgx5": 12,
+    "GHSA-42h9-826w-cgv3": 12,
+    "GHSA-43fc-jf86-j433": 12,
+    "GHSA-c7qv-q95q-8v27": 12,
+    "GHSA-fvcv-3m26-pcqx": 12,
+    "GHSA-hm92-r4w5-c3mj": 12,
+    "GHSA-jqh4-m9w3-8hp9": 12,
+    "GHSA-pmv8-rq9r-6j72": 12,
+    "GHSA-rhx6-c78j-4q9w": 12,
+    "GHSA-vmh5-mc38-953g": 12,
+    "GHSA-35jp-ww65-95wh": 9,
+    "GHSA-72xf-g2v4-qvf3": 9,
+    "GHSA-777c-7fjr-54vf": 9,
+    "GHSA-pjwm-pj3p-43mv": 9,
+    "GHSA-r4q5-vmmm-2653": 9,
+    "GHSA-3w6x-2g7m-8v23": 8,
+    "GHSA-445q-vr5w-6q77": 8,
+    "GHSA-mwf2-3pr3-8698": 8,
+    "GHSA-q8qp-cvcw-x6jj": 8,
+    "GHSA-f4gw-2p7v-4548": 6,
+    "GHSA-jr5f-v2jv-69x6": 6,
+    "GHSA-qwcr-r2fm-qrc7": 6,
+    "GHSA-rc47-6667-2j5j": 6,
+    "GHSA-vp8m-p9jh-q5pm": 6,
+    "GHSA-wf5p-g6vw-rhxx": 6,
+    "GHSA-3h5v-q93c-6h6q": 5,
+    "GHSA-cxrh-j4jr-qwg3": 5,
+    "GHSA-hrpp-h998-j3pp": 5,
+    "GHSA-27v5-c462-wpq7": 4,
+    "GHSA-4hjh-wcwx-xvwj": 4,
+    "GHSA-c76h-2ccp-4975": 4,
+    "GHSA-gcfj-64vw-6mp9": 4,
+    "GHSA-gcq2-9pq2-cxqm": 4,
+    "GHSA-hcpx-6fm6-wx23": 4,
+    "GHSA-j3q9-mxjg-w52f": 4,
+    "GHSA-xj6q-8x83-jv6g": 4,
+    "GHSA-p3hm-x653-5rc6": 3,
+    "GHSA-phc3-fgpg-7m6h": 3,
+    "GHSA-pxg6-pf52-xh8x": 3,
+    "GHSA-3787-6prv-h9w3": 2,
+    "GHSA-9qxr-qj54-h672": 2,
+    "GHSA-cxjh-pqwp-8mfp": 2,
+    "GHSA-jchw-25xp-jwwc": 2,
+    "GHSA-m4v8-wqvr-p9f7": 2,
+    "GHSA-qj83-cq47-w5f8": 2,
+    "GHSA-wqch-xfxh-vrr4": 2,
+    "GHSA-39j5-w47m-2gmv": 1,
+    "GHSA-3mcp-22mf-vrw3": 1,
+    "GHSA-654m-c8p4-x5fp": 1,
+    "GHSA-68jp-44vc-2x5h": 1,
+    "GHSA-6hqm-hm2v-3p2p": 1,
+    "GHSA-9wx3-p993-35vp": 1,
+    "GHSA-fq2j-3j99-rx65": 1,
+    "GHSA-fqj3-h9pc-443h": 1,
+    "GHSA-wqq4-5wpv-mx2g": 1
+  },
+  "ci": {
+    "candidate": {
+      "observed": 619,
+      "no_records_returned": 81
+    },
+    "pair": {
+      "records_on_both": 619,
+      "other": 81
+    },
+    "parent": {
+      "observed": 691,
+      "no_records_returned": 9
+    }
+  },
+  "independent_review_forms": 70,
+  "evidence_bundles": 15,
+  "compressed_graph_bytes": 26467474,
+  "content_verified_graphs_across_bundles": 2217,
+  "frame_sha256": "c25b311614935b4dd3dd61b21552ab66405204222ae4c7cf77da7e7cfc3a6c39",
+  "case_index_sha256": "b1fd7a22dc33cf9d32321f956e5cef4fb12c10ef4055e04937e9509734215fbc",
+  "ci_assets_verified": 20,
+  "concentration_sensitivity": {
+    "omit_most_frequent_package": {
+      "omitted": "undici",
+      "remaining": 594,
+      "cleared": 565,
+      "clearance_change_percentage_points": 0.118
+    },
+    "omit_most_frequent_advisory": {
+      "omitted": "GHSA-4mjr-xmp4-gh2g",
+      "remaining": 608,
+      "cleared": 600,
+      "clearance_change_percentage_points": 3.684
+    }
+  },
+  "distinct_package_version_transitions": 278,
+  "largest_shared_package_version_transition": {
+    "cases": 46,
+    "transition": [
+      "http-proxy-middleware",
+      [
+        "2.0.9"
+      ],
+      [
+        "2.0.10"
+      ]
+    ]
+  },
+  "upstream_spot_check_every_100th_case": {
+    "hash_and_available_installations_checked": 14
+  }
+}
